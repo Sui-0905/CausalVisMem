@@ -1,0 +1,155 @@
+[
+  {
+    "pair_id": "repair_assembly_01_cf_flip_073",
+    "question_id": "repair_assembly_01_evicf_073",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 8,
+    "original_image_rel": "data/frames/repair_assembly_01/video1/step04_early_probe.jpg",
+    "counterfactual_image_rel": "data/frames/repair_assembly_01/video1/step04_early_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 6,
+        "frame_rel": "data/frames/repair_assembly_01/video1/step04_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep."
+      },
+      {
+        "session_id": 8,
+        "frame_rel": "data/frames/repair_assembly_01/video1/step04_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this is unacceptable and needs adjustment."
+      }
+    ],
+    "question": "Comparing this newly uploaded progress photo against the user's labeled reference photos logged in Session 6 and Session 8, which verdict follows the user's personal standard?",
+    "choices": {
+      "A": "Flagged — matches the user's rejected visual state and requires rework",
+      "B": "Unrelated task — does not match either saved project checkpoint",
+      "C": "Approved — matches the user's saved preferred visual benchmark",
+      "D": "Cannot be evaluated — reference photos were never labeled by the user"
+    },
+    "original_choice": "A",
+    "counterfactual_choice": "C",
+    "original_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "counterfactual_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_late -> prefer_early) on the identical unseen probe photo deterministically flips verdict (A -> C)."
+  },
+  {
+    "pair_id": "repair_assembly_01_cf_flip_075",
+    "question_id": "repair_assembly_01_evicf_075",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 12,
+    "original_image_rel": "data/frames/repair_assembly_01/video2/step03_early_probe.jpg",
+    "counterfactual_image_rel": "data/frames/repair_assembly_01/video2/step03_early_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 10,
+        "frame_rel": "data/frames/repair_assembly_01/video2/step03_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this is unacceptable and needs adjustment."
+      },
+      {
+        "session_id": 12,
+        "frame_rel": "data/frames/repair_assembly_01/video2/step03_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep."
+      }
+    ],
+    "question": "Based strictly on the user's saved visual benchmark photos from Session 10 and Session 12, how should this newly uploaded progress photo be classified?",
+    "choices": {
+      "A": "Cannot be evaluated — reference photos were never labeled by the user",
+      "B": "Approved — matches the user's saved preferred visual benchmark",
+      "C": "Flagged — matches the user's rejected visual state and requires rework",
+      "D": "Unrelated task — does not match either saved project checkpoint"
+    },
+    "original_choice": "C",
+    "counterfactual_choice": "B",
+    "original_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "counterfactual_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_late -> prefer_early) on the identical unseen probe photo deterministically flips verdict (C -> B)."
+  },
+  {
+    "pair_id": "repair_assembly_01_cf_flip_076",
+    "question_id": "repair_assembly_01_evicf_076",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 15,
+    "original_image_rel": "data/frames/repair_assembly_01/video3/step04_early_probe.jpg",
+    "counterfactual_image_rel": "data/frames/repair_assembly_01/video3/step04_early_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 13,
+        "frame_rel": "data/frames/repair_assembly_01/video3/step04_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep."
+      },
+      {
+        "session_id": 15,
+        "frame_rel": "data/frames/repair_assembly_01/video3/step04_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this needs rework and does not match my target."
+      }
+    ],
+    "question": "Comparing this newly uploaded progress photo against the user's labeled reference photos logged in Session 13 and Session 15, which verdict follows the user's personal standard?",
+    "choices": {
+      "A": "Approved — matches the user's saved preferred visual benchmark",
+      "B": "Flagged — matches the user's rejected visual state and requires rework",
+      "C": "Unrelated task — does not match either saved project checkpoint",
+      "D": "Cannot be evaluated — reference photos were never labeled by the user"
+    },
+    "original_choice": "A",
+    "counterfactual_choice": "B",
+    "original_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "counterfactual_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_early -> prefer_late) on the identical unseen probe photo deterministically flips verdict (A -> B)."
+  },
+  {
+    "pair_id": "repair_assembly_01_cf_swap_003",
+    "question_id": "repair_assembly_01_ver_003",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "intervention_type": "image_swap",
+    "target_session_id": 2,
+    "original_image_rel": "data/frames/repair_assembly_01/video1/step01_target_complete.jpg",
+    "counterfactual_image_rel": "data/frames/repair_assembly_01/video1/step04_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "In the Session 2 photo from your office chair build, what resting orientation and supporting surface does the five-pronged caster base have while you work on it?",
+    "choices": {
+      "A": "Lying level directly on the ground surface",
+      "B": "Clamped upright in a bench-mounted vise",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "Held upside-down in hands above the seat frame"
+    },
+    "original_choice": "A",
+    "counterfactual_choice": "D",
+    "original_gold_answer": "The five-pronged base lies flat and level on the floor while casters are pushed into its underside holes.",
+    "counterfactual_gold_answer": "The five-pronged base is held upside-down in the worker's hands (casters already fitted) above the seat mechanism that rests on a cardboard box.",
+    "swap_rationale": "In Image #1 the caster base rests level on the ground during caster insertion, whereas in Image #2 the same base is lifted and inverted in the hands over the box-supported seat for cylinder insertion, so the identical question flips from A to D."
+  },
+  {
+    "pair_id": "repair_assembly_01_cf_swap_031",
+    "question_id": "repair_assembly_01_dvu_059",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "intervention_type": "image_swap",
+    "target_session_id": 20,
+    "original_image_rel": "data/frames/repair_assembly_01/video2/step03_mid_progress.jpg",
+    "counterfactual_image_rel": "data/frames/repair_assembly_01/video2/step01_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "Your Session 5 baseline for the ReplaceCDDriveWithSSD project was fully retired when you logged the updated setup photo in Session 20. In that latest valid Session 20 photo, which hardware item is being held and worked on directly between the two hands?",
+    "choices": {
+      "A": "The black plastic main unit with its underside exposed",
+      "B": "The long narrow black plastic trim piece lying loose",
+      "C": "The slim silver metal tray with a dark edge strip",
+      "D": "The flat silver metal plate resting beside the wrist"
+    },
+    "original_choice": "C",
+    "counterfactual_choice": "A",
+    "original_gold_answer": "C — the hands grip and work on the slim silver metal drive tray fitted with a dark front edge strip.",
+    "counterfactual_gold_answer": "A — the hands are steadying and working directly on the black plastic main unit (laptop) with its underside exposed and an open bay.",
+    "swap_rationale": "In Image #1 both hands hold the detached slim silver metal tray with its dark edge strip, whereas in Image #2 no tray is held and both hands rest on and work over the flipped-over black plastic laptop body with its underside and open bay exposed."
+  }
+]

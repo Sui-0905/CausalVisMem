@@ -1,0 +1,375 @@
+{
+  "scenario_id": "culinary_01",
+  "domain": "culinary",
+  "videos": [
+    {
+      "video_slot": "video1",
+      "dataset": "youcook2",
+      "video_id": "c9eELn4axpg",
+      "domain": "culinary",
+      "task_class": "recipe_101",
+      "duration_sec": 352.58,
+      "local_video_rel": "../multimodal_memory_eval/data/videos/sample01/video1.mp4",
+      "local_exists": true,
+      "steps": [
+        {
+          "step_idx": 1,
+          "label": "cut the avocado and place in a bowl",
+          "start_sec": 41.0,
+          "end_sec": 65.0,
+          "keyframe_rels": [
+            "data/frames/culinary_01/video1/step01_early_incomplete.jpg",
+            "data/frames/culinary_01/video1/step01_mid_progress.jpg",
+            "data/frames/culinary_01/video1/step01_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 2,
+          "label": "cut a lime squeeze on the avocado and stir",
+          "start_sec": 66.0,
+          "end_sec": 88.0,
+          "keyframe_rels": [
+            "data/frames/culinary_01/video1/step02_early_incomplete.jpg",
+            "data/frames/culinary_01/video1/step02_mid_progress.jpg",
+            "data/frames/culinary_01/video1/step02_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 3,
+          "label": "add 1 tbsp of olive oil to it and season it with a pinch of salt and stir",
+          "start_sec": 91.0,
+          "end_sec": 102.0,
+          "keyframe_rels": [
+            "data/frames/culinary_01/video1/step03_early_incomplete.jpg",
+            "data/frames/culinary_01/video1/step03_mid_progress.jpg",
+            "data/frames/culinary_01/video1/step03_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 4,
+          "label": "lay bacon slices over the coin rack",
+          "start_sec": 116.0,
+          "end_sec": 139.0,
+          "keyframe_rels": [
+            "data/frames/culinary_01/video1/step04_early_incomplete.jpg",
+            "data/frames/culinary_01/video1/step04_mid_progress.jpg",
+            "data/frames/culinary_01/video1/step04_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 5,
+          "label": "cut firm artisan bread into slices",
+          "start_sec": 143.0,
+          "end_sec": 156.0,
+          "keyframe_rels": [
+            "data/frames/culinary_01/video1/step05_early_incomplete.jpg",
+            "data/frames/culinary_01/video1/step05_mid_progress.jpg",
+            "data/frames/culinary_01/video1/step05_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 6,
+          "label": "add 2 eggs and season with salt and pepper",
+          "start_sec": 165.0,
+          "end_sec": 194.0,
+          "keyframe_rels": [
+            "data/frames/culinary_01/video1/step06_early_incomplete.jpg",
+            "data/frames/culinary_01/video1/step06_mid_progress.jpg",
+            "data/frames/culinary_01/video1/step06_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 7,
+          "label": "slice tomatoes into thin slices",
+          "start_sec": 195.0,
+          "end_sec": 203.0,
+          "keyframe_rels": [
+            "data/frames/culinary_01/video1/step07_early_incomplete.jpg",
+            "data/frames/culinary_01/video1/step07_mid_progress.jpg",
+            "data/frames/culinary_01/video1/step07_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 8,
+          "label": "spread avocado mixture on one toast and on the other toast spread olive oil mayonnaise",
+          "start_sec": 207.0,
+          "end_sec": 236.0,
+          "keyframe_rels": [
+            "data/frames/culinary_01/video1/step08_early_incomplete.jpg",
+            "data/frames/culinary_01/video1/step08_mid_progress.jpg",
+            "data/frames/culinary_01/video1/step08_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 9,
+          "label": "place few leaves of spring greens over the avocado spread slightly press them and add sliced tomatoes on them",
+          "start_sec": 241.0,
+          "end_sec": 255.0,
+          "keyframe_rels": [
+            "data/frames/culinary_01/video1/step09_early_incomplete.jpg",
+            "data/frames/culinary_01/video1/step09_mid_progress.jpg",
+            "data/frames/culinary_01/video1/step09_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 10,
+          "label": "break the 2 bacon slices into pieces and lay them on the tomatoes",
+          "start_sec": 265.0,
+          "end_sec": 274.0,
+          "keyframe_rels": [
+            "data/frames/culinary_01/video1/step10_early_incomplete.jpg",
+            "data/frames/culinary_01/video1/step10_mid_progress.jpg",
+            "data/frames/culinary_01/video1/step10_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 11,
+          "label": "place sunny side egg over the top and serve",
+          "start_sec": 286.0,
+          "end_sec": 289.0,
+          "keyframe_rels": [
+            "data/frames/culinary_01/video1/step11_early_incomplete.jpg",
+            "data/frames/culinary_01/video1/step11_mid_progress.jpg",
+            "data/frames/culinary_01/video1/step11_target_complete.jpg"
+          ]
+        }
+      ],
+      "backup_video_ids": []
+    },
+    {
+      "video_slot": "video2",
+      "dataset": "youcook2",
+      "video_id": "oKjZW0WTbNI",
+      "domain": "culinary",
+      "task_class": "recipe_111",
+      "duration_sec": 255.3,
+      "local_video_rel": "../multimodal_memory_eval/data/videos/sample01/video2.mp4",
+      "local_exists": true,
+      "steps": [
+        {
+          "step_idx": 1,
+          "label": "take a bowl and add some olive oil some vinegar dijon mustard and some salt and pepper and mix well",
+          "start_sec": 27.0,
+          "end_sec": 49.0,
+          "keyframe_rels": [
+            "data/frames/culinary_01/video2/step01_early_incomplete.jpg",
+            "data/frames/culinary_01/video2/step01_mid_progress.jpg",
+            "data/frames/culinary_01/video2/step01_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 2,
+          "label": "take another bowl and add some mayonnaise and 1 lemon juice and mix it well",
+          "start_sec": 55.0,
+          "end_sec": 72.0,
+          "keyframe_rels": [
+            "data/frames/culinary_01/video2/step02_early_incomplete.jpg",
+            "data/frames/culinary_01/video2/step02_mid_progress.jpg",
+            "data/frames/culinary_01/video2/step02_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 3,
+          "label": "take two apples cut them into corners and take some celery and chop them and take some walnut",
+          "start_sec": 90.0,
+          "end_sec": 118.0,
+          "keyframe_rels": [
+            "data/frames/culinary_01/video2/step03_early_incomplete.jpg",
+            "data/frames/culinary_01/video2/step03_mid_progress.jpg",
+            "data/frames/culinary_01/video2/step03_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 4,
+          "label": "add apples celery and walnut in a bowl and add the vinegar dressing to it and mix",
+          "start_sec": 122.0,
+          "end_sec": 134.0,
+          "keyframe_rels": [
+            "data/frames/culinary_01/video2/step04_early_incomplete.jpg",
+            "data/frames/culinary_01/video2/step04_mid_progress.jpg",
+            "data/frames/culinary_01/video2/step04_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 5,
+          "label": "take some lettuce and place it in a bowl put the celery mix on it",
+          "start_sec": 143.0,
+          "end_sec": 165.0,
+          "keyframe_rels": [
+            "data/frames/culinary_01/video2/step05_early_incomplete.jpg",
+            "data/frames/culinary_01/video2/step05_mid_progress.jpg",
+            "data/frames/culinary_01/video2/step05_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 6,
+          "label": "lastly add the mayonnaise dressing over it",
+          "start_sec": 175.0,
+          "end_sec": 180.0,
+          "keyframe_rels": [
+            "data/frames/culinary_01/video2/step06_early_incomplete.jpg",
+            "data/frames/culinary_01/video2/step06_mid_progress.jpg",
+            "data/frames/culinary_01/video2/step06_target_complete.jpg"
+          ]
+        }
+      ],
+      "backup_video_ids": []
+    },
+    {
+      "video_slot": "video3",
+      "dataset": "youcook2",
+      "video_id": "QS0I7mLQIgc",
+      "domain": "culinary",
+      "task_class": "recipe_122",
+      "duration_sec": 424.88,
+      "local_video_rel": "../multimodal_memory_eval/data/videos/sample01/video3.mp4",
+      "local_exists": true,
+      "steps": [
+        {
+          "step_idx": 1,
+          "label": "keep pan on medium heat add olive oil and saute onions and celery chops adding salt and cook onions translucent",
+          "start_sec": 26.0,
+          "end_sec": 52.0,
+          "keyframe_rels": [
+            "data/frames/culinary_01/video3/step01_early_incomplete.jpg",
+            "data/frames/culinary_01/video3/step01_mid_progress.jpg",
+            "data/frames/culinary_01/video3/step01_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 2,
+          "label": "add finely chopped garlic give a stir and cook for a minute",
+          "start_sec": 58.0,
+          "end_sec": 74.0,
+          "keyframe_rels": [
+            "data/frames/culinary_01/video3/step02_early_incomplete.jpg",
+            "data/frames/culinary_01/video3/step02_mid_progress.jpg",
+            "data/frames/culinary_01/video3/step02_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 3,
+          "label": "pour vegetable stock to the salted mixture and give a stir",
+          "start_sec": 75.0,
+          "end_sec": 89.0,
+          "keyframe_rels": [
+            "data/frames/culinary_01/video3/step03_early_incomplete.jpg",
+            "data/frames/culinary_01/video3/step03_mid_progress.jpg",
+            "data/frames/culinary_01/video3/step03_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 4,
+          "label": "now add 1 large can of crushed tomatoes to the broth and stir",
+          "start_sec": 91.0,
+          "end_sec": 113.0,
+          "keyframe_rels": [
+            "data/frames/culinary_01/video3/step04_early_incomplete.jpg",
+            "data/frames/culinary_01/video3/step04_mid_progress.jpg",
+            "data/frames/culinary_01/video3/step04_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 5,
+          "label": "bring to a simmer on high and bring to bubble seasoning with ground black pepper and cayenne and pepperica mix",
+          "start_sec": 116.0,
+          "end_sec": 141.0,
+          "keyframe_rels": [
+            "data/frames/culinary_01/video3/step05_early_incomplete.jpg",
+            "data/frames/culinary_01/video3/step05_mid_progress.jpg",
+            "data/frames/culinary_01/video3/step05_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 6,
+          "label": "add little sugar and wait till the soup comes up to a simmer",
+          "start_sec": 143.0,
+          "end_sec": 155.0,
+          "keyframe_rels": [
+            "data/frames/culinary_01/video3/step06_early_incomplete.jpg",
+            "data/frames/culinary_01/video3/step06_mid_progress.jpg",
+            "data/frames/culinary_01/video3/step06_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 7,
+          "label": "add 3tbs of regular long grain rice and stri to thicken the soup",
+          "start_sec": 159.0,
+          "end_sec": 175.0,
+          "keyframe_rels": [
+            "data/frames/culinary_01/video3/step07_early_incomplete.jpg",
+            "data/frames/culinary_01/video3/step07_mid_progress.jpg",
+            "data/frames/culinary_01/video3/step07_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 8,
+          "label": "adjust heat to maintain steady simmer",
+          "start_sec": 180.0,
+          "end_sec": 187.0,
+          "keyframe_rels": [
+            "data/frames/culinary_01/video3/step08_early_incomplete.jpg",
+            "data/frames/culinary_01/video3/step08_mid_progress.jpg",
+            "data/frames/culinary_01/video3/step08_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 9,
+          "label": "any fat rising to the top while simmering can be skimmed off and continue to simmer for about 35-45 minutes",
+          "start_sec": 189.0,
+          "end_sec": 206.0,
+          "keyframe_rels": [
+            "data/frames/culinary_01/video3/step09_early_incomplete.jpg",
+            "data/frames/culinary_01/video3/step09_mid_progress.jpg",
+            "data/frames/culinary_01/video3/step09_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 10,
+          "label": "when all veggies are cooked soft reduce heat to low and add salt and sugar per the taste and stir",
+          "start_sec": 207.0,
+          "end_sec": 231.0,
+          "keyframe_rels": [
+            "data/frames/culinary_01/video3/step10_early_incomplete.jpg",
+            "data/frames/culinary_01/video3/step10_mid_progress.jpg",
+            "data/frames/culinary_01/video3/step10_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 11,
+          "label": "blend the mixture using blender for few minutes till the soup is smooth and creamy",
+          "start_sec": 232.0,
+          "end_sec": 249.0,
+          "keyframe_rels": [
+            "data/frames/culinary_01/video3/step11_early_incomplete.jpg",
+            "data/frames/culinary_01/video3/step11_mid_progress.jpg",
+            "data/frames/culinary_01/video3/step11_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 12,
+          "label": "add thick cream stir and bring the soup to proper consistency",
+          "start_sec": 250.0,
+          "end_sec": 277.0,
+          "keyframe_rels": [
+            "data/frames/culinary_01/video3/step12_early_incomplete.jpg",
+            "data/frames/culinary_01/video3/step12_mid_progress.jpg",
+            "data/frames/culinary_01/video3/step12_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 13,
+          "label": "adjust for salt sweet and heat keep stir and serve hot garnishing with cream and chopped basil on top",
+          "start_sec": 286.0,
+          "end_sec": 340.0,
+          "keyframe_rels": [
+            "data/frames/culinary_01/video3/step13_early_incomplete.jpg",
+            "data/frames/culinary_01/video3/step13_mid_progress.jpg",
+            "data/frames/culinary_01/video3/step13_target_complete.jpg"
+          ]
+        }
+      ],
+      "backup_video_ids": []
+    }
+  ]
+}

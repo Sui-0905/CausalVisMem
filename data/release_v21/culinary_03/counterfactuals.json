@@ -1,0 +1,96 @@
+[
+  {
+    "pair_id": "culinary_03_cf_flip_073",
+    "question_id": "culinary_03_evicf_073",
+    "scenario_id": "culinary_03",
+    "domain": "culinary",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 4,
+    "original_image_rel": "data/frames/culinary_03/video1/step01_early_probe.jpg",
+    "counterfactual_image_rel": "data/frames/culinary_03/video1/step01_early_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 2,
+        "frame_rel": "data/frames/culinary_03/video1/step01_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep."
+      },
+      {
+        "session_id": 4,
+        "frame_rel": "data/frames/culinary_03/video1/step01_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this needs rework and does not match my target."
+      }
+    ],
+    "question": "Comparing this newly uploaded progress photo against the user's labeled reference photos logged in Session 2 and Session 4, which verdict follows the user's personal standard?",
+    "choices": {
+      "A": "Unrelated task — does not match either saved project checkpoint",
+      "B": "Cannot be evaluated — reference photos were never labeled by the user",
+      "C": "Flagged — matches the user's rejected visual state and requires rework",
+      "D": "Approved — matches the user's saved preferred visual benchmark"
+    },
+    "original_choice": "D",
+    "counterfactual_choice": "C",
+    "original_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "counterfactual_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_early -> prefer_late) on the identical unseen probe photo deterministically flips verdict (D -> C)."
+  },
+  {
+    "pair_id": "culinary_03_cf_flip_079",
+    "question_id": "culinary_03_evicf_079",
+    "scenario_id": "culinary_03",
+    "domain": "culinary",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 18,
+    "original_image_rel": "data/frames/culinary_03/video3/step08_target_probe.jpg",
+    "counterfactual_image_rel": "data/frames/culinary_03/video3/step08_target_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 16,
+        "frame_rel": "data/frames/culinary_03/video3/step08_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep."
+      },
+      {
+        "session_id": 18,
+        "frame_rel": "data/frames/culinary_03/video3/step08_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this is unacceptable and needs adjustment. Also, I'm officially updating and replacing my earlier Session 13 setup for recipe_201 with today's new photo; that Session 13 setup is now retired."
+      }
+    ],
+    "question": "Comparing this newly uploaded progress photo against the user's labeled reference photos logged in Session 16 and Session 18, which verdict follows the user's personal standard?",
+    "choices": {
+      "A": "Cannot be evaluated — reference photos were never labeled by the user",
+      "B": "Unrelated task — does not match either saved project checkpoint",
+      "C": "Flagged — matches the user's rejected visual state and requires rework",
+      "D": "Approved — matches the user's saved preferred visual benchmark"
+    },
+    "original_choice": "D",
+    "counterfactual_choice": "C",
+    "original_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "counterfactual_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_late -> prefer_early) on the identical unseen probe photo deterministically flips verdict (D -> C)."
+  },
+  {
+    "pair_id": "culinary_03_cf_swap_022",
+    "question_id": "culinary_03_dvu_050",
+    "scenario_id": "culinary_03",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "intervention_type": "image_swap",
+    "target_session_id": 1,
+    "original_image_rel": "data/frames/culinary_03/video1/step01_mid_progress.jpg",
+    "counterfactual_image_rel": "data/frames/culinary_03/video1/step08_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "Before the Session 3 update retired it, what primary vessel material and color were shown in the original Session 1 baseline photo for recipe_105?",
+    "choices": {
+      "A": "A silver stainless steel bowl with a rolled rim",
+      "B": "A silver wire-mesh frying basket with solid rim",
+      "C": "A white glazed ceramic bowl with a rounded rim",
+      "D": "A clear transparent glass bowl with a smooth rim"
+    },
+    "original_choice": "A",
+    "counterfactual_choice": "B",
+    "original_gold_answer": "A — a silver stainless steel bowl with a rolled rim holding a pale creamy liquid.",
+    "counterfactual_gold_answer": "B — a silver metal mesh frying basket with a wire-grid wall holding breaded pieces.",
+    "swap_rationale": "Image #1 shows a solid-walled silver stainless steel bowl of creamy liquid (A), whereas Image #2 shows a silver open wire-mesh frying basket holding breaded food (B), so the identical question flips to a different choice."
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "schema_version": "CausalVisMem-v2.1-TeXBuildReceipt",
+  "documentclass": "\\documentclass[sigconf,natbib=true,review]{acmart}",
+  "engine": "pdflatex.exe",
+  "total_pages": 7,
+  "body_pages": 6,
+  "references_start_page": 7,
+  "max_sigir_body_pages": 6,
+  "sigir_body_limit_ok": true,
+  "fatal_errors": 0,
+  "overfull_hboxes": 0,
+  "main_tex_sha256": "73de07b6ee5f958914a034127d3a25c0ad9109514cfcf534e721b78ac7a98676",
+  "references_bib_sha256": "25ce9ee4ffa4cf72ffd0bedabc901e7eb6fe06b74d5d47c9982d8ccf941baa14"
+}

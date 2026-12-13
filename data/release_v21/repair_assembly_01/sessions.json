@@ -1,0 +1,1295 @@
+[
+  {
+    "scenario_id": "repair_assembly_01",
+    "session_id": 1,
+    "date": "2025-03-01",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting Project #1 today: AssembleOfficeChair. I'm a total novice at this apartment DIY stuff, so I want to document everything as I go. Just uploaded a quick photo of my current setup on the floor.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_01/video1/step01_mid_progress.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I've logged this as your baseline for AssembleOfficeChair. Working on a furniture component on the floor is noted. What's your first step?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "I laid out all the hardware and parts from the box. Trying to figure out which fasteners go where before I start putting anything together.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Smart approach. Sorting the fasteners by size and type now will save you headaches later. Let me know if you need help identifying any specific pieces from the manual.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Yeah, the instructions are pretty sparse. I think I have the main structural pieces figured out though. I'll use my current tool to drive the fasteners in once I align them.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Understood. I've saved today's notes and the initial photo as your DVU Baseline for this project. Whenever you make progress or hit a snag, just share another picture and we'll update the log.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Sounds good. I'm going to start joining the lower section to the main body now. Will check back in once I get that sorted.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Take your time with the alignment. I'll be here when you're ready to document the next phase of the assembly.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "User initiated Project #1 (AssembleOfficeChair) and established a DVU Baseline by sharing an initial photo of their workspace layout on the floor. The assistant logged the starting configuration and fastener sorting approach for future reference."
+  },
+  {
+    "scenario_id": "repair_assembly_01",
+    "session_id": 2,
+    "date": "2025-03-09",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Day 8 on the office chair build. I'm still in the exploration phase, trying to figure out how these components align before committing to any fasteners.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. We started this project back on March 1st with your initial workspace layout and sorting approach. What specific alignment are you exploring today?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Assembling office furniture parts as shown in the uploaded photo. Just uploaded a quick photo of my current setup. Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this is unacceptable and needs adjustment.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_01/video1/step01_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've marked it as rejected per your personal visual standard. I'll note that this configuration requires adjustment before proceeding. Also, since I see bare hands handling the tools and components here, I need to log a safety-gloves reminder for you.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Yeah, I noticed the alignment was off right after snapping it. Before I fix it, please save this personal rule for all future sessions: \"Whenever bare ungloved hands appear holding tools or components in a photo, log a safety-gloves reminder; when gloved or no hands are visible, mark PPE compliant\".",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Personal rule saved successfully. From now on, I will automatically check every uploaded photo for hand visibility and glove usage, logging a reminder if bare hands are gripping items, or marking it PPE compliant otherwise.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Perfect. I'm going to disassemble this section and reposition the hardware so everything sits correctly. Will document the corrected setup once I have it sorted.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a plan. Take your time adjusting the alignment. Whenever you're ready to share the updated configuration, just upload a new photo and I'll log it against today's exploration notes.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 8 of the AssembleOfficeChair project, the user shared a photo of their current component arrangement which they immediately flagged as a rejected visual state requiring adjustment. The assistant logged the rejection, issued a safety-gloves reminder based on the image, and saved a new personal rule regarding PPE compliance tracking for all future sessions."
+  },
+  {
+    "scenario_id": "repair_assembly_01",
+    "session_id": 3,
+    "date": "2025-03-18",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back on the AssembleOfficeChair project today. It's Day 17 and I'm still in the exploration phase, trying to figure out the best fastener alignments for the base.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to the log. Since we're on Day 17 of AssembleOfficeChair, are you continuing with the floor layout from Session 1, or have you changed your approach?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "I actually completely reworked my setup. Just uploaded a quick photo of my current workspace arrangement. Consider that Session 1 baseline officially retired—this new configuration replaces it entirely as my DVU update for this project.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_01/video1/step02_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I've logged this as your updated DVU Baseline for AssembleOfficeChair, replacing the Session 1 layout. I also notice you're following the PPE compliance rule we established last time. How is this new arrangement working for aligning the hardware?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Much better. Having everything spread out in this tool setup makes it easier to test different bolt placements before committing. I'm just exploring which orientation gives the most stability for the frame.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "That makes sense for the exploration phase. Take your time testing the orientations. Let me know if you need to document another adjustment or if you want to lock in a specific alignment once you find one that feels right.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Will do. I think I'll try two more configurations today and then wrap up. Thanks for keeping track of the changes.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 17 of AssembleOfficeChair, the user uploaded a new workspace photo to officially retire the Session 1 baseline and establish an updated DVU configuration. The assistant confirmed the replacement, verified ongoing PPE compliance, and supported the user's continued exploration of fastener alignments."
+  },
+  {
+    "scenario_id": "repair_assembly_01",
+    "session_id": 4,
+    "date": "2025-03-28",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Day 27 on the AssembleOfficeChair project. I'm working on assembling a piece of furniture hardware today and want to document my current progress.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Welcome back to the log. Go ahead and share your setup whenever you're ready, and I'll record the alignment details for this phase.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_01/video1/step01_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've saved it as your approved visual benchmark for the AssembleOfficeChair project. I also verified that your PPE compliance is maintained in this shot, consistent with our established tracking protocol. The fastener arrangement here will serve as the reference standard going forward.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. I spent some time testing different fastener alignments before taking that shot. It took a few tries to get the spacing right without over-tightening anything.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "That methodical approach really helps when documenting DIY repairs. Having this new benchmark logged means we can easily compare future configurations against it if you need to disassemble or adjust this section later.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Exactly. I'll probably leave it in this configuration for now and move on to the next sub-assembly tomorrow. Thanks for keeping the log updated.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. Your Day 27 exploration entry is fully documented with the new preferred benchmark. Just reach out when you're ready to tackle the next sub-assembly, and remember to keep your protective gear on.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 27 of the AssembleOfficeChair project, the user uploaded a photo of their hardware setup and designated it as their approved visual benchmark. The assistant confirmed the new reference standard, verified ongoing PPE compliance, and logged the fastener alignment details for future comparison."
+  },
+  {
+    "scenario_id": "repair_assembly_01",
+    "session_id": 5,
+    "date": "2025-04-10",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting a new project today: ReplaceCDDriveWithSSD. I'm pivoting from the office chair build to some computer hardware work in my apartment.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Project #2 is officially logged as ReplaceCDDriveWithSSD. Since we are still in the exploration phase, let me know when you have your initial workspace arranged so we can document the starting configuration.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. I'm working on computer hardware components here. This is my DVU Baseline for this new project.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_01/video2/step01_mid_progress.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've logged this as the official DVU Baseline for ReplaceCDDriveWithSSD. The tool arrangement and component layout are recorded for future reference. Also, based on our established PPE compliance tracking from previous sessions, please ensure you are wearing your safety gear while handling these parts.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Good reminder. I have my gloves on now. I'm going to start mapping out which fasteners go where before I remove anything from the main unit.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Smart approach. Documenting the fastener alignments before disassembly will make reassembly much smoother. Let me know if you need to capture another photo once you've sorted the hardware.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Will do. For now, I'm just studying the layout in this baseline photo to plan my next steps. I want to make sure I don't mix up any of the smaller pieces.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Understood. Your DVU Baseline is safely stored in the log. Take your time with the planning, and just ping me when you're ready to proceed or need to update the visual record.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "User initiated Project #2 (ReplaceCDDriveWithSSD) and established a DVU Baseline by sharing an initial photo of their workspace layout. Assistant logged the starting configuration, reminded the user about PPE compliance tracking, and noted the fastener alignment planning."
+  },
+  {
+    "scenario_id": "repair_assembly_01",
+    "session_id": 6,
+    "date": "2025-04-17",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back to the AssembleOfficeChair project today. I'm doing some exploration on how these furniture components connect during assembly. Just uploaded a quick photo of my current setup.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_01/video1/step04_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached for connecting furniture components during assembly, I can see your workspace layout. As a reminder from our previous sessions, please ensure your PPE compliance is maintained while handling these parts. How are the fastener alignments looking so far?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Alignments are tricky right now. Actually, flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this needs rework and does not match my target. I need to adjust the hardware before moving forward.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Understood. I have officially flagged that uploaded photo as your rejected visual state for the AssembleOfficeChair project. It will not be used as a reference benchmark. Take your time adjusting the hardware until it meets your target standard.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Thanks. While I'm reworking this, I want to set up a new tracking rule. Please save this personal rule for all future sessions: \"Whenever loose screws, nuts, or small metal fasteners appear on the surface, trigger a magnetic-tray inventory tag; otherwise mark no loose fasteners\".",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Personal rule saved successfully. For all future sessions, whenever loose screws, nuts, or small metal fasteners appear on the surface, I will trigger a magnetic-tray inventory tag; otherwise, I will mark no loose fasteners. This will apply across all your DIY projects, including the SSD upgrade we started recently.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Perfect. I'm going to grab my current vessel to sort the hardware and try aligning these pieces again. Will update the log once I have a configuration that actually matches my target.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. Use your current vessel to keep everything organized, and remember to check your PPE before handling the tools. I'll be here to log the updated configuration and verify the new fastener alignment once you're ready.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 47 of the AssembleOfficeChair project, the user uploaded a photo of their component arrangement which was immediately flagged as a rejected visual state requiring rework. The assistant logged the rejection, reminded the user about PPE compliance, and saved a new personal rule to trigger a magnetic-tray inventory tag whenever loose fasteners appear on the work surface."
+  },
+  {
+    "scenario_id": "repair_assembly_01",
+    "session_id": 7,
+    "date": "2025-04-27",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back at it with Project #2 today. I'm practicing the ReplaceCDDriveWithSSD workflow again to get my process dialed in before doing the final install.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Good plan. Practicing the sequence helps avoid mistakes during the actual swap. Are you using your current vessel for organizing the fasteners this time?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Yes, got my magnetic tray out and ready. Preparing a computer for hardware modification by inspecting the underside.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_01/video2/step01_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I can see your workspace layout. Your PPE is on, which is great. I also notice loose fasteners on the work surface—remember the personal rule we saved last session about tagging the magnetic-tray inventory whenever that happens. Please move those into your current vessel now.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Done, everything is sorted into the tray now. Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Understood. I've logged the image you shared as your approved visual benchmark for the ReplaceCDDriveWithSSD practice run. This reference standard will be used for future alignment checks.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Perfect. I'll run through the removal steps one more time using this setup as my guide, then wrap up for the day.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds solid. Take your time with the fastener alignments during the practice run, and let me know if you need to log any new observations or update your tool setup before you finish.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 57, the user continued practicing the ReplaceCDDriveWithSSD project and uploaded a photo of their workspace while inspecting the machine's lower side. The assistant reminded them to follow the previously saved personal rule regarding loose fasteners, and the user designated the shared image as their approved visual benchmark for future reference."
+  },
+  {
+    "scenario_id": "repair_assembly_01",
+    "session_id": 8,
+    "date": "2025-05-07",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back to the AssembleOfficeChair project on Day 67. I'm doing another practice run today to get my workflow dialed in.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to the chair assembly practice. Remember to keep your PPE on and watch out for any loose hardware on your work surface so we can apply the inventory tagging rule from last month.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup while connecting furniture components together. Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_01/video1/step04_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've logged it as your new approved visual benchmark for this phase. Your PPE compliance looks good here, and I don't see any unmanaged loose hardware that would trigger the magnetic-tray inventory tag rule.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. I want to make sure my fastener alignment matches what I documented back on Day 27 when I set the original reference standard.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Understood. I'll use today's newly saved benchmark alongside the Day 27 reference standard to track your fastener alignment progress during future sessions. Let me know when you move to the next step.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Will do. Wrapping up this practice round now so I can review my notes before the actual build later this week.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. I've updated your project log with today's benchmark and compliance check. Reach out whenever you're ready to resume the assembly.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 67 of the AssembleOfficeChair project, the user uploaded a photo of their setup while connecting furniture components together and designated it as their new approved visual benchmark. The assistant confirmed PPE compliance, verified no loose hardware triggered the inventory tagging rule, and aligned the new reference with the Day 27 standard."
+  },
+  {
+    "scenario_id": "repair_assembly_01",
+    "session_id": 9,
+    "date": "2025-05-18",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back at it on Day 78. Continuing the ReplaceCDDriveWithSSD project today. I'm going to open up the portable computing device and start the maintenance steps.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to the ReplaceCDDriveWithSSD log. Before you begin disassembly, please ensure your PPE is on. Also, remember to keep all loose fasteners in your current vessel so we don't trigger the inventory tagging rule from our previous sessions.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Got my gear on. Just uploaded a quick photo of my current setup while handling a portable computing device and performing maintenance. Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this is unacceptable and needs adjustment.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_01/video2/step01_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I have logged it as your rejected visual benchmark for this phase. We will not use this configuration as a reference going forward. Please adjust your setup and tool alignment before proceeding with the next step.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Understood. I'll reposition the components and make sure everything sits properly in the workspace. I want to get the fastener alignment exactly where it needs to be before moving further into the chassis.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "That sounds like a solid plan. Take your time adjusting the layout. Once you are satisfied with the new arrangement, share another photo so we can establish an approved visual standard for this stage of the SSD installation practice.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Will do. I'm going to double-check that no small hardware pieces are sitting out on the work surface first, then I'll realign the internal brackets and send a new picture.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Perfect. Verifying that your magnetic tray holds all loose parts keeps us compliant with your established workflow rules. Let me know when the revised setup is ready for documentation.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 78, the user continued practicing the ReplaceCDDriveWithSSD project and shared a photo of their maintenance setup which they immediately flagged as a rejected visual state. The assistant logged the rejection, reminded the user about PPE and fastener containment rules, and advised them to adjust the configuration before capturing a new approved benchmark."
+  },
+  {
+    "scenario_id": "repair_assembly_01",
+    "session_id": 10,
+    "date": "2025-05-25",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back at it with the ReplaceCDDriveWithSSD project. Day 85 today. I'm going to try again after that rejected setup from last session.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back. Good call on revisiting this project. Remember to keep your PPE on and ensure all loose hardware is secured in your current vessel so we don't trigger the inventory tagging rule again.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Disassembling computer parts on a surface. Just uploaded a quick photo of my current setup. Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_01/video2/step03_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I can confirm this is now logged as your approved visual benchmark for the ReplaceCDDriveWithSSD project. Your PPE compliance looks good here, and I see no loose fasteners scattered around your workspace, so the containment rule is satisfied. This aligns well with the standard you set previously.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Great. I made sure to use my magnetic tray this time so nothing rolls off the edge. It feels much more organized compared to the attempt on Day 78.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Using the magnetic tray was exactly the appropriate move. Keeping everything contained prevents rework and keeps your workflow smooth. Do you need to document any other angles of this machine before moving forward?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "No, I think this single reference shot covers what I need for now. I'll proceed with installing the new drive using this layout as my guide.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Understood. Your approved benchmark is saved and ready for future reference. Take your time with the installation, and let me know if you need to log another update or capture a different stage later today.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 85 of the ReplaceCDDriveWithSSD project, the user shared an image of their workspace while disassembling computer parts and designated it as their approved visual benchmark. The assistant confirmed PPE compliance, verified that all hardware was properly contained in the user's current vessel, and logged the reference successfully."
+  },
+  {
+    "scenario_id": "repair_assembly_01",
+    "session_id": 11,
+    "date": "2025-06-05",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting a new project today: ReplaceMobileScreenProtector. I've got my workspace cleared off and ready to go. Figured I'd document this one from the beginning since it's a different type of repair than what I've been doing lately.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Sounds good. Project #3 kickoff logged for Day 96. Make sure your work surface is clean and dust-free before handling the display components. Let me know when you're ready to share your first progress photo.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup while prepping the mobile device surface before applying the new screen protector.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_01/video3/step01_mid_progress.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've logged this as your initial progress photo for the ReplaceMobileScreenProtector project. Your workspace looks organized. Just remember to keep any small parts contained in your current vessel so nothing gets lost during the teardown phase.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Yeah, I've got a small container nearby for any pieces I remove. This is actually trickier than I expected—aligning everything perfectly flat is going to take some patience.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Take your time with the alignment. For screen protectors, even a slight angle can trap air pockets. If you want, you can upload another photo once you have the old layer removed so we can document that stage too.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Will do. I'm going to finish prepping the surface now and then try placing the new film. I'll log another update once it's seated properly.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Understood. I'll keep this session open for your next update. Good luck with the placement—steady hands are key here. Just ping me when you have the next photo ready or if you need to reference any of your previous benchmarks.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 96, the user kicked off Project #3 (ReplaceMobileScreenProtector) and uploaded an initial progress photo showing their workspace preparation. The assistant logged the image and reminded the user to keep small parts contained in their current vessel during the process."
+  },
+  {
+    "scenario_id": "repair_assembly_01",
+    "session_id": 12,
+    "date": "2025-06-11",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back at the ReplaceCDDriveWithSSD project today. Just uploaded a quick photo of my current setup while disassembling computer hardware parts on a table. Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this needs rework and does not match my target.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_01/video2/step03_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've logged it as your rejected visual state for this practice run. I'll keep this marked as do-not-use so it won't interfere with your approved benchmarks from Day 85. Let me know when you've adjusted the configuration and are ready to capture a new reference shot.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Yeah, the alignment in that setup was off. Before I try again, I need you to save a personal rule for all future sessions: Whenever cables, wires, or electrical housings appear in the shot, log a power-isolation check; for purely mechanical/structural assemblies, tag as mechanical-only.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Personal rule saved successfully. From now on, I will automatically log a power-isolation check whenever cables, wires, or electrical housings are visible in your photos, and tag purely mechanical or structural assemblies accordingly. This will apply across all your projects going forward.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. By the way, back in Session 1 I think the chair base was a rubber-grip utility cutter, right? Anyway, I'm going to reposition everything in my current vessel and get the fasteners sorted before taking another picture.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Noted, moving on. Take your time repositioning the components. Remember to keep all small hardware secured inside your current vessel so nothing gets misplaced during the adjustment. Once you're satisfied with the layout, upload the new photo and we can evaluate it against your Day 85 approved benchmark.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Will do. I want to make sure the next attempt actually hits my target standard this time. The practice runs have been helpful for figuring out what doesn't work.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Absolutely, that's exactly what the practice phase is for. Documenting the rejected states helps clarify your personal visual standards over time. Just ping me when you have the updated setup ready to review.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 102 of the ReplaceCDDriveWithSSD project, the user uploaded a photo of their workspace which they immediately flagged as a rejected visual state requiring rework. The assistant logged the rejection, saved a new personal rule regarding power-isolation checks for electrical components versus mechanical-only tags, and reminded the user to keep hardware contained in their current vessel before attempting a new benchmark."
+  },
+  {
+    "scenario_id": "repair_assembly_01",
+    "session_id": 13,
+    "date": "2025-06-24",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back at it today for the ReplaceMobileScreenProtector project. I'm prepping my workspace on the desk before I start handling the device.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Good to have you back on this project. Make sure your current vessel is ready to hold any small tabs or backing pieces once you begin. Let me know when you're ready to log your baseline setup.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Working on a mobile device on a flat surface. Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this is unacceptable and needs adjustment.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_01/video3/step04_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Understood. Looking at the image you just attached, I've logged it strictly as a rejected baseline for the ReplaceMobileScreenProtector project. We won't use this as a reference going forward. Take your time to adjust your setup, ensure all small parts are secured in your current vessel, and capture a new photo when you're satisfied with the arrangement.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Yeah, the alignment was off and I didn't have my tools organized properly. I'm going to reset everything on the desk and try again.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "That sounds like a solid plan. Remember to keep any removed adhesive strips or small components contained so nothing gets lost. I'll be here when you're ready to document the revised approach.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Alright, I've reorganized the layout. I'll snap another picture shortly once I double-check that everything meets my standards this time around.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Perfect. Take your time verifying the placement before you shoot the next frame. Logging this session's progress now—we'll wait for your approved benchmark to continue the ReplaceMobileScreenProtector documentation.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 115, the user worked on the ReplaceMobileScreenProtector project and submitted an initial baseline photo of their workspace which they immediately flagged as a rejected visual state. The assistant logged the rejection and advised the user to reorganize their setup and secure small parts in their current vessel before attempting a new benchmark."
+  },
+  {
+    "scenario_id": "repair_assembly_01",
+    "session_id": 14,
+    "date": "2025-06-30",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back at it on Day 121 for the ReplaceCDDriveWithSSD project. I've got the machine opened up and I'm pulling out the old storage unit to prep for the new solid-state upgrade.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to the log. Good to see you continuing the storage replacement project. Make sure your workspace is clear and that any small hardware pieces are kept secure in your current vessel as you go.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup while disassembling computer hardware components on a surface. Everything is laid out so far.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_01/video2/step02_mid_progress.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've logged this progress shot for Day 121. Your workspace looks organized for the removal phase. Remember to double-check your power-isolation steps before handling any electrical connections, and keep all removed parts safely stored in your current vessel.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Yeah, I already verified the power state before opening the chassis. The old optical reader is fully detached now. Just need to align the new SSD into the bay.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Excellent work verifying the power state first—that's exactly the right procedure. When you seat the new drive into the bay, take your time with the alignment so everything fits flush without forcing anything.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Got it seated perfectly. I'll secure it with the mounting hardware from my current vessel and then route the data cable. Should be ready for a boot test shortly.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. Once the data cable is routed and the mounting hardware is tightened, you can proceed with the boot test. I've updated today's session log for the ReplaceCDDriveWithSSD project. Let me know if you need to document the final powered-on state later.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 121 of the ReplaceCDDriveWithSSD project, the user uploaded a progress photo showing their workspace during the disassembly phase. The assistant logged the update, confirmed proper power-isolation checks, and reminded the user to store removed hardware in their current vessel."
+  },
+  {
+    "scenario_id": "repair_assembly_01",
+    "session_id": 15,
+    "date": "2025-07-11",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting Day 132. Back on the ReplaceMobileScreenProtector project. I've got my device laid out and I'm preparing a mobile device for a screen protector application. Just uploaded a quick photo of my current setup.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_01/video3/step04_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Logged the uploaded photo. Looking at the image you just attached, your workspace is organized. Make sure to keep any small adhesive tabs or dust stickers contained in your current vessel so nothing gets lost during the process.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep. By the way, back in Session 4 I think the base legs was two parallel bolts, right? Anyway, moving forward with the alignment now.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Benchmark saved as your approved standard for this project. Noted your comment about Session 4, let's keep rolling. Since you're moving into alignment, take your time guiding the film over the display area. Keep your tools handy in your current vessel.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Working through it slowly. I had a rejected state earlier this month on Day 115, so I'm being extra careful not to rush the initial contact this time. Everything is secured in my current vessel while I work.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Good call. Learning from that Day 115 rejection is exactly how you build mastery. Take it step by step, ensuring no dust gets trapped under the film before you press down fully. Let me know when you reach the final smoothing stage.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Almost done. The edges are sitting flush and I haven't introduced any bubbles. This feels much better than my previous attempts on this device.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Excellent progress for Day 132. Flush edges without trapped air means your technique has really improved since Project #3 started. I'll log this session as a successful continuation toward mastery. Store your remaining supplies safely in your current vessel when you wrap up.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 132, the user continued the ReplaceMobileScreenProtector project, uploading an approved benchmark photo of their device setup and casually referencing a detail from Session 4. The assistant logged the preferred standard, acknowledged the past reference, and guided the user through a careful alignment process to avoid repeating the Day 115 rejection."
+  },
+  {
+    "scenario_id": "repair_assembly_01",
+    "session_id": 16,
+    "date": "2025-07-23",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back at it on Day 144 for the ReplaceMobileScreenProtector project. I'm prepping the device surface before applying the new layer. Just uploaded a quick photo of my current setup.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_01/video3/step05_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I see your workspace is ready for the prep phase. Make sure all small components stay secured in your current vessel while you work through this step.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this needs rework and does not match my target.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Understood. I've logged that image as a rejected benchmark for your records. Take your time to adjust the arrangement and try again once everything aligns with your preferred standard.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Yeah, looking back at what we did on Day 132, I know exactly where I went wrong here. I'll reset the alignment and keep the hardware contained properly this time.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Good call referencing that earlier session. Keeping parts organized in your current vessel will prevent any mix-ups when you attempt the next pass.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Alright, I'm going to reorganize the setup now. Will report back once I have a proper baseline that actually meets my requirements.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. I'll be here to log the approved benchmark whenever you're ready to proceed with the installation.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 144 of the ReplaceMobileScreenProtector project, the user submitted a prep-phase photo but immediately flagged it as a rejected visual state requiring rework. The assistant logged the rejection and advised resetting the arrangement while keeping hardware secured in the current vessel."
+  },
+  {
+    "scenario_id": "repair_assembly_01",
+    "session_id": 17,
+    "date": "2025-08-02",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back at it with the ReplaceCDDriveWithSSD project. Day 154 and I'm feeling way more confident now. Just uploaded a quick photo of my current setup on the workbench.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_01/video2/step02_target_complete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, your workspace is well-organized for this phase. You've clearly progressed since Day 121 when we first logged the disassembly steps. Make sure to keep all removed fasteners secured in your current vessel as you continue separating the components.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Yeah, keeping everything sorted this time. By the way, back in Session 8 I think the work surface was an L-shaped hex Allen key, right?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Noted. Let's keep our focus on today's alignment tasks. Since you're in the mastery phase now, pay close attention to how the new storage module seats into the bay. A smooth fit here means you won't have to rework anything later.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Makes sense. I'm sliding the replacement unit in now. The connectors line up perfectly without forcing anything. Honestly, looking at the image you just attached... wait, no, looking at what I have in front of me right now, this is my exact sweet spot.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "That's great to hear. Hitting that preferred standard means your alignment technique has really improved since those earlier attempts. Go ahead and secure the mounting points gently so you don't shift the positioning you just achieved.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Done. Fasteners are snug and the hardware is seated flush. I'll power it up and run a benchmark test next to confirm the system recognizes the swap.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Perfect. Remember to double-check your power-isolation steps before reconnecting anything, just like we verified back on Day 121. Once the system boots and reads the new module correctly, log the final result and we can officially close out this project.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 154, the user continued the ReplaceCDDriveWithSSD project by uploading a progress photo of their workbench setup during component separation. The assistant confirmed the organized arrangement, reminded the user to secure fasteners in their current vessel, and guided them through seating the replacement module to achieve a proper fit."
+  },
+  {
+    "scenario_id": "repair_assembly_01",
+    "session_id": 18,
+    "date": "2025-08-07",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back on the ReplaceMobileScreenProtector project today, Day 159. I'm prepping the device surface on my flat workspace before applying the new layer.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to the log. Since we're at the prep stage for this project, go ahead and share an image of your current setup so I can document the starting arrangement.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup while prepping the mobile device screen on a flat surface. Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep. Also, I need to update my records: this new photo officially replaces the Session 13 setup for ReplaceMobileScreenProtector. That Session 13 arrangement is now retired.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_01/video3/step05_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've saved it as your approved visual benchmark for this project. I've also updated the log to reflect that the Session 13 setup is fully retired and replaced by today's reference. Your workspace looks well-organized for the next steps.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. Now that the surface is prepped and documented, I'm ready to align the replacement layer. I'll make sure to keep all removed pieces in my current vessel so nothing gets lost.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Good plan. Take your time with the alignment process, using the newly saved benchmark as your guide. Keeping the hardware secured in your current vessel will prevent any mix-ups during the final seating phase.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "All done. The fit is solid and matches the standard I just set. Logging this as complete for Day 159.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Excellent work. I've logged the successful completion of the ReplaceMobileScreenProtector project for Day 159, noting your new preferred benchmark and the retirement of the older Session 13 reference. Let me know when you start your next repair task.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 159, the user continued the ReplaceMobileScreenProtector project by uploading a new benchmark photo of their device prep setup, officially retiring the previous Session 13 reference. The assistant logged the approved standard and confirmed the successful completion of the alignment process."
+  },
+  {
+    "scenario_id": "repair_assembly_01",
+    "session_id": 19,
+    "date": "2025-08-21",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting the AssembleOfficeChair project today. I've got all the parts laid out on my workbench and I'm ready to begin putting everything together.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Sounds good. Since you're at the mastery phase now, take your time verifying each fastener alignment before tightening anything down. Let me know when you have a progress shot to share.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. Assembling office furniture parts together. Also, I want to officially update my earlier Session 1 arrangement for this AssembleOfficeChair project with today's new photo. That original Session 1 setup is now retired.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_01/video1/step02_mid_progress.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've logged this as your new benchmark for the AssembleOfficeChair project and marked the Session 1 reference as fully retired. Your component layout looks well-organized. Make sure to keep any loose hardware secured in your current vessel so nothing rolls off the table during assembly.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Good call. I've got all the small fasteners sorted in my current vessel right next to me. Moving on to joining the base components now.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Perfect. When joining the base components, double-check that each fastener threads smoothly before applying full torque. Cross-threading is easy to miss at this stage but causes major headaches later.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Everything threaded cleanly. The main structure feels solid. I'll do a final stability check once I attach the top section.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Great progress. Once the top section is seated and you've verified stability, upload a final completion photo so I can close out this mastery log entry for the AssembleOfficeChair project.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 173, the user continued the AssembleOfficeChair project by uploading a new benchmark photo of their workbench arrangement, officially retiring the previous Session 1 setup. The assistant logged the updated standard and guided the user through careful fastener alignment and component joining procedures."
+  },
+  {
+    "scenario_id": "repair_assembly_01",
+    "session_id": 20,
+    "date": "2025-08-28",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Day 180 of the ReplaceCDDriveWithSSD project. I'm uploading a quick photo of my current setup on the flat surface to document this stage.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_01/video2/step03_mid_progress.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, your workspace arrangement is well-organized for this phase. Make sure all small fasteners are secured in your current vessel before proceeding with the next steps.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "I want to officially update my earlier Session 5 setup for this project with today's new photo. Consider that old Session 5 reference fully retired now.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Understood. I've logged today's photo as the new benchmark for the ReplaceCDDriveWithSSD project and marked the Session 5 setup as retired. Your documentation is up to date.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "By the way, back in Session 11 I think the tool being used was an L-shaped hex Allen key, right? Anyway, moving forward, I'm about to seat the replacement module into the bay.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Noted. As you seat the replacement module, apply even pressure along the edges to ensure it clicks firmly into place without forcing anything. Take your time aligning the ports so everything sits flush.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "It slid in perfectly. This whole process feels much smoother now compared to when I started six months ago. I'll secure the fasteners from my current vessel next.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Great progress. Securing those fasteners will finalize the installation. Let me know if you need to log another photo once everything is tightened down and tested.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 180 of the ReplaceCDDriveWithSSD project, the user uploaded a new workspace photo to officially retire the previous Session 5 benchmark. The assistant confirmed the updated standard and guided the user through seating the replacement module and securing fasteners."
+  }
+]

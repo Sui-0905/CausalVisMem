@@ -1,0 +1,282 @@
+[
+  {
+    "frame_rel": "data/frames/culinary_04/video1/step01_early_incomplete.jpg",
+    "step_idx": 1,
+    "step_label": "boil a large pot of water and cook macaroni in the water",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 91.6,
+    "blur_var": 636.8
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video1/step01_mid_progress.jpg",
+    "step_idx": 1,
+    "step_label": "boil a large pot of water and cook macaroni in the water",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 100.0,
+    "blur_var": 625.8
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video1/step01_target_complete.jpg",
+    "step_idx": 1,
+    "step_label": "boil a large pot of water and cook macaroni in the water",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 108.4,
+    "blur_var": 625.5
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video1/step02_early_incomplete.jpg",
+    "step_idx": 2,
+    "step_label": "pour macaroni on the baking dish and add butter and salt to macaroni",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 114.25,
+    "blur_var": 1283.2
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video1/step02_mid_progress.jpg",
+    "step_idx": 2,
+    "step_label": "pour macaroni on the baking dish and add butter and salt to macaroni",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 119.5,
+    "blur_var": 1197.4
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video1/step02_target_complete.jpg",
+    "step_idx": 2,
+    "step_label": "pour macaroni on the baking dish and add butter and salt to macaroni",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 124.75,
+    "blur_var": 1330.8
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video1/step03_early_incomplete.jpg",
+    "step_idx": 3,
+    "step_label": "add evaporated milk water and cheese",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 147.45,
+    "blur_var": 290.8
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video1/step03_mid_progress.jpg",
+    "step_idx": 3,
+    "step_label": "add evaporated milk water and cheese",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 155.5,
+    "blur_var": 669.6
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video1/step03_target_complete.jpg",
+    "step_idx": 3,
+    "step_label": "add evaporated milk water and cheese",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 163.55,
+    "blur_var": 839.4
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video1/step04_early_incomplete.jpg",
+    "step_idx": 4,
+    "step_label": "add shredded cheese",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 168.5,
+    "blur_var": 798.7
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video1/step04_mid_progress.jpg",
+    "step_idx": 4,
+    "step_label": "add shredded cheese",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 172.0,
+    "blur_var": 683.3
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video1/step04_target_complete.jpg",
+    "step_idx": 4,
+    "step_label": "add shredded cheese",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 175.5,
+    "blur_var": 796.1
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video1/step05_early_incomplete.jpg",
+    "step_idx": 5,
+    "step_label": "mix in an egg sauce and beer",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 188.8,
+    "blur_var": 1171.2
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video1/step05_mid_progress.jpg",
+    "step_idx": 5,
+    "step_label": "mix in an egg sauce and beer",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 200.0,
+    "blur_var": 1305.0
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video1/step05_target_complete.jpg",
+    "step_idx": 5,
+    "step_label": "mix in an egg sauce and beer",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 211.2,
+    "blur_var": 1192.8
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video1/step06_early_incomplete.jpg",
+    "step_idx": 6,
+    "step_label": "cover the top of macaroni with cheese",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 222.2,
+    "blur_var": 1275.1
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video1/step06_mid_progress.jpg",
+    "step_idx": 6,
+    "step_label": "cover the top of macaroni with cheese",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 225.0,
+    "blur_var": 1257.7
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video1/step06_target_complete.jpg",
+    "step_idx": 6,
+    "step_label": "cover the top of macaroni with cheese",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 227.8,
+    "blur_var": 1256.2
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video1/step07_early_incomplete.jpg",
+    "step_idx": 7,
+    "step_label": "bake the dish in the oven",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 237.9,
+    "blur_var": 1115.4
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video1/step07_mid_progress.jpg",
+    "step_idx": 7,
+    "step_label": "bake the dish in the oven",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 247.0,
+    "blur_var": 744.2
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video1/step07_target_complete.jpg",
+    "step_idx": 7,
+    "step_label": "bake the dish in the oven",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 256.1,
+    "blur_var": 489.5
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_04\\video1\\step01_early_probe.jpg",
+    "step_idx": 1,
+    "step_label": "boil a large pot of water and cook macaroni in the water",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 93.76,
+    "blur_var": 560.2
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_04\\video1\\step01_target_probe.jpg",
+    "step_idx": 1,
+    "step_label": "boil a large pot of water and cook macaroni in the water",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 106.24,
+    "blur_var": 673.0
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_04\\video1\\step02_early_probe.jpg",
+    "step_idx": 2,
+    "step_label": "pour macaroni on the baking dish and add butter and salt to macaroni",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 115.6,
+    "blur_var": 1355.3
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_04\\video1\\step02_target_probe.jpg",
+    "step_idx": 2,
+    "step_label": "pour macaroni on the baking dish and add butter and salt to macaroni",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 123.4,
+    "blur_var": 1360.7
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_04\\video1\\step03_early_probe.jpg",
+    "step_idx": 3,
+    "step_label": "add evaporated milk water and cheese",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 149.52,
+    "blur_var": 321.6
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_04\\video1\\step03_target_probe.jpg",
+    "step_idx": 3,
+    "step_label": "add evaporated milk water and cheese",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 161.48,
+    "blur_var": 693.9
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_04\\video1\\step04_early_probe.jpg",
+    "step_idx": 4,
+    "step_label": "add shredded cheese",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 169.4,
+    "blur_var": 799.0
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_04\\video1\\step04_target_probe.jpg",
+    "step_idx": 4,
+    "step_label": "add shredded cheese",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 174.6,
+    "blur_var": 766.5
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_04\\video1\\step05_early_probe.jpg",
+    "step_idx": 5,
+    "step_label": "mix in an egg sauce and beer",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 191.68,
+    "blur_var": 1141.1
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_04\\video1\\step05_target_probe.jpg",
+    "step_idx": 5,
+    "step_label": "mix in an egg sauce and beer",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 208.32,
+    "blur_var": 1194.2
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_04\\video1\\step06_early_probe.jpg",
+    "step_idx": 6,
+    "step_label": "cover the top of macaroni with cheese",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 222.92,
+    "blur_var": 1262.7
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_04\\video1\\step06_target_probe.jpg",
+    "step_idx": 6,
+    "step_label": "cover the top of macaroni with cheese",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 227.08,
+    "blur_var": 1231.9
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_04\\video1\\step07_early_probe.jpg",
+    "step_idx": 7,
+    "step_label": "bake the dish in the oven",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 240.24,
+    "blur_var": 1069.2
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_04\\video1\\step07_target_probe.jpg",
+    "step_idx": 7,
+    "step_label": "bake the dish in the oven",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 253.76,
+    "blur_var": 636.0
+  }
+]

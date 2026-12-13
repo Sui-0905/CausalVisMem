@@ -1,0 +1,162 @@
+[
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video2/step01_early_incomplete.jpg",
+    "step_idx": 1,
+    "step_label": "remove the light shell/housing/support",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 14.38,
+    "blur_var": 187.3
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video2/step01_mid_progress.jpg",
+    "step_idx": 1,
+    "step_label": "remove the light shell/housing/support",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 29.25,
+    "blur_var": 74.5
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video2/step01_target_complete.jpg",
+    "step_idx": 1,
+    "step_label": "remove the light shell/housing/support",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 44.12,
+    "blur_var": 186.8
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video2/step02_early_incomplete.jpg",
+    "step_idx": 2,
+    "step_label": "take out the old bulb",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 80.78,
+    "blur_var": 289.9
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video2/step02_mid_progress.jpg",
+    "step_idx": 2,
+    "step_label": "take out the old bulb",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 83.75,
+    "blur_var": 274.7
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video2/step02_target_complete.jpg",
+    "step_idx": 2,
+    "step_label": "take out the old bulb",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 86.72,
+    "blur_var": 349.7
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video2/step03_early_incomplete.jpg",
+    "step_idx": 3,
+    "step_label": "install the new bulb",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 94.3,
+    "blur_var": 20.4
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video2/step03_mid_progress.jpg",
+    "step_idx": 3,
+    "step_label": "install the new bulb",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 95.0,
+    "blur_var": 23.8
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video2/step03_target_complete.jpg",
+    "step_idx": 3,
+    "step_label": "install the new bulb",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 95.7,
+    "blur_var": 35.2
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video2/step04_early_incomplete.jpg",
+    "step_idx": 4,
+    "step_label": "install the new bulb",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 102.53,
+    "blur_var": 182.2
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video2/step04_mid_progress.jpg",
+    "step_idx": 4,
+    "step_label": "install the new bulb",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 103.75,
+    "blur_var": 130.9
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video2/step04_target_complete.jpg",
+    "step_idx": 4,
+    "step_label": "install the new bulb",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 104.97,
+    "blur_var": 73.7
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_04\\video2\\step01_early_probe.jpg",
+    "step_idx": 1,
+    "step_label": "remove the light shell/housing/support",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 18.2,
+    "blur_var": 305.5
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_04\\video2\\step01_target_probe.jpg",
+    "step_idx": 1,
+    "step_label": "remove the light shell/housing/support",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 40.3,
+    "blur_var": 307.8
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_04\\video2\\step02_early_probe.jpg",
+    "step_idx": 2,
+    "step_label": "take out the old bulb",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 81.54,
+    "blur_var": 222.5
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_04\\video2\\step02_target_probe.jpg",
+    "step_idx": 2,
+    "step_label": "take out the old bulb",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 85.96,
+    "blur_var": 351.3
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_04\\video2\\step03_early_probe.jpg",
+    "step_idx": 3,
+    "step_label": "install the new bulb",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 94.48,
+    "blur_var": 24.7
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_04\\video2\\step03_target_probe.jpg",
+    "step_idx": 3,
+    "step_label": "install the new bulb",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 95.52,
+    "blur_var": 27.9
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_04\\video2\\step04_early_probe.jpg",
+    "step_idx": 4,
+    "step_label": "install the new bulb",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 102.84,
+    "blur_var": 124.1
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_04\\video2\\step04_target_probe.jpg",
+    "step_idx": 4,
+    "step_label": "install the new bulb",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 104.66,
+    "blur_var": 63.1
+  }
+]

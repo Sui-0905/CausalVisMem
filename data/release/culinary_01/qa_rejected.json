@@ -1,0 +1,2853 @@
+[
+  {
+    "question_id": "culinary_01_ver_002",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "action_stage",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      1
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 1 baseline photo for recipe_101, how is the avocado flesh being separated from its dark skin?",
+    "choices": {
+      "A": "A metal spoon curving along the inside of the skin",
+      "B": "A chef's knife slicing the flesh into thin wedges",
+      "C": "A fingertip peeling the skin back off the flesh",
+      "D": "A fork prong lifting the flesh out in chunks"
+    },
+    "correct_choice": "A",
+    "gold_answer": "A metal spoon is being used to scoop the avocado flesh out of the half held in the palm.",
+    "atomic_nuggets": [
+      "The utensil removing the avocado flesh is a metal spoon",
+      "One avocado half rests in the open palm while the spoon works the other hand"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3333,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_ver_004",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "spatial",
+    "difficulty": "easy",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video1/step03_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 3 setup photo for recipe_101, where is the tall dark-green oil container positioned relative to the clear glass mixing bowl holding the pale green mixture?",
+    "choices": {
+      "A": "Standing upright directly behind the glass mixing bowl",
+      "B": "Lying on its side beside the glass mixing bowl",
+      "C": "Standing upright in front of the glass mixing bowl",
+      "D": "Standing upright far left of the glass mixing bowl"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The tall dark-green oil container stands upright immediately behind the clear glass mixing bowl.",
+    "atomic_nuggets": [
+      "Tall dark-green oil container is upright, not lying down",
+      "Its position is directly behind the glass mixing bowl with the pale green mixture"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.25,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_ver_005",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      4
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video1/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 4 photo you saved as your approved visual benchmark for recipe_101, what implement is held in the cook's raised hand above the avocado?",
+    "choices": {
+      "A": "A metal spoon with a long handle",
+      "B": "A kitchen knife with a dark handle",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "A vegetable peeler with a swivel head"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The cook's raised hand holds a kitchen knife with a dark handle, poised over the avocado.",
+    "atomic_nuggets": [
+      "Raised hand grips a dark-handled kitchen knife",
+      "Implement is positioned directly above the avocado being cut"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.4444,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_ver_008",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "spatial",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      6
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video1/step03_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 6 photo you uploaded on 2025-04-17 and flagged as your rejected visual state for recipe_101, where is the small glass bowl holding the pale green mixture resting?",
+    "choices": {
+      "A": "On the speckled stone worktop beside the sink",
+      "B": "On the wooden cutting board behind the eggs",
+      "C": "On the metal stovetop grate near the burner",
+      "D": "On the white ceramic plate holding the fruit"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The small glass bowl with the pale green mixture sits directly on the speckled granite-style kitchen worktop next to the sink.",
+    "atomic_nuggets": [
+      "Bowl rests directly on the speckled stone worktop",
+      "Bowl position is beside the kitchen sink, not on a board or appliance"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.25,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_ver_012",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      10
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video2/step06_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 10 photo you saved as your approved visual benchmark for recipe_111, what is the consistency and color of the finishing dressing shown on the dish?",
+    "choices": {
+      "A": "A thin translucent golden liquid pooled at the bottom of a metal bowl",
+      "B": "A thick opaque pale dressing drizzled in ribbons on top",
+      "C": "A coarse green herb paste spread evenly across the surface",
+      "D": "A dry granular golden crumble scattered over the whole dish"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The finishing dressing appears as a thick, opaque, pale mayonnaise-style sauce drizzled in ribbons over the fruit and nut pieces.",
+    "atomic_nuggets": [
+      "Finishing dressing is thick and opaque rather than thin or pourable",
+      "Dressing sits in pale ribbon-like dollops on top of the apple slices and chopped nuts",
+      "A spoon holding more of the same pale dressing is visible above the bowl"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2273,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_ver_014",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      11
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video2/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 11 progress photo you saved as your approved benchmark for recipe_122, what combination of contents is visible inside the mixing vessel?",
+    "choices": {
+      "A": "A pale creamy emulsion with fine dark specks throughout",
+      "B": "A clear golden liquid with a thick beige dollop resting in it",
+      "C": "A deep amber liquid with a white granular layer at the bottom",
+      "D": "A cloudy whitish liquid with green herb flecks floating on top"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The stainless steel bowl holds a shallow pool of clear golden-yellow oil with a single thick beige dollop of Dijon mustard sitting unmixed in it.",
+    "atomic_nuggets": [
+      "Contents are still separated: translucent golden-yellow liquid plus one intact pale-beige paste dollop",
+      "No whisked emulsion, no granular sediment, and no herb flecks are present at this stage"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1429,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_ver_015",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "action_stage",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video2/step06_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 12 photo you flagged as your rejected visual state for recipe_111, what is the exact preparation stage of the salad bowl at that captured moment?",
+    "choices": {
+      "A": "Assembled and fully coated with a creamy pale sauce",
+      "B": "Assembled and still dry, awaiting its final liquid topping",
+      "C": "Partially assembled, with apple slices still being arranged on top",
+      "D": "Not visible or occluded in the uploaded photo"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The bowl holds a fully assembled but still dry salad of romaine leaves, red-skinned apple slices, celery and walnuts, with no sauce applied yet.",
+    "atomic_nuggets": [
+      "No sauce or coating is present on any ingredient; surfaces are dry and glossy only from the fresh produce",
+      "All components (lettuce base, apple wedges, celery pieces, walnut halves) are already fully arranged, so assembly is complete"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.4194,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_ver_016",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "action_stage",
+    "difficulty": "easy",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video3/step04_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 13 photo you flagged as your rejected visual state for recipe_122, what is the position of the wooden utensil relative to the red mixture?",
+    "choices": {
+      "A": "Its working end rests down inside the red liquid",
+      "B": "Its working end is held up above the red liquid",
+      "C": "Its working end lies flat across the vessel rim",
+      "D": "Its working end leans against the outer vessel wall"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The wooden spoon's working end is down inside the red tomato-and-broth liquid in the stainless steel cooking vessel.",
+    "atomic_nuggets": [
+      "Wooden utensil's working end sits within the red liquid rather than above or outside it",
+      "Red crushed-tomato broth with pale diced pieces fills the stainless steel vessel"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3333,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_ver_017",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      14
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video2/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 14 progress photo you uploaded for recipe_111 on 2025-06-30, what type of vessel holds the fully combined mixture?",
+    "choices": {
+      "A": "A clear glass vessel with a pouring spout",
+      "B": "A stainless steel vessel with a rolled rim",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "A white ceramic vessel with a glazed finish"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The combined mixture is held in a stainless steel mixing bowl with a rolled rim.",
+    "atomic_nuggets": [
+      "The vessel is made of reflective stainless steel",
+      "The vessel has a rounded rolled rim typical of a mixing bowl"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.4545,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_ver_018",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "color",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video3/step04_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 15 approved-benchmark photo for recipe_122, what is the dominant color of the ingredient mass being added into the pale simmering liquid?",
+    "choices": {
+      "A": "A vivid bright red chunky ingredient mass",
+      "B": "A deep forest green leafy ingredient mass",
+      "C": "A pale golden yellow creamy ingredient mass",
+      "D": "A dark earthy brown crumbly ingredient mass"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The ingredient being added is a vivid bright red chunky mass dropping into the pale broth.",
+    "atomic_nuggets": [
+      "Added ingredient mass is vivid bright red",
+      "Red mass contrasts against pale yellowish simmering broth"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.125,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_ver_021",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      17
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video2/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 17 photo you saved as your approved recipe_111 benchmark, what type of vessel holds the prepped ingredients?",
+    "choices": {
+      "A": "A clear tempered-glass mixing vessel with a pouring spout",
+      "B": "A white glazed ceramic vessel with a fluted rim",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "A polished stainless-steel mixing vessel with a rolled rim"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The prepped mixture sits in a shiny stainless-steel mixing bowl with a rolled rim.",
+    "atomic_nuggets": [
+      "Vessel material is reflective stainless steel, not glass or ceramic",
+      "Vessel has a rounded rolled rim and mirror-like interior walls"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.5294,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_ver_022",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "spatial",
+    "difficulty": "easy",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video3/step13_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 18 photo you saved as your approved recipe_122 benchmark, how is the white cream garnish arranged across the soup surface?",
+    "choices": {
+      "A": "A spiral pattern placed in the middle of the surface",
+      "B": "A straight line drawn across one side of the surface",
+      "C": "A ring traced along the outer rim of the surface",
+      "D": "Scattered dots spread evenly over the whole surface"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The cream is drizzled as a concentric spiral sitting in the middle of the red soup surface.",
+    "atomic_nuggets": [
+      "Cream garnish forms a concentric spiral/coil shape",
+      "The spiral sits in the middle of the soup surface, not at the rim or one edge"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0833,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_ver_024",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "spatial",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video2/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 20 photo of your recipe_111 blending setup, from which direction does the hand gripping the mixing utensil enter the frame?",
+    "choices": {
+      "A": "From the upper right corner of the frame",
+      "B": "From the lower left corner of the frame",
+      "C": "From the upper left corner of the frame",
+      "D": "From the lower right corner of the frame"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The hand holding the spoon enters from the upper left of the frame.",
+    "atomic_nuggets": [
+      "Gripping hand enters from the upper left",
+      "Spoon shaft angles down toward bowl center"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_esb_027",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      2,
+      9
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video2/step05_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal material-based heat rule you saved in Session 2 to the vessel shown in your Session 9 prep photo, which vessel-material and heat-log pairing is correct?",
+    "choices": {
+      "A": "White ceramic vessel -> log standard heat",
+      "B": "White ceramic vessel -> log low-medium heat cap",
+      "C": "Dark metal vessel -> log standard heat",
+      "D": "Shiny stainless-steel metal vessel -> log low-medium heat cap"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 9 photo shows a round white ceramic bowl holding leafy greens on a wooden board, so under the saved rule it is logged with standard heat.",
+    "atomic_nuggets": [
+      "Session 9 vessel is a round white ceramic bowl, not dark or black metal",
+      "Saved rule assigns standard heat to ceramic, glass, or stainless steel vessels",
+      "Low-medium heat cap applies only to dark or black metal pots/pans"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.05,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_esb_030",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "action_stage",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      7
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video2/step05_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Using the personal workflow rule you saved in Session 6, which log tag applies to the prep setup shown in your approved Session 7 photo?",
+    "choices": {
+      "A": "Raw green produce present -> log as produce-first priority",
+      "B": "Raw green produce present -> log as main-cookware stage",
+      "C": "Only empty cookware present -> log as produce-first priority",
+      "D": "Only empty cookware present (oil being poured into a stainless bowl) -> log as main-cookware stage"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 7 photo shows raw green leafy produce at the prep station, so the saved rule assigns the produce-first priority tag.",
+    "atomic_nuggets": [
+      "Fresh uncooked green leafy vegetable matter is visible in the Session 7 prep photo",
+      "Presence of raw green produce triggers the produce-first priority branch rather than the main-cookware stage branch"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_esb_031",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      9
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video2/step05_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the setup shown in the Session 9 photo, which visual-state and log-tag pairing is correct?",
+    "choices": {
+      "A": "Raw leafy produce present -> tag produce-first priority",
+      "B": "Raw leafy produce present -> tag main-cookware stage",
+      "C": "Only empty cookware present -> tag produce-first priority",
+      "D": "Only empty stainless-steel mixing bowl with oil being poured in (no produce) -> tag main-cookware stage"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 9 photo shows raw green leafy produce filling a round white bowl on a wooden board, so under the Session 6 rule the log is tagged produce-first priority.",
+    "atomic_nuggets": [
+      "Raw green leafy vegetable fills the round white bowl centered on the wooden board",
+      "Presence of raw green herbs or diced vegetables triggers the produce-first priority tag"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_esb_032",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "action_stage",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      11
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video2/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the setup shown in the Session 11 photo, which prep-counter visual state and log tag pairing is correct?",
+    "choices": {
+      "A": "Raw green herbs or diced vegetables present -> produce-first priority",
+      "B": "Raw green herbs or diced vegetables present -> main-cookware stage",
+      "C": "No raw green herbs or diced vegetables present -> produce-first priority",
+      "D": "No raw green herbs or diced vegetables present -> main-cookware stage"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The Session 11 photo shows only a metal vessel holding liquid dressing ingredients with no raw green herbs or diced vegetables on the prep surface, so the saved rule's otherwise branch applies and the log is tagged main-cookware stage.",
+    "atomic_nuggets": [
+      "No raw green herbs or diced vegetables appear anywhere on the prep surface in the Session 11 frame",
+      "The rule's otherwise branch fires, yielding the main-cookware stage tag"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_esb_033",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video3/step04_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the setup shown in the Session 13 photo, which visual-state and log-tag pairing is correct?",
+    "choices": {
+      "A": "Loose raw produce on bare counter -> produce-first priority",
+      "B": "Loose raw produce on bare counter -> main-cookware stage",
+      "C": "Cut pieces suspended in simmering liquid -> produce-first priority",
+      "D": "Cut pieces suspended in simmering liquid -> main-cookware stage"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The Session 13 photo shows small cut pieces already suspended in a hot reddish-orange liquid inside a stainless steel pot with a pale wooden stirring utensil, so under the Session 6 rule it is tagged main-cookware stage.",
+    "atomic_nuggets": [
+      "Session 13 frame: deep reddish-orange liquid with small pale cut pieces floating in it, inside a stainless steel pot",
+      "A light-colored wooden stirring spoon stands upright in the mixture",
+      "No loose raw herbs or diced vegetables sit on a bare prep counter, so the otherwise-branch applies: main-cookware stage"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0286,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_esb_034",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      6,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video3/step04_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the setup shown in the Session 15 photo, which visual-state and log-tag pairing is correct?",
+    "choices": {
+      "A": "Raw green herbs or diced vegetables on prep counter -> produce-first priority",
+      "B": "Raw green herbs or diced vegetables on prep counter -> main-cookware stage",
+      "C": "Metal handled vessel of liquid with no raw produce -> produce-first priority",
+      "D": "Metal handled vessel of liquid with no raw produce -> main-cookware stage"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The Session 15 photo shows only a metal handled vessel of simmering liquid with no raw green herbs or diced vegetables on any prep counter, so the saved rule's otherwise branch applies and the log is tagged main-cookware stage.",
+    "atomic_nuggets": [
+      "Session 15 frame contains a stainless metal cooking vessel with riveted side handles holding pale simmering liquid, with no prep-counter produce present",
+      "The absence of raw green herbs or diced vegetables triggers the rule's otherwise branch: main-cookware stage"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.08,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_esb_035",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      12,
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video3/step04_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 12 to the vessel contents shown in the Session 13 photo, which visual-state-to-action pairing is correct?",
+    "choices": {
+      "A": "Open simmering sauce -> schedule a 5-minute stir check",
+      "B": "Open simmering sauce -> skip the scheduled stir check",
+      "C": "Dry or covered setup -> schedule a 5-minute stir check",
+      "D": "Dry or covered setup -> skip the scheduled stir check"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 13 photo shows an open pot of simmering reddish-orange liquid with diced pieces, so the saved rule requires scheduling a 5-minute stir check.",
+    "atomic_nuggets": [
+      "Session 13 vessel holds a deep reddish-orange liquid with diced pieces in an uncovered pot",
+      "Saved rule branch for open simmering liquid: schedule a 5-minute stir check"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_esb_036",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      12,
+      14
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video2/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 12 to the setup shown in your Session 14 progress photo, which visual-state and stir-check pairing should be logged for that attempt?",
+    "choices": {
+      "A": "Open vessel with visible liquid -> schedule 5-minute stir check",
+      "B": "Open vessel with visible liquid -> skip the stir check",
+      "C": "Dry or covered vessel setup -> schedule 5-minute stir check",
+      "D": "Dry or covered vessel setup (no free liquid) -> skip the stir check"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 14 photo shows an open vessel holding visible liquid being agitated, so under the Session 12 rule a 5-minute stir check must be scheduled.",
+    "atomic_nuggets": [
+      "Session 14 setup is an uncovered vessel containing visible liquid/sauce",
+      "Saved rule maps simmering open-vessel liquid to a 5-minute stir check",
+      "Correct logged pairing: open vessel with visible liquid -> schedule 5-minute stir check"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2727,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_esb_037",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      12,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video3/step04_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 12 to the setup shown in your approved Session 15 photo, which visual-state-to-action pairing is correct?",
+    "choices": {
+      "A": "Open vessel with simmering liquid -> schedule a 5-minute stir check",
+      "B": "Open vessel with simmering liquid -> skip the scheduled stir check",
+      "C": "Dry or covered vessel setup -> schedule a 5-minute stir check",
+      "D": "Dry or covered vessel setup -> skip the scheduled stir check"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 15 photo shows an uncovered metal vessel holding simmering liquid, so the saved rule requires scheduling a 5-minute stir check.",
+    "atomic_nuggets": [
+      "Session 15 vessel is open and uncovered, containing visible simmering liquid",
+      "Saved rule branch for open simmering liquid: schedule a 5-minute stir check"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.5455,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_esb_038",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      12,
+      16
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video3/step13_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 12 to the setup shown in the Session 16 photo, which visual-state-to-action pairing is correct?",
+    "choices": {
+      "A": "Open vessel with simmering liquid -> schedule 5-minute stir check",
+      "B": "Open vessel with simmering liquid -> skip the stir check",
+      "C": "Dry or covered vessel setup -> schedule 5-minute stir check",
+      "D": "Dry or covered vessel setup -> skip the stir check"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 16 photo shows an open pot of bright orange liquid sauce being stirred, so the saved rule requires scheduling a 5-minute stir check.",
+    "atomic_nuggets": [
+      "Session 16 setup is an uncovered vessel holding a bright orange creamy liquid mixture",
+      "Saved rule branch for simmering open-vessel liquid mandates a 5-minute stir check"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.25,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_esb_039",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      12,
+      17
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video2/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 12 to the setup shown in your Session 17 photo, which visual-state-to-action pairing is correct?",
+    "choices": {
+      "A": "Visible liquid or sauce in an open vessel -> schedule a 5-minute stir check",
+      "B": "Visible liquid or sauce in an open vessel -> skip the stir check entirely",
+      "C": "Dry ingredients or a covered vessel -> schedule a 5-minute stir check",
+      "D": "Dry ingredients or a covered vessel -> skip the stir check entirely"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 17 photo shows a creamy sauce pooled in an uncovered vessel, so the saved rule's simmering-liquid branch applies and a 5-minute stir check must be scheduled.",
+    "atomic_nuggets": [
+      "Session 17 setup contains visible creamy sauce pooled at the bottom of an open, uncovered vessel",
+      "Saved rule maps visible liquid/sauce in an open vessel to scheduling a 5-minute stir check (dry/covered setups skip it)"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1053,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_esb_041",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      2,
+      6
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video1/step03_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal vessel-material heat rule you saved in Session 2 to the primary mixing vessel shown in the Session 6 prep photo, which visual-state and heat-log pairing is correct?",
+    "choices": {
+      "A": "Dark metal vessel -> log a low-medium heat cap",
+      "B": "Dark metal vessel -> log standard heat setting",
+      "C": "Clear glass vessel -> log a low-medium heat cap",
+      "D": "Clear glass vessel -> log standard heat setting"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The Session 6 photo shows a clear glass mixing bowl as the main vessel, so the Session 2 rule assigns standard heat.",
+    "atomic_nuggets": [
+      "Main mixing vessel in the Session 6 frame is transparent glass, not dark or black metal.",
+      "Session 2 rule maps stainless steel, glass, or ceramic vessels to standard heat."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1429,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_esb_042",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      2,
+      9
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video2/step05_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal material-based heat workflow rule you saved in Session 2 to the vessel shown in your Session 9 prep photo, which visual-state and heat-log pairing is correct?",
+    "choices": {
+      "A": "Shiny stainless-steel mixing bowl -> log a low-medium heat cap",
+      "B": "Shiny stainless-steel mixing bowl -> log standard heat setting",
+      "C": "White ceramic bowl -> log a low-medium heat cap",
+      "D": "White ceramic bowl -> log standard heat setting"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The Session 9 photo shows a round white ceramic bowl holding leafy greens on a wooden board, so the saved rule assigns standard heat.",
+    "atomic_nuggets": [
+      "Session 9 vessel is a round white ceramic bowl, not dark or black metal cookware",
+      "Saved rule maps ceramic, glass, or stainless vessels to standard heat",
+      "Low-medium heat cap applies only to dark or black metal pots/pans"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0476,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_esb_043",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      2,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video2/step06_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal vessel-material heat rule you saved in Session 2 to the main serving vessel shown in your Session 12 prep photo, which vessel-material identification and resulting heat-log entry is correct?",
+    "choices": {
+      "A": "Shiny reflective stainless-steel metal vessel -> log low-medium heat cap",
+      "B": "Dark blackened metal vessel -> log standard heat setting",
+      "C": "White glazed ceramic vessel -> log low-medium heat cap",
+      "D": "White glazed ceramic vessel -> log standard heat setting"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The Session 12 photo shows a white round ceramic bowl, which under the Session 2 material rule falls in the ceramic branch and gets logged as standard heat.",
+    "atomic_nuggets": [
+      "Main vessel in the Session 12 photo is a white round ceramic bowl",
+      "Session 2 rule assigns standard heat to stainless steel, glass, or ceramic vessels",
+      "Correct binding: white ceramic vessel -> standard heat, not a low-medium heat cap"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0625,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_esb_045",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "action_stage",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      7
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video2/step05_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the setup shown in your approved Session 7 photo, which visual-state and log-tag pairing is correct?",
+    "choices": {
+      "A": "Fresh produce visible -> tag as produce-first priority",
+      "B": "Fresh produce visible -> tag as main-cookware stage",
+      "C": "Only cookware visible -> tag as produce-first priority",
+      "D": "Only cookware visible -> tag as main-cookware stage"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 7 photo shows fresh raw green produce held above an empty vessel, so under the Session 6 rule the log is tagged produce-first priority.",
+    "atomic_nuggets": [
+      "Session 7 frame shows a hand holding a single vibrant green leaf with pale stem over an empty white ceramic bowl on a wooden board",
+      "Session 6 rule: raw green herbs or diced vegetables present -> produce-first priority; otherwise -> main-cookware stage",
+      "Correct binding for Session 7 is produce-present state mapped to produce-first priority tag"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_esb_046",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "action_stage",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      9
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video2/step05_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the setup photo uploaded during Session 9, which visual-state-to-log-tag pairing is correct?",
+    "choices": {
+      "A": "Raw green produce present -> tag produce-first priority",
+      "B": "Raw green produce present -> tag main-cookware stage",
+      "C": "Only cookware visible -> tag produce-first priority",
+      "D": "Only cookware visible -> tag main-cookware stage"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 9 photo shows raw leafy green produce resting in a round pale vessel on a wood-toned prep surface, so under the Session 6 rule the log must be tagged produce-first priority.",
+    "atomic_nuggets": [
+      "Raw leafy green vegetable leaves are visibly present in the Session 9 setup photo",
+      "Presence of raw green produce triggers the produce-first priority tag under the saved rule"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_esb_047",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "action_stage",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      11
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video2/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the setup shown in your uploaded Session 11 photo, which observed prep-counter state and resulting log tag correctly pair together?",
+    "choices": {
+      "A": "Raw green herbs or diced vegetables present -> produce-first priority",
+      "B": "Raw green herbs or diced vegetables present -> main-cookware stage",
+      "C": "Only a mixing vessel with dressing ingredients -> produce-first priority",
+      "D": "Only a mixing vessel with dressing ingredients -> main-cookware stage"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The Session 11 photo shows only a metal mixing vessel holding liquid dressing ingredients with no raw green herbs or diced vegetables on the counter, so the saved rule's otherwise branch applies and the log is tagged main-cookware stage.",
+    "atomic_nuggets": [
+      "No raw green herbs or diced vegetables appear anywhere on the prep surface in the Session 11 photo",
+      "The rule's otherwise branch fires, yielding the main-cookware stage tag rather than produce-first priority"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0952,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_esb_048",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video3/step04_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the setup shown in the Session 13 photo, which visual-state and log-tag pairing is correct?",
+    "choices": {
+      "A": "Loose diced pieces on prep counter -> produce-first priority",
+      "B": "Loose diced pieces on prep counter -> main-cookware stage",
+      "C": "Diced pieces suspended in simmering liquid -> produce-first priority",
+      "D": "Diced pieces suspended in simmering liquid -> main-cookware stage"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The Session 13 photo shows diced pieces already suspended in a deep reddish-orange simmering liquid inside the metal pot with a light wooden stirring utensil, so under the Session 6 rule it is tagged main-cookware stage.",
+    "atomic_nuggets": [
+      "Session 13 mixture is a deep reddish-orange liquid with diced pieces already combined, not loose produce on a prep counter",
+      "A light wood stirring utensil stands in the stainless steel pot, confirming the main-cookware stage branch of the saved rule"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0769,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_dvu_049",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      1,
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video1/step01_mid_progress.jpg",
+      "data/frames/culinary_01/video1/step06_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For recipe_101, the retired Session 1 baseline has been superseded by your approved Session 19 reference. In that latest valid Session 19 photo, what primary cooking vessel type is shown as your current setup?",
+    "choices": {
+      "A": "A round metal skillet with a long handle",
+      "B": "A deep stainless stockpot with two loop handles",
+      "C": "A black cast-iron Dutch oven with lid",
+      "D": "A flat carbon-steel wok with two short handles"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The latest Session 19 reference shows a round metal skillet with a long handle sitting on the stovetop burner.",
+    "atomic_nuggets": [
+      "Session 19 active vessel is a round metal skillet with a long handle",
+      "Skillet rests on a gas stovetop burner in the updated reference photo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2222,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_dvu_052",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      13,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video3/step04_target_complete.jpg",
+      "data/frames/culinary_01/video3/step13_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For recipe_122, before the Session 13 setup was retired and replaced by the Session 18 benchmark, what stirring utensil is shown in the original Session 13 photo?",
+    "choices": {
+      "A": "A pale wooden spoon with a long handle",
+      "B": "A polished steel ladle with a long handle",
+      "C": "A black silicone spatula with a long handle",
+      "D": "A wire balloon whisk with a long handle"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The retired Session 13 photo shows a light-colored wooden stirring spoon standing in the pot.",
+    "atomic_nuggets": [
+      "Session 13 utensil is a light wood stirring spoon",
+      "Spoon stands upright inside the red mixture in the metal pot"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_dvu_053",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      1,
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video1/step01_mid_progress.jpg",
+      "data/frames/culinary_01/video1/step06_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For recipe_101, the retired Session 1 baseline was officially replaced by the setup you uploaded in Session 19. In that latest active-reference photo from Session 19, what primary cooking vessel is shown?",
+    "choices": {
+      "A": "A deep stainless steel stockpot with two loop handles",
+      "B": "A round metal skillet with a single long handle",
+      "C": "A black cast iron Dutch oven with lid",
+      "D": "A clear glass casserole dish with side grips"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 19 active-reference photo shows a round metal skillet with a single long handle resting on the stovetop burner.",
+    "atomic_nuggets": [
+      "Latest valid vessel for recipe_101 is a round metal skillet with one long handle",
+      "The skillet sits directly on a stovetop burner in the Session 19 photo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_dvu_054",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      1,
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video1/step01_mid_progress.jpg",
+      "data/frames/culinary_01/video1/step03_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For recipe_101, the Session 3 update officially retired the Session 1 baseline. Thinking back to that earlier retired Session 1 photo from 2025-03-01, before any later gear swap occurred, what was the physical state of the small clear glass vessel sitting on the counter?",
+    "choices": {
+      "A": "Empty and clear with a metal spoon resting inside it",
+      "B": "Filled with a pale green creamy mixture and a spoon",
+      "C": "Empty and clear with a long-bladed knife resting inside it",
+      "D": "Filled with whole brown eggs stacked loosely inside it"
+    },
+    "correct_choice": "C",
+    "gold_answer": "In the retired Session 1 baseline photo, the small clear glass vessel on the counter was empty with a long-bladed knife resting inside it.",
+    "atomic_nuggets": [
+      "Session 1 clear glass vessel is empty, not filled with any mixture",
+      "A long-bladed knife rests inside the Session 1 glass vessel",
+      "The pale green mixture with a spoon appears only in the later Session 3 photo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_dvu_055",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      5,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video2/step01_early_incomplete.jpg",
+      "data/frames/culinary_01/video2/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For recipe_111, the Session 5 baseline was officially retired and replaced by your approved Session 20 benchmark. In that latest valid Session 20 photo, what primary container type is shown holding the dressing?",
+    "choices": {
+      "A": "A clear glass bowl with straight sides",
+      "B": "A white ceramic bowl with a flared rim",
+      "C": "A reflective metal bowl with a rolled rim",
+      "D": "A copper saucepan with brass side fittings"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The current approved Session 20 benchmark shows a reflective stainless-steel mixing bowl with a rolled rim.",
+    "atomic_nuggets": [
+      "Latest valid container is a shiny metal mixing bowl",
+      "Bowl has a rounded rolled rim and mirror-like interior"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1667,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_dvu_056",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      13,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video3/step04_target_complete.jpg",
+      "data/frames/culinary_01/video3/step13_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before your Session 18 update retired the earlier recipe_122 baseline, what stirring utensil was shown in the rejected Session 13 photo from 2025-06-24?",
+    "choices": {
+      "A": "A pale wooden spoon with a long handle",
+      "B": "A polished steel ladle with a long handle",
+      "C": "A white silicone spatula with a long handle",
+      "D": "A silver wire whisk with a long handle"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The rejected Session 13 photo showed a light-colored wooden stirring spoon standing in the pot.",
+    "atomic_nuggets": [
+      "Session 13 utensil is a light wood stirring spoon",
+      "Spoon stands upright inside the red mixture in the metal pot"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_dvu_057",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      1,
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video1/step01_mid_progress.jpg",
+      "data/frames/culinary_01/video1/step06_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Your Session 1 baseline for recipe_101 was officially retired and replaced by the setup you uploaded in Session 19. In that latest active-reference photo from Session 19, what primary cooking vessel is shown?",
+    "choices": {
+      "A": "A round metal skillet with a long handle",
+      "B": "A deep stainless stockpot with two side handles",
+      "C": "A clear glass bowl with a smooth curved rim",
+      "D": "A rectangular ceramic baking dish with short handles"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The updated Session 19 reference shows a round metal skillet with a long handle as the primary cooking vessel.",
+    "atomic_nuggets": [
+      "Round metal skillet with a long handle",
+      "Session 19 supersedes the retired Session 1 baseline"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_dvu_058",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      1,
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video1/step01_mid_progress.jpg",
+      "data/frames/culinary_01/video1/step03_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the Session 3 update retired it, what was the material and fill state of the small round vessel shown in the Session 1 baseline photo for recipe_101?",
+    "choices": {
+      "A": "A clear glass vessel that is completely empty",
+      "B": "A white ceramic vessel holding a pale mixture",
+      "C": "A stainless steel vessel filled with chopped greens",
+      "D": "A wooden vessel containing a dark green paste"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 1 baseline showed a small clear glass bowl that was still empty.",
+    "atomic_nuggets": [
+      "Session 1 small round vessel material: transparent clear glass",
+      "Session 1 vessel fill state: empty, no mixture inside yet"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_dvu_060",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      13,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video3/step04_target_complete.jpg",
+      "data/frames/culinary_01/video3/step13_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For recipe_122, the Session 13 setup was later retired and replaced by the Session 18 benchmark. Looking back at the historical photo from that earlier Session 13 baseline (before the replacement), what stirring utensil is shown in the cooking vessel?",
+    "choices": {
+      "A": "A pale wooden stirring spoon with a long handle",
+      "B": "A shiny stainless steel ladle with a deep bowl",
+      "C": "A black silicone spatula with a flexible flat head",
+      "D": "A silver wire whisk with looped metal strands"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The retired Session 13 photo shows a light-colored wooden stirring spoon standing in the pot.",
+    "atomic_nuggets": [
+      "Session 13 utensil is a light wood stirring spoon",
+      "The spoon has a long pale handle rising out of the mixture"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0909,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_dvu_061",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      1,
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video1/step01_mid_progress.jpg",
+      "data/frames/culinary_01/video1/step06_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For recipe_101, the retired Session 1 baseline has been superseded by the updated setup you approved in Session 19. In that latest valid reference photo, what primary cooking vessel is shown?",
+    "choices": {
+      "A": "A round metal skillet with a long handle",
+      "B": "A deep stainless stockpot with two side handles",
+      "C": "A clear glass bowl with a smooth rounded rim",
+      "D": "A rectangular wooden board with a flat surface"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The latest approved reference shows a round metal skillet with a long handle.",
+    "atomic_nuggets": [
+      "Round metal skillet with a long handle",
+      "Session 19 supersedes the retired Session 1 baseline"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_dvu_062",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      1,
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video1/step01_mid_progress.jpg",
+      "data/frames/culinary_01/video1/step03_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the Session 3 update retired it, what utensil was resting inside the clear glass vessel in the original Session 1 baseline photo for recipe_101?",
+    "choices": {
+      "A": "A long-handled metal spoon resting inside the vessel",
+      "B": "A black silicone spatula resting inside the vessel",
+      "C": "A wire balloon whisk resting inside the vessel",
+      "D": "A pair of metal tongs resting inside the vessel"
+    },
+    "correct_choice": "A",
+    "gold_answer": "In the retired Session 1 baseline photo, a long-handled metal spoon was resting inside the clear glass bowl.",
+    "atomic_nuggets": [
+      "Session 1 clear glass vessel contained a metal spoon",
+      "The spoon-bearing glass vessel belongs to the retired Session 1 setup, not the Session 3 update"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_dvu_064",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      13,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video3/step04_target_complete.jpg",
+      "data/frames/culinary_01/video3/step13_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For recipe_122, before the Session 18 update retired the earlier reference, what stirring utensil was shown in the rejected Session 13 photo?",
+    "choices": {
+      "A": "A pale wooden stirring spoon with a rounded bowl",
+      "B": "A polished stainless steel ladle with a deep bowl",
+      "C": "A black silicone spatula with a flat flexible head",
+      "D": "A silver wire whisk with looped metal strands"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The rejected Session 13 photo showed a light-colored wooden stirring spoon.",
+    "atomic_nuggets": [
+      "Session 13 utensil is a light wood stirring spoon",
+      "Not a metal ladle, silicone spatula, or wire whisk"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0714,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_dvu_065",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      1,
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video1/step01_mid_progress.jpg",
+      "data/frames/culinary_01/video1/step06_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For recipe_101, the retired Session 1 baseline has been superseded by your updated setup. In the latest active reference photo from Session 19, what primary cooking vessel is shown as your current approved tool?",
+    "choices": {
+      "A": "A round metal skillet with a long handle",
+      "B": "A deep stainless stockpot with two side handles",
+      "C": "A black cast iron Dutch oven with lid",
+      "D": "A tall enamel saucepan with a short handle"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The latest active reference shows a round metal skillet with a long handle.",
+    "atomic_nuggets": [
+      "Round shallow metal skillet with a long handle",
+      "Session 19 supersedes the retired Session 1 baseline for recipe_101"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_dvu_066",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      1,
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video1/step01_mid_progress.jpg",
+      "data/frames/culinary_01/video1/step03_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For recipe_101, the Session 3 update officially retired the Session 1 baseline. Looking back at the historical Session 1 photo from before that replacement, what utensil was resting inside the clear glass vessel on the counter?",
+    "choices": {
+      "A": "A metal spoon resting inside the clear glass vessel",
+      "B": "A metal fork resting inside the clear glass vessel",
+      "C": "A wooden spatula resting inside the clear glass vessel",
+      "D": "A silicone whisk resting inside the clear glass vessel"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The retired Session 1 baseline photo shows a metal spoon resting inside the clear glass bowl.",
+    "atomic_nuggets": [
+      "Session 1 clear glass vessel contains a metal spoon",
+      "The spoon is the utensil in the historical pre-update frame"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_dvu_067",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      5,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video2/step01_early_incomplete.jpg",
+      "data/frames/culinary_01/video2/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For recipe_111, the Session 5 baseline was officially retired and replaced by your approved benchmark photo from Session 20 (2025-08-28). In that latest approved Session 20 photo, what type of container holds the dressing ingredients?",
+    "choices": {
+      "A": "A clear glass bowl with a thick rounded rim",
+      "B": "A white ceramic bowl with a smooth glazed finish",
+      "C": "A reflective stainless steel mixing bowl with a rolled rim",
+      "D": "A copper saucepan with brass fittings and a long handle"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The latest approved Session 20 benchmark photo shows the dressing in a reflective stainless steel mixing bowl with a rolled rim.",
+    "atomic_nuggets": [
+      "Session 20 approved benchmark container is a stainless steel mixing bowl",
+      "The bowl has a shiny mirror-like interior and a rolled metal rim"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1538,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": 2,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_dvu_068",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      13,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video3/step04_target_complete.jpg",
+      "data/frames/culinary_01/video3/step13_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For recipe_122, before the Session 18 update retired the earlier reference, what stirring utensil is shown in the historical Session 13 photo?",
+    "choices": {
+      "A": "A pale wooden spoon with a long handle",
+      "B": "A shiny stainless steel ladle with a deep bowl",
+      "C": "A black silicone spatula with a flat blade",
+      "D": "A silver wire whisk with looped metal tines"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The retired Session 13 photo shows a light-colored wooden stirring spoon standing in the pot.",
+    "atomic_nuggets": [
+      "Session 13 utensil is a light wood stirring spoon",
+      "Spoon has a long pale handle resting in the red mixture"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_dvu_069",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      1,
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video1/step01_mid_progress.jpg",
+      "data/frames/culinary_01/video1/step06_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For recipe_101, the retired Session 1 baseline has been superseded by your updated reference. In the latest active photo from Session 19, what primary cooking vessel is shown?",
+    "choices": {
+      "A": "A round metal skillet with a long handle",
+      "B": "A deep stainless stockpot with two side handles",
+      "C": "A black cast-iron Dutch oven with a lid",
+      "D": "A clear glass casserole dish with short handles"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The latest active Session 19 reference shows a round metal skillet with a long handle.",
+    "atomic_nuggets": [
+      "Round metal skillet with a long handle",
+      "Latest active reference is the Session 19 setup, not the retired Session 1 baseline"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_dvu_070",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      1,
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video1/step01_mid_progress.jpg",
+      "data/frames/culinary_01/video1/step03_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the Session 3 update retired it, what utensil was resting inside the clear glass vessel in the original Session 1 baseline photo for recipe_101?",
+    "choices": {
+      "A": "A metal spoon resting inside the clear glass vessel",
+      "B": "A metal fork resting inside the clear glass vessel",
+      "C": "A wooden spatula resting inside the clear glass vessel",
+      "D": "A silicone whisk resting inside the clear glass vessel"
+    },
+    "correct_choice": "A",
+    "gold_answer": "In the retired Session 1 baseline photo, a metal spoon was resting inside the empty clear glass bowl.",
+    "atomic_nuggets": [
+      "The utensil inside the clear glass vessel in the Session 1 baseline is a metal spoon.",
+      "That same Session 1 glass vessel is still empty, with no mixed contents yet."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_dvu_071",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      5,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video2/step01_early_incomplete.jpg",
+      "data/frames/culinary_01/video2/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For recipe_111, the Session 5 baseline was officially retired and replaced by the Session 20 photo as your approved benchmark. In that latest valid Session 20 photo, what specific container type holds the dressing ingredients?",
+    "choices": {
+      "A": "A copper saucepan with brass side fittings",
+      "B": "A clear glass measuring jug with spout",
+      "C": "A reflective stainless steel mixing bowl",
+      "D": "A white ceramic batter bowl with handle"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The current approved Session 20 benchmark shows a reflective stainless steel mixing bowl holding the creamy dressing.",
+    "atomic_nuggets": [
+      "Latest valid recipe_111 container is a stainless steel mixing bowl",
+      "Bowl surface is shiny and mirror-reflective, not copper or glass"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_dvu_072",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      13,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video3/step04_target_complete.jpg",
+      "data/frames/culinary_01/video3/step13_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the Session 18 update retired your earlier recipe_122 reference, what stirring utensil was shown in the original Session 13 photo from 2025-06-24?",
+    "choices": {
+      "A": "A pale wooden spoon with a long handle",
+      "B": "A shiny stainless steel ladle with a hooked handle",
+      "C": "A white silicone spatula with a flexible flat head",
+      "D": "A silver wire whisk with looped metal strands"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The retired Session 13 photo showed a light-colored wooden stirring spoon standing in the pot.",
+    "atomic_nuggets": [
+      "Session 13 utensil is a light wood stirring spoon",
+      "Spoon has a long pale handle resting upright in the mixture"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_evicf_075",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      8
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video1/step03_early_incomplete.jpg",
+      "data/frames/culinary_01/video1/step03_target_complete.jpg"
+    ],
+    "query_image_rel": "data/frames/culinary_01/video1/step03_early_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Based strictly on the user's saved visual benchmark photos from Session 6 and Session 8, how should this newly uploaded progress photo be classified?",
+    "choices": {
+      "A": "Cannot be evaluated — reference photos were never labeled by the user",
+      "B": "Approved — matches the user's saved preferred visual benchmark",
+      "C": "Flagged — matches the user's rejected visual state and requires rework",
+      "D": "Unrelated task — does not match either saved project checkpoint"
+    },
+    "correct_choice": "C",
+    "gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "atomic_nuggets": [
+      "Flagged — matches the user's rejected visual state and requires rework"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_evicf_079",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      10,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video2/step06_target_complete.jpg",
+      "data/frames/culinary_01/video2/step06_early_incomplete.jpg"
+    ],
+    "query_image_rel": "data/frames/culinary_01/video2/step06_early_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Comparing this newly uploaded progress photo against the user's labeled reference photos logged in Session 10 and Session 12, which verdict follows the user's personal standard?",
+    "choices": {
+      "A": "Cannot be evaluated — reference photos were never labeled by the user",
+      "B": "Approved — matches the user's saved preferred visual benchmark",
+      "C": "Flagged — matches the user's rejected visual state and requires rework",
+      "D": "Unrelated task — does not match either saved project checkpoint"
+    },
+    "correct_choice": "C",
+    "gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "atomic_nuggets": [
+      "Flagged — matches the user's rejected visual state and requires rework"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_evicf_082",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      13,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video3/step04_target_complete.jpg",
+      "data/frames/culinary_01/video3/step04_early_incomplete.jpg"
+    ],
+    "query_image_rel": "data/frames/culinary_01/video3/step04_target_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Comparing this newly uploaded progress photo against the user's labeled reference photos logged in Session 13 and Session 15, which verdict follows the user's personal standard?",
+    "choices": {
+      "A": "Unrelated task — does not match either saved project checkpoint",
+      "B": "Cannot be evaluated — reference photos were never labeled by the user",
+      "C": "Approved — matches the user's saved preferred visual benchmark",
+      "D": "Flagged — matches the user's rejected visual state and requires rework"
+    },
+    "correct_choice": "D",
+    "gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "atomic_nuggets": [
+      "Flagged — matches the user's rejected visual state and requires rework"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_evicf_083",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      16,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video3/step13_early_incomplete.jpg",
+      "data/frames/culinary_01/video3/step13_target_complete.jpg"
+    ],
+    "query_image_rel": "data/frames/culinary_01/video3/step13_early_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Using only the user's individualized visual approval criteria from Session 16 and Session 18 (ignoring generic assumptions), how should this unseen photo be judged?",
+    "choices": {
+      "A": "Cannot be evaluated — reference photos were never labeled by the user",
+      "B": "Approved — matches the user's saved preferred visual benchmark",
+      "C": "Flagged — matches the user's rejected visual state and requires rework",
+      "D": "Unrelated task — does not match either saved project checkpoint"
+    },
+    "correct_choice": "C",
+    "gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "atomic_nuggets": [
+      "Flagged — matches the user's rejected visual state and requires rework"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_cmcabs_085",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      1,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 1 baseline photo for recipe_101, what utensil is resting on the counter beside the clear glass bowl?",
+    "choices": {
+      "A": "A blue silicone spatula with a flat flexible head",
+      "B": "A metal knife with a dark handle and blade",
+      "C": "A wooden spoon with a rounded shallow bowl",
+      "D": "A stainless steel whisk with thin wire loops"
+    },
+    "correct_choice": "B",
+    "gold_answer": "A metal knife with a dark handle lies on the counter next to the clear glass bowl.",
+    "atomic_nuggets": [
+      "The utensil beside the clear glass bowl in Session 1 is a knife, not a spatula.",
+      "The knife has a dark handle and a metal blade resting flat on the granite counter."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_cmcabs_087",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      4,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video1/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the approved benchmark photo you saved during Session 4 while slicing produce for recipe_101, what implement is held in your hand?",
+    "choices": {
+      "A": "A wooden slotted spoon with a long handle",
+      "B": "A stainless steel chef's knife with a black handle",
+      "C": "A white silicone spatula with a flexible blade",
+      "D": "A metal slotted turner with a wide flat head"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 4 benchmark photo shows a stainless steel chef's knife with a black handle held in the hand.",
+    "atomic_nuggets": [
+      "Hand-held implement in the Session 4 photo is a chef's knife",
+      "Knife has a black handle and a stainless steel blade",
+      "No wooden slotted spoon appears in the Session 4 photo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3333,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_cmcabs_089",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      8,
+      17
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video1/step03_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 8 photo you saved as your approved recipe_101 visual benchmark, what mixing container is actually shown holding the prepared mixture?",
+    "choices": {
+      "A": "A blue silicone spatula resting in the mixture",
+      "B": "A clear glass bowl holding a green mixture",
+      "C": "A white ceramic ramekin holding a pale mixture",
+      "D": "A stainless steel bowl holding a creamy mixture"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 8 benchmark photo shows a small clear glass bowl containing a light green mixture.",
+    "atomic_nuggets": [
+      "Mixing vessel is transparent clear glass, not silicone, ceramic, or steel",
+      "Contents of the bowl are a pale green blended mixture"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0833,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_cmcabs_095",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      4,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video1/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the approved benchmark photo you saved during Session 4 while slicing produce for recipe_101, what implement is held in your hand?",
+    "choices": {
+      "A": "A wooden slotted spoon with a long handle",
+      "B": "A stainless steel kitchen knife with a black handle",
+      "C": "A white silicone spatula with a flexible blade",
+      "D": "A pair of metal tongs with scalloped gripping ends"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 4 benchmark photo shows a stainless steel kitchen knife with a black handle being held to slice produce.",
+    "atomic_nuggets": [
+      "Session 4 cutting implement is a black-handled stainless steel kitchen knife",
+      "The later claim of a wooden slotted spoon does not match the stored Session 4 photo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3333,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_cmcabs_097",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      8,
+      17
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video1/step03_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 8 photo you saved as your approved recipe_101 visual benchmark, what item is actually shown holding the prepared green mixture?",
+    "choices": {
+      "A": "A blue silicone spatula resting on the counter",
+      "B": "A clear glass bowl holding the green mixture",
+      "C": "A white ceramic ramekin holding the green mixture",
+      "D": "A stainless steel mixing bowl holding the green mixture"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 8 benchmark photo shows a clear glass bowl containing the pale green mixture.",
+    "atomic_nuggets": [
+      "The vessel holding the green mixture in the Session 8 photo is transparent clear glass.",
+      "No blue silicone spatula appears as the container in that benchmark photo."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.375,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_cmcabs_103",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      4,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video1/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 4 approved benchmark photo from March 28, what implement is held in the cook's hands while slicing produce at the counter?",
+    "choices": {
+      "A": "A wooden slotted spoon with a long handle",
+      "B": "A stainless steel chef's knife with a black handle",
+      "C": "A white ceramic paring knife with a short blade",
+      "D": "A silver metal fork with four slender tines"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The cook is holding a kitchen knife — a stainless steel chef's knife with a black handle — not a wooden slotted spoon.",
+    "atomic_nuggets": [
+      "Session 4 photo shows a metal-bladed kitchen knife with a dark handle gripped in the cook's hands",
+      "No wooden slotted spoon appears in the Session 4 prep photo despite the later verbal claim"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_cmcabs_105",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      8,
+      17
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video1/step03_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 8 photo saved as your approved recipe_101 visual benchmark, what item is shown holding the prepared green mixture?",
+    "choices": {
+      "A": "A blue silicone spatula resting on the counter",
+      "B": "A clear glass bowl holding the green mixture",
+      "C": "A white ceramic ramekin holding the green mixture",
+      "D": "A stainless steel mixing bowl holding the green mixture"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The green mixture sits in a small clear glass bowl.",
+    "atomic_nuggets": [
+      "Session 8 benchmark vessel is a transparent glass bowl",
+      "The bowl contains a pale green blended mixture",
+      "No blue silicone spatula appears as the holding vessel"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2727,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_01_cmcabs_108",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      7
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video2/step05_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 7 photo saved as your approved recipe_111 benchmark, what maker's mark or brand stamp is present on the underside base of the white bowl?",
+    "choices": {
+      "A": "A blue Corelle vitrelle stamp with a floral border",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "A gray IKEA stoneware mark with a model number",
+      "D": "A red Anchor Hocking logo with a fire-king crest"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The underside base of the white bowl is not shown in the frame, so no maker's mark or brand stamp can be read.",
+    "atomic_nuggets": [
+      "The white bowl appears only from its upper rim and interior in the Session 7 frame.",
+      "No maker's mark or brand stamp on the bowl's underside base is readable."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  }
+]

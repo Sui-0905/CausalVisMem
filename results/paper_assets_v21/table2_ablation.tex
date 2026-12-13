@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering\scriptsize\setlength{\tabcolsep}{3.0pt}\renewcommand{\arraystretch}{0.88}
+\caption{Controlled 3-module ablation of \textsc{VisStateMem v3} ($n{=}159$, 44 CFs).}
+\label{tab:ablation}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcccccccc}
+\toprule
+\textbf{Variant} & \textbf{Acc} & \textbf{DVU} & \textbf{ESB} & \textbf{EVI} & \textbf{CVC} & \textbf{Swap} & \textbf{MPFR} & \textbf{Tok} \\
+\midrule
+\multicolumn{9}{l}{\textit{\textbf{Backbone: gpt-4.1-mini} ($n{=}159$, 44 CFs)}} \\
+  \textbf{VisStateMem v3 (Full)} & 85.5 & 86.4 & 77.8 & 90.0 & 86.4 & 85.7 & 86.7 & 3.13K \\
+  \quad w/o Native Visual Units & 71.1 & 59.1 & 66.7 & 70.0 & 59.1 & 64.3 & 56.7 & 1.81K \\
+  \quad w/o Bi-Temporal Tracking & 86.8 & 86.4 & 77.8 & 86.7 & 84.1 & 78.6 & 86.7 & 3.10K \\
+  \quad w/o Contrastive EVI Delivery & 83.6 & 86.4 & 77.8 & 80.0 & 81.8 & 85.7 & 80.0 & 3.42K \\
+\midrule
+\multicolumn{9}{l}{\textit{\textbf{Backbone: gpt-5.4-mini} ($n{=}159$, 44 CFs)}} \\
+  \textbf{VisStateMem v3 (Full)} & 88.7 & 90.9 & 77.8 & 83.3 & 65.9 & 57.1 & 70.0 & 2.75K \\
+  \quad w/o Native Visual Units & 63.5 & 45.5 & 77.8 & 56.7 & 45.5 & 42.9 & 46.7 & 1.79K \\
+  \quad w/o Bi-Temporal Tracking & 88.1 & 81.8 & 88.9 & 83.3 & 70.5 & 50.0 & 80.0 & 2.71K \\
+  \quad w/o Contrastive EVI Delivery & 86.8 & 90.9 & 77.8 & 73.3 & 65.9 & 57.1 & 70.0 & 2.99K \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

@@ -1,0 +1,5 @@
+- **P1 — Cross-annotator gold inheritance remains.** `storageKeyFor()` uses lossy `safeFilename()` normalization; `alice.one` and `alice@one` share a key. Reproduced in **both shipped HTML workbenches**: switching between these IDs preserves locked answers and visible gold (`revealed="1"`). See `scripts/human_validation.py:264,497,669,963,1129`. Use collision-free identity keys and comparisons; add this regression case.
+- Other requested checks passed: unrevealed exports contain null gold/correctness, drafts are excluded from blind scoring, overlap is exactly 35 with protocol/audit support, zero-overlap imports preserve answers, and unanimous κ/AC1 return null/1.0.
+- Supplied tests passed using memory-only writes; shipped HTML and packs exactly match regeneration. No files modified.
+
+VERDICT: BLOCK

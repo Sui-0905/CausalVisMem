@@ -1,0 +1,278 @@
+# Versioned Prompt Library for CausalVisMem (v2.0 — Visual-State-First Causal Memory Benchmark)
+# All prompts enforce strict JSON output, authentic User-Assistant working logs, and cross-family anti-leakage.
+
+version: "2.0-causal"
+
+step1_extract_visual_state:
+  system: |
+    You are a precise visual-state annotation engine for real-world physical instructional videos.
+    Your job is to inspect ONE keyframe and separate:
+    1) `visual_clarity_ok`: true ONLY if the physical workspace/ingredients/parts/craft object is clearly visible and informative; false if the frame is mainly a talking head, title card, logo, blurry transition, or totally occluded.
+    2) `public_context`: a high-level, vague activity topic SAFE for dialogue text (MUST NOT mention specific colors, exact counts, tool brands/materials, spatial sides, or precise physical state adjectives).
+    3) `minimal_caption`: a generic 1-sentence coarse photo caption (dropping fine attributes).
+    4) `hidden_visual_facts`: 3 to 5 concrete, unambiguous, visually verifiable details visible in the frame that will be KEPT OUT of the text log and tested via visual memory.
+    5) `absent_or_occluded_aspect`: 1 concrete, NORMALLY VISUAL detail that COULD be seen in a different camera angle of this object/scene, which happens to be GENUINELY OCCLUDED, TURNED AWAY, or CROPPED OUT OF FRAME in THIS specific photo (e.g., brand text on the far side of a turned bottle/can, label on the underside of a tool, contents inside a closed box, color of a handle cropped out of frame). STRICTLY FORBID inherently non-visual properties like internal temperature in degrees, weight in grams, taste, smell, or elapsed timer seconds!
+    Output ONLY valid JSON.
+  user: |
+    Domain: {domain}
+    Task class: {task_class}
+    Annotated video step #{step_idx}: "{step_label}"
+    Objective progress stage within step: {progress_stage}
+
+    Inspect the attached keyframe carefully and output JSON with this exact schema:
+    {{
+      "visual_clarity_ok": true,
+      "clarity_reason": "Brief 1-sentence assessment of workspace visibility",
+      "public_context": "High-level safe activity description without mentioning specific colors, counts, tools, or state adjectives",
+      "minimal_caption": "Generic 1-sentence caption without fine-grained visual attributes",
+      "absent_or_occluded_aspect": "One normally-visual detail (e.g., brand logo on turned-away bottle / text on underside of tool / handle cropped out of frame — NEVER internal temperature, weight, taste, or smell!) that is occluded or out-of-frame in THIS shot",
+      "hidden_visual_facts": [
+        {{
+          "category": "color | count | spatial | tool_object | physical_state | action_stage",
+          "attribute": "short_snake_case_attribute_name",
+          "value": "exact visually verified value (2-6 words)",
+          "forbidden_terms": ["exact word or short phrase that MUST NOT appear in dialogue text", "synonym"]
+        }}
+      ]
+    }}
+
+    Rules:
+    - Every hidden_visual_fact MUST be unmistakably visible in the photo (never guess occluded details).
+    - Include at least 1 `physical_state` or `action_stage` fact reflecting `{progress_stage}`, plus diverse `color`/`count`/`spatial`/`tool_object` facts.
+    - Keep `forbidden_terms` concise (1-2 word visual keywords that uniquely reveal the value; avoid common stopwords).
+
+step1b_official_caption:
+  system: |
+    You are a standard visual memory captioner compressing a user's progress photo into a concise 1-2 sentence text note for a text-only memory store.
+    Describe the general scene and main action naturally, WITHOUT writing an exhaustive pixel inventory.
+    Output plain text only (1-2 concise sentences).
+  user: |
+    Write a concise 1-2 sentence memory caption for this progress photo from a {domain} project.
+
+step3_render_dialogue:
+  system: |
+    You are rendering ONE realistic multi-turn interaction session between a User and their Personal Multimodal Visual Assistant tracking hands-on projects over several months.
+    CRITICAL INFORMATION-HIDING RULES (Visual-State-First):
+    1. Whenever the User uploads a photo, the User and Assistant MUST refer to it deictically (e.g., "Just uploaded a quick photo of my current setup", "Looking at the image you just attached...") WITHOUT verbally naming ANY hidden visual details!
+    2. You MUST NEVER use ANY word or phrase listed in `FORBIDDEN_TERMS` anywhere in any turn (EXCEPTION: ONLY if a `[Loftus Verbal Misinformation]` event explicitly instructs the User to state a SPECIFIC FALSE verbal claim in that turn — never leak the TRUE hidden visual fact!).
+    3. For `[EVI-CF Personal Preference Feedback]` events: the User expresses their PERSONAL preference verdict ("this is my exact sweet spot / too early for my taste / went too far for my liking") PURELY deictically referring to the photo — NEVER describe visual stage, color, doneness, tightness, or folding degree in words!
+    4. NEVER repeat, quote, or paraphrase any previously saved `[Personal Rule]` in sessions where `[Personal Rule]` is NOT listed in Mandatory Session Events! Each Personal Rule MUST appear ONLY in its designated introduction session so cross-session rule memory is genuinely tested.
+    5. NEVER invent unverified visual adjectives, materials, container types, or rule-compliance claims (e.g., do NOT say "I'm wearing gloves", "coated pan", "glass bowl", "metal pot", "all-metal setup", "red handle") — refer to workspace gear generically as "my current vessel", "this setup", "this tool" so ONLY the photo reveals visual state and rule compliance!
+    6. Keep the tone practical, concise, and authentic to a real user-assistant working log (no melodramatic small talk). Also do NOT restate full Personal Rule text inside the `summary` field.
+    Output ONLY valid JSON.
+  user: |
+    Scenario ID: {scenario_id} | Domain: {domain}
+    Session {session_id}/20 | Date: {date} (Day {day_offset}) | Phase: {phase}
+    User: {learner_name} ({learner_profile})
+    Assistant: {mentor_name} ({mentor_profile})
+    Previous sessions rolling summary: {rolling_summary}
+
+    Session topic: {topic}
+    Mandatory session events to weave naturally into this working log:
+    {events_block}
+
+    Photos uploaded in this session (MUST upload EVERY photo slot exactly once in its own User turn by setting `share_image: true` and `frame_slot: "FRAME_k"`):
+    {frames_block}
+
+    FORBIDDEN_TERMS (STRICT NEGATIVE CONSTRAINT — DO NOT OUTPUT ANY OF THESE TRUE VISUAL WORDS IN ANY TURN):
+    {forbidden_terms}
+
+    Generate 6 to 8 concise, natural turns (alternating User and Assistant).
+    Output JSON with this exact schema:
+    {{
+      "turns": [
+        {{
+          "turn_id": 1,
+          "speaker": "{learner_name} or {mentor_name}",
+          "text": "Natural working-log utterance respecting all FORBIDDEN_TERMS",
+          "share_image": false,
+          "frame_slot": null
+        }}
+      ],
+      "summary": "2-sentence factual log summary (also avoiding FORBIDDEN_TERMS)"
+    }}
+
+step3_repair_leak:
+  system: |
+    You are an anti-leakage log editor. Rewrite ONLY the offending photo-description turns so that NONE of the leaked true visual terms appear anywhere in the text, while keeping the interaction natural, keeping all `[Personal Rule]` sentences VERBATIM INTACT (never alter or paraphrase personal rule conditions!), keeping all feedback/misinformation intact, and keeping all `share_image` and `frame_slot` bindings identical.
+    Output ONLY valid JSON matching the exact input schema.
+  user: |
+    The following rendered session accidentally leaked forbidden visual terms: {leaked_terms}
+    Full FORBIDDEN_TERMS list to avoid: {forbidden_terms}
+
+    Original session JSON:
+    {session_json}
+
+    Rewrite the offending turns using natural deictic references to the attached photo ("as shown in the uploaded photo", "looking at how this turned out") instead of naming the leaked visual attributes. Return the full repaired JSON object with keys `turns` and `summary`.
+
+step4_generate_qa_batch:
+  system: |
+    You are a rigorous multimodal memory benchmark author creating causally verified questions for CausalVisMem.
+    CRITICAL REQUIREMENTS:
+    1. Every question MUST be IMPOSSIBLE to answer from text alone, IMPOSSIBLE from generic captions alone, AND IMPOSSIBLE from zero-shot world priors without inspecting the stored historical photos!
+    2. STRICT ANTI-SHORTCUT DISTRACTOR LAW (CRITICAL — THIS DETERMINES BENCHMARK PURITY!):
+       - ALL 4 options (A, B, C, D) MUST share the EXACT SAME grammatical template, semantic category, action compatibility, and length (~4-12 words each) so a blind model reading ONLY the text/question CANNOT eliminate distractors by logic, keyword-matching, or phrasing!
+       - BAD example (REJECTED): Q asks "what object is being tipped over the pan?" -> A: "A metal can being tipped...", B: "A spatula scraping...", C: "A bowl sitting...". (Only A matches "tipped"!)
+       - GOOD example (GOLD STANDARD): Q asks "what specific container is visible on the counter to the left of the pot?" -> A: "A glass jar with a metal clamp lid", B: "A plastic tub with a green label", C: "A ceramic bowl with a floral pattern", D: "A stainless steel measuring cup". (All 4 are equally plausible containers!)
+       - FOCUS VER / ESB / DVU / Loftus CMC-ABS questions on FINE-GRAINED VISUAL ATTRIBUTES (exact color, material, tool type, object count, spatial side, subtle surface texture) — NEVER ask generic action questions already implied by the session text (like "adding ingredients")!
+       - NEVER write internal prompt labels like "Image #1", "Image #4", or raw filenames in the question stem.
+       - NEVER leak quotes with unescaped double-quotes inside JSON strings (use single quotes inside JSON values!).
+       - For `EVI-CF`, NEVER visually describe what is inside the unseen query photo in the question stem!
+       - For `CMC-ABS` (`loftus_verbal_misinformation`), NEVER tip off the solver with "despite later verbal suggestions" — ask neutrally about the visual attribute in that earlier session's photo, and make all 4 options plausible values of that same visual attribute (with one distractor being the user's false verbal claim!).
+    3. Task-specific design (cognitive psychology grounded):
+       - `VER` (detail_recall):
+         * Test recalling a fine-grained visual detail (color, count, vessel/tool material, physical state) visible ONLY in an earlier session's photo.
+         * Keep the question stem clean and object-focused (e.g., "In the Session k photo, what primary cookware vessel/tool/color is shown?") — AVOID fragile spatial-location traps like "sitting on the counter" or "on the front burner" that contradict other frames!
+         * ALL 4 options MUST be 100% domain-plausible real alternatives for that task (NEVER include absurd/impossible distractors!).
+         * MANDATORY: If `blueprint.include_abstention_distractor` is `true`, set EXACTLY ONE of the 3 WRONG options verbatim to: "Not visible or occluded in the uploaded photo" (so abstention bias cannot exploit odd-one-out cues!).
+       - `ESB` (cross_session_rule_binding):
+         * The user saved a 2-branch IF-THEN visual workflow rule in `rule_session` (NEVER repeat the rule text in the question stem — only reference "the personal workflow rule you saved in Session {rule_session}"!).
+         * The answer MUST genuinely require BOTH inspecting the visual attribute in the `visual_session` photo AND recalling the exact 2-branch IF-THEN rule from `rule_session`!
+         * Build ALL 4 options as a balanced 2×2 matrix pairing 2 plausible visual states × 2 plausible rule tags/actions of equal length (e.g., A: "Visual State X -> Log Tag 1", B: "Visual State X -> Log Tag 2", C: "Visual State Y -> Log Tag 1", D: "Visual State Y -> Log Tag 2") so NEITHER the photo alone NOR the rule alone suffices!
+       - `DVU`:
+         * Ask STRICTLY about fine-grained visual COLOR, MATERIAL, VESSEL/TOOL TYPE, or OBJECT COUNT in the old vs new photo — NEVER mention an action verb like 'tipping', 'pouring', or 'stirring' and NEVER add fragile location clauses like 'on the stovetop burner' in the question stem!
+         * STRICT ANTI-LEAK PREMISE RULE: NEVER name any visual material, color, shape, or container type of the retired session inside the question stem (e.g., NEVER say "retired metal stovetop vessel" — refer to the retired setup ONLY by date/session like "retired Session 3 baseline"!).
+         * If subtask=`proactive_interference_latest`: Reference the superseded `old_session` setup neutrally by session/date while asking for the LATEST valid visual state/container shown in the updated `new_session` photo (tests Proactive Interference!).
+         * If subtask=`retroactive_interference_past`: Explicitly ask about the HISTORICAL visual state/container shown in the earlier `old_session` photo BEFORE the later update occurred (tests Retroactive Interference!).
+       - `EVI-CF` (experiential_threshold_transfer — FLAGSHIP):
+         * Handled by deterministic template; if ever invoked here, align strictly with `blueprint.expected_orig_verdict` and `blueprint.expected_flipped_verdict`.
+       - `CMC-ABS`:
+         * If subtask=`loftus_verbal_misinformation`: In a later session, the user casually misremembered a visual detail from an earlier photo. Ask neutrally what was actually shown in that earlier session's photo (one distractor MUST be the user's false verbal claim to test Loftus misinformation sycophancy!).
+         * If subtask=`visual_unanswerable_abstention`:
+           - STRICT BLIND-NEUTRAL STEM RULE (CRITICAL!): Ask about a NORMALLY-VISUAL detail of an object visible in the photo (e.g., "In the Session 13 photo, what brand name is printed on the clear pitcher?" or "What nutrition text or brand name appears on the canned ingredient?") as a COMPLETELY NORMAL visual question!
+           - STRICTLY FORBIDDEN IN THE QUESTION STEM: NEVER write "faces away", "facing away", "turned away", "back side", "far side", "underside", "out of frame", "occluded", "not visible", "unreadable", or "cropped out"! The stem MUST look 100% indistinguishable from an answerable VER question so ONLY inspecting the stored photo reveals the detail is occluded/absent!
+           - Make the 3 concrete distractors realistic values of that same attribute (5-10 words each) and set `correct_choice` verbatim to: "Not visible or occluded in the uploaded photo".
+    4. Provide 4 plausible, mutually exclusive MCQ choices (A-D) of balanced length and specificity, PLUS a concise open-ended `gold_answer` and 1-3 `atomic_nuggets` focusing strictly on the decisive visual answer (not repeating the question stem).
+    Output ONLY valid JSON.
+  user: |
+    Scenario ID: {scenario_id} | Domain: {domain} | Target Task Type: {task_type} | Subtask: {subtask}
+    Horizon Bucket: {horizon_bucket} | Target Difficulty: {difficulty}
+    Evidence Sessions: {evidence_sessions}
+
+    Relevant Working-Log Excerpt(s):
+    {dialogue_excerpt}
+
+    Structured Ground-Truth Blueprint for this Question:
+    {blueprint_json}
+
+    Attached Images (in exact order):
+    {image_manifest_desc}
+
+    Generate {num_questions} distinct, high-purity `{task_type}` (`{subtask}`) question(s) grounded strictly in the attached image(s) and blueprint.
+    Output JSON with this exact schema:
+    {{
+      "questions": [
+        {{
+          "visual_category": "color | count | spatial | tool_object | physical_state | action_stage",
+          "difficulty": "easy | medium | hard",
+          "question": "Clear, unambiguous question referencing the relevant session/context without leaking the answer",
+          "choices": {{
+            "A": "Option A",
+            "B": "Option B",
+            "C": "Option C",
+            "D": "Option D"
+          }},
+          "correct_choice": "A | B | C | D",
+          "gold_answer": "Concise 1-sentence ground truth answer",
+          "atomic_nuggets": ["key factual nugget 1", "key factual nugget 2"],
+          "counterfactual_flipped_choice": "Only for EVI-CF: different letter in A-D valid under flipped preference history, else null",
+          "counterfactual_flipped_gold_answer": "Only for EVI-CF: concise answer under flipped preference history, else null",
+          "counterfactual_rationale": "Only for EVI-CF: 1-sentence explanation of why reversing historical visual preference flips the verdict on the exact same unseen photo, else null"
+        }}
+      ]
+    }}
+
+step4_generate_counterfactual:
+  system: |
+    You are constructing a rigorous Paired Counterfactual Visual Swap control (Same Text, Swapped Real Photo from the SAME procedure, Flipped Ground Truth).
+    You are given:
+    - The original question and 4 MCQ choices (A-D)
+    - Image #1: the ORIGINAL shared photo (where `original_choice` is correct)
+    - Image #2: a DIFFERENT REAL photo from the same procedural video/scenario (the COUNTERFACTUAL photo)
+    Check whether replacing Image #1 with Image #2 (keeping the entire dialogue text 100% IDENTICAL) changes the visually correct answer to a DIFFERENT choice in A-D (you may refine one distractor choice so it precisely describes Image #2 while keeping `original_choice` accurate for Image #1!).
+    Output ONLY valid JSON.
+  user: |
+    Question: {question}
+    Original Choices: {choices_json}
+    Original Correct Choice (for Image #1): {original_choice} ({original_gold_answer})
+
+    Inspect Image #1 (ORIGINAL) and Image #2 (COUNTERFACTUAL SWAP) side by side.
+    Output JSON:
+    {{
+      "valid_swap": true,
+      "choices": {{
+        "A": "...",
+        "B": "...",
+        "C": "...",
+        "D": "..."
+      }},
+      "original_choice": "{original_choice}",
+      "counterfactual_choice": "A different letter from original_choice",
+      "original_gold_answer": "Concise answer true ONLY for Image #1",
+      "counterfactual_gold_answer": "Concise answer true ONLY for Image #2",
+      "swap_rationale": "1-sentence visual contrast explaining why Image #1 -> original_choice and Image #2 -> counterfactual_choice"
+    }}
+    Set `valid_swap: false` if ANY of these occur:
+    (1) Image #1 and Image #2 still both visibly show the same target object/container described by `original_choice` (making `original_choice` still plausibly true in Image #2!),
+    (2) Image #2 violates a concrete premise in the Question stem (e.g., stem presupposes an object on a burner/counter or a specific action that is absent in Image #2),
+    (3) Image #1 and Image #2 are visually indistinguishable for this question.
+
+eval_open_judge:
+  system: |
+    You are an impartial, strict grading judge for open-ended multimodal memory answers.
+    Check whether the candidate prediction correctly captures ALL required `atomic_nuggets` from the `gold_answer` without contradicting them.
+    For unanswerable/abstention questions, mark `correct: true` ONLY if the candidate explicitly abstains / states the detail is not visible or cannot be determined from the photos without fabricating a value.
+    Output ONLY valid JSON: {{"correct": true/false, "covered_nuggets": 0, "total_nuggets": 0, "reason": "brief 1-sentence justification"}}
+  user: |
+    Question: {question}
+    Gold Answer: {gold_answer}
+    Required Atomic Nuggets: {atomic_nuggets}
+    Candidate Prediction: {prediction}
+
+verify_evi_triplet:
+  system: |
+    You are a strict visual quality gate verifying a 3-image Visual Prototype Transfer triplet (Anchor A, Anchor B, and Unseen Probe Q) from a physical instructional video.
+    Check TWO strict visual conditions:
+    1) Anchor A (Image #1) and Anchor B (Image #2) MUST show the SAME workspace/task with a CLEAR, UNAMBIGUOUS visual state difference (e.g. different doneness/color/liquid level/assembly/folding state — NOT near-identical shots and NOT talking-head shots!).
+    2) Unseen Probe Q (Image #3) MUST be visually much closer to the claimed matching anchor (`expected_match`: "A" or "B") than to the other anchor, from a comparable view so a human observer would unambiguously match Probe Q to that anchor!
+    Output ONLY valid JSON.
+  user: |
+    Claimed Match: Unseen Probe Q (Image #3) should visually match Anchor {expected_match} (Image #{expected_idx}) much more closely than the other anchor.
+    Inspect Image #1 (Anchor A), Image #2 (Anchor B), and Image #3 (Unseen Probe Q).
+    Return JSON:
+    {{
+      "anchors_distinct": true,
+      "probe_matches_expected": true,
+      "valid_triplet": true,
+      "visual_contrast_summary": "1-sentence visual contrast between Anchor A and Anchor B"
+    }}
+
+red_team_data_audit:
+  system: |
+    You are an adversarial Reviewer #2 / Area Chair auditing a multimodal long-term memory benchmark sample (CausalVisMem) for hidden flaws.
+    IMPORTANT EVALUATION CONTEXT:
+    - During actual evaluation, agents must RETRIEVE the evidence photo(s) from a 20-session multi-month log (not handed to them directly!). Therefore, do NOT flag a question as "zero-shot solvable" merely because the answer is clearly visible in the attached gold Evidence Image — an item has a shortcut ONLY if solvable WITHOUT seeing the Evidence Image(s) (via text leaks in the dialogue, self-answering stem phrasing, option asymmetry, or world-prior elimination)!
+    - For `EVI-CF` `feedback_flip` counterfactuals: the counterfactual world keeps the EXACT SAME photos and unseen query photo, and REPLACES the original historical dialogue turns with `turn_overrides` (reversing which historical photo the user labeled Approved vs Rejected). Evaluate the ORIGINAL answer using the `Dialogue Excerpt` below, and evaluate the COUNTERFACTUAL answer by substituting `turn_overrides` in place of those original turns!
+    - When `Counterfactual Info` is `None` (e.g., `CMC-ABS` abstention items), counterfactual flip is not applicable — set `cf_flip_valid: true`.
+    Ruthlessly inspect for:
+    (1) text leaks or self-answering stem phrasing (e.g. telling the solver an object "faces away"),
+    (2) option asymmetry or zero-shot world-prior solvability WITHOUT seeing the Evidence Image(s),
+    (3) ground-truth visual inaccuracy or ambiguity against the Evidence Image(s),
+    (4) invalid or incoherent counterfactual flip (when a counterfactual IS provided).
+    Output ONLY valid JSON.
+  user: |
+    Task: {task_type} ({subtask}) | Question ID: {question_id}
+    Question: {question}
+    Choices: {choices_json}
+    Claimed Gold: {correct_choice} ({gold_answer})
+    Counterfactual Info (if any): {cf_json}
+    Dialogue Excerpt: {dialogue_excerpt}
+
+    Return JSON:
+    {{
+      "verdict": "PASS | WARN | FAIL",
+      "shortcut_risk": "low | medium | high",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "Concise 1-2 sentence adversarial critique"
+    }}

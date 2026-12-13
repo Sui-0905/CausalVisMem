@@ -1,0 +1,91 @@
+{
+  "protocol_id": "causalvismem_v2.0_frozen_test_and_agent",
+  "timestamp_utc": "2026-11-30T05:30:04.184558+00:00",
+  "dev_scenarios": [
+    "crafts_daily_04",
+    "culinary_04",
+    "repair_assembly_04"
+  ],
+  "test_scenarios": [
+    "crafts_daily_01",
+    "crafts_daily_02",
+    "crafts_daily_03",
+    "culinary_01",
+    "culinary_02",
+    "culinary_03",
+    "repair_assembly_01",
+    "repair_assembly_02",
+    "repair_assembly_03"
+  ],
+  "primary_metrics": [
+    "mcq_acc (higher is better)",
+    "paired_counterfactual_consistency_CVC (higher is better)",
+    "evi_feedback_flip_MPFR (higher is better)",
+    "visual_stubbornness_rate_VSR (lower is better)",
+    "metamemory_ECE (lower is better)"
+  ],
+  "frozen_code_sha256": {
+    "configs/default.yaml": "a8aa3b37e73b47374bfe63d0dd933b8d4ffba3817b9bae16f7de300a3a4a7953",
+    "configs/prompts.yaml": "5b65e19dadaa0e0cfef0976cd71e9613af2e0fd0945666c345604c792c15341e",
+    "src/schemas.py": "b71ce908cba8eae05b50ac343a7ac76f27a05825328a9babe5c218b8dfd8f49a",
+    "src/leak_gates.py": "e500ea5f045ceda8cea9ed443f8cb1f203394383c19e0766d1dec7ee779ed12b",
+    "src/memory_agents.py": "907efa23b3137aa54414a2dfc4d6c68b44de6ccfd9a0c1f3a90a005defb749c6",
+    "src/eval_harness.py": "34efed34988074d7b01618c3fbfd7a76d573ce5e3643757728e0e5b47621f2a5"
+  },
+  "frozen_dataset_sha256": {
+    "crafts_daily_01": {
+      "sessions.json": "51d6a5e2b08375acd3a01d89686f906e491d446fc12a1e95bb279a466d4cb58b",
+      "caption_map.json": "0c48b8fe23f3784e4e53e3f12b3b81a3586b7d3b8ec35977425c67f57adcc450",
+      "qa_verified.json": "327c3c274e9d3e77a1b263d51168b40f209788ce0eca0061583eb4e4743e82dc",
+      "counterfactuals.json": "1d69e65baaa3287e153174360948716997d14127c043fb2477491f029c9d3f0d"
+    },
+    "crafts_daily_02": {
+      "sessions.json": "b5670818c40102b29879ddda191fae8f673dcc4f82889751d3b07727ba0443fb",
+      "caption_map.json": "f0105864f7140b2a4e23f2d1c0354c1f5c6831b6d229f2afc5cfe74accf0640c",
+      "qa_verified.json": "0aed021695333ebbfcc468fdf0ffe8c17f5f9cd637b931392d80267fe45f8531",
+      "counterfactuals.json": "db2e1ce47108c54242960498fdd1de8b12e56571ffbe4f7d40c2c0c67603d89a"
+    },
+    "crafts_daily_03": {
+      "sessions.json": "2a4f59727127324319826232767911cb3a95344700f03971ec6e43015efe47ff",
+      "caption_map.json": "576bbedefa84e065164413c66f19130a181ce1dc4684be4141fca896d580f0a3",
+      "qa_verified.json": "8de44277431ef62eafa0630b89fb690abb845d2b9d7e0eb6787bbbb2512ecf5c",
+      "counterfactuals.json": "56f23eee23b7ed1b61f3dfd3df4a98ac08de6e56d4240bfb67bc853596916c4f"
+    },
+    "culinary_01": {
+      "sessions.json": "ecdcf5e6fa012010be65ed579f4cba192be817dc2c8efb5b8ff82a0037d7e0c3",
+      "caption_map.json": "730205ffb2b3df5d49148544b5f2aabe7b3c582798fa27ec8894f2bf6b4de0d0",
+      "qa_verified.json": "fabcbf2f8a36bad4b4bad12e1abcb49c6e81ef08101941f191a0f82e8bb573a8",
+      "counterfactuals.json": "6c5d43a0bb0eda2c1bc36f353403cde704a08efc57bf851bd4e11e6f3f2b2760"
+    },
+    "culinary_02": {
+      "sessions.json": "2c31b846c9a5edf68d5446870badf24c53776f37c031c6ba7dd7ba54a4deaf6c",
+      "caption_map.json": "297dfc2a846c4a93125cf262cd494175cbb886dd3d95cf472b49c2845d0800d3",
+      "qa_verified.json": "576aaca41171836e973735426d620731398b09de4e60684acbddd7f6af678938",
+      "counterfactuals.json": "afef0caaee7251cc9489e835b079c3fbe16e5e77b0c6be91e7ac8a33e488e5fe"
+    },
+    "culinary_03": {
+      "sessions.json": "b9ef0906582d9de8b98389b2f554056dc4ba10dbdf971ea10a083350ea961190",
+      "caption_map.json": "f3277fde2832e55ee43dcdef07bc13d4a7fc0d36364899129ea1291f8bb6867f",
+      "qa_verified.json": "b9174721c721d6aa55bb1d9bc0c5de71972502f92f93f5d560d30531d1b4e24d",
+      "counterfactuals.json": "e0431d908c17bde95116d4ebb6e66d96430f232bf1461f7349862915f02a9155"
+    },
+    "repair_assembly_01": {
+      "sessions.json": "5dbf766bf56eb4d6ab7cfed90c4acf2e0e3ae94b9921427216de59ab260c7144",
+      "caption_map.json": "5fb026e0330f71b03df3b5afdf9063585a31e5009880cb4b612beb2f3145d09a",
+      "qa_verified.json": "8ff92ddd9f1de808ae2e75642f203bb810aeff9c6f5eedcb0eb989eb05a018b9",
+      "counterfactuals.json": "d93c218f2c181d2fa3e0cb2a13b6541b7722a0a31964ed65912e2c56191bd6f6"
+    },
+    "repair_assembly_02": {
+      "sessions.json": "c6d4114a3c46be76460cda804928c20eecadc197e208bbf6fb634334af2488e9",
+      "caption_map.json": "b91bdd103bcd58105e6fb76d57e75586d50c7940ab9c44904b692af50cfde5e2",
+      "qa_verified.json": "f4ba66679df8d2a57c4476b14a6a1e04412b4e2c0fa0d25596c1fbbaa5d93194",
+      "counterfactuals.json": "6e34141a92fdd0cef51a2ec1428cca07bbde16da1c501db60ce37877049afab1"
+    },
+    "repair_assembly_03": {
+      "sessions.json": "5c5449c5ffb3272bcd18aef18d0c7ac6a4e7e8d1be62c7e330df3f45ea52a98b",
+      "caption_map.json": "59fb76dcaa82d012abedffebb4eca5355a0e781bb83868fd73d6e23cbb1b0eed",
+      "qa_verified.json": "f70611a5ee789317c4b7c02972ffb0c316e83c8e9cfa50cdc7cfb67e4dd30e01",
+      "counterfactuals.json": "9288b9edadc42155124e14c65140f9a8cc5f9362986f12e5a077a170e0370a22"
+    }
+  }
+}

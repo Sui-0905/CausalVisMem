@@ -1,0 +1,2574 @@
+[
+  {
+    "question_id": "crafts_daily_04_ver_001",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "action_stage",
+    "difficulty": "easy",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      1
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 1 photo from your first matcha project log, what is happening with the green tea at that captured moment?",
+    "choices": {
+      "A": "Green tea already settled as a mixed green liquid at the mug bottom while milk is poured in",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "Green tea mid-fall from a small white dish",
+      "D": "Green tea fully dissolved into hot water"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The green tea is captured mid-transfer, falling in a stream from a small white dish into the light blue mug.",
+    "atomic_nuggets": [
+      "Green tea is mid-fall between the white dish and the mug",
+      "The transfer is still in progress, not yet settled or mixed"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.4167,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_ver_002",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      1
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 1 photo from your first matcha project, what type of vessel is receiving the dry tea powder?",
+    "choices": {
+      "A": "A wide ceramic bowl with no side grip",
+      "B": "A tall glass tumbler with straight sides",
+      "C": "A ceramic mug with a curved side handle",
+      "D": "A stainless steel cup with a rolled rim"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The powder is being added into a pale blue ceramic mug that has a curved handle on its side.",
+    "atomic_nuggets": [
+      "Receiving vessel is a ceramic mug with a side handle",
+      "Mug body is pale blue glazed ceramic"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1111,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_ver_004",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "action_stage",
+    "difficulty": "easy",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video1/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 3 baseline photo from Day 17 of the MakeMatchaTea project, what stage is the small cream-colored vessel held above the mug at?",
+    "choices": {
+      "A": "Tilted over the dry powder with its contents not yet released",
+      "B": "Tilted over the dry powder with its contents already fully emptied",
+      "C": "Held level beside the mug with its contents still fully inside",
+      "D": "Set down on the counter with its contents already fully emptied"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The small cream-colored vessel is tilted over the still-dry green powder but has not yet released its contents, so the step is captured just before the liquid goes in.",
+    "atomic_nuggets": [
+      "Cream vessel angled mouth-down over the mug, contents not yet released",
+      "Green powder in the mug remains a dry mound with no liquid added"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.4,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 3,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_ver_006",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "action_stage",
+    "difficulty": "hard",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      5
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 5 baseline photo for Project #2 (PlantTree), what is the person's posture and position relative to the young tree?",
+    "choices": {
+      "A": "Bent forward at ground level beside the trunk",
+      "B": "Standing upright with arms raised toward the canopy",
+      "C": "Kneeling on the lawn several paces behind the trunk",
+      "D": "Seated on a low stool off to the far side"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The person is bent forward at ground level right beside the tree's trunk, attending to the soil at its foot.",
+    "atomic_nuggets": [
+      "Person is stooped/bent over rather than upright or seated",
+      "Person is positioned immediately adjacent to the trunk at ground level"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1429,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 3,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_ver_008",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "color",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      6
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video1/step04_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 6 photo from 2025-05-08 (Day 47 of the MakeMatchaTea project), what is the color and material of the handled mug holding the green tea base?",
+    "choices": {
+      "A": "A pale pink glazed ceramic mug",
+      "B": "A light blue glazed ceramic mug",
+      "C": "A matte charcoal stoneware mug",
+      "D": "A clear borosilicate glass mug"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The handled mug is a light blue glazed ceramic mug.",
+    "atomic_nuggets": [
+      "Mug hue is light blue",
+      "Mug body is glazed ceramic, not glass or stoneware"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3333,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 2,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_ver_009",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "action_stage",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      7
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 7 photo saved as your approved PlantTree benchmark, what stage of the pit-digging step is depicted?",
+    "choices": {
+      "A": "Initial digging underway with the hole still unfinished",
+      "B": "Hole fully excavated and ready to receive the tree",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "Tree already set upright in the pit with soil backfilled around its root ball"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The frame shows only the beginning of the pit-digging step, with the hole not yet finished.",
+    "atomic_nuggets": [
+      "Pit-digging has just begun and the hole is not yet finished",
+      "No fully dug planting hole or backfilled tree appears in this frame"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.4706,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_ver_010",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "physical_state",
+    "difficulty": "easy",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      8
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video1/step04_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 8 photo you saved as your approved MakeMatchaTea benchmark, what is the physical state of the liquid ingredient at the moment it enters the beverage container?",
+    "choices": {
+      "A": "A pale opaque ribbon descending into the green base",
+      "B": "A dark translucent trickle descending into the green base",
+      "C": "A fully blended uniform layer resting above the base",
+      "D": "A dry granular mound heaped on top of the base"
+    },
+    "correct_choice": "A",
+    "gold_answer": "A pale, opaque white liquid is captured mid-flow as a continuous narrow column falling from the tilted measuring cup into the green matcha below.",
+    "atomic_nuggets": [
+      "The added dairy liquid appears pale white and fully opaque, not tinted or translucent",
+      "It is caught in motion as one unbroken narrow column between the glass measuring cup rim and the green liquid surface"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.25,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 2,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_ver_012",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "action_stage",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      10
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step05_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 10 photo from your Day 86 PlantTree yard check-in, what is happening at the base of the sapling?",
+    "choices": {
+      "A": "Dry loose soil mounded around the root ball",
+      "B": "Liquid stream flowing onto the soil beside the trunk",
+      "C": "Granular fertilizer scattered across the soil beside the trunk",
+      "D": "Shredded bark mulch spread over the soil beside the trunk"
+    },
+    "correct_choice": "B",
+    "gold_answer": "A stream of liquid is actively flowing from the green hose onto the soil right beside the sapling's trunk, soaking the ground at its base.",
+    "atomic_nuggets": [
+      "A visible liquid stream runs from the green hose end onto the soil next to the trunk",
+      "The ground at the sapling's base is wet and muddy from the ongoing flow"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3125,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 4,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_ver_014",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      11
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 11 baseline photo for the Sow project, what type of container holds the plant material at the outdoor excavation site?",
+    "choices": {
+      "A": "A round black plastic nursery pot",
+      "B": "A round terracotta clay garden planter",
+      "C": "A square glazed ceramic decorative planter",
+      "D": "A rectangular galvanized metal planting trough"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The plant material sits in a round black plastic nursery pot.",
+    "atomic_nuggets": [
+      "Container is a round black plastic nursery pot",
+      "Pot contains dark soil with a tall red plant tag inserted"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1818,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 4,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_ver_016",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "spatial",
+    "difficulty": "easy",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video3/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 13 photo from your Day 114 Sow practice attempt, where is the bright green seed tray positioned relative to the pale work area it rests on?",
+    "choices": {
+      "A": "Centered in the middle of the pale work area",
+      "B": "Pushed to the far left edge of the pale work area",
+      "C": "Pushed to the far right edge of the pale work area",
+      "D": "Set at the near front corner of the pale work area"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The bright green seed tray sits centered in the middle of the pale white work area.",
+    "atomic_nuggets": [
+      "Green seed tray is centered rather than pushed to either side edge",
+      "Tray rests on a pale white work area with roughly even margins around it"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_ver_020",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "spatial",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      16
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video3/step06_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 16 photo from 2025-08-12, how is the green planting tray positioned relative to the gravel surface and the camera frame?",
+    "choices": {
+      "A": "Resting flat with its long edges parallel to the frame borders",
+      "B": "Set corner-on so its sides run obliquely across the frame",
+      "C": "Propped upright on one short end against a raised border",
+      "D": "Lying face-down with its ribbed base turned toward the camera"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The soil-filled green tray sits corner-on atop the loose gravel, its sides running obliquely across the frame rather than square to it.",
+    "atomic_nuggets": [
+      "Tray corners point toward the frame edges instead of its sides aligning with them",
+      "Tray rests directly on loose pale gravel chips, not on any bench or border"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.4091,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 2,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 3,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_ver_023",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video1/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 19 photo from your MakeMatchaTea log, what is the physical state of the green tea ingredient inside the cup?",
+    "choices": {
+      "A": "Dry granules still loose with no liquid added yet",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "Green solids partly blended into a small amount of liquid",
+      "D": "Fully dissolved into a smooth uniform frothy green drink"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The green matcha is only partially combined with a small amount of liquid, leaving dry clumps beside a dark wet paste.",
+    "atomic_nuggets": [
+      "Dry green clumps remain alongside a darker wetted portion",
+      "Only a small amount of liquid has been incorporated so far"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2941,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_ver_024",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "color",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step03_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 20 photo of the outdoor PlantTree setup, what color is the short-sleeved shirt worn by the person handling the specimen?",
+    "choices": {
+      "A": "A bright yellow-green high-visibility shade",
+      "B": "A deep navy blue work uniform shade",
+      "C": "A faded charcoal gray cotton tee shade",
+      "D": "A vivid safety orange crew shirt shade"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The person wears a bright yellow-green (high-visibility) short-sleeved shirt.",
+    "atomic_nuggets": [
+      "Shirt color in the Session 20 frame is bright yellow-green",
+      "The shirt is a high-visibility style short-sleeved top"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2857,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 3,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_esb_025",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      2,
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video1/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2 to the setup shown in your Session 3 photo, which visual-state and log-note pairing is correct?",
+    "choices": {
+      "A": "Ceramic vessel present -> log soap-free warm-rinse note",
+      "B": "Ceramic vessel present -> skip the rinse note",
+      "C": "Dry-sheet work only -> log soap-free warm-rinse note",
+      "D": "Dry-sheet work only -> skip the rinse note"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 3 photo shows a light blue ceramic cup, so the saved rule's vessel branch applies and a soap-free warm-rinse note must be logged.",
+    "atomic_nuggets": [
+      "Session 3 setup features a light blue ceramic cup holding a green powder mound",
+      "Saved rule: ceramic/glass/clay vessels trigger a soap-free warm-rinse note; paper or dry-sheet work skips it"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0435,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_esb_026",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      2,
+      6
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video1/step04_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Apply the personal workflow rule you saved in Session 2 to the setup photo uploaded in Session 6. Which pairing of that photo's receiving-vessel material and the resulting log entry is correct?",
+    "choices": {
+      "A": "Fired-clay vessel present -> add soap-free warm-rinse note",
+      "B": "Fired-clay vessel present -> skip the rinse note",
+      "C": "Paper dry-sheet work only -> add soap-free warm-rinse note",
+      "D": "Paper dry-sheet work only -> skip the rinse note"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 6 photo shows a fired-clay (glazed ceramic) mug, so under the Session 2 rule a soap-free warm-rinse note must be logged.",
+    "atomic_nuggets": [
+      "Receiving vessel in the Session 6 frame is glazed fired clay, not paper or dry-sheet work",
+      "Session 2 rule branch for vessels requires logging a soap-free warm-rinse note"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1579,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_esb_030",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      7
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the setup photo uploaded in Session 7, which visual-state and tag pairing is correct?",
+    "choices": {
+      "A": "Green foliage visible -> tag as living-plant care",
+      "B": "Green foliage visible -> tag as studio-craft item",
+      "C": "Inorganic items only -> tag as living-plant care",
+      "D": "Inorganic items only -> tag as studio-craft item"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 7 frame shows green foliage on a central young woody plant, so under the saved rule it is tagged living-plant care.",
+    "atomic_nuggets": [
+      "Green leafy foliage dominates the center of the Session 7 frame",
+      "Presence of botanical foliage triggers the living-plant care branch of the saved rule"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1667,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_esb_031",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      9
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the photo uploaded in Session 9, which visual-state and tag pairing is correct for that Day 74 frame?",
+    "choices": {
+      "A": "Green foliage visible in frame -> living-plant care",
+      "B": "Green foliage visible in frame -> studio-craft item",
+      "C": "Only inorganic items in frame -> living-plant care",
+      "D": "Only inorganic items in frame -> studio-craft item"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 9 frame shows green grass, leafy trees and a small seedling, so under the Session 6 rule it must be tagged living-plant care.",
+    "atomic_nuggets": [
+      "Session 9 photo contains green lawn, leafy trees and a tiny green seedling at left",
+      "Saved rule maps any visible green foliage or botanical stems to living-plant care",
+      "Inorganic-only frames would instead map to studio-craft item, which does not apply here"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1154,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_esb_032",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      11
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the setup photo uploaded in Session 11, which pairing of the visible plant-material state and its correct log tag is right?",
+    "choices": {
+      "A": "Green foliage visible in frame -> tag as living-plant care",
+      "B": "Green foliage visible in frame -> tag as studio-craft item",
+      "C": "Only inorganic items in frame -> tag as living-plant care",
+      "D": "Only inorganic items in frame -> tag as studio-craft item"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 11 photo shows a leafy green plant with botanical stems in a dark round nursery container beside an excavated hole, so under the Session 6 rule it must be tagged as living-plant care.",
+    "atomic_nuggets": [
+      "Living green foliage and stems are present in the Session 11 frame",
+      "Foliage-present branch of the saved rule yields the living-plant care tag"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 3,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_esb_033",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "spatial",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video3/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the setup photo uploaded in Session 13, which pairing of observed frame content and resulting category tag is correct?",
+    "choices": {
+      "A": "Green foliage visible at right edge -> living-plant care",
+      "B": "Green foliage visible at right edge -> studio-craft item",
+      "C": "Only inorganic items in frame (tray on bare gravel, no foliage) -> living-plant care",
+      "D": "Only inorganic items in frame (tray on bare gravel, no foliage) -> studio-craft item"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 13 frame shows green plant foliage along the right edge, so under the Session 6 rule it must be tagged as living-plant care.",
+    "atomic_nuggets": [
+      "Green leaves and botanical stems appear at the right side of the Session 13 frame",
+      "Presence of any green foliage triggers the living-plant care tag rather than studio-craft item"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_esb_034",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      6,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video3/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the setup shown in your Session 15 photo, which visual-state and category-tag pairing is correct?",
+    "choices": {
+      "A": "Green foliage visible -> tag as living-plant care",
+      "B": "Green foliage visible -> tag as studio-craft item",
+      "C": "Inorganic items only -> tag as living-plant care",
+      "D": "Inorganic items only -> tag as studio-craft item"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The frame contains only inorganic items (a cream cylindrical sieve over a bright green plastic planting tray with dark soil), so under the saved rule it is tagged as a studio-craft item.",
+    "atomic_nuggets": [
+      "No living leaves or botanical stems appear anywhere in the frame; the only green object is a square plastic planting tray",
+      "Soil, plastic tray, and the cream drum sieve are all inorganic, triggering the studio-craft item branch of the saved rule"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1304,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_esb_035",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      12,
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video3/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 12 to the surface contents shown in the Session 13 photo, which visual-state and logging-action pairing is correct?",
+    "choices": {
+      "A": "Loose dark granular material -> skip bone-folder scoring note",
+      "B": "Loose dark granular material -> log bone-folder scoring note",
+      "C": "Flat folded paper sheets -> skip bone-folder scoring note",
+      "D": "Flat folded paper sheets -> log bone-folder scoring note"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 13 tray holds loose dark granular soil rather than folds or flat geometric shapes, so under the Session 12 rule the bone-folder scoring note is skipped.",
+    "atomic_nuggets": [
+      "Session 13 surface content is loose dark granular soil, not paper or flat geometric shapes",
+      "Session 12 rule assigns 'skip scoring' to loose organic or liquid steps"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.15,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_esb_036",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      12,
+      14
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 12 to the setup shown in your Session 14 photo, which visual-state and logging-action pairing is correct?",
+    "choices": {
+      "A": "Round dark plastic nursery vessel -> skip bone-folder scoring note",
+      "B": "Round dark plastic nursery vessel -> log bone-folder scoring note",
+      "C": "Flat folded paper craft sheets -> skip bone-folder scoring note",
+      "D": "Flat folded paper craft sheets -> log bone-folder scoring note"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 14 photo shows a round black plastic nursery pot with loose soil (a loose organic step), so under the Session 12 rule the bone-folder scoring note is skipped.",
+    "atomic_nuggets": [
+      "Session 14 surface holds a round black plastic pot filled with loose soil, not flat paper or geometric shapes",
+      "Loose organic material triggers the skip-scoring branch of the Session 12 rule"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0435,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_esb_037",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "action_stage",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      12,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video3/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 12 to the surface contents shown in the Session 15 photo, which visual-state and log-action pairing is correct?",
+    "choices": {
+      "A": "Loose granular material -> skip bone-folder scoring note",
+      "B": "Loose granular material -> log bone-folder scoring note",
+      "C": "Flat geometric paper sheets -> skip bone-folder scoring note",
+      "D": "Flat geometric paper sheets -> log bone-folder scoring note"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 15 photo shows loose granular soil being passed into a green square planting tray, so under the Session 12 rule the bone-folder scoring note is skipped.",
+    "atomic_nuggets": [
+      "Surface contents are loose dark granular soil, not folds or flat paper shapes",
+      "Loose organic material branch means scoring is skipped",
+      "Receiving vessel is a green square planting tray"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0417,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_esb_038",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      12,
+      16
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video3/step06_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 12 to the surface contents shown in the Session 16 photo, which pairing of observed surface state and required logging action is correct?",
+    "choices": {
+      "A": "Loose organic soil fill -> skip bone-folder scoring note",
+      "B": "Loose organic soil fill -> log bone-folder scoring note",
+      "C": "Flat geometric paper sheets -> skip bone-folder scoring note",
+      "D": "Flat geometric paper sheets -> log bone-folder scoring note"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The tray holds loose organic soil with no folds or flat paper shapes, so under the saved rule the bone-folder scoring note is skipped.",
+    "atomic_nuggets": [
+      "Surface content is loose organic soil, not sharp folds or flat geometric paper shapes",
+      "Rule branch for loose organic material requires skipping the bone-folder scoring note"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0476,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_esb_039",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      12,
+      17
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step02_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 12 to the setup shown in the Session 17 photo, which visual-state and log-action pairing is correct?",
+    "choices": {
+      "A": "Round dark plastic nursery pot -> skip scoring note",
+      "B": "Round dark plastic nursery pot -> log bone-folder scoring note",
+      "C": "Flat folded paper sheet stack -> skip scoring note",
+      "D": "Flat folded paper sheet stack -> log bone-folder scoring note"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 17 photo shows a round black plastic nursery pot with loose soil and organic planting material, so under the Session 12 rule the correct entry is to skip the bone-folder scoring note.",
+    "atomic_nuggets": [
+      "Session 17 vessel is a round black plastic nursery pot holding loose soil and a plant tag",
+      "Loose organic/soil steps fall in the skip-scoring branch of the saved rule",
+      "Bone-folder scoring notes apply only to sharp folds, paper sheets, or flat geometric shapes"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.069,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_esb_040",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      2,
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video1/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2 to the setup shown in the Session 3 photo, which visual-state-to-log-note pairing is correct?",
+    "choices": {
+      "A": "Ceramic vessel present -> log soap-free warm-rinse note",
+      "B": "Ceramic vessel present -> skip the rinse note",
+      "C": "Dry-sheet work only -> log soap-free warm-rinse note",
+      "D": "Dry-sheet work only -> skip the rinse note"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 3 photo shows a light blue ceramic cup holding green matcha powder, so the saved rule's vessel branch applies and a soap-free warm-rinse note must be logged.",
+    "atomic_nuggets": [
+      "Session 3 frame contains a light blue ceramic cup with a handle",
+      "Vessel-present branch of the saved rule triggers a soap-free warm-rinse note"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_esb_041",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      2,
+      6
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video1/step04_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2 to the setup shown in your Session 6 photo, which vessel-material observation and resulting log action are correct?",
+    "choices": {
+      "A": "Ceramic mug with glass vessel -> log soap-free warm-rinse note",
+      "B": "Ceramic mug with glass vessel -> skip the rinse note",
+      "C": "Paper cup with dry-sheet work -> log soap-free warm-rinse note",
+      "D": "Paper cup with dry-sheet work -> skip the rinse note"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 6 photo shows a light blue ceramic mug receiving liquid from a clear glass measuring pitcher, so the Session 2 rule requires logging a soap-free warm-rinse note.",
+    "atomic_nuggets": [
+      "Light blue ceramic mug plus clear glass measuring pitcher present in the Session 6 frame",
+      "Vessel branch of the Session 2 rule fires: log a soap-free warm-rinse note"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_esb_043",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      2,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step05_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2 to the setup shown in the Session 12 photo, which visual-state and log-note pairing is correct?",
+    "choices": {
+      "A": "Liquid pooling at the tree base -> skip rinse note",
+      "B": "Liquid pooling at the tree base -> log warm-rinse note",
+      "C": "Dry paper sheet on loose soil -> skip rinse note",
+      "D": "Dry paper sheet on loose soil -> log warm-rinse note"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The frame shows liquid pooling around the tree base with no ceramic, glass, or clay vessel, so the Session 2 rule's non-vessel branch applies and the soap-free warm-rinse note is skipped.",
+    "atomic_nuggets": [
+      "Liquid is pooling in the dug hole at the tree base; no ceramic, glass, or clay vessel appears",
+      "Session 2 rule: vessels present -> soap-free warm-rinse note; paper/dry-sheet work without vessels -> skip rinse note",
+      "Correct binding for this frame: liquid/organic state -> skip rinse note"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1667,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_esb_045",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      7
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the setup photo uploaded in Session 7, which pairing of visible frame content and resulting category tag is correct?",
+    "choices": {
+      "A": "Green foliage and botanical stems visible -> living-plant care",
+      "B": "Green foliage and botanical stems visible -> studio-craft item",
+      "C": "Paper, wood, or inorganic items only -> living-plant care",
+      "D": "Paper, wood, or inorganic items only -> studio-craft item"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 7 frame shows green foliage and botanical stems (a tall leafy young plant plus evergreen branches), so the saved rule assigns the living-plant care tag.",
+    "atomic_nuggets": [
+      "Session 7 photo contains a central tall leafy young woody plant with green foliage",
+      "Additional evergreen needle branches fill the left portion of the frame",
+      "Rule branch triggered: green foliage present -> living-plant care, not studio-craft item"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1154,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 3,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 3,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_esb_046",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      9
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the setup photo uploaded in Session 9, which pairing of observed frame content and resulting tag is correct?",
+    "choices": {
+      "A": "Green foliage visible in frame -> living-plant care",
+      "B": "Green foliage visible in frame -> studio-craft item",
+      "C": "Only inorganic materials in frame -> living-plant care",
+      "D": "Only inorganic materials in frame -> studio-craft item"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 9 frame contains green foliage (grass strip, leafy trees, small seedling), so under the Session 6 rule it is tagged living-plant care.",
+    "atomic_nuggets": [
+      "Green grass, leafy trees and a small green seedling appear in the Session 9 frame",
+      "Presence of any green foliage triggers the living-plant care branch, not studio-craft item"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0556,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_esb_047",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      11
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6, which pairing of the dominant material visible in the Session 11 baseline photo and its correct log tag is right?",
+    "choices": {
+      "A": "Green living foliage dominates -> tag as studio-craft item",
+      "B": "Green living foliage dominates -> tag as living-plant care",
+      "C": "Inorganic paper and plastic dominate -> tag as living-plant care",
+      "D": "Inorganic paper and plastic dominate -> tag as studio-craft item"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The frame shows green living foliage (grass lawn plus a leafy plant), so under the saved rule it must be tagged living-plant care.",
+    "atomic_nuggets": [
+      "Green grass lawn and leafy plant material fill the Session 11 frame",
+      "Saved rule maps visible green foliage to the living-plant care tag"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0909,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 3,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_esb_048",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "spatial",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video3/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the setup photo uploaded in Session 13, which visual observation and resulting category tag are correct?",
+    "choices": {
+      "A": "Green foliage visible at frame right -> living-plant care",
+      "B": "Green foliage visible at frame right -> studio-craft item",
+      "C": "Only inorganic items visible in frame -> living-plant care",
+      "D": "Only inorganic items visible in frame -> studio-craft item"
+    },
+    "correct_choice": "A",
+    "gold_answer": "Long green leaves and botanical stems are visible along the right edge of the Session 13 frame, so under the Session 6 rule the photo is tagged as living-plant care.",
+    "atomic_nuggets": [
+      "Strap-like green leaves and plant stems appear at the right side of the Session 13 frame beside the dark background barrel",
+      "The Session 6 rule assigns living-plant care whenever any green foliage, leaves, or botanical stems are in frame",
+      "Studio-craft item applies only when the frame contains paper, wood, or inorganic items with no foliage"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.069,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_dvu_051",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      5,
+      14
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step01_mid_progress.jpg",
+      "data/frames/crafts_daily_04/video2/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "After the retired Session 5 baseline was superseded, what primary container type is shown in the latest active PlantTree reference photo from Session 14?",
+    "choices": {
+      "A": "A round white plastic nursery container",
+      "B": "A square black plastic nursery container",
+      "C": "A round black plastic nursery container",
+      "D": "A round terracotta clay nursery container"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The latest active reference shows a round black plastic pot.",
+    "atomic_nuggets": [
+      "round black plastic pot",
+      "Session 14 is the active updated reference"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 3,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_dvu_052",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      11,
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step02_early_incomplete.jpg",
+      "data/frames/crafts_daily_04/video1/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Sow project's original Session 11 baseline photo from 2025-06-25, captured before that setup was retired and replaced in Session 19, what type of container is shown holding the plant material?",
+    "choices": {
+      "A": "A pale ceramic mug with a side handle",
+      "B": "A black plastic round nursery pot",
+      "C": "A terracotta clay pot with drainage holes",
+      "D": "A galvanized metal bucket with wire handles"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The retired Session 11 baseline shows a black plastic round nursery pot holding the plant material beside the dug hole.",
+    "atomic_nuggets": [
+      "Session 11 baseline container is a black plastic round pot",
+      "The pale ceramic mug with handle belongs only to the later Session 19 replacement photo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_dvu_055",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      5,
+      14
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step01_mid_progress.jpg",
+      "data/frames/crafts_daily_04/video2/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Your Session 14 upload officially retired the Session 5 baseline for the PlantTree project. In that latest active reference photo, what primary vessel or container is shown holding the specimen?",
+    "choices": {
+      "A": "A round black plastic nursery pot",
+      "B": "A square terracotta clay planting pot",
+      "C": "A bare soil root ball with no container",
+      "D": "A galvanized metal tub with handles"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The latest active reference photo shows the specimen in a round black plastic nursery pot.",
+    "atomic_nuggets": [
+      "Round black plastic nursery pot in the updated Session 14 frame",
+      "Session 5 baseline showed no container, only a slender specimen already standing outdoors"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1818,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 3,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_dvu_056",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      11,
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step02_early_incomplete.jpg",
+      "data/frames/crafts_daily_04/video1/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the Session 19 update retired the earlier Sow baseline, what main container was shown in the original Session 11 photo from 2025-06-25?",
+    "choices": {
+      "A": "A white ceramic cup with a side handle",
+      "B": "A black plastic round nursery container",
+      "C": "A terracotta clay round garden container",
+      "D": "A galvanized metal round utility container"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The original Session 11 Sow baseline showed a black plastic round nursery pot.",
+    "atomic_nuggets": [
+      "Black plastic round nursery pot",
+      "Original Session 11 baseline container"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 4,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_dvu_058",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      10,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step05_target_complete.jpg",
+      "data/frames/crafts_daily_04/video3/step06_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the MakeMatchaTea project, the Session 10 arrangement was later retired and replaced by the Session 18 photo. Thinking back to that earlier Session 10 baseline photo itself (before the replacement), what flexible watering line is shown resting on the ground beside the planting hole?",
+    "choices": {
+      "A": "A black rubber soaker line lying across the soil",
+      "B": "A green garden hose resting along the soil",
+      "C": "A blue coiled hose looped beside the planting hole",
+      "D": "A tan canvas hose stretched over the loose dirt"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The earlier Session 10 baseline photo shows a green garden hose resting on the soil next to the planting hole.",
+    "atomic_nuggets": [
+      "The watering line in the Session 10 frame is green.",
+      "It lies directly on the soil beside the sapling's planting hole."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.125,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 3,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_dvu_059",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      5,
+      14
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step01_mid_progress.jpg",
+      "data/frames/crafts_daily_04/video2/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the PlantTree project, the Session 5 baseline was officially retired and replaced by the Session 14 upload. In that latest active reference photo from Session 14, what primary vessel or container is shown holding the specimen?",
+    "choices": {
+      "A": "A round black plastic nursery pot",
+      "B": "A square terracotta clay planting pot",
+      "C": "A woven natural fiber basket planter",
+      "D": "A galvanized silver metal tub planter"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The latest Session 14 reference shows a round black plastic nursery pot holding the specimen.",
+    "atomic_nuggets": [
+      "Latest active PlantTree container is a round black plastic pot",
+      "Session 14 frame supersedes the retired Session 5 baseline"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 3,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_dvu_060",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      11,
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step02_early_incomplete.jpg",
+      "data/frames/crafts_daily_04/video1/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Sow project log, the Session 19 update retired the original Session 11 baseline. Before that replacement occurred, what primary container was shown in the historical Session 11 baseline photo?",
+    "choices": {
+      "A": "A pale ceramic mug with a side handle",
+      "B": "A black plastic round nursery pot",
+      "C": "A terracotta clay pot with drainage holes",
+      "D": "A galvanized metal bucket with wire handles"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The retired Session 11 baseline showed a black plastic round nursery pot holding the plant.",
+    "atomic_nuggets": [
+      "Session 11 baseline container is a black plastic round pot",
+      "Pot material is plastic, not ceramic or clay"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 3,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_dvu_063",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      5,
+      14
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step01_mid_progress.jpg",
+      "data/frames/crafts_daily_04/video2/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the PlantTree project, the Session 5 baseline was officially retired and replaced by the Session 14 upload. In that latest active reference photo from Session 14, what type of container holds the plant?",
+    "choices": {
+      "A": "A round terracotta clay pot with a flared rim",
+      "B": "A square tan burlap sack folded at the top",
+      "C": "A round black plastic pot with a rolled rim",
+      "D": "A rectangular brown wooden crate with slatted sides"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The latest Session 14 reference shows the plant sitting in a round black plastic nursery pot.",
+    "atomic_nuggets": [
+      "Container in the updated Session 14 frame is a round black plastic pot",
+      "The pot has a rolled/rounded upper rim and sits in an excavated soil hole"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1667,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_dvu_064",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      11,
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step02_early_incomplete.jpg",
+      "data/frames/crafts_daily_04/video1/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Sow project log, the Session 19 update retired the original baseline. Before that replacement occurred, what primary container was shown in the historical Session 11 baseline photo?",
+    "choices": {
+      "A": "A white ceramic mug with a side handle",
+      "B": "A black plastic round nursery pot",
+      "C": "A terracotta clay pot with drainage holes",
+      "D": "A galvanized metal bucket with wire handles"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The retired Session 11 baseline showed a black plastic round nursery pot holding the plant material beside the dug hole.",
+    "atomic_nuggets": [
+      "Session 11 baseline container: black plastic round nursery pot",
+      "Container color and material: black plastic, not ceramic or metal"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 3,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_dvu_065",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      3,
+      10
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video1/step02_early_incomplete.jpg",
+      "data/frames/crafts_daily_04/video2/step05_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Your MakeMatchaTea log now treats the retired Session 3 baseline as fully superseded by the approved benchmark photo from Session 10 (2025-06-16). In that latest valid benchmark frame, what color is the flexible watering line lying across the ground?",
+    "choices": {
+      "A": "A black rubber line resting on the soil",
+      "B": "A green rubber line resting on the soil",
+      "C": "A tan canvas line resting on the soil",
+      "D": "A blue plastic line resting on the soil"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The current approved benchmark frame shows a green hose lying on the soil beside the planting hole.",
+    "atomic_nuggets": [
+      "The flexible watering line in the latest benchmark frame is green.",
+      "It lies directly on the soil next to the sapling's planting hole."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.125,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 2,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_dvu_067",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      5,
+      14
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step01_mid_progress.jpg",
+      "data/frames/crafts_daily_04/video2/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the PlantTree project, the retired Session 5 baseline has been superseded by your Day 123 upload. In that latest active reference photo from Session 14, what primary vessel or container is shown holding the plant material?",
+    "choices": {
+      "A": "A round black plastic nursery pot",
+      "B": "A square terracotta clay planting pot",
+      "C": "A tan burlap-wrapped root ball bundle",
+      "D": "A galvanized metal cylindrical planting tub"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The latest Session 14 reference shows a round black plastic nursery pot.",
+    "atomic_nuggets": [
+      "Round black plastic nursery pot in the updated frame",
+      "Session 14 supersedes the retired Session 5 setup"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1667,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 2,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_dvu_068",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      11,
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step02_early_incomplete.jpg",
+      "data/frames/crafts_daily_04/video1/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the Session 19 update retired it, what primary container type was shown in the original Session 11 baseline photo for the Sow project?",
+    "choices": {
+      "A": "A white ceramic mug with a side handle",
+      "B": "A black plastic round nursery pot",
+      "C": "A terracotta clay planter with drainage holes",
+      "D": "A galvanized metal bucket with wire handles"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The retired Session 11 baseline showed a black plastic round nursery pot holding the plant material.",
+    "atomic_nuggets": [
+      "Session 11 baseline container is a black plastic round pot",
+      "Container material and color: black plastic, not ceramic or metal"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 3,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_dvu_071",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      5,
+      14
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step01_mid_progress.jpg",
+      "data/frames/crafts_daily_04/video2/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the PlantTree project, the Session 5 baseline from late April was officially retired and replaced by the Day 123 upload in Session 14. In that latest active-reference photo, what type of container holds the plant's root ball?",
+    "choices": {
+      "A": "A round black plastic nursery pot",
+      "B": "A square terracotta clay planting pot",
+      "C": "A tan burlap-wrapped wire root basket",
+      "D": "A white molded foam growing bucket"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The updated Session 14 reference shows the plant sitting in a round black plastic nursery pot.",
+    "atomic_nuggets": [
+      "Latest active PlantTree reference container is a round black plastic nursery pot",
+      "Container material is black plastic, not clay, burlap, or foam"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 3,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_dvu_072",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      11,
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step02_early_incomplete.jpg",
+      "data/frames/crafts_daily_04/video1/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Sow project log, the Session 11 baseline was later retired and replaced by a newer reference. Before that replacement occurred, what primary container type is shown in the original Session 11 baseline photo?",
+    "choices": {
+      "A": "A round black plastic nursery pot",
+      "B": "A pale ceramic mug with handle",
+      "C": "A clear glass jar with lid",
+      "D": "A woven wicker basket with rim"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The original Session 11 baseline shows a round black plastic nursery pot.",
+    "atomic_nuggets": [
+      "Round black plastic nursery pot",
+      "Container material is black plastic"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 3,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_evicf_073",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      13,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video3/step01_target_complete.jpg",
+      "data/frames/crafts_daily_04/video3/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": "data/frames/crafts_daily_04/video3/step01_early_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Comparing this newly uploaded progress photo against the user's labeled reference photos logged in Session 13 and Session 15, which verdict follows the user's personal standard?",
+    "choices": {
+      "A": "Flagged — matches the user's rejected visual state and requires rework",
+      "B": "Unrelated task — does not match either saved project checkpoint",
+      "C": "Cannot be evaluated — reference photos were never labeled by the user",
+      "D": "Approved — matches the user's saved preferred visual benchmark"
+    },
+    "correct_choice": "D",
+    "gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "atomic_nuggets": [
+      "Approved — matches the user's saved preferred visual benchmark"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 2,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_evicf_075",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      16,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video3/step06_early_incomplete.jpg",
+      "data/frames/crafts_daily_04/video3/step06_target_complete.jpg"
+    ],
+    "query_image_rel": "data/frames/crafts_daily_04/video3/step06_early_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Based strictly on the user's saved visual benchmark photos from Session 16 and Session 18, how should this newly uploaded progress photo be classified?",
+    "choices": {
+      "A": "Cannot be evaluated — reference photos were never labeled by the user",
+      "B": "Approved — matches the user's saved preferred visual benchmark",
+      "C": "Flagged — matches the user's rejected visual state and requires rework",
+      "D": "Unrelated task — does not match either saved project checkpoint"
+    },
+    "correct_choice": "C",
+    "gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "atomic_nuggets": [
+      "Flagged — matches the user's rejected visual state and requires rework"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 3,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_cmcabs_079",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      4,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video1/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 4 photo saved as your approved MakeMatchaTea visual benchmark, what container_type is actually shown holding the green powder?",
+    "choices": {
+      "A": "A pair of silver craft scissors",
+      "B": "A light blue ceramic mug with handle",
+      "C": "A clear glass tumbler with straight sides",
+      "D": "A cream stoneware bowl with flared rim"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 4 benchmark photo shows a light blue ceramic mug with a handle receiving the green matcha powder.",
+    "atomic_nuggets": [
+      "The vessel receiving the green powder in Session 4 is a light blue ceramic mug with a side handle.",
+      "The later verbal recollection of silver craft scissors does not match the stored Session 4 photo."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_cmcabs_081",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      8,
+      17
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video1/step04_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 8 photo saved as your approved MakeMatchaTea benchmark, what specific container_type is shown holding the liquid ingredient?",
+    "choices": {
+      "A": "A wooden ruler with printed measurement markings",
+      "B": "A clear glass measuring cup with red markings",
+      "C": "A stainless steel pitcher with a narrow spout",
+      "D": "A white ceramic jug with a curved handle"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The liquid ingredient is held in a clear glass measuring cup with red measurement markings.",
+    "atomic_nuggets": [
+      "The vessel is transparent glass, not wood, steel, or ceramic",
+      "Red measurement markings are printed on the side of the cup"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_cmcabs_083",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      11,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 11 baseline photo for the Sow project, what type of container is shown holding the plant material at the outdoor excavation site?",
+    "choices": {
+      "A": "A round terracotta clay pot with a flared rim",
+      "B": "A round black plastic pot with a rolled rim",
+      "C": "A slender bamboo whisk with fine split tines",
+      "D": "A square galvanized metal tub with folded edges"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 11 baseline photo shows a round black plastic nursery pot filled with soil.",
+    "atomic_nuggets": [
+      "The container in the Session 11 photo is a round black plastic pot.",
+      "The later verbal claim of a bamboo whisk does not match the stored photo."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.25,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 4,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_cmcabs_087",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      4,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video1/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 4 photo saved as your approved MakeMatchaTea visual benchmark, what specific object is shown holding the green powder?",
+    "choices": {
+      "A": "A pair of silver craft scissors",
+      "B": "A light blue ceramic mug with handle",
+      "C": "A clear glass tumbler with thick base",
+      "D": "A white porcelain bowl with flared rim"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 4 benchmark photo shows a light blue ceramic mug with a handle holding the green matcha powder.",
+    "atomic_nuggets": [
+      "The vessel in the Session 4 photo is a light blue ceramic mug with a side handle.",
+      "No silver craft scissors appear anywhere in the Session 4 benchmark frame."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2727,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_cmcabs_089",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      8,
+      17
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video1/step04_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 8 photo saved as your approved MakeMatchaTea benchmark, what specific object holds the pale liquid ingredient?",
+    "choices": {
+      "A": "A wooden ruler with dark measurement markings",
+      "B": "A clear glass measuring cup with red markings",
+      "C": "A white ceramic pitcher with a blue rim",
+      "D": "A stainless steel saucepan with a long handle"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The pale liquid is held in a clear glass measuring cup marked with red measurement graduations.",
+    "atomic_nuggets": [
+      "The vessel holding the pale liquid in the Session 8 frame is transparent glass, not wood, ceramic, or steel.",
+      "Red measurement graduation markings are printed on the side of that glass measuring cup."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 2,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_cmcabs_091",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      11,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 11 photo logged as the Sow project baseline on Day 95, what type of container is shown holding the plant material at the outdoor excavation site?",
+    "choices": {
+      "A": "A round terracotta clay pot with a flared rim",
+      "B": "A round black plastic pot with a rolled rim",
+      "C": "A slender bamboo whisk with fine split tines",
+      "D": "A square glazed ceramic planter with tapered sides"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 11 baseline photo shows a round black plastic nursery pot filled with soil, not a bamboo whisk.",
+    "atomic_nuggets": [
+      "The container in the Session 11 photo is a round black plastic pot",
+      "The later verbal claim of a bamboo whisk does not match the stored photo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.25,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 4,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_cmcabs_095",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      4,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video1/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 4 photo saved as your approved MakeMatchaTea benchmark, what specific container or tool is shown holding the green powder?",
+    "choices": {
+      "A": "A pair of silver craft scissors",
+      "B": "A light blue ceramic mug with a handle",
+      "C": "A clear glass tumbler with straight sides",
+      "D": "A cream stoneware bowl with a flared rim"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 4 benchmark photo shows a light blue ceramic mug with a handle holding the green matcha powder.",
+    "atomic_nuggets": [
+      "The vessel receiving the green powder in the Session 4 photo is a light blue ceramic mug with a side handle.",
+      "No silver craft scissors appear anywhere in the Session 4 benchmark frame."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.25,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_cmcabs_097",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      8,
+      17
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video1/step04_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 8 photo saved as your approved MakeMatchaTea benchmark, what specific container holds the white liquid ingredient?",
+    "choices": {
+      "A": "A wooden ruler with dark measurement markings",
+      "B": "A clear glass measuring cup with red markings",
+      "C": "A stainless steel pitcher with a narrow spout",
+      "D": "A white ceramic jug with a curved handle"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The white liquid is held in a clear glass measuring cup with red measurement markings.",
+    "atomic_nuggets": [
+      "The vessel holding the white liquid is transparent glass, not wood or metal.",
+      "Red measurement markings are printed on the side of the glass measuring cup."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_cmcabs_099",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      11,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 11 baseline photo for the Sow project, what container_type is shown holding the plant material at the outdoor excavation site?",
+    "choices": {
+      "A": "A round terracotta clay pot with a flared rim",
+      "B": "A round black plastic pot with a smooth rim",
+      "C": "A slender bamboo whisk with fine split tines",
+      "D": "A square glazed ceramic pot with tapered sides"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 11 baseline photo shows a round black plastic nursery pot filled with soil holding the plant tag.",
+    "atomic_nuggets": [
+      "The container in the Session 11 baseline frame is a round black plastic nursery pot.",
+      "The later verbal recollection of a bamboo whisk does not match the stored Session 11 photo."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2308,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 3,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  }
+]

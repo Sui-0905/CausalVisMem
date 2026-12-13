@@ -1,0 +1,229 @@
+[
+  {
+    "question_id": "crafts_daily_02_cmcabs_090",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "color",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      8,
+      17
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video1/step03_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 8 photo of your MakePaperWindMill setup, what color is the square paper sheet being held?",
+    "choices": {
+      "A": "Natural kraft brown with a matte fibrous surface",
+      "B": "Bright red with a smooth uniform surface",
+      "C": "Pale cream white with a soft textured surface",
+      "D": "Deep navy blue with a slightly glossy surface"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The square sheet in the Session 8 photo is bright red, not the natural kraft brown later recalled.",
+    "atomic_nuggets": [
+      "Session 8 paper sheet is bright red",
+      "Sheet is square with visible diagonal crease folds",
+      "Kraft brown recollection from Session 17 is false"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.25,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_cmcabs_098",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "color",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      8,
+      17
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video1/step03_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 8 photo saved as your approved MakePaperWindMill visual benchmark, what color is the square paper sheet being held?",
+    "choices": {
+      "A": "Natural kraft brown with a matte fibrous surface",
+      "B": "Bright red with a smooth uniform surface",
+      "C": "Pale sky blue with a soft pastel tone",
+      "D": "Deep forest green with a slightly glossy finish"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The approved Session 8 benchmark shows a bright red square paper sheet held between two hands.",
+    "atomic_nuggets": [
+      "The square sheet in the Session 8 benchmark photo is bright red, not kraft brown.",
+      "Diagonal crease lines are visible across the red sheet's surface."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1818,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_cmcabs_080",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "color",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      4,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video1/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 4 photo saved as your approved MakePaperWindMill benchmark, what color is the flat paper sheet being worked on?",
+    "choices": {
+      "A": "A soft lavender purple square sheet",
+      "B": "A bright red square sheet",
+      "C": "A pale sky blue square sheet",
+      "D": "A muted sage green square sheet"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The paper sheet in the Session 4 benchmark photo is bright red.",
+    "atomic_nuggets": [
+      "Session 4 benchmark paper sheet is bright red",
+      "The later 'soft lavender purple' recollection does not match the stored photo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_cmcabs_096",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "color",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      4,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video1/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 4 photo saved as your approved MakePaperWindMill visual benchmark, what color is the flat paper sheet being worked on?",
+    "choices": {
+      "A": "A soft lavender purple square sheet",
+      "B": "A bright red square sheet",
+      "C": "A pale sky blue square sheet",
+      "D": "A muted sage green square sheet"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The paper sheet in the Session 4 benchmark photo is bright red.",
+    "atomic_nuggets": [
+      "Session 4 benchmark paper color is bright red",
+      "The later 'soft lavender purple' recollection contradicts the stored photo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3333,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_cmcabs_100",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      11,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video2/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 11 photo from your MakeMatchaTea preparation checkpoint, what cutting implement is shown resting on the table?",
+    "choices": {
+      "A": "A ceramic pouring pitcher with a curved spout",
+      "B": "A pair of scissors with yellow plastic handles",
+      "C": "A craft knife with a slim silver blade",
+      "D": "A rotary cutter with a round orange wheel"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 11 photo shows a pair of scissors with yellow handles resting on the left side of the table.",
+    "atomic_nuggets": [
+      "The cutting implement in the Session 11 photo is a pair of scissors",
+      "The scissors have yellow handles and rest on the table's left side",
+      "No ceramic pouring pitcher appears as the cutting tool in that photo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3077,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 3,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  }
+]

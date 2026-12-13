@@ -1,0 +1,162 @@
+[
+  {
+    "frame_rel": "data/frames/crafts_daily_01/video1/step01_early_incomplete.jpg",
+    "step_idx": 1,
+    "step_label": "prepare the soil carefully",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 48.2,
+    "blur_var": 490.2
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_01/video1/step01_mid_progress.jpg",
+    "step_idx": 1,
+    "step_label": "prepare the soil carefully",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 65.0,
+    "blur_var": 223.5
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_01/video1/step01_target_complete.jpg",
+    "step_idx": 1,
+    "step_label": "prepare the soil carefully",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 81.8,
+    "blur_var": 329.6
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_01/video1/step02_early_incomplete.jpg",
+    "step_idx": 2,
+    "step_label": "sow on the soil",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 95.45,
+    "blur_var": 118.2
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_01/video1/step02_mid_progress.jpg",
+    "step_idx": 2,
+    "step_label": "sow on the soil",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 103.5,
+    "blur_var": 417.2
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_01/video1/step02_target_complete.jpg",
+    "step_idx": 2,
+    "step_label": "sow on the soil",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 111.55,
+    "blur_var": 559.2
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_01/video1/step03_early_incomplete.jpg",
+    "step_idx": 3,
+    "step_label": "cover with some soil",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 115.45,
+    "blur_var": 611.6
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_01/video1/step03_mid_progress.jpg",
+    "step_idx": 3,
+    "step_label": "cover with some soil",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 116.5,
+    "blur_var": 271.9
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_01/video1/step03_target_complete.jpg",
+    "step_idx": 3,
+    "step_label": "cover with some soil",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 117.55,
+    "blur_var": 247.3
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_01/video1/step04_early_incomplete.jpg",
+    "step_idx": 4,
+    "step_label": "water and fertilize the seeds",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 123.3,
+    "blur_var": 306.9
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_01/video1/step04_mid_progress.jpg",
+    "step_idx": 4,
+    "step_label": "water and fertilize the seeds",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 131.0,
+    "blur_var": 359.7
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_01/video1/step04_target_complete.jpg",
+    "step_idx": 4,
+    "step_label": "water and fertilize the seeds",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 138.7,
+    "blur_var": 359.1
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_01\\video1\\step01_early_probe.jpg",
+    "step_idx": 1,
+    "step_label": "prepare the soil carefully",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 52.52,
+    "blur_var": 469.0
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_01\\video1\\step01_target_probe.jpg",
+    "step_idx": 1,
+    "step_label": "prepare the soil carefully",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 77.48,
+    "blur_var": 283.7
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_01\\video1\\step02_early_probe.jpg",
+    "step_idx": 2,
+    "step_label": "sow on the soil",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 97.52,
+    "blur_var": 293.3
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_01\\video1\\step02_target_probe.jpg",
+    "step_idx": 2,
+    "step_label": "sow on the soil",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 109.48,
+    "blur_var": 598.7
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_01\\video1\\step03_early_probe.jpg",
+    "step_idx": 3,
+    "step_label": "cover with some soil",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 115.72,
+    "blur_var": 568.8
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_01\\video1\\step03_target_probe.jpg",
+    "step_idx": 3,
+    "step_label": "cover with some soil",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 117.28,
+    "blur_var": 247.1
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_01\\video1\\step04_early_probe.jpg",
+    "step_idx": 4,
+    "step_label": "water and fertilize the seeds",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 125.28,
+    "blur_var": 304.2
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_01\\video1\\step04_target_probe.jpg",
+    "step_idx": 4,
+    "step_label": "water and fertilize the seeds",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 136.72,
+    "blur_var": 314.6
+  }
+]

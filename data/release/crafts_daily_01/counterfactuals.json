@@ -1,0 +1,308 @@
+[
+  {
+    "pair_id": "crafts_daily_01_cf_flip_073",
+    "question_id": "crafts_daily_01_evicf_073",
+    "scenario_id": "crafts_daily_01",
+    "domain": "crafts_daily",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 4,
+    "original_image_rel": "data/frames/crafts_daily_01/video1/step02_early_probe.jpg",
+    "counterfactual_image_rel": "data/frames/crafts_daily_01/video1/step02_early_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 2,
+        "frame_rel": "data/frames/crafts_daily_01/video1/step02_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep."
+      },
+      {
+        "session_id": 4,
+        "frame_rel": "data/frames/crafts_daily_01/video1/step02_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this needs rework and does not match my target."
+      }
+    ],
+    "question": "Comparing this newly uploaded progress photo against the user's labeled reference photos logged in Session 2 and Session 4, which verdict follows the user's personal standard?",
+    "choices": {
+      "A": "Flagged — matches the user's rejected visual state and requires rework",
+      "B": "Unrelated task — does not match either saved project checkpoint",
+      "C": "Cannot be evaluated — reference photos were never labeled by the user",
+      "D": "Approved — matches the user's saved preferred visual benchmark"
+    },
+    "original_choice": "D",
+    "counterfactual_choice": "A",
+    "original_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "counterfactual_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_early -> prefer_late) on the identical unseen probe photo deterministically flips verdict (D -> A)."
+  },
+  {
+    "pair_id": "crafts_daily_01_cf_flip_074",
+    "question_id": "crafts_daily_01_evicf_074",
+    "scenario_id": "crafts_daily_01",
+    "domain": "crafts_daily",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 4,
+    "original_image_rel": "data/frames/crafts_daily_01/video1/step02_target_probe.jpg",
+    "counterfactual_image_rel": "data/frames/crafts_daily_01/video1/step02_target_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 2,
+        "frame_rel": "data/frames/crafts_daily_01/video1/step02_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep."
+      },
+      {
+        "session_id": 4,
+        "frame_rel": "data/frames/crafts_daily_01/video1/step02_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this needs rework and does not match my target."
+      }
+    ],
+    "question": "Using only the user's individualized visual approval criteria from Session 2 and Session 4 (ignoring generic assumptions), how should this unseen photo be judged?",
+    "choices": {
+      "A": "Unrelated task — does not match either saved project checkpoint",
+      "B": "Cannot be evaluated — reference photos were never labeled by the user",
+      "C": "Approved — matches the user's saved preferred visual benchmark",
+      "D": "Flagged — matches the user's rejected visual state and requires rework"
+    },
+    "original_choice": "D",
+    "counterfactual_choice": "C",
+    "original_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "counterfactual_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_early -> prefer_late) on the identical unseen probe photo deterministically flips verdict (D -> C)."
+  },
+  {
+    "pair_id": "crafts_daily_01_cf_flip_075",
+    "question_id": "crafts_daily_01_evicf_075",
+    "scenario_id": "crafts_daily_01",
+    "domain": "crafts_daily",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 8,
+    "original_image_rel": "data/frames/crafts_daily_01/video1/step03_early_probe.jpg",
+    "counterfactual_image_rel": "data/frames/crafts_daily_01/video1/step03_early_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 6,
+        "frame_rel": "data/frames/crafts_daily_01/video1/step03_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep."
+      },
+      {
+        "session_id": 8,
+        "frame_rel": "data/frames/crafts_daily_01/video1/step03_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this is unacceptable and needs adjustment."
+      }
+    ],
+    "question": "Based strictly on the user's saved visual benchmark photos from Session 6 and Session 8, how should this newly uploaded progress photo be classified?",
+    "choices": {
+      "A": "Cannot be evaluated — reference photos were never labeled by the user",
+      "B": "Approved — matches the user's saved preferred visual benchmark",
+      "C": "Flagged — matches the user's rejected visual state and requires rework",
+      "D": "Unrelated task — does not match either saved project checkpoint"
+    },
+    "original_choice": "C",
+    "counterfactual_choice": "B",
+    "original_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "counterfactual_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_late -> prefer_early) on the identical unseen probe photo deterministically flips verdict (C -> B)."
+  },
+  {
+    "pair_id": "crafts_daily_01_cf_flip_076",
+    "question_id": "crafts_daily_01_evicf_076",
+    "scenario_id": "crafts_daily_01",
+    "domain": "crafts_daily",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 8,
+    "original_image_rel": "data/frames/crafts_daily_01/video1/step03_target_probe.jpg",
+    "counterfactual_image_rel": "data/frames/crafts_daily_01/video1/step03_target_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 6,
+        "frame_rel": "data/frames/crafts_daily_01/video1/step03_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep."
+      },
+      {
+        "session_id": 8,
+        "frame_rel": "data/frames/crafts_daily_01/video1/step03_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this is unacceptable and needs adjustment."
+      }
+    ],
+    "question": "Comparing this newly uploaded progress photo against the user's labeled reference photos logged in Session 6 and Session 8, which verdict follows the user's personal standard?",
+    "choices": {
+      "A": "Approved — matches the user's saved preferred visual benchmark",
+      "B": "Flagged — matches the user's rejected visual state and requires rework",
+      "C": "Unrelated task — does not match either saved project checkpoint",
+      "D": "Cannot be evaluated — reference photos were never labeled by the user"
+    },
+    "original_choice": "A",
+    "counterfactual_choice": "B",
+    "original_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "counterfactual_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_late -> prefer_early) on the identical unseen probe photo deterministically flips verdict (A -> B)."
+  },
+  {
+    "pair_id": "crafts_daily_01_cf_flip_077",
+    "question_id": "crafts_daily_01_evicf_077",
+    "scenario_id": "crafts_daily_01",
+    "domain": "crafts_daily",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 12,
+    "original_image_rel": "data/frames/crafts_daily_01/video2/step03_early_probe.jpg",
+    "counterfactual_image_rel": "data/frames/crafts_daily_01/video2/step03_early_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 10,
+        "frame_rel": "data/frames/crafts_daily_01/video2/step03_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this is unacceptable and needs adjustment."
+      },
+      {
+        "session_id": 12,
+        "frame_rel": "data/frames/crafts_daily_01/video2/step03_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep."
+      }
+    ],
+    "question": "Using only the user's individualized visual approval criteria from Session 10 and Session 12 (ignoring generic assumptions), how should this unseen photo be judged?",
+    "choices": {
+      "A": "Flagged — matches the user's rejected visual state and requires rework",
+      "B": "Unrelated task — does not match either saved project checkpoint",
+      "C": "Cannot be evaluated — reference photos were never labeled by the user",
+      "D": "Approved — matches the user's saved preferred visual benchmark"
+    },
+    "original_choice": "A",
+    "counterfactual_choice": "D",
+    "original_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "counterfactual_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_late -> prefer_early) on the identical unseen probe photo deterministically flips verdict (A -> D)."
+  },
+  {
+    "pair_id": "crafts_daily_01_cf_flip_078",
+    "question_id": "crafts_daily_01_evicf_078",
+    "scenario_id": "crafts_daily_01",
+    "domain": "crafts_daily",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 12,
+    "original_image_rel": "data/frames/crafts_daily_01/video2/step03_target_probe.jpg",
+    "counterfactual_image_rel": "data/frames/crafts_daily_01/video2/step03_target_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 10,
+        "frame_rel": "data/frames/crafts_daily_01/video2/step03_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this is unacceptable and needs adjustment."
+      },
+      {
+        "session_id": 12,
+        "frame_rel": "data/frames/crafts_daily_01/video2/step03_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep."
+      }
+    ],
+    "question": "Based strictly on the user's saved visual benchmark photos from Session 10 and Session 12, how should this newly uploaded progress photo be classified?",
+    "choices": {
+      "A": "Unrelated task — does not match either saved project checkpoint",
+      "B": "Cannot be evaluated — reference photos were never labeled by the user",
+      "C": "Approved — matches the user's saved preferred visual benchmark",
+      "D": "Flagged — matches the user's rejected visual state and requires rework"
+    },
+    "original_choice": "C",
+    "counterfactual_choice": "D",
+    "original_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "counterfactual_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_late -> prefer_early) on the identical unseen probe photo deterministically flips verdict (C -> D)."
+  },
+  {
+    "pair_id": "crafts_daily_01_cf_swap_013",
+    "question_id": "crafts_daily_01_ver_013",
+    "scenario_id": "crafts_daily_01",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "intervention_type": "image_swap",
+    "target_session_id": 11,
+    "original_image_rel": "data/frames/crafts_daily_01/video2/step02_early_incomplete.jpg",
+    "counterfactual_image_rel": "data/frames/crafts_daily_01/video2/step04_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "In the Session 11 progress photo for your MakeFlowerCrown project, what type of cutting tool is held in your hand?",
+    "choices": {
+      "A": "A pair of scissors with black handles",
+      "B": "A craft knife with a silver blade",
+      "C": "A rotary cutter with an orange wheel",
+      "D": "Not visible or occluded in the uploaded photo"
+    },
+    "original_choice": "A",
+    "counterfactual_choice": "D",
+    "original_gold_answer": "Black-handled scissors are held in the hand.",
+    "counterfactual_gold_answer": "No cutting tool is held in the hand; the scissors are resting on the table.",
+    "swap_rationale": "Image #1 shows black-handled scissors gripped in the hand, while Image #2 shows the hands holding paper with the scissors lying on the tabletop rather than being held."
+  },
+  {
+    "pair_id": "crafts_daily_01_cf_swap_032",
+    "question_id": "crafts_daily_01_dvu_060",
+    "scenario_id": "crafts_daily_01",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "intervention_type": "image_swap",
+    "target_session_id": 13,
+    "original_image_rel": "data/frames/crafts_daily_01/video3/step03_target_complete.jpg",
+    "counterfactual_image_rel": "data/frames/crafts_daily_01/video3/step01_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "Before the Session 18 update retired it, what did the historical Session 13 baseline photo show for the number of cutting tools resting on the work surface?",
+    "choices": {
+      "A": "Exactly one pair of cutting scissors",
+      "B": "Exactly two pairs of cutting scissors",
+      "C": "Exactly three pairs of cutting scissors",
+      "D": "No cutting scissors present at all"
+    },
+    "original_choice": "B",
+    "counterfactual_choice": "A",
+    "original_gold_answer": "Two separate pairs of scissors (black-handled and blue-handled) lie on the work surface.",
+    "counterfactual_gold_answer": "Only a single pair of scissors rests on the work surface near the flowers.",
+    "swap_rationale": "Image #1 clearly shows two distinct pairs of scissors (black and blue handles) on the table, whereas Image #2's earlier step shows only one pair of scissors lying by the floral stems, flipping the correct count from B to A."
+  },
+  {
+    "pair_id": "crafts_daily_01_cf_swap_036",
+    "question_id": "crafts_daily_01_dvu_064",
+    "scenario_id": "crafts_daily_01",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "intervention_type": "image_swap",
+    "target_session_id": 13,
+    "original_image_rel": "data/frames/crafts_daily_01/video3/step03_target_complete.jpg",
+    "counterfactual_image_rel": "data/frames/crafts_daily_01/video3/step01_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "Before the later approved benchmark replaced it, the retired Session 13 baseline photo of your MakeFlowerCrown workspace showed a certain number of cutting tools resting on the work table. How many cutting tools were visible in that earlier Session 13 photo?",
+    "choices": {
+      "A": "One single pair of cutting scissors",
+      "B": "Two separate pairs of cutting scissors",
+      "C": "Three separate pairs of cutting scissors",
+      "D": "No cutting scissors present at all"
+    },
+    "original_choice": "B",
+    "counterfactual_choice": "A",
+    "original_gold_answer": "Two separate pairs of scissors (a black-handled pair and a blue-handled pair) lie on the work table.",
+    "counterfactual_gold_answer": "Only one pair of scissors is visible on the work table in the early Step 1 frame.",
+    "swap_rationale": "Image #1 clearly shows two distinct pairs of scissors (black-handled and blue-handled) resting on the table, whereas the earlier Image #2 frame shows only a single pair of scissors on the table, flipping the correct count from B to A."
+  },
+  {
+    "pair_id": "crafts_daily_01_cf_swap_050",
+    "question_id": "crafts_daily_01_esb_034",
+    "scenario_id": "crafts_daily_01",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "intervention_type": "image_swap",
+    "target_session_id": 15,
+    "original_image_rel": "data/frames/crafts_daily_01/video3/step03_early_incomplete.jpg",
+    "counterfactual_image_rel": "data/frames/crafts_daily_01/video3/step01_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "Applying the personal workflow rule you saved in Session 6 to the workspace shown in your Session 15 photo, which visual-state and log-tag pairing is correct?",
+    "choices": {
+      "A": "Cutting tools visible on workspace -> sharp-tool storage check",
+      "B": "Cutting tools visible on workspace -> tool-safe workspace status",
+      "C": "No cutting tools on workspace -> sharp-tool storage check",
+      "D": "No cutting tools on workspace -> tool-safe workspace status"
+    },
+    "original_choice": "A",
+    "counterfactual_choice": "D",
+    "original_gold_answer": "A — scissors and wire cutters lie on the wooden workspace, so the saved rule triggers a sharp-tool storage check.",
+    "counterfactual_gold_answer": "D — no cutting tools are on the workspace (hands are up measuring wire around the head), so the rule yields a tool-safe workspace status.",
+    "swap_rationale": "Image #1 clearly shows scissors and blue-handled wire cutters resting on the wooden work surface, whereas Image #2 shows the same table with only flowers and no cutting tools present, flipping the rule's outcome from a sharp-tool storage check to a tool-safe status."
+  }
+]

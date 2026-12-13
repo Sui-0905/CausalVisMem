@@ -1,0 +1,1957 @@
+{
+  "version": "v2.1",
+  "source_archive": "data/release (v2.0, untouched)",
+  "counts": {
+    "v20_qa": 355,
+    "v21_qa": 159,
+    "v21_answerable": 128,
+    "v21_unanswerable": 31,
+    "v21_caption_proof_on_tested_answerable": "80/128 (62.50%)",
+    "v21_by_task": {
+      "VER": 64,
+      "ESB": 9,
+      "DVU": 22,
+      "EVI-CF": 30,
+      "CMC-ABS": 34
+    },
+    "v21_cf_total": 44,
+    "v21_cf_by_type": {
+      "feedback_flip": 30,
+      "image_swap": 14
+    }
+  },
+  "choice_balance": {
+    "overall": {
+      "B": 40,
+      "D": 39,
+      "C": 40,
+      "A": 40
+    },
+    "by_task": {
+      "VER": {
+        "B": 16,
+        "D": 16,
+        "A": 16,
+        "C": 16
+      },
+      "ESB": {
+        "C": 2,
+        "D": 2,
+        "A": 3,
+        "B": 2
+      },
+      "DVU": {
+        "B": 6,
+        "D": 5,
+        "C": 6,
+        "A": 5
+      },
+      "EVI-CF": {
+        "B": 7,
+        "D": 8,
+        "C": 7,
+        "A": 8
+      },
+      "CMC-ABS": {
+        "B": 9,
+        "D": 8,
+        "C": 9,
+        "A": 8
+      }
+    },
+    "shuffle_seed": 20270517
+  },
+  "session11_stream_repairs": {
+    "crafts_daily_01": "data/frames/crafts_daily_01/video3/step01_early_incomplete.jpg",
+    "crafts_daily_02": "data/frames/crafts_daily_02/video3/step01_early_incomplete.jpg",
+    "crafts_daily_03": "data/frames/crafts_daily_03/video3/step01_mid_progress.jpg",
+    "culinary_01": "data/frames/culinary_01/video3/step01_mid_progress.jpg",
+    "culinary_02": "data/frames/culinary_02/video3/step01_mid_progress.jpg",
+    "culinary_03": "data/frames/culinary_03/video3/step01_mid_progress.jpg",
+    "repair_assembly_01": "data/frames/repair_assembly_01/video3/step01_mid_progress.jpg",
+    "repair_assembly_02": "data/frames/repair_assembly_02/video3/step01_mid_progress.jpg",
+    "repair_assembly_03": "data/frames/repair_assembly_03/video3/step01_mid_progress.jpg"
+  },
+  "dropped_bad_items": [
+    {
+      "question_id": "crafts_daily_02_esb_034",
+      "reason": "Same ambiguous rule boundary as esb_048: calls matcha tea 'inorganic beverage preparation'."
+    },
+    {
+      "question_id": "crafts_daily_02_esb_033",
+      "reason": "Same ambiguous rule boundary as esb_048: forces matcha beverage into 'paper or inorganic crafts' branch."
+    },
+    {
+      "question_id": "crafts_daily_02_esb_048",
+      "reason": "Ambiguous rule boundary: labels matcha beverage as 'inorganic craft item'."
+    },
+    {
+      "question_id": "culinary_03_cmcabs_090",
+      "reason": "Gate-1 repair scrubbed Session 15 misinformation claim into 'as shown in that earlier reference' (zero verbal misinformation)."
+    },
+    {
+      "question_id": "repair_assembly_02_esb_030",
+      "reason": "Rule mismatch ('rubber/gasket' vs 'yellow wiping pad') and CF frame still shows blue gloves + yellow pad on table."
+    },
+    {
+      "question_id": "repair_assembly_02_esb_033",
+      "reason": "Rule boundary violation: forces plastic housing into 'rigid wood or metal parts only' branch."
+    },
+    {
+      "question_id": "repair_assembly_03_esb_032",
+      "reason": "Red-Team visual grounding FAIL: large baked-in video instructional subtitle overlay and ambiguous rule mapping."
+    }
+  ],
+  "dropped_session11_mismatches_count": 19,
+  "dropped_session11_mismatches": [
+    {
+      "question_id": "crafts_daily_01_ver_013",
+      "reason": "Session-11 video2/Project#3 mismatch (dialogue names MakeFlowerCrown while photo is MakePaperWindMill)."
+    },
+    {
+      "question_id": "crafts_daily_02_esb_047",
+      "reason": "Session-11 video2/Project#3 mismatch (dialogue names MakeMatchaTea while photo is MakeFlowerCrown)."
+    },
+    {
+      "question_id": "crafts_daily_02_ver_013",
+      "reason": "Session-11 video2/Project#3 mismatch (dialogue names MakeMatchaTea while photo is MakeFlowerCrown)."
+    },
+    {
+      "question_id": "crafts_daily_03_cmcabs_107",
+      "reason": "Session-11 video2/Project#3 mismatch (dialogue names PlantTree while photo is MakeMatchaTea)."
+    },
+    {
+      "question_id": "crafts_daily_03_esb_032",
+      "reason": "Session-11 video2/Project#3 mismatch + factual error (calls clear glass kettle 'reflective stainless-steel electric kettle')."
+    },
+    {
+      "question_id": "crafts_daily_03_ver_013",
+      "reason": "Session-11 video2/Project#3 mismatch (dialogue names PlantTree while photo is MakeMatchaTea)."
+    },
+    {
+      "question_id": "crafts_daily_03_ver_014",
+      "reason": "Session-11 video2/Project#3 mismatch (dialogue names PlantTree while photo is MakeMatchaTea)."
+    },
+    {
+      "question_id": "culinary_01_cmcabs_099",
+      "reason": "Session-11 video2/Project#3 mismatch (dialogue names recipe_122 while photo is recipe_111)."
+    },
+    {
+      "question_id": "culinary_01_ver_013",
+      "reason": "Session-11 video2/Project#3 mismatch (dialogue names recipe_122 while photo is recipe_111)."
+    },
+    {
+      "question_id": "culinary_02_esb_032",
+      "reason": "Session-11 video2/Project#3 mismatch (dialogue names recipe_127 while photo is recipe_114)."
+    },
+    {
+      "question_id": "culinary_02_ver_014",
+      "reason": "Session-11 video2/Project#3 mismatch (dialogue names recipe_127 while photo is recipe_114)."
+    },
+    {
+      "question_id": "culinary_02_ver_013",
+      "reason": "Session-11 video2/Project#3 mismatch (dialogue names recipe_127 while photo is recipe_114)."
+    },
+    {
+      "question_id": "culinary_03_cmcabs_094",
+      "reason": "Session-11 video2/Project#3 mismatch (dialogue names recipe_201 while photo is recipe_115)."
+    },
+    {
+      "question_id": "culinary_03_esb_032",
+      "reason": "Session-11 video2/Project#3 mismatch (dialogue names recipe_201 while photo is recipe_115)."
+    },
+    {
+      "question_id": "culinary_03_ver_013",
+      "reason": "Session-11 video2/Project#3 mismatch (dialogue names recipe_201 while photo is recipe_115)."
+    },
+    {
+      "question_id": "repair_assembly_02_esb_047",
+      "reason": "Session-11 video2/Project#3 mismatch (dialogue names ReplaceBladeOfASaw while photo is ReplaceMobileScreenProtector)."
+    },
+    {
+      "question_id": "repair_assembly_02_ver_013",
+      "reason": "Session-11 video2/Project#3 mismatch (dialogue names ReplaceBladeOfASaw while photo is ReplaceMobileScreenProtector)."
+    },
+    {
+      "question_id": "repair_assembly_02_ver_014",
+      "reason": "Session-11 video2/Project#3 mismatch (dialogue names ReplaceBladeOfASaw while photo is ReplaceMobileScreenProtector)."
+    },
+    {
+      "question_id": "repair_assembly_03_ver_013",
+      "reason": "Session-11 video2/Project#3 mismatch (dialogue names ReplaceABulb while photo is ReplaceBladeOfASaw)."
+    }
+  ],
+  "dropped_knowledge_duplicates_count": 46,
+  "dropped_knowledge_duplicates": [
+    {
+      "question_id": "crafts_daily_01_cmcabs_086",
+      "reason": "Same-object abstention dup of crafts_daily_01_cmcabs_084 (brand on pink glue gun unreadable)."
+    },
+    {
+      "question_id": "crafts_daily_01_esb_034",
+      "reason": "Same-rule ESB knowledge dup of crafts_daily_01_esb_046 (Session 6 rule -> sharp-tool storage check)."
+    },
+    {
+      "question_id": "crafts_daily_01_esb_048",
+      "reason": "Same-rule ESB knowledge dup of crafts_daily_01_esb_046 (Session 6 rule -> sharp-tool storage check)."
+    },
+    {
+      "question_id": "crafts_daily_01_evicf_073",
+      "reason": "Same-ref-session EVI-CF dup of crafts_daily_01_evicf_074 (Session 2 & 4); keeps Flagged for 15/15 balance."
+    },
+    {
+      "question_id": "crafts_daily_01_evicf_076",
+      "reason": "Same-ref-session EVI-CF dup of crafts_daily_01_evicf_075 (Session 6 & 8)."
+    },
+    {
+      "question_id": "crafts_daily_01_evicf_078",
+      "reason": "Same-ref-session EVI-CF dup of crafts_daily_01_evicf_077 (Session 10 & 12); keeps Flagged for 15/15 balance."
+    },
+    {
+      "question_id": "crafts_daily_01_ver_001",
+      "reason": "Cross-task knowledge dup of crafts_daily_01_dvu_050 (both test Session 1 long-handled garden fork)."
+    },
+    {
+      "question_id": "crafts_daily_01_ver_021",
+      "reason": "Same-video VER knowledge dup of crafts_daily_01_ver_017 (both ask black-handled scissors in hand)."
+    },
+    {
+      "question_id": "crafts_daily_02_cmcabs_082",
+      "reason": "Cross-session knowledge dup of crafts_daily_02_cmcabs_088 (both ask color of bright red windmill paper)."
+    },
+    {
+      "question_id": "crafts_daily_02_cmcabs_085",
+      "reason": "Same-object abstention dup of crafts_daily_02_cmcabs_083 (outside bottom base of bowl hidden)."
+    },
+    {
+      "question_id": "crafts_daily_02_ver_001",
+      "reason": "Cross-task knowledge dup of crafts_daily_02_cmcabs_088 (both ask color of bright red windmill paper)."
+    },
+    {
+      "question_id": "crafts_daily_02_ver_023",
+      "reason": "Same-video VER knowledge dup of crafts_daily_02_ver_003 (both ask hand placement on edges of red paper)."
+    },
+    {
+      "question_id": "crafts_daily_02_ver_007",
+      "reason": "Same-video VER knowledge dup of crafts_daily_02_ver_004 (both test red paper fold state & swap to identical completed pinwheel frame)."
+    },
+    {
+      "question_id": "crafts_daily_03_dvu_069",
+      "reason": "Cross-task knowledge dup of crafts_daily_03_ver_001 (both ask scissors lying in upper-left of wooden surface)."
+    },
+    {
+      "question_id": "crafts_daily_03_esb_041",
+      "reason": "Same-rule ESB knowledge dup of crafts_daily_03_esb_025 (Session 2 rule active-demo branch)."
+    },
+    {
+      "question_id": "crafts_daily_03_esb_038",
+      "reason": "Same-rule ESB knowledge dup of crafts_daily_03_esb_037 (Session 12 rule -> minimal-kit stage)."
+    },
+    {
+      "question_id": "culinary_01_cmcabs_092",
+      "reason": "Same-object abstention dup of culinary_01_cmcabs_090 (brand stamp on cooking pot unreadable)."
+    },
+    {
+      "question_id": "culinary_01_esb_026",
+      "reason": "Same-rule ESB knowledge dup of culinary_01_esb_028 (Session 2 heat-cap rule -> standard heat)."
+    },
+    {
+      "question_id": "culinary_01_esb_025",
+      "reason": "Same-rule ESB knowledge dup of culinary_01_esb_028 (Session 2 heat-cap rule -> standard heat)."
+    },
+    {
+      "question_id": "culinary_01_esb_029",
+      "reason": "Same-rule ESB knowledge dup of culinary_01_esb_028 (Session 2 heat-cap rule -> standard heat)."
+    },
+    {
+      "question_id": "culinary_01_evicf_073",
+      "reason": "Same-ref-session EVI-CF dup of culinary_01_evicf_074 (Session 2 & 4)."
+    },
+    {
+      "question_id": "culinary_01_evicf_077",
+      "reason": "Same-ref-session EVI-CF dup of culinary_01_evicf_078 (Session 7 & 9)."
+    },
+    {
+      "question_id": "culinary_01_ver_001",
+      "reason": "Cross-task knowledge dup of culinary_01_cmcabs_093 (both test Session 1 chef's knife beside clear glass bowl)."
+    },
+    {
+      "question_id": "culinary_02_esb_039",
+      "reason": "Same-rule ESB knowledge dup of culinary_02_esb_037 (Session 12 vessel-count rule -> multi-vessel sync)."
+    },
+    {
+      "question_id": "culinary_02_esb_038",
+      "reason": "Same-rule ESB knowledge dup of culinary_02_esb_037 (Session 12 vessel-count rule & inverse image swap)."
+    },
+    {
+      "question_id": "culinary_02_evicf_073",
+      "reason": "Same-ref-session EVI-CF dup of culinary_02_evicf_074 (Session 2 & 4)."
+    },
+    {
+      "question_id": "culinary_02_ver_004",
+      "reason": "Same-video VER knowledge dup of culinary_02_ver_003 (red lobster shell coloration)."
+    },
+    {
+      "question_id": "culinary_02_ver_023",
+      "reason": "Same-video VER knowledge dup of culinary_02_ver_003 (reddish orange lobster shell coloration)."
+    },
+    {
+      "question_id": "culinary_02_ver_005",
+      "reason": "Same-video VER knowledge dup of culinary_02_ver_003 (red/orange lobster shell coloration)."
+    },
+    {
+      "question_id": "culinary_02_ver_008",
+      "reason": "Same-video VER knowledge dup of culinary_02_ver_003 (yellow egg + red lobster chunk coloration)."
+    },
+    {
+      "question_id": "culinary_03_esb_037",
+      "reason": "Same-rule ESB knowledge dup of culinary_03_esb_035 (Session 12 foil-tray branch)."
+    },
+    {
+      "question_id": "culinary_03_evicf_074",
+      "reason": "Same-ref-session EVI-CF dup of culinary_03_evicf_073 (Session 2 & 4)."
+    },
+    {
+      "question_id": "culinary_03_ver_021",
+      "reason": "Same-video VER knowledge dup of culinary_03_ver_017 (both ask blue plastic mixing bowl)."
+    },
+    {
+      "question_id": "culinary_03_ver_024",
+      "reason": "Same-video VER knowledge dup of culinary_03_ver_015 (both ask white plate behind dark block)."
+    },
+    {
+      "question_id": "repair_assembly_01_cmcabs_087",
+      "reason": "Cross-session knowledge dup of repair_assembly_01_cmcabs_077 (5-legged chrome star chair base)."
+    },
+    {
+      "question_id": "repair_assembly_01_cmcabs_088",
+      "reason": "Same-object abstention dup of repair_assembly_01_cmcabs_086 (screw head/threading on mechanism plate unreadable)."
+    },
+    {
+      "question_id": "repair_assembly_01_dvu_050",
+      "reason": "Cross-task knowledge dup of repair_assembly_01_cmcabs_077 (5-legged chrome star chair base)."
+    },
+    {
+      "question_id": "repair_assembly_01_ver_005",
+      "reason": "Cross-task knowledge dup of repair_assembly_01_cmcabs_077 (5-legged chrome star chair base)."
+    },
+    {
+      "question_id": "repair_assembly_01_ver_001",
+      "reason": "Cross-task knowledge dup of repair_assembly_01_cmcabs_077 (5-legged chrome star chair base)."
+    },
+    {
+      "question_id": "repair_assembly_01_ver_017",
+      "reason": "Same-video VER knowledge dup of repair_assembly_01_ver_015/dvu_059 (silver optical drive)."
+    },
+    {
+      "question_id": "repair_assembly_02_esb_037",
+      "reason": "Same-rule ESB knowledge dup of repair_assembly_02_esb_035 (Session 12 background rule -> indoor bench)."
+    },
+    {
+      "question_id": "repair_assembly_02_ver_021",
+      "reason": "Same-video VER knowledge dup of repair_assembly_02_ver_017 (both ask blue latex protective gloves on both hands)."
+    },
+    {
+      "question_id": "repair_assembly_03_cmcabs_092",
+      "reason": "Same-object abstention dup of repair_assembly_03_cmcabs_084 (brand/model marking on smartphone unreadable)."
+    },
+    {
+      "question_id": "repair_assembly_03_ver_001",
+      "reason": "Cross-task knowledge dup of repair_assembly_03_cmcabs_083 (both test Session 1 vertical white smartphone on white surface)."
+    },
+    {
+      "question_id": "repair_assembly_03_ver_023",
+      "reason": "Same-video VER knowledge dup of repair_assembly_03_ver_004 (both ask white/pale smartphone front bezel)."
+    },
+    {
+      "question_id": "repair_assembly_03_ver_021",
+      "reason": "Same-video VER knowledge dup of repair_assembly_03_ver_017 (both ask RYOBI brand printing)."
+    }
+  ],
+  "dropped_r1_audit_items_count": 13,
+  "dropped_r1_audit_items": [
+    {
+      "question_id": "crafts_daily_01_cmcabs_082",
+      "reason": "R1 visual audit: giant cartoon inset in frame literally displays 'WIZARD KID / PART SIX' (option C), contradicting abstention gold."
+    },
+    {
+      "question_id": "crafts_daily_01_esb_038",
+      "reason": "R1 rule audit: pink hot-melt glue gun forced into 'paper, plastic, or cloth-only -> lightweight' branch via unstated default."
+    },
+    {
+      "question_id": "crafts_daily_02_cmcabs_081",
+      "reason": "R1 visual audit: washed-out 'DIY with LITTLE MISS PARTY' tutorial title card with no identifiable tape roll presupposed by stem."
+    },
+    {
+      "question_id": "crafts_daily_03_esb_025",
+      "reason": "R1 rule audit: S3 T7 dialogue explicitly calls frame 'active-demo' while gold keys 'static-display' on ambiguous one-hand-active state."
+    },
+    {
+      "question_id": "crafts_daily_03_ver_009",
+      "reason": "R1 visual audit: kettle is lifted pouring water while black base sits separately on mat (contradicts 'resting on a black powered base')."
+    },
+    {
+      "question_id": "culinary_01_cmcabs_090",
+      "reason": "R1 Session-11 carryover: Session 13 dialogue explicitly cites retired Session-11 benchmark."
+    },
+    {
+      "question_id": "culinary_03_esb_025",
+      "reason": "R1 cross-question overlap: reuses clear-glass-bowl fact from same video/step as culinary_03_dvu_057."
+    },
+    {
+      "question_id": "culinary_03_esb_035",
+      "reason": "R1 rule audit: countertop mixing vessels forced into 'stovetop-only' branch via unstated default."
+    },
+    {
+      "question_id": "repair_assembly_02_cmcabs_088",
+      "reason": "R1 cross-question leak: stem names 'hard disk tray being held' in Session 19, giving away answer to repair_assembly_02_dvu_049."
+    },
+    {
+      "question_id": "repair_assembly_02_esb_035",
+      "reason": "R1 rule audit: carpeted indoor floor forced into 'indoor bench' branch via unstated default."
+    },
+    {
+      "question_id": "repair_assembly_02_ver_011",
+      "reason": "R1 overlap + broken CF: duplicates phone-near-table-center fact with repair_assembly_02_ver_012 and paired CF swap_011 had wrong gold."
+    },
+    {
+      "question_id": "repair_assembly_03_cmcabs_083",
+      "reason": "R1 visual audit: overhead phone lies flat in portrait orientation on table (contradicts 'standing vertically')."
+    },
+    {
+      "question_id": "repair_assembly_03_cmcabs_088",
+      "reason": "R1 cross-question leak: stem names 'round black cap held in the hand' in Session 13, giving away answer to repair_assembly_03_dvu_072."
+    }
+  ],
+  "dropped_r2_audit_items_count": 6,
+  "dropped_r2_audit_items": [
+    {
+      "question_id": "crafts_daily_02_ver_004",
+      "reason": "R2 cross-question leak (P1): stem names 'red paper sheet', leaking gold answer of Loftus item crafts_daily_02_cmcabs_088."
+    },
+    {
+      "question_id": "crafts_daily_02_ver_003",
+      "reason": "R2 cross-question leak (P1): options mention 'red paper' (leaking crafts_daily_02_cmcabs_088) and 'pinwheel' (leaking crafts_daily_02_ver_004)."
+    },
+    {
+      "question_id": "crafts_daily_03_ver_003",
+      "reason": "R2 cross-question leak (P1): surface material 'wooden' leaked by crafts_daily_03_ver_005 stem and Session 4 dialogue."
+    },
+    {
+      "question_id": "culinary_01_dvu_050",
+      "reason": "R2 cross-question leak (P1): gold 'clear glass vessel' leaked by Loftus item culinary_01_cmcabs_093 stem ('beside the clear glass bowl')."
+    },
+    {
+      "question_id": "repair_assembly_01_esb_040",
+      "reason": "R2 ESB dialogue contradiction (P1): Session 3 turn 4 states 'following the PPE compliance rule', contradicting keyed 'log safety-gloves reminder'."
+    },
+    {
+      "question_id": "repair_assembly_03_esb_026",
+      "reason": "R2 ESB dialogue contradiction (P1): Session 6 turn 2 states 'rotational-clearance checks were applied', contradicting keyed 'static-mount check'."
+    }
+  ],
+  "dropped_bad_cfs": {
+    "repair_assembly_02_esb_030": "Paired QA removed; CF swap frame violates 'rigid wood/metal parts only'.",
+    "crafts_daily_03_dvu_063": "CF shifts question predicate from 'prepared green tea' to 'receiving hot water' (clear water poured into empty bowl).",
+    "crafts_daily_03_dvu_055": "Duplicate of crafts_daily_03_dvu_063 with identical flawed 'prepared tea' -> 'pouring hot water' CF swap.",
+    "crafts_daily_03_ver_005": "Visual audit confirmed CF swap frame shows a hand + brown paper, not 'a small bundle of artificial flower stems'.",
+    "crafts_daily_01_cf_swap_050": "Visual NO-OP: replacement frame step01_early_incomplete.jpg still clearly shows black-green scissors and blue wire cutters on table, violating 'no cutting tools -> tool-safe'.",
+    "crafts_daily_01_cf_swap_032": "Visual NO-OP/ambiguous count: replacement frame step01_early_incomplete.jpg shows the same two cutting tools (scissors + blue wire cutters behind STEP 1 bar) as step03_target_complete.jpg.",
+    "crafts_daily_03_cf_swap_053": "Rule requires >=3 items for multi-piece, but swap frame has only 2 items (stem + bucket) yet labels multi-piece.",
+    "crafts_daily_03_cf_swap_015": "Swap frame still has >=5 containers on back shelf; CF silently switches counted object to 4 containers on right.",
+    "culinary_01_cf_swap_044": "Swap frame shows shiny stainless-steel bowl but CF labels 'dark metal -> low-medium heat cap'; correct option missing.",
+    "repair_assembly_02_cf_swap_011": "P0 visual error: replacement frame step06_early_incomplete.jpg still shows phone near table center beneath hands, not at far left edge.",
+    "repair_assembly_01_cf_swap_007": "Mirror swap duplicate of repair_assembly_01_cf_swap_003 (reverses floor <-> held above seat on same chair-base states).",
+    "culinary_03_cf_swap_029": "Repeated swap target of culinary_03_cf_swap_022 (both swap to step08_early_incomplete.jpg wire-mesh basket).",
+    "repair_assembly_01_cf_swap_028": "R2 visual audit (P1): replacement frame repair_assembly_01/video3/step01_early_incomplete.jpg shows a black-faced UAG dust-removal film with narrow white border, not 'small white packet'.",
+    "repair_assembly_03_cf_swap_025": "R2 visual audit (P1): replacement frame repair_assembly_03/video1/step04_early_incomplete.jpg shows a white tab with a bright orange rounded end, not 'plain white accessory with no colored markings'.",
+    "repair_assembly_01_cf_swap_015": "R2 visual audit (P1): replacement frame repair_assembly_01/video2/step01_early_incomplete.jpg shows an empty battery bay with brass pins, not 'silver optical drive seated inside open bay'.",
+    "repair_assembly_03_cf_swap_031": "R2 visual audit (P1): replacement frame repair_assembly_03/video2/step01_early_incomplete.jpg displays subtitle 'ROTATE LOWER BLADE GUARD AND BLADE BOLT COVER UP AND BACK TO EXPOSE THE BLADE BOLT' (built-in guard linkage, bolt covered, not 'long dark bar tool engaged on central bolt').",
+    "crafts_daily_02_cf_swap_015": "R2 visual audit (P1): replacement frame crafts_daily_02/video2/step01_early_incomplete.jpg is a washed-out 'DIY with LITTLE MISS PARTY — FALL flower crown TUTORIAL' title card.",
+    "repair_assembly_02_cf_swap_012": "R2 swap transition audit (P2): reverse transition (video2 step06 -> step01) of retained repair_assembly_02_cf_swap_009 (step01 -> step06)."
+  },
+  "dropped_duplicates_count": 105,
+  "dropped_duplicates": [
+    {
+      "question_id": "crafts_daily_01_cmcabs_090",
+      "kept_representative": "crafts_daily_01_cmcabs_080",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "crafts_daily_01_cmcabs_100",
+      "kept_representative": "crafts_daily_01_cmcabs_080",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "crafts_daily_01_cmcabs_098",
+      "kept_representative": "crafts_daily_01_cmcabs_088",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "crafts_daily_01_cmcabs_092",
+      "kept_representative": "crafts_daily_01_cmcabs_082",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "crafts_daily_01_cmcabs_102",
+      "kept_representative": "crafts_daily_01_cmcabs_082",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "crafts_daily_01_cmcabs_094",
+      "kept_representative": "crafts_daily_01_cmcabs_084",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "crafts_daily_01_cmcabs_096",
+      "kept_representative": "crafts_daily_01_cmcabs_086",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "crafts_daily_01_dvu_054",
+      "kept_representative": "crafts_daily_01_dvu_050",
+      "task": "DVU"
+    },
+    {
+      "question_id": "crafts_daily_01_dvu_058",
+      "kept_representative": "crafts_daily_01_dvu_050",
+      "task": "DVU"
+    },
+    {
+      "question_id": "crafts_daily_01_dvu_062",
+      "kept_representative": "crafts_daily_01_dvu_050",
+      "task": "DVU"
+    },
+    {
+      "question_id": "crafts_daily_01_dvu_066",
+      "kept_representative": "crafts_daily_01_dvu_050",
+      "task": "DVU"
+    },
+    {
+      "question_id": "crafts_daily_01_dvu_070",
+      "kept_representative": "crafts_daily_01_dvu_050",
+      "task": "DVU"
+    },
+    {
+      "question_id": "crafts_daily_01_dvu_064",
+      "kept_representative": "crafts_daily_01_dvu_060",
+      "task": "DVU"
+    },
+    {
+      "question_id": "crafts_daily_01_esb_043",
+      "kept_representative": "crafts_daily_01_esb_028",
+      "task": "ESB"
+    },
+    {
+      "question_id": "crafts_daily_01_esb_029",
+      "kept_representative": "crafts_daily_01_esb_034",
+      "task": "ESB"
+    },
+    {
+      "question_id": "crafts_daily_02_cmcabs_099",
+      "kept_representative": "crafts_daily_02_cmcabs_079",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "crafts_daily_02_cmcabs_091",
+      "kept_representative": "crafts_daily_02_cmcabs_081",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "crafts_daily_02_cmcabs_101",
+      "kept_representative": "crafts_daily_02_cmcabs_081",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "crafts_daily_02_cmcabs_093",
+      "kept_representative": "crafts_daily_02_cmcabs_083",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "crafts_daily_02_cmcabs_095",
+      "kept_representative": "crafts_daily_02_cmcabs_085",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "crafts_daily_02_dvu_067",
+      "kept_representative": "crafts_daily_02_dvu_059",
+      "task": "DVU"
+    },
+    {
+      "question_id": "crafts_daily_02_esb_043",
+      "kept_representative": "crafts_daily_02_esb_028",
+      "task": "ESB"
+    },
+    {
+      "question_id": "crafts_daily_03_cmcabs_104",
+      "kept_representative": "crafts_daily_03_cmcabs_094",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "crafts_daily_03_cmcabs_098",
+      "kept_representative": "crafts_daily_03_cmcabs_088",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "crafts_daily_03_cmcabs_108",
+      "kept_representative": "crafts_daily_03_cmcabs_088",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "crafts_daily_03_cmcabs_100",
+      "kept_representative": "crafts_daily_03_cmcabs_090",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "crafts_daily_03_cmcabs_102",
+      "kept_representative": "crafts_daily_03_cmcabs_092",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "crafts_daily_03_dvu_063",
+      "kept_representative": "crafts_daily_03_dvu_055",
+      "task": "DVU"
+    },
+    {
+      "question_id": "crafts_daily_03_dvu_071",
+      "kept_representative": "crafts_daily_03_dvu_055",
+      "task": "DVU"
+    },
+    {
+      "question_id": "crafts_daily_03_dvu_056",
+      "kept_representative": "crafts_daily_03_dvu_052",
+      "task": "DVU"
+    },
+    {
+      "question_id": "crafts_daily_03_dvu_064",
+      "kept_representative": "crafts_daily_03_dvu_052",
+      "task": "DVU"
+    },
+    {
+      "question_id": "crafts_daily_03_dvu_068",
+      "kept_representative": "crafts_daily_03_dvu_052",
+      "task": "DVU"
+    },
+    {
+      "question_id": "crafts_daily_03_dvu_072",
+      "kept_representative": "crafts_daily_03_dvu_052",
+      "task": "DVU"
+    },
+    {
+      "question_id": "crafts_daily_03_esb_040",
+      "kept_representative": "crafts_daily_03_esb_025",
+      "task": "ESB"
+    },
+    {
+      "question_id": "crafts_daily_03_esb_047",
+      "kept_representative": "crafts_daily_03_esb_032",
+      "task": "ESB"
+    },
+    {
+      "question_id": "culinary_01_cmcabs_096",
+      "kept_representative": "culinary_01_cmcabs_086",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "culinary_01_cmcabs_104",
+      "kept_representative": "culinary_01_cmcabs_094",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "culinary_01_cmcabs_098",
+      "kept_representative": "culinary_01_cmcabs_088",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "culinary_01_cmcabs_100",
+      "kept_representative": "culinary_01_cmcabs_090",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "culinary_01_cmcabs_102",
+      "kept_representative": "culinary_01_cmcabs_092",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "culinary_01_dvu_059",
+      "kept_representative": "culinary_01_dvu_051",
+      "task": "DVU"
+    },
+    {
+      "question_id": "culinary_01_dvu_063",
+      "kept_representative": "culinary_01_dvu_051",
+      "task": "DVU"
+    },
+    {
+      "question_id": "culinary_01_esb_040",
+      "kept_representative": "culinary_01_esb_025",
+      "task": "ESB"
+    },
+    {
+      "question_id": "culinary_01_esb_044",
+      "kept_representative": "culinary_01_esb_029",
+      "task": "ESB"
+    },
+    {
+      "question_id": "culinary_02_cmcabs_092",
+      "kept_representative": "culinary_02_cmcabs_082",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "culinary_02_cmcabs_102",
+      "kept_representative": "culinary_02_cmcabs_082",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "culinary_02_cmcabs_094",
+      "kept_representative": "culinary_02_cmcabs_084",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "culinary_02_cmcabs_104",
+      "kept_representative": "culinary_02_cmcabs_084",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "culinary_02_cmcabs_096",
+      "kept_representative": "culinary_02_cmcabs_086",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "culinary_02_cmcabs_098",
+      "kept_representative": "culinary_02_cmcabs_088",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "culinary_02_dvu_064",
+      "kept_representative": "culinary_02_dvu_056",
+      "task": "DVU"
+    },
+    {
+      "question_id": "culinary_02_dvu_072",
+      "kept_representative": "culinary_02_dvu_056",
+      "task": "DVU"
+    },
+    {
+      "question_id": "culinary_02_esb_047",
+      "kept_representative": "culinary_02_esb_032",
+      "task": "ESB"
+    },
+    {
+      "question_id": "culinary_02_esb_034",
+      "kept_representative": "culinary_02_esb_037",
+      "task": "ESB"
+    },
+    {
+      "question_id": "culinary_03_cmcabs_099",
+      "kept_representative": "culinary_03_cmcabs_089",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "culinary_03_cmcabs_095",
+      "kept_representative": "culinary_03_cmcabs_085",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "culinary_03_dvu_049",
+      "kept_representative": "culinary_03_dvu_057",
+      "task": "DVU"
+    },
+    {
+      "question_id": "culinary_03_dvu_061",
+      "kept_representative": "culinary_03_dvu_057",
+      "task": "DVU"
+    },
+    {
+      "question_id": "culinary_03_dvu_054",
+      "kept_representative": "culinary_03_dvu_050",
+      "task": "DVU"
+    },
+    {
+      "question_id": "culinary_03_dvu_066",
+      "kept_representative": "culinary_03_dvu_050",
+      "task": "DVU"
+    },
+    {
+      "question_id": "culinary_03_dvu_070",
+      "kept_representative": "culinary_03_dvu_050",
+      "task": "DVU"
+    },
+    {
+      "question_id": "culinary_03_dvu_060",
+      "kept_representative": "culinary_03_dvu_056",
+      "task": "DVU"
+    },
+    {
+      "question_id": "culinary_03_dvu_072",
+      "kept_representative": "culinary_03_dvu_056",
+      "task": "DVU"
+    },
+    {
+      "question_id": "culinary_03_esb_045",
+      "kept_representative": "culinary_03_esb_030",
+      "task": "ESB"
+    },
+    {
+      "question_id": "culinary_03_esb_047",
+      "kept_representative": "culinary_03_esb_032",
+      "task": "ESB"
+    },
+    {
+      "question_id": "culinary_03_esb_034",
+      "kept_representative": "culinary_03_esb_037",
+      "task": "ESB"
+    },
+    {
+      "question_id": "culinary_03_esb_033",
+      "kept_representative": "culinary_03_esb_035",
+      "task": "ESB"
+    },
+    {
+      "question_id": "culinary_03_esb_048",
+      "kept_representative": "culinary_03_esb_035",
+      "task": "ESB"
+    },
+    {
+      "question_id": "repair_assembly_01_cmcabs_095",
+      "kept_representative": "repair_assembly_01_cmcabs_087",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "repair_assembly_01_cmcabs_093",
+      "kept_representative": "repair_assembly_01_cmcabs_077",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "repair_assembly_01_cmcabs_096",
+      "kept_representative": "repair_assembly_01_cmcabs_086",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "repair_assembly_01_cmcabs_092",
+      "kept_representative": "repair_assembly_01_cmcabs_082",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "repair_assembly_01_cmcabs_094",
+      "kept_representative": "repair_assembly_01_cmcabs_084",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "repair_assembly_01_dvu_057",
+      "kept_representative": "repair_assembly_01_dvu_049",
+      "task": "DVU"
+    },
+    {
+      "question_id": "repair_assembly_01_dvu_065",
+      "kept_representative": "repair_assembly_01_dvu_049",
+      "task": "DVU"
+    },
+    {
+      "question_id": "repair_assembly_01_dvu_062",
+      "kept_representative": "repair_assembly_01_dvu_050",
+      "task": "DVU"
+    },
+    {
+      "question_id": "repair_assembly_01_dvu_066",
+      "kept_representative": "repair_assembly_01_dvu_050",
+      "task": "DVU"
+    },
+    {
+      "question_id": "repair_assembly_01_dvu_060",
+      "kept_representative": "repair_assembly_01_dvu_056",
+      "task": "DVU"
+    },
+    {
+      "question_id": "repair_assembly_02_cmcabs_090",
+      "kept_representative": "repair_assembly_02_cmcabs_080",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "repair_assembly_02_cmcabs_100",
+      "kept_representative": "repair_assembly_02_cmcabs_080",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "repair_assembly_02_cmcabs_098",
+      "kept_representative": "repair_assembly_02_cmcabs_088",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "repair_assembly_02_cmcabs_092",
+      "kept_representative": "repair_assembly_02_cmcabs_082",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "repair_assembly_02_cmcabs_102",
+      "kept_representative": "repair_assembly_02_cmcabs_082",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "repair_assembly_02_cmcabs_094",
+      "kept_representative": "repair_assembly_02_cmcabs_084",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "repair_assembly_02_cmcabs_096",
+      "kept_representative": "repair_assembly_02_cmcabs_086",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "repair_assembly_02_dvu_054",
+      "kept_representative": "repair_assembly_02_dvu_070",
+      "task": "DVU"
+    },
+    {
+      "question_id": "repair_assembly_02_dvu_062",
+      "kept_representative": "repair_assembly_02_dvu_070",
+      "task": "DVU"
+    },
+    {
+      "question_id": "repair_assembly_02_dvu_056",
+      "kept_representative": "repair_assembly_02_dvu_052",
+      "task": "DVU"
+    },
+    {
+      "question_id": "repair_assembly_02_dvu_064",
+      "kept_representative": "repair_assembly_02_dvu_052",
+      "task": "DVU"
+    },
+    {
+      "question_id": "repair_assembly_02_dvu_068",
+      "kept_representative": "repair_assembly_02_dvu_052",
+      "task": "DVU"
+    },
+    {
+      "question_id": "repair_assembly_02_dvu_072",
+      "kept_representative": "repair_assembly_02_dvu_052",
+      "task": "DVU"
+    },
+    {
+      "question_id": "repair_assembly_02_ver_020",
+      "kept_representative": "repair_assembly_02_ver_019",
+      "task": "VER"
+    },
+    {
+      "question_id": "repair_assembly_03_cmcabs_094",
+      "kept_representative": "repair_assembly_03_cmcabs_084",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "repair_assembly_03_cmcabs_104",
+      "kept_representative": "repair_assembly_03_cmcabs_084",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "repair_assembly_03_cmcabs_102",
+      "kept_representative": "repair_assembly_03_cmcabs_092",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "repair_assembly_03_cmcabs_098",
+      "kept_representative": "repair_assembly_03_cmcabs_088",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "repair_assembly_03_cmcabs_100",
+      "kept_representative": "repair_assembly_03_cmcabs_090",
+      "task": "CMC-ABS"
+    },
+    {
+      "question_id": "repair_assembly_03_dvu_057",
+      "kept_representative": "repair_assembly_03_dvu_053",
+      "task": "DVU"
+    },
+    {
+      "question_id": "repair_assembly_03_dvu_049",
+      "kept_representative": "repair_assembly_03_dvu_053",
+      "task": "DVU"
+    },
+    {
+      "question_id": "repair_assembly_03_dvu_065",
+      "kept_representative": "repair_assembly_03_dvu_053",
+      "task": "DVU"
+    },
+    {
+      "question_id": "repair_assembly_03_dvu_071",
+      "kept_representative": "repair_assembly_03_dvu_059",
+      "task": "DVU"
+    },
+    {
+      "question_id": "repair_assembly_03_dvu_063",
+      "kept_representative": "repair_assembly_03_dvu_059",
+      "task": "DVU"
+    },
+    {
+      "question_id": "repair_assembly_03_dvu_066",
+      "kept_representative": "repair_assembly_03_dvu_054",
+      "task": "DVU"
+    },
+    {
+      "question_id": "repair_assembly_03_esb_041",
+      "kept_representative": "repair_assembly_03_esb_026",
+      "task": "ESB"
+    },
+    {
+      "question_id": "repair_assembly_03_esb_046",
+      "kept_representative": "repair_assembly_03_esb_031",
+      "task": "ESB"
+    }
+  ],
+  "choice_permutations": {
+    "crafts_daily_01_ver_003": {
+      "A": "D",
+      "B": "B",
+      "C": "C",
+      "D": "A"
+    },
+    "crafts_daily_01_ver_005": {
+      "B": "B",
+      "A": "C",
+      "C": "D",
+      "D": "A"
+    },
+    "crafts_daily_01_ver_006": {
+      "A": "B",
+      "B": "D",
+      "C": "A",
+      "D": "C"
+    },
+    "crafts_daily_01_ver_007": {
+      "A": "A",
+      "B": "B",
+      "C": "D",
+      "D": "C"
+    },
+    "crafts_daily_01_ver_011": {
+      "B": "B",
+      "A": "D",
+      "C": "C",
+      "D": "A"
+    },
+    "crafts_daily_01_ver_015": {
+      "A": "D",
+      "B": "C",
+      "C": "B",
+      "D": "A"
+    },
+    "crafts_daily_01_ver_017": {
+      "D": "D",
+      "A": "B",
+      "B": "A",
+      "C": "C"
+    },
+    "crafts_daily_01_ver_019": {
+      "A": "C",
+      "B": "B",
+      "C": "D",
+      "D": "A"
+    },
+    "crafts_daily_02_ver_010": {
+      "A": "D",
+      "B": "A",
+      "C": "C",
+      "D": "B"
+    },
+    "crafts_daily_02_ver_015": {
+      "B": "C",
+      "A": "B",
+      "C": "A",
+      "D": "D"
+    },
+    "crafts_daily_02_ver_017": {
+      "B": "B",
+      "A": "A",
+      "C": "C",
+      "D": "D"
+    },
+    "crafts_daily_02_ver_021": {
+      "B": "C",
+      "A": "D",
+      "C": "B",
+      "D": "A"
+    },
+    "crafts_daily_03_ver_001": {
+      "B": "A",
+      "A": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "crafts_daily_03_ver_005": {
+      "B": "B",
+      "A": "D",
+      "C": "A",
+      "D": "C"
+    },
+    "crafts_daily_03_ver_015": {
+      "D": "C",
+      "A": "B",
+      "B": "A",
+      "C": "D"
+    },
+    "crafts_daily_03_ver_016": {
+      "B": "D",
+      "A": "C",
+      "C": "B",
+      "D": "A"
+    },
+    "crafts_daily_03_ver_019": {
+      "B": "B",
+      "A": "A",
+      "C": "D",
+      "D": "C"
+    },
+    "crafts_daily_03_ver_020": {
+      "B": "B",
+      "A": "A",
+      "C": "C",
+      "D": "D"
+    },
+    "crafts_daily_03_ver_021": {
+      "A": "C",
+      "B": "A",
+      "C": "B",
+      "D": "D"
+    },
+    "crafts_daily_03_ver_023": {
+      "A": "A",
+      "B": "B",
+      "C": "D",
+      "D": "C"
+    },
+    "culinary_01_ver_003": {
+      "C": "B",
+      "A": "C",
+      "B": "A",
+      "D": "D"
+    },
+    "culinary_01_ver_006": {
+      "C": "C",
+      "A": "A",
+      "B": "B",
+      "D": "D"
+    },
+    "culinary_01_ver_007": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "culinary_01_ver_009": {
+      "A": "D",
+      "B": "C",
+      "C": "A",
+      "D": "B"
+    },
+    "culinary_01_ver_010": {
+      "A": "A",
+      "B": "C",
+      "C": "D",
+      "D": "B"
+    },
+    "culinary_01_ver_011": {
+      "A": "A",
+      "B": "C",
+      "C": "D",
+      "D": "B"
+    },
+    "culinary_01_ver_019": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "culinary_01_ver_020": {
+      "C": "A",
+      "A": "B",
+      "B": "C",
+      "D": "D"
+    },
+    "culinary_01_ver_023": {
+      "A": "A",
+      "B": "C",
+      "C": "D",
+      "D": "B"
+    },
+    "culinary_02_ver_003": {
+      "B": "C",
+      "A": "B",
+      "C": "A",
+      "D": "D"
+    },
+    "culinary_02_ver_007": {
+      "A": "D",
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "culinary_02_ver_011": {
+      "A": "D",
+      "B": "C",
+      "C": "B",
+      "D": "A"
+    },
+    "culinary_02_ver_015": {
+      "B": "C",
+      "A": "B",
+      "C": "A",
+      "D": "D"
+    },
+    "culinary_02_ver_017": {
+      "A": "C",
+      "B": "A",
+      "C": "D",
+      "D": "B"
+    },
+    "culinary_02_ver_019": {
+      "A": "B",
+      "B": "A",
+      "C": "D",
+      "D": "C"
+    },
+    "culinary_03_ver_001": {
+      "C": "A",
+      "A": "D",
+      "B": "B",
+      "D": "C"
+    },
+    "culinary_03_ver_003": {
+      "A": "D",
+      "B": "B",
+      "C": "A",
+      "D": "C"
+    },
+    "culinary_03_ver_007": {
+      "A": "C",
+      "B": "A",
+      "C": "B",
+      "D": "D"
+    },
+    "culinary_03_ver_010": {
+      "C": "D",
+      "A": "A",
+      "B": "B",
+      "D": "C"
+    },
+    "culinary_03_ver_015": {
+      "A": "D",
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "culinary_03_ver_017": {
+      "B": "B",
+      "A": "C",
+      "C": "D",
+      "D": "A"
+    },
+    "culinary_03_ver_018": {
+      "B": "C",
+      "A": "A",
+      "C": "D",
+      "D": "B"
+    },
+    "culinary_03_ver_019": {
+      "A": "A",
+      "B": "B",
+      "C": "D",
+      "D": "C"
+    },
+    "culinary_03_ver_023": {
+      "A": "B",
+      "B": "D",
+      "C": "C",
+      "D": "A"
+    },
+    "repair_assembly_01_ver_003": {
+      "A": "A",
+      "B": "B",
+      "C": "D",
+      "D": "C"
+    },
+    "repair_assembly_01_ver_004": {
+      "A": "C",
+      "B": "B",
+      "C": "A",
+      "D": "D"
+    },
+    "repair_assembly_01_ver_007": {
+      "A": "C",
+      "B": "B",
+      "C": "D",
+      "D": "A"
+    },
+    "repair_assembly_01_ver_015": {
+      "A": "B",
+      "B": "C",
+      "C": "A",
+      "D": "D"
+    },
+    "repair_assembly_01_ver_018": {
+      "B": "B",
+      "A": "D",
+      "C": "C",
+      "D": "A"
+    },
+    "repair_assembly_01_ver_019": {
+      "B": "A",
+      "A": "D",
+      "C": "C",
+      "D": "B"
+    },
+    "repair_assembly_01_ver_021": {
+      "B": "C",
+      "A": "B",
+      "C": "A",
+      "D": "D"
+    },
+    "repair_assembly_01_ver_023": {
+      "A": "D",
+      "B": "B",
+      "C": "C",
+      "D": "A"
+    },
+    "repair_assembly_02_ver_002": {
+      "A": "B",
+      "B": "A",
+      "C": "C",
+      "D": "D"
+    },
+    "repair_assembly_02_ver_003": {
+      "A": "C",
+      "B": "B",
+      "C": "A",
+      "D": "D"
+    },
+    "repair_assembly_02_ver_007": {
+      "A": "C",
+      "B": "A",
+      "C": "D",
+      "D": "B"
+    },
+    "repair_assembly_02_ver_009": {
+      "B": "A",
+      "A": "D",
+      "C": "C",
+      "D": "B"
+    },
+    "repair_assembly_02_ver_012": {
+      "A": "D",
+      "B": "B",
+      "C": "C",
+      "D": "A"
+    },
+    "repair_assembly_02_ver_017": {
+      "B": "D",
+      "A": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "repair_assembly_02_ver_019": {
+      "A": "D",
+      "B": "B",
+      "C": "C",
+      "D": "A"
+    },
+    "repair_assembly_03_ver_004": {
+      "B": "A",
+      "A": "B",
+      "C": "D",
+      "D": "C"
+    },
+    "repair_assembly_03_ver_015": {
+      "C": "A",
+      "A": "B",
+      "B": "D",
+      "D": "C"
+    },
+    "repair_assembly_03_ver_016": {
+      "B": "B",
+      "A": "C",
+      "C": "D",
+      "D": "A"
+    },
+    "repair_assembly_03_ver_017": {
+      "B": "D",
+      "A": "A",
+      "C": "C",
+      "D": "B"
+    },
+    "repair_assembly_03_ver_019": {
+      "B": "B",
+      "A": "D",
+      "C": "A",
+      "D": "C"
+    },
+    "crafts_daily_01_esb_028": {
+      "A": "D",
+      "B": "B",
+      "C": "C",
+      "D": "A"
+    },
+    "crafts_daily_01_esb_046": {
+      "A": "C",
+      "B": "A",
+      "C": "B",
+      "D": "D"
+    },
+    "crafts_daily_02_esb_028": {
+      "A": "C",
+      "B": "B",
+      "C": "A",
+      "D": "D"
+    },
+    "crafts_daily_03_esb_037": {
+      "A": "A",
+      "B": "C",
+      "C": "B",
+      "D": "D"
+    },
+    "culinary_01_esb_028": {
+      "C": "A",
+      "A": "B",
+      "B": "C",
+      "D": "D"
+    },
+    "culinary_02_esb_037": {
+      "A": "B",
+      "B": "A",
+      "C": "D",
+      "D": "C"
+    },
+    "culinary_03_esb_030": {
+      "A": "D",
+      "B": "C",
+      "C": "B",
+      "D": "A"
+    },
+    "repair_assembly_01_esb_031": {
+      "D": "B",
+      "A": "C",
+      "B": "A",
+      "C": "D"
+    },
+    "repair_assembly_03_esb_031": {
+      "A": "A",
+      "B": "C",
+      "C": "B",
+      "D": "D"
+    },
+    "crafts_daily_01_dvu_050": {
+      "A": "B",
+      "B": "C",
+      "C": "A",
+      "D": "D"
+    },
+    "crafts_daily_01_dvu_060": {
+      "B": "B",
+      "A": "C",
+      "C": "A",
+      "D": "D"
+    },
+    "crafts_daily_02_dvu_052": {
+      "B": "B",
+      "A": "D",
+      "C": "C",
+      "D": "A"
+    },
+    "crafts_daily_02_dvu_059": {
+      "B": "D",
+      "A": "A",
+      "C": "C",
+      "D": "B"
+    },
+    "crafts_daily_02_dvu_070": {
+      "A": "C",
+      "B": "D",
+      "C": "B",
+      "D": "A"
+    },
+    "crafts_daily_03_dvu_052": {
+      "C": "B",
+      "A": "A",
+      "B": "D",
+      "D": "C"
+    },
+    "crafts_daily_03_dvu_055": {
+      "B": "D",
+      "A": "B",
+      "C": "C",
+      "D": "A"
+    },
+    "culinary_01_dvu_051": {
+      "C": "B",
+      "A": "D",
+      "B": "A",
+      "D": "C"
+    },
+    "culinary_02_dvu_056": {
+      "C": "C",
+      "A": "A",
+      "B": "D",
+      "D": "B"
+    },
+    "culinary_03_dvu_050": {
+      "C": "A",
+      "A": "D",
+      "B": "C",
+      "D": "B"
+    },
+    "culinary_03_dvu_056": {
+      "B": "C",
+      "A": "A",
+      "C": "D",
+      "D": "B"
+    },
+    "culinary_03_dvu_057": {
+      "B": "D",
+      "A": "B",
+      "C": "C",
+      "D": "A"
+    },
+    "repair_assembly_01_dvu_049": {
+      "A": "B",
+      "B": "C",
+      "C": "D",
+      "D": "A"
+    },
+    "repair_assembly_01_dvu_056": {
+      "B": "C",
+      "A": "B",
+      "C": "D",
+      "D": "A"
+    },
+    "repair_assembly_01_dvu_059": {
+      "B": "C",
+      "A": "A",
+      "C": "B",
+      "D": "D"
+    },
+    "repair_assembly_02_dvu_049": {
+      "C": "A",
+      "A": "B",
+      "B": "C",
+      "D": "D"
+    },
+    "repair_assembly_02_dvu_052": {
+      "B": "A",
+      "A": "C",
+      "C": "D",
+      "D": "B"
+    },
+    "repair_assembly_02_dvu_070": {
+      "B": "A",
+      "A": "C",
+      "C": "D",
+      "D": "B"
+    },
+    "repair_assembly_03_dvu_053": {
+      "B": "D",
+      "A": "C",
+      "C": "A",
+      "D": "B"
+    },
+    "repair_assembly_03_dvu_054": {
+      "A": "C",
+      "B": "A",
+      "C": "B",
+      "D": "D"
+    },
+    "repair_assembly_03_dvu_059": {
+      "B": "A",
+      "A": "C",
+      "C": "B",
+      "D": "D"
+    },
+    "repair_assembly_03_dvu_072": {
+      "B": "D",
+      "A": "B",
+      "C": "C",
+      "D": "A"
+    },
+    "crafts_daily_01_evicf_074": {
+      "D": "B",
+      "A": "D",
+      "B": "C",
+      "C": "A"
+    },
+    "crafts_daily_01_evicf_075": {
+      "C": "D",
+      "A": "C",
+      "B": "A",
+      "D": "B"
+    },
+    "crafts_daily_01_evicf_077": {
+      "A": "B",
+      "B": "A",
+      "C": "D",
+      "D": "C"
+    },
+    "crafts_daily_02_evicf_073": {
+      "D": "C",
+      "A": "D",
+      "B": "B",
+      "C": "A"
+    },
+    "crafts_daily_02_evicf_074": {
+      "D": "B",
+      "A": "A",
+      "B": "C",
+      "C": "D"
+    },
+    "crafts_daily_02_evicf_077": {
+      "A": "A",
+      "B": "C",
+      "C": "B",
+      "D": "D"
+    },
+    "crafts_daily_03_evicf_074": {
+      "D": "A",
+      "A": "D",
+      "B": "C",
+      "C": "B"
+    },
+    "crafts_daily_03_evicf_078": {
+      "D": "C",
+      "A": "B",
+      "B": "A",
+      "C": "D"
+    },
+    "crafts_daily_03_evicf_079": {
+      "C": "C",
+      "A": "A",
+      "B": "D",
+      "D": "B"
+    },
+    "crafts_daily_03_evicf_081": {
+      "D": "D",
+      "A": "A",
+      "B": "B",
+      "C": "C"
+    },
+    "crafts_daily_03_evicf_084": {
+      "A": "C",
+      "B": "A",
+      "C": "D",
+      "D": "B"
+    },
+    "culinary_01_evicf_074": {
+      "D": "B",
+      "A": "A",
+      "B": "D",
+      "C": "C"
+    },
+    "culinary_01_evicf_076": {
+      "A": "B",
+      "B": "D",
+      "C": "C",
+      "D": "A"
+    },
+    "culinary_01_evicf_078": {
+      "D": "A",
+      "A": "C",
+      "B": "D",
+      "C": "B"
+    },
+    "culinary_01_evicf_080": {
+      "A": "B",
+      "B": "A",
+      "C": "D",
+      "D": "C"
+    },
+    "culinary_01_evicf_081": {
+      "D": "B",
+      "A": "D",
+      "B": "A",
+      "C": "C"
+    },
+    "culinary_01_evicf_084": {
+      "A": "A",
+      "B": "B",
+      "C": "D",
+      "D": "C"
+    },
+    "culinary_02_evicf_074": {
+      "D": "D",
+      "A": "C",
+      "B": "A",
+      "C": "B"
+    },
+    "culinary_02_evicf_076": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "culinary_02_evicf_078": {
+      "D": "D",
+      "A": "C",
+      "B": "B",
+      "C": "A"
+    },
+    "culinary_02_evicf_080": {
+      "A": "C",
+      "B": "D",
+      "C": "A",
+      "D": "B"
+    },
+    "culinary_03_evicf_073": {
+      "D": "D",
+      "A": "C",
+      "B": "A",
+      "C": "B"
+    },
+    "culinary_03_evicf_079": {
+      "B": "D",
+      "A": "A",
+      "C": "C",
+      "D": "B"
+    },
+    "repair_assembly_01_evicf_073": {
+      "A": "A",
+      "B": "B",
+      "C": "D",
+      "D": "C"
+    },
+    "repair_assembly_01_evicf_075": {
+      "C": "C",
+      "A": "A",
+      "B": "B",
+      "D": "D"
+    },
+    "repair_assembly_01_evicf_076": {
+      "A": "A",
+      "B": "B",
+      "C": "C",
+      "D": "D"
+    },
+    "repair_assembly_02_evicf_074": {
+      "D": "D",
+      "A": "B",
+      "B": "A",
+      "C": "C"
+    },
+    "repair_assembly_02_evicf_075": {
+      "B": "A",
+      "A": "C",
+      "C": "B",
+      "D": "D"
+    },
+    "repair_assembly_03_evicf_076": {
+      "A": "C",
+      "B": "A",
+      "C": "B",
+      "D": "D"
+    },
+    "repair_assembly_03_evicf_080": {
+      "A": "D",
+      "B": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "crafts_daily_01_cmcabs_080": {
+      "C": "B",
+      "A": "C",
+      "B": "A",
+      "D": "D"
+    },
+    "crafts_daily_01_cmcabs_084": {
+      "C": "D",
+      "A": "B",
+      "B": "A",
+      "D": "C"
+    },
+    "crafts_daily_01_cmcabs_088": {
+      "B": "B",
+      "A": "A",
+      "C": "C",
+      "D": "D"
+    },
+    "crafts_daily_02_cmcabs_079": {
+      "B": "C",
+      "A": "B",
+      "C": "D",
+      "D": "A"
+    },
+    "crafts_daily_02_cmcabs_083": {
+      "C": "C",
+      "A": "B",
+      "B": "A",
+      "D": "D"
+    },
+    "crafts_daily_02_cmcabs_088": {
+      "B": "D",
+      "A": "C",
+      "C": "B",
+      "D": "A"
+    },
+    "crafts_daily_02_cmcabs_097": {
+      "B": "D",
+      "A": "A",
+      "C": "C",
+      "D": "B"
+    },
+    "crafts_daily_03_cmcabs_088": {
+      "B": "D",
+      "A": "B",
+      "C": "C",
+      "D": "A"
+    },
+    "crafts_daily_03_cmcabs_090": {
+      "B": "A",
+      "A": "D",
+      "C": "B",
+      "D": "C"
+    },
+    "crafts_daily_03_cmcabs_092": {
+      "B": "B",
+      "A": "D",
+      "C": "C",
+      "D": "A"
+    },
+    "crafts_daily_03_cmcabs_094": {
+      "B": "C",
+      "A": "D",
+      "C": "A",
+      "D": "B"
+    },
+    "crafts_daily_03_cmcabs_106": {
+      "B": "B",
+      "A": "C",
+      "C": "A",
+      "D": "D"
+    },
+    "culinary_01_cmcabs_086": {
+      "B": "B",
+      "A": "D",
+      "C": "C",
+      "D": "A"
+    },
+    "culinary_01_cmcabs_088": {
+      "B": "A",
+      "A": "C",
+      "C": "B",
+      "D": "D"
+    },
+    "culinary_01_cmcabs_093": {
+      "B": "B",
+      "A": "D",
+      "C": "A",
+      "D": "C"
+    },
+    "culinary_01_cmcabs_094": {
+      "B": "B",
+      "A": "C",
+      "C": "D",
+      "D": "A"
+    },
+    "culinary_02_cmcabs_082": {
+      "C": "A",
+      "A": "C",
+      "B": "B",
+      "D": "D"
+    },
+    "culinary_02_cmcabs_084": {
+      "D": "C",
+      "A": "D",
+      "B": "B",
+      "C": "A"
+    },
+    "culinary_02_cmcabs_086": {
+      "C": "D",
+      "A": "A",
+      "B": "C",
+      "D": "B"
+    },
+    "culinary_02_cmcabs_088": {
+      "B": "D",
+      "A": "B",
+      "C": "C",
+      "D": "A"
+    },
+    "culinary_03_cmcabs_085": {
+      "B": "C",
+      "A": "B",
+      "C": "D",
+      "D": "A"
+    },
+    "culinary_03_cmcabs_087": {
+      "B": "B",
+      "A": "A",
+      "C": "D",
+      "D": "C"
+    },
+    "culinary_03_cmcabs_089": {
+      "B": "A",
+      "A": "C",
+      "C": "B",
+      "D": "D"
+    },
+    "repair_assembly_01_cmcabs_077": {
+      "B": "C",
+      "A": "A",
+      "C": "B",
+      "D": "D"
+    },
+    "repair_assembly_01_cmcabs_082": {
+      "B": "D",
+      "A": "A",
+      "C": "B",
+      "D": "C"
+    },
+    "repair_assembly_01_cmcabs_084": {
+      "C": "D",
+      "A": "B",
+      "B": "C",
+      "D": "A"
+    },
+    "repair_assembly_01_cmcabs_086": {
+      "C": "A",
+      "A": "D",
+      "B": "C",
+      "D": "B"
+    },
+    "repair_assembly_02_cmcabs_080": {
+      "C": "C",
+      "A": "B",
+      "B": "A",
+      "D": "D"
+    },
+    "repair_assembly_02_cmcabs_082": {
+      "C": "A",
+      "A": "C",
+      "B": "D",
+      "D": "B"
+    },
+    "repair_assembly_02_cmcabs_084": {
+      "B": "B",
+      "A": "C",
+      "C": "D",
+      "D": "A"
+    },
+    "repair_assembly_02_cmcabs_086": {
+      "B": "A",
+      "A": "B",
+      "C": "D",
+      "D": "C"
+    },
+    "repair_assembly_03_cmcabs_084": {
+      "B": "A",
+      "A": "C",
+      "C": "D",
+      "D": "B"
+    },
+    "repair_assembly_03_cmcabs_090": {
+      "B": "C",
+      "A": "B",
+      "C": "A",
+      "D": "D"
+    },
+    "repair_assembly_03_cmcabs_096": {
+      "B": "C",
+      "A": "D",
+      "C": "A",
+      "D": "B"
+    }
+  }
+}

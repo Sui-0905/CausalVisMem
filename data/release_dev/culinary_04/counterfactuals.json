@@ -1,0 +1,404 @@
+[
+  {
+    "pair_id": "culinary_04_cf_flip_073",
+    "question_id": "culinary_04_evicf_073",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 4,
+    "original_image_rel": "data/frames/culinary_04/video1/step01_early_probe.jpg",
+    "counterfactual_image_rel": "data/frames/culinary_04/video1/step01_early_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 2,
+        "frame_rel": "data/frames/culinary_04/video1/step01_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep."
+      },
+      {
+        "session_id": 4,
+        "frame_rel": "data/frames/culinary_04/video1/step01_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this needs rework and does not match my target."
+      }
+    ],
+    "question": "Comparing this newly uploaded progress photo against the user's labeled reference photos logged in Session 2 and Session 4, which verdict follows the user's personal standard?",
+    "choices": {
+      "A": "Flagged — matches the user's rejected visual state and requires rework",
+      "B": "Unrelated task — does not match either saved project checkpoint",
+      "C": "Cannot be evaluated — reference photos were never labeled by the user",
+      "D": "Approved — matches the user's saved preferred visual benchmark"
+    },
+    "original_choice": "D",
+    "counterfactual_choice": "A",
+    "original_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "counterfactual_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_early -> prefer_late) on the identical unseen probe photo deterministically flips verdict (D -> A)."
+  },
+  {
+    "pair_id": "culinary_04_cf_flip_077",
+    "question_id": "culinary_04_evicf_077",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 9,
+    "original_image_rel": "data/frames/culinary_04/video2/step01_early_probe.jpg",
+    "counterfactual_image_rel": "data/frames/culinary_04/video2/step01_early_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 7,
+        "frame_rel": "data/frames/culinary_04/video2/step01_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this needs rework and does not match my target."
+      },
+      {
+        "session_id": 9,
+        "frame_rel": "data/frames/culinary_04/video2/step01_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep."
+      }
+    ],
+    "question": "Using only the user's individualized visual approval criteria from Session 7 and Session 9 (ignoring generic assumptions), how should this unseen photo be judged?",
+    "choices": {
+      "A": "Flagged — matches the user's rejected visual state and requires rework",
+      "B": "Unrelated task — does not match either saved project checkpoint",
+      "C": "Cannot be evaluated — reference photos were never labeled by the user",
+      "D": "Approved — matches the user's saved preferred visual benchmark"
+    },
+    "original_choice": "D",
+    "counterfactual_choice": "A",
+    "original_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "counterfactual_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_early -> prefer_late) on the identical unseen probe photo deterministically flips verdict (D -> A)."
+  },
+  {
+    "pair_id": "culinary_04_cf_flip_078",
+    "question_id": "culinary_04_evicf_078",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 9,
+    "original_image_rel": "data/frames/culinary_04/video2/step01_target_probe.jpg",
+    "counterfactual_image_rel": "data/frames/culinary_04/video2/step01_target_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 7,
+        "frame_rel": "data/frames/culinary_04/video2/step01_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this needs rework and does not match my target."
+      },
+      {
+        "session_id": 9,
+        "frame_rel": "data/frames/culinary_04/video2/step01_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep."
+      }
+    ],
+    "question": "Based strictly on the user's saved visual benchmark photos from Session 7 and Session 9, how should this newly uploaded progress photo be classified?",
+    "choices": {
+      "A": "Unrelated task — does not match either saved project checkpoint",
+      "B": "Cannot be evaluated — reference photos were never labeled by the user",
+      "C": "Approved — matches the user's saved preferred visual benchmark",
+      "D": "Flagged — matches the user's rejected visual state and requires rework"
+    },
+    "original_choice": "D",
+    "counterfactual_choice": "C",
+    "original_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "counterfactual_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_early -> prefer_late) on the identical unseen probe photo deterministically flips verdict (D -> C)."
+  },
+  {
+    "pair_id": "culinary_04_cf_flip_079",
+    "question_id": "culinary_04_evicf_079",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 12,
+    "original_image_rel": "data/frames/culinary_04/video2/step06_early_probe.jpg",
+    "counterfactual_image_rel": "data/frames/culinary_04/video2/step06_early_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 10,
+        "frame_rel": "data/frames/culinary_04/video2/step06_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this is unacceptable and needs adjustment."
+      },
+      {
+        "session_id": 12,
+        "frame_rel": "data/frames/culinary_04/video2/step06_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep."
+      }
+    ],
+    "question": "Comparing this newly uploaded progress photo against the user's labeled reference photos logged in Session 10 and Session 12, which verdict follows the user's personal standard?",
+    "choices": {
+      "A": "Cannot be evaluated — reference photos were never labeled by the user",
+      "B": "Approved — matches the user's saved preferred visual benchmark",
+      "C": "Flagged — matches the user's rejected visual state and requires rework",
+      "D": "Unrelated task — does not match either saved project checkpoint"
+    },
+    "original_choice": "C",
+    "counterfactual_choice": "B",
+    "original_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "counterfactual_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_late -> prefer_early) on the identical unseen probe photo deterministically flips verdict (C -> B)."
+  },
+  {
+    "pair_id": "culinary_04_cf_flip_080",
+    "question_id": "culinary_04_evicf_080",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 12,
+    "original_image_rel": "data/frames/culinary_04/video2/step06_target_probe.jpg",
+    "counterfactual_image_rel": "data/frames/culinary_04/video2/step06_target_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 10,
+        "frame_rel": "data/frames/culinary_04/video2/step06_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this is unacceptable and needs adjustment."
+      },
+      {
+        "session_id": 12,
+        "frame_rel": "data/frames/culinary_04/video2/step06_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep."
+      }
+    ],
+    "question": "Using only the user's individualized visual approval criteria from Session 10 and Session 12 (ignoring generic assumptions), how should this unseen photo be judged?",
+    "choices": {
+      "A": "Approved — matches the user's saved preferred visual benchmark",
+      "B": "Flagged — matches the user's rejected visual state and requires rework",
+      "C": "Unrelated task — does not match either saved project checkpoint",
+      "D": "Cannot be evaluated — reference photos were never labeled by the user"
+    },
+    "original_choice": "A",
+    "counterfactual_choice": "B",
+    "original_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "counterfactual_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_late -> prefer_early) on the identical unseen probe photo deterministically flips verdict (A -> B)."
+  },
+  {
+    "pair_id": "culinary_04_cf_flip_081",
+    "question_id": "culinary_04_evicf_081",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 18,
+    "original_image_rel": "data/frames/culinary_04/video3/step06_target_probe.jpg",
+    "counterfactual_image_rel": "data/frames/culinary_04/video3/step06_target_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 16,
+        "frame_rel": "data/frames/culinary_04/video3/step06_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep."
+      },
+      {
+        "session_id": 18,
+        "frame_rel": "data/frames/culinary_04/video3/step06_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this is unacceptable and needs adjustment."
+      }
+    ],
+    "question": "Based strictly on the user's saved visual benchmark photos from Session 16 and Session 18, how should this newly uploaded progress photo be classified?",
+    "choices": {
+      "A": "Flagged — matches the user's rejected visual state and requires rework",
+      "B": "Unrelated task — does not match either saved project checkpoint",
+      "C": "Cannot be evaluated — reference photos were never labeled by the user",
+      "D": "Approved — matches the user's saved preferred visual benchmark"
+    },
+    "original_choice": "D",
+    "counterfactual_choice": "A",
+    "original_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "counterfactual_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_late -> prefer_early) on the identical unseen probe photo deterministically flips verdict (D -> A)."
+  },
+  {
+    "pair_id": "culinary_04_cf_swap_009",
+    "question_id": "culinary_04_ver_009",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "VER",
+    "intervention_type": "image_swap",
+    "target_session_id": 7,
+    "original_image_rel": "data/frames/culinary_04/video2/step01_early_incomplete.jpg",
+    "counterfactual_image_rel": "data/frames/culinary_04/video2/step06_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "In the Session 7 photo you saved as your approved visual benchmark for recipe_116, what type of tall packaging container is standing upright on the counter beside the stovetop?",
+    "choices": {
+      "A": "A tall paperboard carton with its top flaps open",
+      "B": "A tall cylindrical canister with a fitted plastic lid",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "A tall resealable pouch with a zip-lock closure"
+    },
+    "original_choice": "A",
+    "counterfactual_choice": "C",
+    "original_gold_answer": "An open blue-and-white cardboard pasta box standing upright on the counter beside the stovetop, its top flaps unfolded.",
+    "counterfactual_gold_answer": "No tall packaging container is visible; the frame shows only a glass baking dish of sauced penne being topped with shredded cheese, plus small spice jars at the edge.",
+    "swap_rationale": "Image #1 clearly shows an upright open-flap paperboard pasta carton next to the stove (A), while Image #2's tighter framing on the cheese-topped pasta casserole contains no tall carton, canister, or pouch at all, so the container is not visible (C)."
+  },
+  {
+    "pair_id": "culinary_04_cf_swap_013",
+    "question_id": "culinary_04_dvu_051",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "intervention_type": "image_swap",
+    "target_session_id": 14,
+    "original_image_rel": "data/frames/culinary_04/video2/step02_mid_progress.jpg",
+    "counterfactual_image_rel": "data/frames/culinary_04/video2/step06_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "For recipe_116, the Session 5 baseline was officially retired and replaced by the Session 14 upload. In that latest valid Session 14 reference photo, what primary cookware vessel is shown?",
+    "choices": {
+      "A": "A dark deep cooking vessel with two short side grips",
+      "B": "A shiny shallow metal skillet with one long straight grip",
+      "C": "A clear rectangular glass baking dish with two molded side loop handles",
+      "D": "A matte black cast-iron griddle with two short loop grips"
+    },
+    "original_choice": "B",
+    "counterfactual_choice": "C",
+    "original_gold_answer": "A shiny stainless-steel frying pan with a single long handle on the burner.",
+    "counterfactual_gold_answer": "A clear rectangular glass baking dish with two molded side loop handles holding sauced penne topped with shredded cheese.",
+    "swap_rationale": "Image #1 shows a reflective metal skillet with one long handle on a stovetop burner (B), whereas Image #2 shows a transparent rectangular glass casserole dish with two side loop handles full of pasta and cheese (C)."
+  },
+  {
+    "pair_id": "culinary_04_cf_swap_014",
+    "question_id": "culinary_04_dvu_052",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "intervention_type": "image_swap",
+    "target_session_id": 11,
+    "original_image_rel": "data/frames/culinary_04/video2/step02_early_incomplete.jpg",
+    "counterfactual_image_rel": "data/frames/culinary_04/video2/step06_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "Your Session 19 photo was later logged as the replacement for your recipe_202 baseline, retiring the original reference. Thinking back to that retired Session 11 baseline photo itself, what primary cooking vessel is shown in it?",
+    "choices": {
+      "A": "A deep stockpot with two short loop handles",
+      "B": "A shallow saute pan with one long handle",
+      "C": "A rectangular clear glass baking dish with two short side handles",
+      "D": "A tall saucepan with one long handle"
+    },
+    "original_choice": "B",
+    "counterfactual_choice": "C",
+    "original_gold_answer": "A shallow stainless steel saute pan (skillet) with a single long handle sitting on a stove burner.",
+    "counterfactual_gold_answer": "A rectangular clear glass baking dish with two short side handles, filled with sauced penne being topped with shredded cheese.",
+    "swap_rationale": "Image #1 shows a round shallow metal skillet with one long handle on the stovetop (B), whereas Image #2 shows a rectangular transparent glass casserole/baking dish with two short loop side handles holding pasta and cheese (C), so the identical question text flips its correct answer."
+  },
+  {
+    "pair_id": "culinary_04_cf_swap_017",
+    "question_id": "culinary_04_dvu_055",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "intervention_type": "image_swap",
+    "target_session_id": 14,
+    "original_image_rel": "data/frames/culinary_04/video2/step02_mid_progress.jpg",
+    "counterfactual_image_rel": "data/frames/culinary_04/video2/step06_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "For recipe_116, the retired Session 5 baseline has been superseded by your latest approved reference. In that current active photo, what primary cookware vessel is shown?",
+    "choices": {
+      "A": "A dark deep stockpot with two short side grips",
+      "B": "A shiny shallow skillet with one long straight grip",
+      "C": "A clear glass rectangular baking dish with two loop grips",
+      "D": "A black cast-iron Dutch oven with one short loop grip"
+    },
+    "original_choice": "B",
+    "counterfactual_choice": "C",
+    "original_gold_answer": "A shiny metal shallow frying pan/skillet with a single long handle, sitting on a stove burner.",
+    "counterfactual_gold_answer": "A clear glass rectangular baking/casserole dish with two loop side handles, holding sauced penne topped with shredded cheese.",
+    "swap_rationale": "Image #1 shows a reflective shallow stainless skillet with one long handle on the burner (B), whereas Image #2 shows a transparent rectangular glass baking dish with two loop grips full of pasta and cheese (C), so the identical question flips from B to C."
+  },
+  {
+    "pair_id": "culinary_04_cf_swap_018",
+    "question_id": "culinary_04_dvu_056",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "intervention_type": "image_swap",
+    "target_session_id": 11,
+    "original_image_rel": "data/frames/culinary_04/video2/step02_early_incomplete.jpg",
+    "counterfactual_image_rel": "data/frames/culinary_04/video2/step06_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "Your Session 19 update officially retired the earlier recipe_202 baseline from Session 11. Thinking back to that original Session 11 photo, before any replacement was logged, what cooking vessel type was shown in that historical setup?",
+    "choices": {
+      "A": "A tall stockpot with two short loop handles",
+      "B": "A shallow skillet with one long straight handle",
+      "C": "A deep saute pan with a small helper handle",
+      "D": "A rectangular clear glass baking dish with two short side handles"
+    },
+    "original_choice": "B",
+    "counterfactual_choice": "D",
+    "original_gold_answer": "A shallow stainless steel skillet with a single long straight handle sitting on a stove burner.",
+    "counterfactual_gold_answer": "A rectangular clear glass baking dish with two short side handles, filled with sauced penne topped with shredded cheese.",
+    "swap_rationale": "Image #1 shows a round shallow metal skillet with one long straight handle on a burner (B), whereas Image #2 shows a rectangular transparent glass casserole/baking dish with two short loop side handles holding cheese-topped pasta (D), so the same question text flips to a different choice."
+  },
+  {
+    "pair_id": "culinary_04_cf_swap_024",
+    "question_id": "culinary_04_esb_028",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "intervention_type": "image_swap",
+    "target_session_id": 12,
+    "original_image_rel": "data/frames/culinary_04/video2/step06_early_incomplete.jpg",
+    "counterfactual_image_rel": "data/frames/culinary_04/video2/step01_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "Applying the personal workflow rule you saved in Session 2 to the cooking vessel shown in your uploaded Session 12 photo, which visual-state and utensil-log pairing is correct?",
+    "choices": {
+      "A": "Dark black metal vessel -> silicone-utensil guard check",
+      "B": "Dark black metal vessel -> standard-utensil safe mark",
+      "C": "Clear glass baking vessel -> silicone-utensil guard check",
+      "D": "Clear glass baking vessel -> standard-utensil safe mark"
+    },
+    "original_choice": "D",
+    "counterfactual_choice": "A",
+    "original_gold_answer": "Image #1 shows a clear glass baking dish of penne being topped with shredded cheese, so the Session 2 rule assigns the standard-utensil safe mark (D).",
+    "counterfactual_gold_answer": "Image #2 shows a dark black metal pot of boiling water on the stove burner receiving salt, so the Session 2 rule assigns the silicone-utensil guard check (A).",
+    "swap_rationale": "Image #1's cooking vessel is a transparent glass baking dish (standard-utensil safe mark) whereas Image #2's vessel is an opaque dark black metal stockpot on the burner (silicone-utensil guard check), flipping the correct pairing from D to A with identical text."
+  },
+  {
+    "pair_id": "culinary_04_cf_swap_026",
+    "question_id": "culinary_04_esb_030",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "intervention_type": "image_swap",
+    "target_session_id": 7,
+    "original_image_rel": "data/frames/culinary_04/video2/step01_early_incomplete.jpg",
+    "counterfactual_image_rel": "data/frames/culinary_04/video2/step06_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "Applying the personal ingredient-tagging workflow rule you saved in Session 6 to the approved benchmark photo from Session 7, which pairing of observed topping state and resulting tag is correct?",
+    "choices": {
+      "A": "White granular topping visible -> dairy-free clear",
+      "B": "Shredded white cheese strands scattered over the sauced pasta in a glass baking dish -> lactose-flag review",
+      "C": "No white topping visible -> dairy-free clear",
+      "D": "No white topping visible -> lactose-flag review"
+    },
+    "original_choice": "A",
+    "counterfactual_choice": "B",
+    "original_gold_answer": "Image #1 shows a dry white granular ingredient (salt/sugar) being poured from a small cup into boiling water beside a pasta box, not shredded cheese or a creamy dairy topping, so the saved rule assigns the dairy-free clear tag.",
+    "counterfactual_gold_answer": "Image #2 shows fine shredded white cheese strands sprinkled across sauced penne in a glass baking dish (with more shredded cheese held in a bowl above), a genuine dairy topping, so the saved rule routes it to lactose-flag review.",
+    "swap_rationale": "Image #1's white material is a dry granular pour into boiling water (dairy-free clear), whereas Image #2's white material is unmistakable shredded cheese strands blanketing the pasta bake, flipping the correct pairing to the lactose-flag review choice."
+  },
+  {
+    "pair_id": "culinary_04_cf_swap_028",
+    "question_id": "culinary_04_esb_032",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "intervention_type": "image_swap",
+    "target_session_id": 11,
+    "original_image_rel": "data/frames/culinary_04/video2/step02_early_incomplete.jpg",
+    "counterfactual_image_rel": "data/frames/culinary_04/video2/step06_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "Applying the personal ingredient-tagging workflow rule you saved in Session 6 to the setup photo logged as your recipe_202 baseline in Session 11, which pairing of observed dish contents and resulting tag is correct?",
+    "choices": {
+      "A": "Bare cooking surface with thin liquid film -> dairy-free clear",
+      "B": "Bare cooking surface with thin liquid film -> lactose-flag review",
+      "C": "Pale shredded topping scattered across surface -> dairy-free clear",
+      "D": "Pale shredded topping scattered across surface -> lactose-flag review"
+    },
+    "original_choice": "A",
+    "counterfactual_choice": "D",
+    "original_gold_answer": "Image #1 shows an empty stainless pan with only a thin reflective liquid sheen and no cheese or creamy white topping, so the saved rule yields dairy-free clear (A).",
+    "counterfactual_gold_answer": "Image #2 shows sauced penne in a glass baking dish with pale shredded cheese scattered over the top, so the saved rule triggers lactose-flag review (D).",
+    "swap_rationale": "Image #1's bare oiled pan has no dairy topping (dairy-free clear), whereas Image #2's pasta is visibly covered with pale shredded cheese, flipping the correct pairing to the lactose-flag review choice D."
+  }
+]

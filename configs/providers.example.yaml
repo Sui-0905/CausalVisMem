@@ -1,0 +1,123 @@
+# Copy this file to providers.yaml (gitignored) and set environment variables for the keys you activate.
+# All providers use standard OpenAI-compatible Chat Completions APIs.
+# Cross-family separation prevents generator-solver-judge self-bias (Ground Truth First protocol).
+#
+# TIP FOR YOUR 3x GOOGLE AI PRO ACCOUNTS:
+#   Go to https://aistudio.google.com/apikey in each of your 3 Google accounts and create an API key.
+#   Set GEMINI_API_KEY_1, GEMINI_API_KEY_2, GEMINI_API_KEY_3 (or comma-separated GEMINI_API_KEY).
+#   The router automatically round-robins across all 3 keys, paces RPM per key, and fails over on 429!
+
+providers:
+  google_ai_studio:
+    # Google AI Studio OpenAI-compatible endpoint (supports 3x multi-key rotation & 429 auto-failover!)
+    # Free tier: $0.00/M (subject to per-key RPM/RPD caps; 3 keys = 3x quota!)
+    # Paid tier: gemini-2.5-flash ~$0.15/$0.60, gemini-2.5-flash-lite ~$0.10/$0.40
+    base_url: "https://generativelanguage.googleapis.com/v1beta/openai/"
+    api_key_envs:
+      - "GEMINI_API_KEY_1"
+      - "GEMINI_API_KEY_2"
+      - "GEMINI_API_KEY_3"
+      - "GEMINI_API_KEY_4"
+      - "GEMINI_API_KEY"
+    concurrency_per_key: 2
+    rpm_per_key: 12              # Free-tier Flash-Lite allows 15 RPM / 500 RPD per key (4 keys => 48+ RPM / 2,000 RPD!)
+    models:
+      gemini-3.5-flash-lite:  { input_per_m: 0.00, output_per_m: 0.00, vision: true }
+      gemini-3.1-flash-lite:  { input_per_m: 0.00, output_per_m: 0.00, vision: true }
+      gemini-3-flash:         { input_per_m: 0.00, output_per_m: 0.00, vision: true }
+      gemini-2.5-flash-lite:  { input_per_m: 0.00, output_per_m: 0.00, vision: true }
+      gemini-2.5-flash:       { input_per_m: 0.00, output_per_m: 0.00, vision: true }
+      gemini-2.5-pro:         { input_per_m: 0.00, output_per_m: 0.00, vision: true }
+
+  bailian:
+    # 阿里云百炼 DashScope (新用户各主力模型通常送 100 万免费 Token，90 天有效)
+    base_url: "https://dashscope.aliyuncs.com/compatible-mode/v1"
+    api_key_env: "DASHSCOPE_API_KEY"
+    max_concurrency: 8
+    models:
+      qwen3-vl-plus:   { input_per_m: 0.25, output_per_m: 1.00, vision: true }
+      qwen3-vl-flash:  { input_per_m: 0.05, output_per_m: 0.20, vision: true }
+      qwen-plus:       { input_per_m: 0.11, output_per_m: 0.28, vision: false }
+
+  zhipu:
+    # 智谱 BigModel 开放平台 (glm-4v-flash 官方永久免费多模态视觉 API!)
+    base_url: "https://open.bigmodel.cn/api/paas/v4"
+    api_key_env: "ZHIPU_API_KEY"
+    max_concurrency: 5
+    models:
+      glm-4v-flash:    { input_per_m: 0.00, output_per_m: 0.00, vision: true }
+
+  agnes:
+    # Agnes AI 免费 OpenAI 兼容 API (https://platform.agnes-ai.com/)
+    # 极适合拿来免费跑大批量文本对话渲染与 Gate-2/3a 盲测过滤（论文主表评测基线仍用官方可复现权重）
+    base_url: "https://apihub.agnes-ai.com/v1"
+    api_key_env: "AGNES_API_KEY"
+    max_concurrency: 6
+    models:
+      agnes-2.5-flash:     { input_per_m: 0.00, output_per_m: 0.00, vision: true }
+      agnes-3.0-flash:     { input_per_m: 0.00, output_per_m: 0.00, vision: true }
+      agnes-2.5-pro-alpha: { input_per_m: 0.00, output_per_m: 0.00, vision: true }
+
+  deepseek:
+    # DeepSeek 官方 API (闲时 02:00-08:00 极低价，缓存命中 ¥0.02-0.04/M)
+    base_url: "https://api.deepseek.com/v1"
+    api_key_env: "DEEPSEEK_API_KEY"
+    max_concurrency: 10
+    models:
+      deepseek-chat:   { input_per_m: 0.14, output_per_m: 0.56, vision: false }
+
+  siliconflow:
+    # 硅基流动 (微信/支付宝按量充值，托管 Qwen-VL / DeepSeek / InternVL)
+    base_url: "https://api.siliconflow.cn/v1"
+    api_key_env: "SILICONFLOW_API_KEY"
+    max_concurrency: 8
+    models:
+      Qwen/Qwen2.5-VL-72B-Instruct: { input_per_m: 0.55, output_per_m: 1.65, vision: true }
+      deepseek-ai/DeepSeek-V3:      { input_per_m: 0.28, output_per_m: 1.10, vision: false }
+
+  openrouter:
+    # OpenRouter (极低价欧美跨家族评测基线：Llama-4-Scout ~$0.10/$0.30, GPT-4.1-mini ~$0.40/$1.60)
+    base_url: "https://openrouter.ai/api/v1"
+    api_key_env: "OPENROUTER_API_KEY"
+    max_concurrency: 8
+    models:
+      meta-llama/llama-4-scout:     { input_per_m: 0.10, output_per_m: 0.30, vision: true }
+      google/gemini-2.5-flash:      { input_per_m: 0.15, output_per_m: 0.60, vision: true }
+      openai/gpt-4.1-mini:          { input_per_m: 0.40, output_per_m: 1.60, vision: true }
+
+  gptsapi:
+    # 你现有的 gptsapi.net 中转站 (可直接复用 OPENAI_API_KEY，建议仅作评测基线/二次校验，省余额)
+    base_url: "https://api.gptsapi.net/v1"
+    api_key_env: "OPENAI_API_KEY"
+    max_concurrency: 6
+    models:
+      gpt-4.1-mini:     { input_per_m: 0.40, output_per_m: 1.60, vision: true }
+      gpt-5.4-mini:     { input_per_m: 0.50, output_per_m: 2.00, vision: true }
+      gemini-2.5-flash: { input_per_m: 0.15, output_per_m: 0.60, vision: true }
+
+  local_vllm:
+    # 可选：AutoDL 单卡 RTX 4090 (¥2/小时) 本地部署开源 VLM，几乎零成本刷全量评测
+    base_url: "http://127.0.0.1:8000/v1"
+    api_key_env: "VLLM_API_KEY"
+    max_concurrency: 16
+    models:
+      Qwen3-VL-8B-Instruct: { input_per_m: 0.00, output_per_m: 0.00, vision: true }
+
+# ==============================================================================
+# Role-based Cross-Family Routing (Recommended Ultra-Low-Cost Stack!)
+# ==============================================================================
+# Default below prioritizes your 3x FREE Google AI Studio keys + Zhipu FREE + DeepSeek/Bailian:
+#   - Visual extraction & QA generation: Google Gemini-2.5-Flash (3-key pool, FREE!)
+#   - Dialogue rendering & Blind Gate & Judge: DeepSeek-Chat (different family!) OR Bailian Qwen-Plus (1M FREE)
+#   - Arm-3 Captioning: Zhipu glm-4v-flash (permanently FREE!)
+#   - Secondary Verification & Cross-Family Eval: Bailian Qwen3-VL-Plus + gptsapi GPT-4.1-mini + OpenRouter Llama-4-Scout
+roles:
+  vision_extractor:  { provider: "google_ai_studio", model: "gemini-2.5-flash" }
+  dialogue_renderer: { provider: "deepseek",         model: "deepseek-chat" }
+  qa_generator:      { provider: "google_ai_studio", model: "gemini-2.5-flash" }
+  captioner:         { provider: "zhipu",            model: "glm-4v-flash" }
+  blind_gate:        { provider: "deepseek",         model: "deepseek-chat" }
+  oracle_gate:       { provider: "google_ai_studio", model: "gemini-2.5-flash" }
+  prior_gate:        { provider: "google_ai_studio", model: "gemini-2.5-flash" }
+  judge_primary:     { provider: "deepseek",         model: "deepseek-chat" }
+  judge_secondary:   { provider: "bailian",          model: "qwen-plus" }

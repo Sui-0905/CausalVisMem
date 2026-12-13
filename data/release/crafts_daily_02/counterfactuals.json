@@ -1,0 +1,251 @@
+[
+  {
+    "pair_id": "crafts_daily_02_cf_flip_073",
+    "question_id": "crafts_daily_02_evicf_073",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 4,
+    "original_image_rel": "data/frames/crafts_daily_02/video1/step02_early_probe.jpg",
+    "counterfactual_image_rel": "data/frames/crafts_daily_02/video1/step02_early_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 2,
+        "frame_rel": "data/frames/crafts_daily_02/video1/step02_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep."
+      },
+      {
+        "session_id": 4,
+        "frame_rel": "data/frames/crafts_daily_02/video1/step02_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this needs rework and does not match my target."
+      }
+    ],
+    "question": "Comparing this newly uploaded progress photo against the user's labeled reference photos logged in Session 2 and Session 4, which verdict follows the user's personal standard?",
+    "choices": {
+      "A": "Flagged — matches the user's rejected visual state and requires rework",
+      "B": "Unrelated task — does not match either saved project checkpoint",
+      "C": "Cannot be evaluated — reference photos were never labeled by the user",
+      "D": "Approved — matches the user's saved preferred visual benchmark"
+    },
+    "original_choice": "D",
+    "counterfactual_choice": "A",
+    "original_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "counterfactual_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_early -> prefer_late) on the identical unseen probe photo deterministically flips verdict (D -> A)."
+  },
+  {
+    "pair_id": "crafts_daily_02_cf_flip_074",
+    "question_id": "crafts_daily_02_evicf_074",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 8,
+    "original_image_rel": "data/frames/crafts_daily_02/video1/step03_early_probe.jpg",
+    "counterfactual_image_rel": "data/frames/crafts_daily_02/video1/step03_early_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 6,
+        "frame_rel": "data/frames/crafts_daily_02/video1/step03_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep."
+      },
+      {
+        "session_id": 8,
+        "frame_rel": "data/frames/crafts_daily_02/video1/step03_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this is unacceptable and needs adjustment."
+      }
+    ],
+    "question": "Using only the user's individualized visual approval criteria from Session 6 and Session 8 (ignoring generic assumptions), how should this unseen photo be judged?",
+    "choices": {
+      "A": "Unrelated task — does not match either saved project checkpoint",
+      "B": "Cannot be evaluated — reference photos were never labeled by the user",
+      "C": "Approved — matches the user's saved preferred visual benchmark",
+      "D": "Flagged — matches the user's rejected visual state and requires rework"
+    },
+    "original_choice": "D",
+    "counterfactual_choice": "C",
+    "original_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "counterfactual_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_late -> prefer_early) on the identical unseen probe photo deterministically flips verdict (D -> C)."
+  },
+  {
+    "pair_id": "crafts_daily_02_cf_flip_077",
+    "question_id": "crafts_daily_02_evicf_077",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 15,
+    "original_image_rel": "data/frames/crafts_daily_02/video3/step02_target_probe.jpg",
+    "counterfactual_image_rel": "data/frames/crafts_daily_02/video3/step02_target_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 13,
+        "frame_rel": "data/frames/crafts_daily_02/video3/step02_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep."
+      },
+      {
+        "session_id": 15,
+        "frame_rel": "data/frames/crafts_daily_02/video3/step02_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this needs rework and does not match my target."
+      }
+    ],
+    "question": "Using only the user's individualized visual approval criteria from Session 13 and Session 15 (ignoring generic assumptions), how should this unseen photo be judged?",
+    "choices": {
+      "A": "Flagged — matches the user's rejected visual state and requires rework",
+      "B": "Unrelated task — does not match either saved project checkpoint",
+      "C": "Cannot be evaluated — reference photos were never labeled by the user",
+      "D": "Approved — matches the user's saved preferred visual benchmark"
+    },
+    "original_choice": "A",
+    "counterfactual_choice": "D",
+    "original_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "counterfactual_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_early -> prefer_late) on the identical unseen probe photo deterministically flips verdict (A -> D)."
+  },
+  {
+    "pair_id": "crafts_daily_02_cf_swap_003",
+    "question_id": "crafts_daily_02_ver_003",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "intervention_type": "image_swap",
+    "target_session_id": 2,
+    "original_image_rel": "data/frames/crafts_daily_02/video1/step02_target_complete.jpg",
+    "counterfactual_image_rel": "data/frames/crafts_daily_02/video1/step06_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "In the Session 2 checkpoint photo from your MakePaperWindMill project, how is the hand on the right side of the frame positioned relative to the red paper?",
+    "choices": {
+      "A": "Right hand steadying the paper edge with fingertips",
+      "B": "Left hand steadying the paper edge with fingertips",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "Right hand holding a thin wooden stick beside the folded red pinwheel"
+    },
+    "original_choice": "A",
+    "counterfactual_choice": "D",
+    "original_gold_answer": "In Image #1, the right-side hand presses and steadies the flat red paper's edge with its fingertips while scissors cut along it.",
+    "counterfactual_gold_answer": "In Image #2, the right-side hand grips a thin wooden stick (dowel) held vertically beside the already-folded red pinwheel; it touches no paper edge.",
+    "swap_rationale": "Image #1 shows the right hand's fingertips steadying the flat red sheet during cutting (A), whereas Image #2 shows that same right-side hand holding a wooden stick next to the completed folded pinwheel with no paper-edge contact (refined D)."
+  },
+  {
+    "pair_id": "crafts_daily_02_cf_swap_004",
+    "question_id": "crafts_daily_02_ver_004",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "intervention_type": "image_swap",
+    "target_session_id": 3,
+    "original_image_rel": "data/frames/crafts_daily_02/video1/step01_mid_progress.jpg",
+    "counterfactual_image_rel": "data/frames/crafts_daily_02/video1/step06_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "In the Session 3 checkpoint photo from 2025-03-26, what is the physical shape state of the red paper sheet on the work surface?",
+    "choices": {
+      "A": "Lying completely flat as an uncreased full square sheet",
+      "B": "Creased over into a three-sided pointed wedge form",
+      "C": "Cut at the corners and folded inward into a four-bladed pinwheel shape with its points gathered at a pinned center",
+      "D": "Cut apart into several thin equal-length straight strips"
+    },
+    "original_choice": "B",
+    "counterfactual_choice": "C",
+    "original_gold_answer": "The red sheet is creased diagonally into a single triangular, pointed wedge held flat under both hands.",
+    "counterfactual_gold_answer": "The red paper is now a four-bladed pinwheel: corner cuts folded to the middle and secured with a pin, held beside a wooden stick.",
+    "swap_rationale": "Image #1 shows the red paper only creased into a plain pointed triangular wedge, whereas Image #2 shows the same paper cut and folded into a four-pointed pinwheel with a pinned center, so the identical question flips from B to C."
+  },
+  {
+    "pair_id": "crafts_daily_02_cf_swap_007",
+    "question_id": "crafts_daily_02_ver_007",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "intervention_type": "image_swap",
+    "target_session_id": 6,
+    "original_image_rel": "data/frames/crafts_daily_02/video1/step03_early_incomplete.jpg",
+    "counterfactual_image_rel": "data/frames/crafts_daily_02/video1/step06_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "In the Session 6 photo from your Day 49 windmill paper-craft checkpoint, what is the current physical state of the red paper sheet's edges?",
+    "choices": {
+      "A": "All four corners folded inward to the center and pinned, forming a closed pinwheel shape",
+      "B": "One edge partly turned inward, remaining edges still flat",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "Every edge still completely flat and untouched"
+    },
+    "original_choice": "B",
+    "counterfactual_choice": "A",
+    "original_gold_answer": "Only one edge of the red sheet is partially turned inward while the rest stays flat (early incomplete fold).",
+    "counterfactual_gold_answer": "All four corners are folded into the center and pinned with a fastener, forming a completed pinwheel held beside a wooden stick.",
+    "swap_rationale": "Image #1 shows a single diagonal fold on an otherwise flat red sheet (B), whereas Image #2 shows all four corners curled into the center and pinned into a finished pinwheel (A)."
+  },
+  {
+    "pair_id": "crafts_daily_02_cf_swap_015",
+    "question_id": "crafts_daily_02_ver_015",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "intervention_type": "image_swap",
+    "target_session_id": 12,
+    "original_image_rel": "data/frames/crafts_daily_02/video2/step03_early_incomplete.jpg",
+    "counterfactual_image_rel": "data/frames/crafts_daily_02/video2/step01_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "In the Session 12 practice photo for the MakeFlowerCrown project, how are the separate floral component groups laid out on the work surface?",
+    "choices": {
+      "A": "Stacked in one overlapping pile at the center",
+      "B": "Laid side by side in a row spanning the surface",
+      "C": "Grouped in a tight ring around the center point",
+      "D": "Not visible or occluded in the uploaded photo"
+    },
+    "original_choice": "B",
+    "counterfactual_choice": "D",
+    "original_gold_answer": "Red blooms, purple sprigs, and wired bud stems appear as separate groups laid left-to-right across the white work surface.",
+    "counterfactual_gold_answer": "The floral component groups are not clearly visible; the frame is a faded title card with line-art florals and obscured background items.",
+    "swap_rationale": "Image #1 clearly shows distinct floral groups arranged side by side, while Image #2 is an intro/title overlay where the actual component layout is washed out and not discernible."
+  },
+  {
+    "pair_id": "crafts_daily_02_cf_swap_017",
+    "question_id": "crafts_daily_02_ver_017",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "intervention_type": "image_swap",
+    "target_session_id": 14,
+    "original_image_rel": "data/frames/crafts_daily_02/video2/step02_mid_progress.jpg",
+    "counterfactual_image_rel": "data/frames/crafts_daily_02/video2/step05_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "In the Session 14 photo from the MakeFlowerCrown mastery session, what specific hand operation is being performed on the crown's base frame?",
+    "choices": {
+      "A": "Wrapping green floral tape around the base loop to secure added flowers",
+      "B": "Twisting the cut wire ends together by hand",
+      "C": "Trimming excess stem length with the yellow scissors",
+      "D": "Not visible or occluded in the uploaded photo"
+    },
+    "original_choice": "B",
+    "counterfactual_choice": "A",
+    "original_gold_answer": "The hands are twisting the bare cut wire ends together to close the crown's base loop (Step 2).",
+    "counterfactual_gold_answer": "The hands are wrapping green floral tape around the leafy base frame to secure added flower stems (Step 6).",
+    "swap_rationale": "Image #1 shows a bare wire loop being twisted closed by both hands with no tape in use, while Image #2 shows a green-taped, foliage-covered crown with a long tape strip being wound around it to attach flowers, so the correct operation flips from B to A."
+  },
+  {
+    "pair_id": "crafts_daily_02_cf_swap_024",
+    "question_id": "crafts_daily_02_dvu_052",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "intervention_type": "image_swap",
+    "target_session_id": 13,
+    "original_image_rel": "data/frames/crafts_daily_02/video3/step02_target_complete.jpg",
+    "counterfactual_image_rel": "data/frames/crafts_daily_02/video3/step06_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "Before the later approved benchmark replaced and retired it, what was the hue of the beverage inside the vessel in the Session 13 baseline photo from 2025-06-28?",
+    "choices": {
+      "A": "A pale, muted light-green shade",
+      "B": "A deep, vibrant saturated green shade",
+      "C": "A warm golden-yellow amber shade",
+      "D": "A dark reddish-brown earthy shade"
+    },
+    "original_choice": "B",
+    "counterfactual_choice": "A",
+    "original_gold_answer": "B — the retired Session 13 baseline bowl held a deep, vibrant saturated green beverage.",
+    "counterfactual_gold_answer": "A — the swapped same-procedure photo shows only a pale, muted light-green beverage in the bowl.",
+    "swap_rationale": "Image #1's bowl contains an intensely saturated vivid green liquid (B), whereas Image #2's bowl holds a noticeably paler, washed-out light-green liquid against the bright tea foliage (A), so the identical question flips its correct hue choice."
+  }
+]

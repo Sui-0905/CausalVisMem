@@ -1,0 +1,2759 @@
+[
+  {
+    "question_id": "crafts_daily_02_ver_002",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      1
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video1/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 1 baseline photo for your MakePaperWindMill project, what piece of jewelry is worn on the hand resting on the paper?",
+    "choices": {
+      "A": "A silver band on the left index finger",
+      "B": "A gold band on the left ring finger",
+      "C": "A copper band on the right thumb",
+      "D": "A beaded bracelet on the right wrist"
+    },
+    "correct_choice": "B",
+    "gold_answer": "A plain gold band is worn on the ring finger of the left hand.",
+    "atomic_nuggets": [
+      "The only jewelry visible is a single plain gold-colored band",
+      "It sits on the ring finger of the left hand pressing the paper"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0909,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_ver_005",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "color",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      4
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video1/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 4 photo saved as your approved MakePaperWindMill benchmark, what is the color of the flat paper sheet being worked on?",
+    "choices": {
+      "A": "Bright red",
+      "B": "Deep navy blue",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "Pale mint green"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The flat paper sheet shown in the Session 4 benchmark photo is bright red.",
+    "atomic_nuggets": [
+      "The paper sheet's color is bright red.",
+      "The sheet is a single solid-colored square piece."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.5714,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_ver_006",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "spatial",
+    "difficulty": "hard",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      5
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video2/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 5 baseline photo for MakeFlowerCrown, how are the crafting tools and tape positioned relative to the foliage stems on the work table?",
+    "choices": {
+      "A": "Tools and tape grouped on the left, foliage stems on the right",
+      "B": "Foliage stems grouped on the left, tools and tape on the right",
+      "C": "Tools and tape along the top edge, foliage stems along the bottom",
+      "D": "Foliage stems along the top edge, tools and tape along the bottom"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The scissors, floral tape roll, and wire spool sit together on the left side of the table while the fake greenery and flower stems occupy the right side.",
+    "atomic_nuggets": [
+      "Scissors, green floral tape roll, and wire spool cluster on the left of the table",
+      "Fake greenery and flower stems lie on the right side of the table"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2143,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_ver_008",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "spatial",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      6
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video1/step03_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 6 photo from your Day 49 windmill paper-craft checkpoint, how many of your hands are in contact with the red paper sheet?",
+    "choices": {
+      "A": "One hand in contact with the red paper (gripping the folded pinwheel while the other hand holds a wooden stick)",
+      "B": "Two hands resting on the red paper sheet",
+      "C": "Three hands resting on the red paper sheet",
+      "D": "No hands resting on the red paper sheet"
+    },
+    "correct_choice": "B",
+    "gold_answer": "Both of the crafter's hands are placed flat on the red paper, pressing it down against the white surface.",
+    "atomic_nuggets": [
+      "Two hands are simultaneously in contact with the red paper",
+      "Both palms press the sheet flat against the white work surface"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.5,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_ver_009",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "action_stage",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      7
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video2/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 7 photo saved as your approved MakeFlowerCrown benchmark, which craft preparation stage is depicted?",
+    "choices": {
+      "A": "Sorting and laying out loose leafy plant stems",
+      "B": "Weaving a finished circular floral headband base",
+      "C": "Adding various flowers throughout the crown and securing them with floral tape",
+      "D": "Not visible or occluded in the uploaded photo"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The benchmark shows the early preparation stage of sorting and laying out loose leafy foliage stems before any binding.",
+    "atomic_nuggets": [
+      "Loose leafy foliage stems are spread out on the work surface",
+      "No bound crown base or trimmed blooms appear yet"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.4706,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_ver_011",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      9
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video2/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 9 practice-round photo from 2025-05-23, what is the physical state of the botanical pieces on the white work surface?",
+    "choices": {
+      "A": "Loose greenery and flower sprigs laid flat separately",
+      "B": "Greenery and blooms already fastened into a closed loop",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "Greenery and blooms partly joined into an open arc held in the hands while loose sprigs remain on the table"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The fake greenery and flower sprigs lie loose and spread out flat on the table, not yet joined into a crown.",
+    "atomic_nuggets": [
+      "Botanical pieces are separate loose sprigs spread flat on the white tabletop",
+      "No assembled or closed crown loop exists yet in this rejected practice state"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.4706,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_ver_012",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      10
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video2/step03_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 10 photo saved as your approved MakeFlowerCrown benchmark, which combination of botanical material types is laid out on the work surface?",
+    "choices": {
+      "A": "Fresh-cut garden roses with soft green leaf sprigs",
+      "B": "Dried wheat ears with brown seed pods only",
+      "C": "Assorted artificial blooms with purple clustered sprigs and dried tan accents",
+      "D": "Uniform silk ribbon loops with matching fabric leaves"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The layout mixes varied artificial blooms (red-orange and deep crimson) with purple clustered sprigs on green stems plus dried tan wheat-like accents.",
+    "atomic_nuggets": [
+      "Multiple distinct bloom types appear together: a red-orange rose-like head, deep crimson multi-petal blossoms, and small purple clustered sprigs.",
+      "Dried tan wheat-like stalks and brown spiky seed pods sit alongside the greener leafy stems, giving a mixed-material assortment."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1795,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_ver_014",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "color",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      11
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video2/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 11 photo from 2025-06-09, logged as your initial preparation checkpoint for the MakeMatchaTea project, what color is the short-sleeved top worn by the person seated at the table?",
+    "choices": {
+      "A": "A plain black short-sleeved cotton top",
+      "B": "A plain white short-sleeved cotton top",
+      "C": "A sage green short-sleeved cotton top",
+      "D": "A dusty pink short-sleeved cotton top"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The person is wearing a plain white short-sleeved t-shirt with a small floral graphic on the chest.",
+    "atomic_nuggets": [
+      "Top color in the Session 11 preparation photo is white",
+      "The white tee carries a small rose/floral print near the left chest"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1667,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_ver_016",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "physical_state",
+    "difficulty": "easy",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video3/step02_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 13 photo of your MakeMatchaTea practice setup, what is the physical state and fill level of the mixture inside the vessel?",
+    "choices": {
+      "A": "Dry loose powder resting at the bottom",
+      "B": "Thick stiff paste mounded above the rim",
+      "C": "Foamy green mixture filled near the top",
+      "D": "Clear pale broth settled halfway up"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The vessel holds a foamy, aerated green matcha mixture filled nearly to the top.",
+    "atomic_nuggets": [
+      "Mixture surface is foamy and aerated rather than dry or pasty",
+      "Fill level reaches nearly to the vessel's rim"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1667,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_ver_018",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "color",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video3/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 15 photo saved as your approved MakeMatchaTea visual benchmark, what hue does the liquid inside the dark bowl display?",
+    "choices": {
+      "A": "A pale straw-yellow tint with a clear surface",
+      "B": "A vivid grassy green tone with light foam",
+      "C": "A deep amber-brown tone with a glossy surface",
+      "D": "A milky off-white tone with a smooth surface"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The liquid in the dark bowl is a vivid grassy green with patches of light foam on its surface.",
+    "atomic_nuggets": [
+      "Liquid hue in the Session 15 benchmark bowl is vivid grassy green",
+      "Light foam patches sit atop the green liquid surface"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2222,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_ver_019",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "spatial",
+    "difficulty": "easy",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      16
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video3/step06_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 16 photo from the MakeMatchaTea project, what fills the background behind the hands and the bowl?",
+    "choices": {
+      "A": "Dense rows of bright green leafy plants outdoors",
+      "B": "A pale wooden tabletop with scattered dry leaves",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "Wet mossy rocks and stones beneath shallow flowing stream water"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The background is filled with dense, bright green leafy tea plants growing outdoors.",
+    "atomic_nuggets": [
+      "Background consists of tightly packed vivid green foliage filling the entire frame",
+      "Setting is an outdoor cultivated green plantation rather than an indoor surface"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3333,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_ver_020",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      16
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video3/step06_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 16 photo from the MakeMatchaTea project, what is the physical state of the green liquid inside the dark bowl at the moment of capture?",
+    "choices": {
+      "A": "Dry powder still resting unmixed at the bottom",
+      "B": "Liquid mid-blend with the bamboo tool still engaged",
+      "C": "Fully finished froth with the tool lifted clear",
+      "D": "Settled clear liquid with no foam on top"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The green tea is captured mid-preparation, still being actively blended with the bamboo whisk held inside the bowl.",
+    "atomic_nuggets": [
+      "Bamboo whisk remains inside the bowl during capture",
+      "Green liquid is in an unfinished, mid-blend state"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2222,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_ver_022",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "color",
+    "difficulty": "easy",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video3/step06_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 18 photo saved as your approved MakeMatchaTea benchmark, what color is the prepared tea inside the dark bowl?",
+    "choices": {
+      "A": "A pale yellow with a golden tint",
+      "B": "A light green with a soft frothy surface",
+      "C": "A deep amber with a reddish brown tone",
+      "D": "A milky white with a creamy beige hue"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The tea in the dark bowl is a light green liquid with a softly frothed surface.",
+    "atomic_nuggets": [
+      "The prepared matcha appears light green in the bowl",
+      "The surface shows a soft froth from whisking"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.5556,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_ver_024",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "action_stage",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video2/step03_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 20 photo of your MakeFlowerCrown workspace, what preparation stage are the floral materials in?",
+    "choices": {
+      "A": "Sorted into separate piles by flower type",
+      "B": "Mixed together in one loose scattered heap",
+      "C": "Already wired and bound into crown sections",
+      "D": "Still bundled inside their original packaging"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The florals are pre-sorted into distinct separated clusters by type (purple lavender sprigs, purple bud stems, red blooms, green leaves) laid out on the white surface.",
+    "atomic_nuggets": [
+      "Purple lavender-like sprigs form one cluster, thin purple-bud wire stems another, with red flowers and green foliage kept apart at the edges",
+      "Materials are separated by type on the flat white workspace, not heaped together or yet assembled"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.4839,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_esb_025",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "action_stage",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      2,
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2 to the checkpoint photo uploaded in Session 3, which visual-state-to-tag pairing is correct for that Session 3 upload?",
+    "choices": {
+      "A": "Dry sheet being folded -> tag as dry-craft stage",
+      "B": "Dry sheet being folded -> tag as hydration/steep timing",
+      "C": "Liquid being poured over sheet -> tag as dry-craft stage",
+      "D": "Liquid being poured over sheet -> tag as hydration/steep timing"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 3 photo shows a dry paper sheet being folded with no moisture present, so under the saved rule it must be tagged as dry-craft stage.",
+    "atomic_nuggets": [
+      "Session 3 upload depicts dry folding of a paper sheet with no liquid, water, or steam visible",
+      "Saved two-branch rule assigns dry prep/folding photos the dry-craft stage tag"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1429,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_esb_026",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "color",
+    "difficulty": "hard",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      2,
+      6
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video1/step03_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2 to the paper sheet shown in your Session 6 windmill checkpoint photo, which visual-state and tag pairing is correct?",
+    "choices": {
+      "A": "Vibrant red paper sheet -> dry-craft stage",
+      "B": "Vibrant red paper sheet -> hydration/steep timing",
+      "C": "Pale blue paper sheet -> dry-craft stage",
+      "D": "Pale blue paper sheet -> hydration/steep timing"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 6 photo shows a vibrant red paper sheet with no moisture, so the Session 2 rule assigns the dry-craft stage tag.",
+    "atomic_nuggets": [
+      "Paper sheet in the Session 6 checkpoint is vibrant red.",
+      "Dry folding scene maps to the dry-craft stage tag under the Session 2 rule."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.375,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_esb_027",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      2,
+      9
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video2/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2 to the workspace photo uploaded in Session 9, which visual-state-to-tag pairing is correct for that checkpoint?",
+    "choices": {
+      "A": "Dry botanical prep on white surface -> dry-craft stage",
+      "B": "Dry botanical prep on white surface -> hydration/steep timing",
+      "C": "Visible water or pouring present -> dry-craft stage",
+      "D": "Visible water or pouring present -> hydration/steep timing"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 9 photo shows only dry stems, leaves and craft supplies spread on a white table with no liquid, water or steam, so the saved rule tags it as dry-craft stage.",
+    "atomic_nuggets": [
+      "No liquid, water or steam appears anywhere in the Session 9 workspace photo; all materials are dry.",
+      "Under the stored two-branch rule, a dry prep/folding photo maps to the dry-craft stage tag."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2353,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_esb_029",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      2,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video3/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2 to the visual state shown in your approved Session 15 benchmark photo, which pairing of observed condition and checkpoint tag is correct?",
+    "choices": {
+      "A": "Moisture visible in vessel -> hydration/steep timing tag",
+      "B": "Moisture visible in vessel -> dry-craft stage tag",
+      "C": "Dry contents only in vessel -> hydration/steep timing tag",
+      "D": "Dry contents only in vessel -> dry-craft stage tag"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 15 photo shows a dark vessel holding a frothy vibrant green liquid among wet stones, so the saved rule assigns the hydration/steep timing tag.",
+    "atomic_nuggets": [
+      "Session 15 vessel contains a vibrant green liquid with surface foam, indicating moisture",
+      "Saved rule maps visible liquid/water/steam to the hydration/steep timing tag"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_esb_030",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      7
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video2/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the materials actually shown in your approved Session 7 benchmark photo, which visual-state and log-tag pairing is correct?",
+    "choices": {
+      "A": "Green plant stems and leaves -> botanical-freshness check",
+      "B": "Green plant stems and leaves -> non-botanical item mark",
+      "C": "Flat paper craft pieces -> botanical-freshness check",
+      "D": "Flat paper craft pieces -> non-botanical item mark"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 7 photo shows green foliage stems and leaves, so under the saved rule it must be logged as a botanical-freshness check.",
+    "atomic_nuggets": [
+      "Session 7 frame contains green leafy plant stems rather than flat paper material",
+      "Saved rule maps visible leaves/stems/petals to a botanical-freshness check tag"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.125,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_esb_031",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      9
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video2/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the workspace photo uploaded in Session 9, which material-state observation and resulting log tag are correct?",
+    "choices": {
+      "A": "Green leaves and plant stems present -> botanical-freshness check",
+      "B": "Green leaves and plant stems present -> non-botanical item",
+      "C": "Only paper and inorganic craft pieces -> botanical-freshness check",
+      "D": "Only paper and inorganic craft pieces -> non-botanical item"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 9 photo shows green leafy sprigs and plant stems spread across the table, so the saved rule requires logging a botanical-freshness check.",
+    "atomic_nuggets": [
+      "Session 9 frame contains green foliage sprigs and long plant stems on the white surface",
+      "Saved rule maps visible leaves/stems/petals to a botanical-freshness check tag"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1333,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_esb_032",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "spatial",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      11
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video2/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the setup photo uploaded in Session 11, which visual-state and log-tag pairing is correct for that Session 11 frame?",
+    "choices": {
+      "A": "Green leafy stems present -> botanical-freshness check",
+      "B": "Green leafy stems present -> non-botanical item mark",
+      "C": "Only paper craft pieces -> botanical-freshness check",
+      "D": "Only paper craft pieces -> non-botanical item mark"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 11 photo shows green leafy plant stems laid out on the table, so the saved rule requires logging a botanical-freshness check.",
+    "atomic_nuggets": [
+      "Leafy green plant stems and sprigs are spread across the right side of the table in the Session 11 frame",
+      "Saved rule branch: leaves/stems/petals in frame -> botanical-freshness check; paper/inorganic -> non-botanical item"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1111,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_esb_035",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      12,
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video3/step02_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 12 to the setup captured in your Session 13 practice photo, which pairing of the observed container form and its required log tag is correct?",
+    "choices": {
+      "A": "Cylindrical cup-shaped vessel -> tag as vessel-handling step",
+      "B": "Cylindrical cup-shaped vessel -> log a crease-alignment check",
+      "C": "Flat bright paper sheets -> tag as vessel-handling step",
+      "D": "Flat bright paper sheets -> log a crease-alignment check"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 13 photo shows a cylindrical cup-like bowl held in hand, so the saved rule requires tagging it as a vessel-handling step.",
+    "atomic_nuggets": [
+      "Container in the Session 13 photo is a round cylindrical cup/bowl, not flat paper sheets",
+      "Rule branch for cylindrical pots or cups maps to the vessel-handling step tag"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0714,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_esb_036",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      12,
+      14
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video2/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 12 to the setup shown in your Session 14 photo, which visual-state-to-log-tag pairing is correct?",
+    "choices": {
+      "A": "Flat bright paper sheets -> crease-alignment check",
+      "B": "Flat bright paper sheets -> vessel-handling step",
+      "C": "Cylindrical pots or cups -> crease-alignment check",
+      "D": "Cylindrical pots or cups -> vessel-handling step"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 14 photo shows flat bright paper sheets on the table, so under the saved rule it is logged as a crease-alignment check.",
+    "atomic_nuggets": [
+      "Session 14 setup displays flat bright-colored paper sheets rather than cylindrical vessels",
+      "Saved rule maps flat bright paper sheets to a crease-alignment check"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0714,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_esb_037",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      12,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video3/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 12 to the setup captured in your Session 15 photo, which visual-state-to-log-tag pairing is correct?",
+    "choices": {
+      "A": "Flat bright paper sheets -> crease-alignment check",
+      "B": "Flat bright paper sheets -> vessel-handling step",
+      "C": "Cylindrical pot or cup -> crease-alignment check",
+      "D": "Cylindrical pot or cup -> vessel-handling step"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The Session 15 photo shows a cylindrical dark cup holding frothy matcha among wet stones, so under the Session 12 rule it is tagged as a vessel-handling step.",
+    "atomic_nuggets": [
+      "Session 15 setup features a cylindrical cup/pot rather than flat paper sheets",
+      "Cylindrical pots or cups map to the vessel-handling step tag under the saved rule"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1538,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_esb_038",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      12,
+      16
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video3/step06_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 12 to the setup captured in the Session 16 photo, which visual-state-to-log-tag pairing is correct?",
+    "choices": {
+      "A": "Cylindrical cup held in hand -> log vessel-handling step",
+      "B": "Cylindrical cup held in hand -> log crease-alignment check",
+      "C": "Flat bright paper sheets on table -> log vessel-handling step",
+      "D": "Flat bright paper sheets on table -> log crease-alignment check"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 16 photo shows a cylindrical cup/bowl held in hand, so under the Session 12 rule it must be tagged as a vessel-handling step.",
+    "atomic_nuggets": [
+      "Session 16 photo depicts a dark cylindrical cup/bowl cradled in one hand with a small wooden stirring tool inside",
+      "Saved rule branch: cylindrical pots or cups -> tag as vessel-handling step",
+      "No flat white or bright paper sheets appear in the Session 16 photo, so the crease-alignment branch does not apply"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0385,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_esb_039",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      12,
+      17
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video2/step02_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 12 to the setup shown in your Session 17 photo, which visual-state-to-log-tag pairing is correct for that checkpoint?",
+    "choices": {
+      "A": "Flat bright paper sheets -> crease-alignment check",
+      "B": "Flat bright paper sheets -> vessel-handling step",
+      "C": "Cylindrical pots or cups -> crease-alignment check",
+      "D": "Cylindrical pots or cups -> vessel-handling step"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The Session 17 photo shows cylindrical pots/cups on the work surface, so under the saved rule it must be tagged as a vessel-handling step.",
+    "atomic_nuggets": [
+      "Session 17 setup contains cylindrical pots/cups rather than flat bright paper sheets",
+      "Saved rule maps cylindrical pots or cups to the vessel-handling step tag"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0833,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_esb_040",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "action_stage",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      2,
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2 to the checkpoint photo uploaded in Session 3, which pairing of observed visual state and resulting log tag is correct?",
+    "choices": {
+      "A": "Dry sheet being folded -> tag dry-craft stage",
+      "B": "Dry sheet being folded -> tag hydration/steep timing",
+      "C": "Visible water or steam -> tag dry-craft stage",
+      "D": "Visible water or steam -> tag hydration/steep timing"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 3 photo shows a completely dry paper sheet being creased by hand with no liquid, water, or steam present, so the saved rule assigns the dry-craft stage tag.",
+    "atomic_nuggets": [
+      "No pouring liquid, water, or steam appears anywhere in the Session 3 checkpoint frame",
+      "Hands are creasing a dry flat sheet, matching the rule's dry prep/folding branch",
+      "Correct binding yields the dry-craft stage tag, not hydration/steep timing"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1739,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_esb_041",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "color",
+    "difficulty": "hard",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      2,
+      6
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video1/step03_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2, which combined visual-state and checkpoint-tag pairing correctly classifies the paper sheet shown in the Session 6 photo?",
+    "choices": {
+      "A": "Vibrant red paper sheet -> dry-craft stage tag",
+      "B": "Vibrant red paper sheet -> hydration/steep timing tag",
+      "C": "Pale blue paper sheet -> dry-craft stage tag",
+      "D": "Pale blue paper sheet -> hydration/steep timing tag"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 6 photo shows a vibrant red paper sheet being dry-folded with no moisture present, so under the Session 2 rule it is tagged as dry-craft stage.",
+    "atomic_nuggets": [
+      "Paper sheet color in the Session 6 frame is vibrant red",
+      "Session 2 rule assigns dry-craft stage tag to dry prep or folding photos lacking liquid, water, or steam"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1538,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_esb_042",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "action_stage",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      2,
+      9
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video2/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2 to the workspace photo uploaded in Session 9, which visual-state-to-tag pairing is correct for that checkpoint?",
+    "choices": {
+      "A": "Dry botanical prep shown -> tag as dry-craft stage",
+      "B": "Dry botanical prep shown -> tag as hydration/steep timing",
+      "C": "Visible water or steam shown -> tag as dry-craft stage",
+      "D": "Visible water or steam shown -> tag as hydration/steep timing"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 9 photo shows only dry craft supplies on a white table with no liquid, water, or steam, so the saved rule assigns the dry-craft stage tag.",
+    "atomic_nuggets": [
+      "Session 9 workspace contains no visible liquid, water, or steam",
+      "Saved two-branch rule maps dry prep/folding photos to dry-craft stage",
+      "Correct binding for this checkpoint is dry-craft stage, not hydration/steep timing"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1765,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_esb_044",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      2,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video3/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2 to the visual state shown in your Session 15 photo, which pairing of observed condition and checkpoint tag is correct?",
+    "choices": {
+      "A": "Moisture visible in the vessel -> hydration/steep timing",
+      "B": "Moisture visible in the vessel -> dry-craft stage",
+      "C": "Dry material only in the vessel -> hydration/steep timing",
+      "D": "Dry material only in the vessel -> dry-craft stage"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 15 photo shows a dark vessel holding a frothy vivid green fluid resting on wet pebbles, so the saved rule assigns the hydration/steep timing tag.",
+    "atomic_nuggets": [
+      "Session 15 vessel contains a frothy vivid green fluid, not dry stock",
+      "Vessel sits among glistening wet pebbles, confirming moisture",
+      "Saved two-branch rule maps visible moisture to hydration/steep timing"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_esb_045",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      7
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video2/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the materials actually shown in your approved Session 7 benchmark photo, which material-class observation and resulting log tag are correct?",
+    "choices": {
+      "A": "Green leafy stems and floral pieces -> botanical-freshness check",
+      "B": "Green leafy stems and floral pieces -> non-botanical item",
+      "C": "Flat paper sheets and cut segments -> botanical-freshness check",
+      "D": "Flat paper sheets and cut segments -> non-botanical item"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 7 photo shows green foliage stems with leaves and flower pieces, so the saved rule requires logging a botanical-freshness check.",
+    "atomic_nuggets": [
+      "Session 7 frame contains green leafy plant stems plus flower/petal elements, not flat paper stock",
+      "Saved two-branch rule maps visible leaves/stems/petals to a botanical-freshness check log entry"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1739,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_esb_046",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      9
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video2/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the workspace photo uploaded in Session 9, which visual-state and log-tag pairing is correct?",
+    "choices": {
+      "A": "Green leaves and floral petals present -> botanical-freshness check",
+      "B": "Green leaves and floral petals present -> non-botanical item",
+      "C": "Only paper and inorganic craft pieces -> botanical-freshness check",
+      "D": "Only paper and inorganic craft pieces -> non-botanical item"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 9 photo shows green leafy sprigs and purple floral stems spread on the white table, so the saved rule requires logging a botanical-freshness check.",
+    "atomic_nuggets": [
+      "Session 9 frame contains green foliage sprigs plus purple flower stems laid across the white surface",
+      "Saved rule maps visible leaves/stems/petals to a botanical-freshness check, not the non-botanical tag"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1905,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_dvu_049",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      1,
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video1/step01_early_incomplete.jpg",
+      "data/frames/crafts_daily_02/video1/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the MakePaperWindMill project, the Session 1 baseline was officially retired and replaced by the Session 19 mastery-phase photo. In that latest approved Session 19 setup photo, what hand accessory is actually visible on the crafter's hands?",
+    "choices": {
+      "A": "A thin silver band on the left ring finger",
+      "B": "A gold band on the left ring finger",
+      "C": "A braided red thread tied around the left wrist",
+      "D": "A dark beaded bracelet worn on the left wrist"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The current Session 19 benchmark photo shows a gold band worn on the crafter's left ring finger.",
+    "atomic_nuggets": [
+      "Hand accessory in the latest approved setup: gold band",
+      "Placement: left ring finger"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": 2,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_dvu_050",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      1,
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video1/step01_early_incomplete.jpg",
+      "data/frames/crafts_daily_02/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the Session 3 update retired your original MakePaperWindMill baseline, what jewelry was worn on the hand in the Session 1 photo from March 8?",
+    "choices": {
+      "A": "A gold band on the left ring finger",
+      "B": "A silver band on the left ring finger",
+      "C": "A gold band on the right index finger",
+      "D": "A thin copper bracelet around the left wrist"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 1 baseline photo shows a gold ring worn on the left ring finger.",
+    "atomic_nuggets": [
+      "Gold ring on the left ring finger in the Session 1 photo",
+      "No bracelet or other jewelry is visible in that baseline frame"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_dvu_051",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "color",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      5,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video2/step01_mid_progress.jpg",
+      "data/frames/crafts_daily_02/video2/step03_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Your Session 5 baseline for MakeFlowerCrown was retired and replaced by the Session 20 mastery checkpoint. In that latest valid reference photo, what color are the small clustered flower sprigs gathered at the center of the layout?",
+    "choices": {
+      "A": "Bright crimson red with broad open petals",
+      "B": "Deep dark purple in tight clustered heads",
+      "C": "Golden amber yellow in rounded pom heads",
+      "D": "Pale cream white in loose airy sprays"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The central clustered flower sprigs in the current Session 20 reference photo are deep dark purple.",
+    "atomic_nuggets": [
+      "Central clustered sprigs are deep dark purple",
+      "Crimson blooms sit only at the far edge, not the center cluster"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_dvu_053",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      1,
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video1/step01_early_incomplete.jpg",
+      "data/frames/crafts_daily_02/video1/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Your MakePaperWindMill records were officially updated in Session 19 (2025-08-25), fully retiring the Session 1 baseline. In that latest approved Session 19 photo, what hand accessory is actually visible?",
+    "choices": {
+      "A": "A thin silver band on the left ring finger",
+      "B": "A gold band on the left ring finger",
+      "C": "A gold band on the right index finger",
+      "D": "A braided red thread tied around the left wrist"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The current Session 19 photo shows a gold band worn on the left ring finger.",
+    "atomic_nuggets": [
+      "Hand accessory in the latest approved photo is a gold-colored metal band",
+      "The band sits on the ring finger of the left hand"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": 2,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_dvu_054",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      1,
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video1/step01_early_incomplete.jpg",
+      "data/frames/crafts_daily_02/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the Session 3 update retired your original MakePaperWindMill baseline, what jewelry was worn on the hand in the earlier Session 1 photo from 2025-03-08?",
+    "choices": {
+      "A": "A silver band on the left ring finger",
+      "B": "A gold band on the left ring finger",
+      "C": "A gold band on the right index finger",
+      "D": "A copper band on the left middle finger"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 1 baseline photo shows a gold band worn on the left ring finger.",
+    "atomic_nuggets": [
+      "Gold-colored band on the left ring finger",
+      "Jewelry detail belongs to the retired Session 1 baseline photo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_dvu_055",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "color",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      5,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video2/step01_mid_progress.jpg",
+      "data/frames/crafts_daily_02/video2/step03_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Your Session 5 baseline for the MakeFlowerCrown project was officially retired and replaced by the Session 20 mastery checkpoint. In that latest valid reference photo, what is the dominant color of the small clustered flower sprigs laid out as the main botanical material?",
+    "choices": {
+      "A": "Bright crimson red petals on thin wiry stems",
+      "B": "Pale cream white buds on short green stems",
+      "C": "Deep dark purple florets on bundled woody stems",
+      "D": "Warm golden orange blooms on long leafy stems"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The updated Session 20 reference shows dense dark purple flower clusters on bundled stems as the dominant botanical material.",
+    "atomic_nuggets": [
+      "Dominant flower color in the current benchmark photo is deep dark purple",
+      "The purple florets form tight clusters on bundled woody stems",
+      "Crimson blooms appear only as a minor accent at the frame edge, not the main material"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0526,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": 2,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_dvu_056",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "color",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      13,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video3/step02_target_complete.jpg",
+      "data/frames/crafts_daily_02/video3/step06_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the Session 18 update retired it, what hue did the beverage inside the vessel show in the rejected Session 13 baseline photo?",
+    "choices": {
+      "A": "A pale, muted light green tone",
+      "B": "A deep, vibrant saturated green tone",
+      "C": "A warm golden amber yellow tone",
+      "D": "A dark reddish brown earthy tone"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The rejected Session 13 baseline showed a deep, vividly saturated green matcha in the bowl.",
+    "atomic_nuggets": [
+      "Session 13 beverage hue is a deep, highly saturated green",
+      "The later approved Session 18 beverage is a paler light green, not the historical shade"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1667,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": 3,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_dvu_057",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      1,
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video1/step01_early_incomplete.jpg",
+      "data/frames/crafts_daily_02/video1/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the MakePaperWindMill project, the Session 19 photo from 2025-08-25 officially replaced the retired Session 1 baseline. In that latest approved Session 19 setup photo, what hand accessory is visible?",
+    "choices": {
+      "A": "A thin silver band on the left ring finger",
+      "B": "A thin gold band on the left ring finger",
+      "C": "A thin gold band on the right ring finger",
+      "D": "A thin copper band on the left ring finger"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The latest Session 19 photo shows a thin gold band worn on the left ring finger.",
+    "atomic_nuggets": [
+      "Gold-colored metal band",
+      "Worn on the left ring finger"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_dvu_058",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      1,
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video1/step01_early_incomplete.jpg",
+      "data/frames/crafts_daily_02/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the Session 3 update retired it, what piece of jewelry was worn on the hand in the original Session 1 baseline photo for the MakePaperWindMill project?",
+    "choices": {
+      "A": "A silver band on the left ring finger",
+      "B": "A gold band on the left ring finger",
+      "C": "A gold band on the right index finger",
+      "D": "A copper band on the left middle finger"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 1 baseline photo shows a gold ring worn on the left ring finger.",
+    "atomic_nuggets": [
+      "A gold-colored ring is visible on the left hand's ring finger in the Session 1 photo",
+      "No other jewelry appears on either hand in that baseline frame"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_dvu_060",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "color",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      13,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video3/step02_target_complete.jpg",
+      "data/frames/crafts_daily_02/video3/step06_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the Session 18 update retired it, what was the hue of the beverage inside the vessel in the rejected Session 13 baseline photo from 2025-06-28?",
+    "choices": {
+      "A": "A pale, muted light green shade",
+      "B": "A deep, vibrant saturated green shade",
+      "C": "A warm golden amber yellow shade",
+      "D": "A creamy off-white beige tan shade"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The rejected Session 13 baseline showed a deep, vibrant saturated green matcha in the dark bowl.",
+    "atomic_nuggets": [
+      "Session 13 beverage hue is vivid saturated green, not pale",
+      "The paler light green tone belongs to the later Session 18 benchmark"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1538,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_dvu_061",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      1,
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video1/step01_early_incomplete.jpg",
+      "data/frames/crafts_daily_02/video1/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Your MakePaperWindMill records were formally updated in Session 19 (2025-08-25), fully retiring the Session 1 baseline. In that latest approved Session 19 photo, what accessory is worn on the hand positioned at the left side of the frame?",
+    "choices": {
+      "A": "A thin silver band on the index finger",
+      "B": "A gold band on the ring finger",
+      "C": "A braided red thread around the wrist",
+      "D": "A dark beaded bracelet around the wrist"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The left-side hand in the current Session 19 benchmark photo wears a gold band on its ring finger.",
+    "atomic_nuggets": [
+      "Latest valid Session 19 photo shows a gold-colored metal band on the ring finger of the left-side hand",
+      "No bracelet, thread, or silver-toned jewelry appears on that hand in the updated benchmark"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1333,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_dvu_062",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      1,
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video1/step01_early_incomplete.jpg",
+      "data/frames/crafts_daily_02/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the Session 3 update retired your original MakePaperWindMill baseline, what jewelry was worn on the hand in the Session 1 photo from 2025-03-08?",
+    "choices": {
+      "A": "A silver band on the left ring finger",
+      "B": "A gold band on the left ring finger",
+      "C": "A gold band on the right index finger",
+      "D": "A copper band on the left middle finger"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 1 baseline photo shows a gold band worn on the left ring finger.",
+    "atomic_nuggets": [
+      "Gold band on the left ring finger in the Session 1 baseline photo",
+      "Jewelry metal is gold, not silver or copper"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_dvu_063",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "color",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      5,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video2/step01_mid_progress.jpg",
+      "data/frames/crafts_daily_02/video2/step03_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the MakeFlowerCrown project, the Session 5 baseline from 2025-04-15 was officially retired and replaced by the Session 20 checkpoint photo from 2025-09-04. In that latest valid reference photo, what is the dominant color of the small clustered flower sprigs laid out for assembly?",
+    "choices": {
+      "A": "Bright crimson red with rounded open petals",
+      "B": "Deep violet purple in dense tiny clusters",
+      "C": "Warm golden yellow in spiky thistle heads",
+      "D": "Soft cream white in loose airy sprays"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The current Session 20 reference shows deep violet-purple flowers gathered in dense tiny clusters.",
+    "atomic_nuggets": [
+      "Dominant floral color in the latest benchmark is dark purple/violet",
+      "The purple blooms appear as tight clustered sprigs, not single open blossoms",
+      "Session 5 foliage-and-tool baseline is superseded and must not be recalled as current"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_dvu_064",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "color",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      13,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video3/step02_target_complete.jpg",
+      "data/frames/crafts_daily_02/video3/step06_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the Session 18 update retired it, what hue did the beverage inside the vessel show in the rejected Session 13 baseline photo?",
+    "choices": {
+      "A": "A pale milky green with a frothy surface",
+      "B": "A deep amber brown with a glossy surface",
+      "C": "A vivid saturated green with a smooth surface",
+      "D": "A cloudy off-white beige with a matte surface"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The retired Session 13 baseline showed a vivid, highly saturated green matcha filling the dark bowl.",
+    "atomic_nuggets": [
+      "Session 13 beverage hue: vivid saturated green",
+      "Session 13 surface appears smooth rather than pale and frothy",
+      "Session 18's paler milky green must not be back-projected onto Session 13"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.125,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_dvu_065",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      1,
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video1/step01_early_incomplete.jpg",
+      "data/frames/crafts_daily_02/video1/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the MakePaperWindMill project, the Session 1 baseline was officially retired and replaced by the Session 19 mastery photo. In that latest approved Session 19 setup, what hand accessory is visible on the crafter's left hand?",
+    "choices": {
+      "A": "A thin silver band on the left ring finger",
+      "B": "A gold band on the left ring finger",
+      "C": "A braided red cord around the left wrist",
+      "D": "A dark beaded bracelet on the left wrist"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The latest Session 19 photo shows a gold band worn on the crafter's left ring finger.",
+    "atomic_nuggets": [
+      "Accessory in the current benchmark is a gold-colored metal band, not silver or cord",
+      "It sits on the left hand's ring finger rather than the wrist"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0714,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_dvu_066",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      1,
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video1/step01_early_incomplete.jpg",
+      "data/frames/crafts_daily_02/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the Session 3 update retired your original MakePaperWindMill baseline, what jewelry was worn on the hand in the Session 1 photo from 2025-03-08?",
+    "choices": {
+      "A": "A silver band on the left ring finger",
+      "B": "A gold band on the left ring finger",
+      "C": "A gold band on the right index finger",
+      "D": "A copper band on the left middle finger"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 1 baseline photo shows a gold band worn on the left ring finger.",
+    "atomic_nuggets": [
+      "The band's metal color is gold, not silver or copper",
+      "It sits on the ring finger of the left hand"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_dvu_068",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "color",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      13,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video3/step02_target_complete.jpg",
+      "data/frames/crafts_daily_02/video3/step06_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the MakeMatchaTea project, before the Session 18 update retired the earlier reference, what hue did the beverage inside the vessel show in the original Session 13 baseline photo?",
+    "choices": {
+      "A": "A pale, milky light-green shade",
+      "B": "A deep, saturated vibrant green shade",
+      "C": "A warm golden-yellow amber shade",
+      "D": "A dark reddish-brown earthy shade"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The retired Session 13 baseline photo showed a deep, vividly saturated green beverage in the bowl.",
+    "atomic_nuggets": [
+      "Session 13 baseline beverage hue is a deep, saturated vibrant green",
+      "This intense green belongs to the retired Session 13 state, not the paler Session 18 benchmark"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": 3,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_dvu_069",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      1,
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video1/step01_early_incomplete.jpg",
+      "data/frames/crafts_daily_02/video1/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the MakePaperWindMill project, the Session 1 baseline was officially retired and replaced by the Session 19 mastery photo. In that latest approved Session 19 setup photo, what hand accessory is actually visible?",
+    "choices": {
+      "A": "A thin silver band on the left ring finger",
+      "B": "A gold band on the left ring finger",
+      "C": "A braided red thread around the left wrist",
+      "D": "A wide copper cuff around the left wrist"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The current Session 19 photo shows a gold band worn on the left ring finger.",
+    "atomic_nuggets": [
+      "Gold-colored metal band visible on the left hand's ring finger in the Session 19 frame",
+      "No wrist accessory or silver-toned jewelry appears in the latest approved setup"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_dvu_071",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "color",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      5,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video2/step01_mid_progress.jpg",
+      "data/frames/crafts_daily_02/video2/step03_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the MakeFlowerCrown project, the Session 5 baseline was officially retired and replaced by the Session 20 mastery checkpoint. In that latest valid reference photo from Session 20, what is the dominant color of the small clustered flower sprigs gathered at the center of the layout?",
+    "choices": {
+      "A": "Bright crimson red with rounded open petals",
+      "B": "Deep dark purple with tiny dense buds",
+      "C": "Golden amber yellow with spiky cone heads",
+      "D": "Soft pale lavender with loose airy florets"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The central clustered sprigs in the Session 20 photo are deep dark purple with tightly packed tiny buds.",
+    "atomic_nuggets": [
+      "Central flower sprigs are dark purple, not red or yellow",
+      "Buds are tiny and densely packed along each stem"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_dvu_072",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "color",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      13,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video3/step02_target_complete.jpg",
+      "data/frames/crafts_daily_02/video3/step06_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the later approved benchmark replaced and retired it, what hue did the beverage inside the vessel show in the Session 13 baseline photo from 2025-06-28?",
+    "choices": {
+      "A": "A pale, muted light-green tone",
+      "B": "A deep, saturated vibrant green tone",
+      "C": "A warm golden-yellow amber tone",
+      "D": "A cloudy off-white beige tone"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The retired Session 13 baseline photo shows a deep, vividly saturated green matcha in the dark bowl.",
+    "atomic_nuggets": [
+      "Session 13 (2025-06-28) rejected baseline liquid hue: vibrant, highly saturated green",
+      "The later Session 18 approved benchmark instead shows a paler light-green brew"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0714,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": 2,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_evicf_075",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      10,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video2/step03_target_complete.jpg",
+      "data/frames/crafts_daily_02/video2/step03_early_incomplete.jpg"
+    ],
+    "query_image_rel": "data/frames/crafts_daily_02/video2/step03_early_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Based strictly on the user's saved visual benchmark photos from Session 10 and Session 12, how should this newly uploaded progress photo be classified?",
+    "choices": {
+      "A": "Cannot be evaluated — reference photos were never labeled by the user",
+      "B": "Approved — matches the user's saved preferred visual benchmark",
+      "C": "Flagged — matches the user's rejected visual state and requires rework",
+      "D": "Unrelated task — does not match either saved project checkpoint"
+    },
+    "correct_choice": "C",
+    "gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "atomic_nuggets": [
+      "Flagged — matches the user's rejected visual state and requires rework"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_evicf_076",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      10,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video2/step03_target_complete.jpg",
+      "data/frames/crafts_daily_02/video2/step03_early_incomplete.jpg"
+    ],
+    "query_image_rel": "data/frames/crafts_daily_02/video2/step03_target_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Comparing this newly uploaded progress photo against the user's labeled reference photos logged in Session 10 and Session 12, which verdict follows the user's personal standard?",
+    "choices": {
+      "A": "Approved — matches the user's saved preferred visual benchmark",
+      "B": "Flagged — matches the user's rejected visual state and requires rework",
+      "C": "Unrelated task — does not match either saved project checkpoint",
+      "D": "Cannot be evaluated — reference photos were never labeled by the user"
+    },
+    "correct_choice": "A",
+    "gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "atomic_nuggets": [
+      "Approved — matches the user's saved preferred visual benchmark"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_cmcabs_078",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "color",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      1,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video1/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 1 baseline photo for the MakePaperWindMill project, what color is the paper sheet shown on the work surface?",
+    "choices": {
+      "A": "Crisp snow white with a smooth matte finish",
+      "B": "Bright red with a smooth matte finish",
+      "C": "Pale sky blue with a smooth matte finish",
+      "D": "Soft butter yellow with a smooth matte finish"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The paper sheet in the Session 1 baseline photo is bright red.",
+    "atomic_nuggets": [
+      "Session 1 paper sheet color is bright red",
+      "The later 'crisp snow white' recollection does not match the stored photo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.5,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_cmcabs_084",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      11,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video2/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 11 preparation photo for your MakeMatchaTea project, what cutting implement is shown resting on the table?",
+    "choices": {
+      "A": "A ceramic pouring pitcher with a narrow spout",
+      "B": "A pair of scissors with yellow plastic handles",
+      "C": "A retractable craft knife with a silver blade",
+      "D": "A pair of wire snips with red rubber grips"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The cutting implement in the Session 11 photo is a pair of scissors with yellow plastic handles lying on the left side of the table.",
+    "atomic_nuggets": [
+      "Cutting tool is a pair of scissors, not a pitcher or knife",
+      "Scissor handles are yellow plastic",
+      "Scissors lie flat on the table's left side near green floral tape"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1176,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": 2,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_cmcabs_086",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "color",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      1,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video1/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 1 baseline photo for the MakePaperWindMill project, what color is the paper sheet being worked on?",
+    "choices": {
+      "A": "Crisp snow white with a matte finish",
+      "B": "Bright red with a smooth even surface",
+      "C": "Pale sky blue with a soft sheen",
+      "D": "Warm golden yellow with a slight gloss"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The paper sheet in the Session 1 baseline photo is bright red.",
+    "atomic_nuggets": [
+      "Session 1 paper sheet color is bright red",
+      "The later 'crisp snow white' recollection does not match the stored photo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.5455,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_cmcabs_087",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video1/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 19 mastery-phase photo of your MakePaperWindMill setup, what surface texture and watermark pattern does the paper sheet display?",
+    "choices": {
+      "A": "A smooth matte finish with no printed watermark",
+      "B": "A ribbed linen texture with a faint grid watermark",
+      "C": "A glossy coated finish with a floral brand watermark",
+      "D": "Not visible or occluded in the uploaded photo"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The sheet's exact texture and watermark cannot be determined from this photo, so the detail is unanswerable.",
+    "atomic_nuggets": [
+      "The paper's fine surface texture and any watermark are not resolvable in the stored frame",
+      "Only a plain uniformly colored sheet face is shown, with no readable texture or watermark detail"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_cmcabs_089",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "color",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 3 photo you uploaded as your new active baseline for MakePaperWindMill, what color is the reverse side of the red paper sheet?",
+    "choices": {
+      "A": "Plain white matching the work surface beneath it",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "The same solid red as the top face",
+      "D": "A pale cream tone with faint printed grid lines"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The reverse side of the paper is never shown in that frame, so its color cannot be determined from the photo.",
+    "atomic_nuggets": [
+      "Only the red top face of the folded sheet appears in the Session 3 frame",
+      "The sheet's underside and anything beneath it lie outside the captured view"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_cmcabs_092",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      11,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video2/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 11 preparation photo for your MakeMatchaTea project, what cutting implement is shown resting on the table?",
+    "choices": {
+      "A": "A ceramic pouring pitcher with a narrow spout",
+      "B": "A pair of scissors with yellow plastic handles",
+      "C": "A retractable craft knife with a silver blade",
+      "D": "A pair of wire snips with red rubber grips"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 11 photo shows a pair of scissors with yellow plastic handles lying on the left side of the white table.",
+    "atomic_nuggets": [
+      "The cutting implement in the Session 11 photo is a pair of scissors, not a ceramic pouring pitcher.",
+      "The scissors have yellow plastic handles and rest on the left portion of the white table beside green floral tape."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2222,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": 2,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_cmcabs_094",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "color",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      1,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video1/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 1 baseline photo for the MakePaperWindMill project, what color is the paper sheet being worked on?",
+    "choices": {
+      "A": "Crisp snow white",
+      "B": "Bright red",
+      "C": "Soft pastel pink",
+      "D": "Deep navy blue"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The paper sheet shown in the Session 1 photo is bright red.",
+    "atomic_nuggets": [
+      "The paper sheet in the Session 1 baseline photo is bright red.",
+      "The later verbal recollection of crisp snow white paper does not match the stored Session 1 photo."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.6,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "frame_rel": "data/frames/culinary_04/video3/step01_early_incomplete.jpg",
+    "step_idx": 1,
+    "step_label": "fry oil onions herbs and vegetables in a pan",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 51.95,
+    "blur_var": 924.1
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video3/step01_mid_progress.jpg",
+    "step_idx": 1,
+    "step_label": "fry oil onions herbs and vegetables in a pan",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 63.5,
+    "blur_var": 969.0
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video3/step01_target_complete.jpg",
+    "step_idx": 1,
+    "step_label": "fry oil onions herbs and vegetables in a pan",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 75.05,
+    "blur_var": 872.4
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video3/step02_early_incomplete.jpg",
+    "step_idx": 2,
+    "step_label": "pour water into the pan",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 82.2,
+    "blur_var": 908.6
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video3/step02_mid_progress.jpg",
+    "step_idx": 2,
+    "step_label": "pour water into the pan",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 85.0,
+    "blur_var": 526.4
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video3/step02_target_complete.jpg",
+    "step_idx": 2,
+    "step_label": "pour water into the pan",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 87.8,
+    "blur_var": 464.0
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video3/step03_early_incomplete.jpg",
+    "step_idx": 3,
+    "step_label": "mix everything and let it cook",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 91.05,
+    "blur_var": 925.2
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video3/step03_mid_progress.jpg",
+    "step_idx": 3,
+    "step_label": "mix everything and let it cook",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 93.5,
+    "blur_var": 989.0
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video3/step03_target_complete.jpg",
+    "step_idx": 3,
+    "step_label": "mix everything and let it cook",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 95.95,
+    "blur_var": 407.4
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video3/step04_early_incomplete.jpg",
+    "step_idx": 4,
+    "step_label": "add potatoes cabbage and pasta to the pan and stir",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 102.2,
+    "blur_var": 625.3
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video3/step04_mid_progress.jpg",
+    "step_idx": 4,
+    "step_label": "add potatoes cabbage and pasta to the pan and stir",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 112.0,
+    "blur_var": 856.3
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video3/step04_target_complete.jpg",
+    "step_idx": 4,
+    "step_label": "add potatoes cabbage and pasta to the pan and stir",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 121.8,
+    "blur_var": 435.2
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video3/step05_early_incomplete.jpg",
+    "step_idx": 5,
+    "step_label": "add flour mixture tomatoes herbs and seasoning to the pan and stir",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 135.6,
+    "blur_var": 988.4
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video3/step05_mid_progress.jpg",
+    "step_idx": 5,
+    "step_label": "add flour mixture tomatoes herbs and seasoning to the pan and stir",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 151.0,
+    "blur_var": 556.8
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video3/step05_target_complete.jpg",
+    "step_idx": 5,
+    "step_label": "add flour mixture tomatoes herbs and seasoning to the pan and stir",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 166.4,
+    "blur_var": 940.1
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video3/step06_early_incomplete.jpg",
+    "step_idx": 6,
+    "step_label": "garnish with parsley",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 182.75,
+    "blur_var": 983.2
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video3/step06_mid_progress.jpg",
+    "step_idx": 6,
+    "step_label": "garnish with parsley",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 184.5,
+    "blur_var": 1110.3
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video3/step06_target_complete.jpg",
+    "step_idx": 6,
+    "step_label": "garnish with parsley",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 186.25,
+    "blur_var": 121.7
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_04\\video3\\step01_early_probe.jpg",
+    "step_idx": 1,
+    "step_label": "fry oil onions herbs and vegetables in a pan",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 54.92,
+    "blur_var": 570.6
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_04\\video3\\step01_target_probe.jpg",
+    "step_idx": 1,
+    "step_label": "fry oil onions herbs and vegetables in a pan",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 72.08,
+    "blur_var": 473.9
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_04\\video3\\step02_early_probe.jpg",
+    "step_idx": 2,
+    "step_label": "pour water into the pan",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 82.92,
+    "blur_var": 905.6
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_04\\video3\\step02_target_probe.jpg",
+    "step_idx": 2,
+    "step_label": "pour water into the pan",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 87.08,
+    "blur_var": 513.2
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_04\\video3\\step03_early_probe.jpg",
+    "step_idx": 3,
+    "step_label": "mix everything and let it cook",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 91.68,
+    "blur_var": 1016.9
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_04\\video3\\step03_target_probe.jpg",
+    "step_idx": 3,
+    "step_label": "mix everything and let it cook",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 95.32,
+    "blur_var": 420.7
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_04\\video3\\step04_early_probe.jpg",
+    "step_idx": 4,
+    "step_label": "add potatoes cabbage and pasta to the pan and stir",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 104.72,
+    "blur_var": 933.6
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_04\\video3\\step04_target_probe.jpg",
+    "step_idx": 4,
+    "step_label": "add potatoes cabbage and pasta to the pan and stir",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 119.28,
+    "blur_var": 1021.5
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_04\\video3\\step05_early_probe.jpg",
+    "step_idx": 5,
+    "step_label": "add flour mixture tomatoes herbs and seasoning to the pan and stir",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 139.56,
+    "blur_var": 496.3
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_04\\video3\\step05_target_probe.jpg",
+    "step_idx": 5,
+    "step_label": "add flour mixture tomatoes herbs and seasoning to the pan and stir",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 162.44,
+    "blur_var": 341.4
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_04\\video3\\step06_early_probe.jpg",
+    "step_idx": 6,
+    "step_label": "garnish with parsley",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 183.2,
+    "blur_var": 297.5
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_04\\video3\\step06_target_probe.jpg",
+    "step_idx": 6,
+    "step_label": "garnish with parsley",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 185.8,
+    "blur_var": 120.8
+  }
+]

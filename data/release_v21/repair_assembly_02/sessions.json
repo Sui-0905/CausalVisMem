@@ -1,0 +1,1295 @@
+[
+  {
+    "scenario_id": "repair_assembly_02",
+    "session_id": 1,
+    "date": "2025-03-08",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting a new project today: ReplaceCDDriveWithSSD. I'm a total novice at hardware work, so I want to log everything carefully as I go.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome to your first project log! I'll help you track the assembly states over time. Whenever you're ready, share a photo of your current setup so we can establish a baseline for this task.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. Working on a laptop component at a workbench. This is my starting point before I begin taking anything apart.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_02/video1/step01_mid_progress.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've logged this as your initial baseline for the ReplaceCDDriveWithSSD project. Capturing the state of your workspace and gear right now will make it much easier to track your progress later.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. I have my basic tools laid out next to the machine. I plan to carefully remove the optical drive unit and swap in the new storage module. Any tips for a beginner?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Take it slow and keep track of every fastener you remove—maybe use a small container or magnetic mat so nothing gets lost. Also, make sure the device is fully powered down and unplugged before you start working inside.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Good advice. I'll document each step with a picture as I go. For now, I'm just reviewing the layout and getting comfortable with the process before making any changes.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. Your Day 0 baseline is securely saved. Just upload another photo whenever you complete the next phase, and we'll keep building your visual timeline for this repair.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "User initiated Project #1 (ReplaceCDDriveWithSSD) and established a Day 0 baseline by uploading a photo of their workbench setup. The assistant recorded the initial state and provided general safety and tracking advice for the upcoming hardware swap."
+  },
+  {
+    "scenario_id": "repair_assembly_02",
+    "session_id": 2,
+    "date": "2025-03-16",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Day 8 on Project #1. I'm continuing the SSD swap exploration today. Before I start, I need you to save a personal rule for all future sessions: Whenever a metal wrench, pliers, or screwdriver is visible in the frame, log a torque-verification note; for hand-only alignment shots without metal tools, mark hand-fit stage.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. I've saved that personal rule regarding tool visibility and logging requirements for all future sessions. Ready to track your progress on the hardware swap whenever you are.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. Handling a computer part during hardware maintenance work. Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this is unacceptable and needs adjustment.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_02/video1/step01_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I have flagged it as REJECTED / DO-NOT-USE per your personal visual standard. I also noted that there are metal tools visible in the frame, so I am logging a torque-verification note as required by your newly saved personal rule. What specific adjustments do you plan to make before the next attempt?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "I need to reposition the component and ensure everything aligns properly with the mounting points. The orientation wasn't quite right for my workflow. I'll adjust the placement and try seating the new storage unit again.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Understood. Take your time realigning the component with the mounting points. Once you have adjusted the placement and are ready to proceed with seating the new storage unit, let me know or share another update so we can continue tracking the assembly state.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Will do. I'm going to double-check the connector pins and make sure the bracket sits flush before securing anything. This exploration phase is really helping me understand the internal layout better.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "That sounds like a solid approach. Verifying the connector pins and bracket fitment before finalizing the installation will help prevent issues later. I'll keep this session logged as Day 8 of the exploration phase for Project #1. Let me know when you're ready for the next step.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 8 of Project #1, the user established a personal rule for logging tool visibility and uploaded a photo of their hardware maintenance setup which they immediately flagged as rejected per their personal visual standard. The assistant logged a torque-verification note based on the new rule and discussed upcoming alignment adjustments for the storage unit replacement."
+  },
+  {
+    "scenario_id": "repair_assembly_02",
+    "session_id": 3,
+    "date": "2025-03-26",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Day 18 on Project #1. I'm back at the workbench to continue the storage swap. Just uploaded a quick photo of my current setup so you can log the progress.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_02/video1/step03_mid_progress.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I can see you're actively disassembling hardware components from the computer frame. I've logged this as your Day 18 exploration state for the ReplaceCDDriveWithSSD project.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Exactly. Also, I want to explicitly update my records: the initial setup photo I shared back in Session 1 is now officially retired. This new photo replaces it as the active baseline for tracking the hardware swap going forward.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Understood. I've marked the Session 1 setup as retired and linked today's image as the new active reference point for Project #1. Your tool visibility log from Day 8 remains intact alongside this updated visual state.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Good. I'm taking it slow since I'm still learning the teardown sequence. The alignment adjustments we discussed last time seem relevant now that I have the main panel off.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Taking it slow is the right approach for a novice handling internal components. Since the outer panel is removed, you should be able to verify the mounting points for the new storage unit before proceeding further.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Makes sense. I'll check those mounting points next and make sure everything lines up before I seat the replacement drive. Will keep logging each step.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. I'll keep this session open for any additional updates or photos you need to attach while verifying the alignment. Let me know when you're ready to log the next phase.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 18 of Project #1 (ReplaceCDDriveWithSSD), the user uploaded a new photo showing active disassembly of the computer frame and explicitly retired the Session 1 setup image. The assistant updated the project log with the new active baseline and advised checking mounting points for the upcoming storage installation."
+  },
+  {
+    "scenario_id": "repair_assembly_02",
+    "session_id": 4,
+    "date": "2025-04-05",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Day 28 of Project #1. I'm back at the workbench to continue the storage swap. Just uploaded a quick photo of my current setup so we can log the progress.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_02/video1/step01_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I've logged this as your Day 28 checkpoint for the ReplaceCDDriveWithSSD project. The disassembly phase is clearly underway on the workbench surface. How are the mounting points looking compared to the baseline we set on Day 18?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep. The mounting points are lining up fine, but I'm still figuring out the best sequence for removing the old optical unit without stressing the frame.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Understood. I have saved this uploaded photo as your approved and preferred visual benchmark for the project log. For the removal sequence, take your time releasing any retaining clips or brackets holding the old drive in place before sliding it out. Rushing that step can bend the chassis rails.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Makes sense. I'm using my current tool to gently pry the retaining bracket away from the chassis. It's slow going since I'm still learning how much pressure is safe to apply.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Applying steady, even pressure is exactly the right approach for a novice working on delicate electronics. If the bracket resists, double-check if there's a secondary latch or hidden clip securing it before forcing anything. Let me know once the old unit is fully extracted.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Will do. I'll pause here for today and pick it back up next week. Please update the project log with today's notes and the new benchmark status.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Project log updated. Day 28 entry recorded with your approved visual benchmark and notes on the bracket extraction process. We'll resume tracking the ReplaceCDDriveWithSSD project whenever you're ready for the next session.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 28 of Project #1 (ReplaceCDDriveWithSSD), the user uploaded a photo of their workbench disassembly setup and designated it as their approved visual benchmark. The assistant logged the checkpoint and advised on careful bracket extraction techniques for the ongoing hardware swap."
+  },
+  {
+    "scenario_id": "repair_assembly_02",
+    "session_id": 5,
+    "date": "2025-04-15",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting Project #2 today: ReplaceMobileScreenProtector. I'm pivoting from the SSD swap for a bit to handle this smaller task. Just uploaded a quick photo of my current setup as the Day 38 baseline.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_02/video2/step01_mid_progress.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. I've logged this image as the initial baseline for Project #2 (ReplaceMobileScreenProtector). Looking at the image you just attached, it seems you're prepping the device surface before applying the new protective film. Make sure the area is completely free of dust before moving forward.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Yeah, I'm using a microfiber cloth to clean the display area right now. I want to make sure there's no debris trapped underneath once I lay down the new layer. Should I log this step separately or just keep it under the Day 38 entry?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Keeping it under the Day 38 entry is fine since it's part of the initial preparation phase. I'll note that surface cleaning was your first action for this project. Once you actually apply the film, we can create a new checkpoint if needed.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Makes sense. I'm going to peel off the old protector next. It's been cracked for a while, so I need to be careful not to scratch the actual screen underneath during removal.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Good plan. Lift slowly from one corner to avoid leaving adhesive residue behind. If the old film shatters further during removal, use a piece of tape to lift the fragments safely rather than scraping them.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Thanks for the tip. I'll grab some packing tape just in case. Once the old one is off and the surface is prepped again, I'll align the replacement. I'll upload another picture when I reach that stage.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid workflow. I have the DVU baseline recorded for Project #2. Whenever you're ready to document the alignment or final application step, just share the next photo and I'll update the project log accordingly.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 38, the user initiated Project #2 (ReplaceMobileScreenProtector) and established a DVU baseline by uploading an image of their device preparation setup. The assistant logged the initial surface cleaning step and provided guidance on safely removing the damaged protective layer."
+  },
+  {
+    "scenario_id": "repair_assembly_02",
+    "session_id": 6,
+    "date": "2025-04-26",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Day 49 on Project #1. I'm back at the workbench continuing the SSD swap exploration. Before I upload today's progress, I need you to save a personal rule for all future sessions: Whenever rubber, foam, or black gasket/tire parts appear in the photo, tag as flex-material inspection; for rigid wood or metal parts only, tag as rigid-frame step.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. I've saved that personal rule to your profile and will apply those specific tags to any relevant components in all future sessions. Ready for your update whenever you are.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. Handling computer hardware components during a hardware upgrade procedure. Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this needs rework and does not match my target.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_02/video1/step03_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Understood. I've logged this image as rejected per your personal visual standard and marked it do-not-use. Based on your newly saved rule, I'll evaluate the visible components as shown in the uploaded photo to determine whether this qualifies as a flex-material inspection or a rigid-frame step once you're ready to proceed with the corrected version.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Yeah, looking at how this turned out, the alignment isn't where I want it yet. I need to re-seat the storage unit bracket before I can call this step complete. The mounting points aren't lining up properly with the chassis rails.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "That makes sense. Take your time adjusting the bracket position so the mounting points sit flush against the chassis rails. Once you have the alignment sorted out, upload a new photo and we'll log it as your updated checkpoint for Day 49.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Will do. I'm going to loosen the fasteners slightly, shift the bracket over, and retighten. Should have a better shot in about ten minutes.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. Loosening the fasteners first will give you the play needed to correct the alignment without stressing the frame. Let me know when you're ready to document the revised setup.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 49 of Project #1, the user established a new personal rule for tagging component types in photos and uploaded an image of their hardware upgrade setup which they immediately flagged as rejected per their personal visual standard. The assistant logged the rejection and discussed upcoming bracket alignment adjustments before the user attempts a corrected installation."
+  },
+  {
+    "scenario_id": "repair_assembly_02",
+    "session_id": 7,
+    "date": "2025-05-04",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Day 57 now. Picking Project #2 (ReplaceMobileScreenProtector) back up. I need to prep the device surface before applying the new layer. Last time on Day 38 I just established the baseline, so today I'm actually doing the cleaning step.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to Project #2. Since your Day 38 baseline was just initial preparation, moving into the active surface cleaning phase is the right next step. Make sure your workspace is dust-free before you begin working on the device face. Let me know when you have your setup ready to document.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Preparing a device surface for maintenance using cleaning supplies on a wooden table. Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_02/video2/step01_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Got it. I've saved the image you just attached as your approved visual benchmark for this stage of Project #2. Looking at the photo you shared, your current setup on the wooden table is now the reference standard for future surface preparation sessions. Proceed with gentle, even strokes using your cleaning supplies to ensure the device face is completely clear of debris.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Thanks. I'm taking it slow since I'm still a novice at this kind of repair assembly. I want to make sure no residue remains before I attempt the actual installation of the replacement layer.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Taking it slow is exactly the right approach for hardware and device maintenance. Any leftover residue will compromise the adhesion of the new protective layer, so inspecting the surface under good lighting after you finish cleaning is highly recommended. Your logged benchmark will help you maintain consistency if you need to repeat this process later.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Makes sense. I'll finish the prep work today and probably tackle the actual application in the next session. Just wanted to get this practice log updated with the correct visual standard.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. I've updated the Project #2 log for Day 57 with your new approved benchmark image. When you're ready to proceed with the installation phase in our next session, we can reference this exact setup to ensure your preparation steps remain consistent. Good luck finishing up the prep work today.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 57, the user continued Project #2 by uploading an approved visual benchmark of their device surface preparation setup on a wooden table. The assistant logged the new reference standard and advised careful residue removal before the upcoming protective layer installation."
+  },
+  {
+    "scenario_id": "repair_assembly_02",
+    "session_id": 8,
+    "date": "2025-05-14",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back at it on Day 67 for Project #1. I'm practicing the bracket extraction steps again before I attempt the final swap.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Good to have you back. Since you rejected your last attempt on Day 49, taking time to practice the alignment is a smart move. Let me know when you're ready to document your progress.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Disassembling electronic components from a device chassis. Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_02/video1/step03_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Logged. Looking at the image you just attached, I've saved it as your new approved visual benchmark for this phase of the hardware upgrade. This gives us a solid reference point compared to the setup you flagged previously.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. I want to make sure my component tagging follows the system I set up last month. Does this current setup match that standard?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Yes, your tagging method in this session aligns with the personal rule you established on Day 49. The components are categorized correctly according to your preferred framework.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Great. I'll wrap up this practice run and try the actual installation later this week. Just needed to lock in this reference state first.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a plan. You now have a reliable visual target to guide your upcoming installation attempt. Reach out whenever you're ready to log the next step of the swap.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 67 of Project #1, the user practiced bracket extraction techniques and uploaded an approved visual benchmark of their disassembly setup. The assistant confirmed the new reference standard and verified that the user's component tagging aligned with their previously established personal rule."
+  },
+  {
+    "scenario_id": "repair_assembly_02",
+    "session_id": 9,
+    "date": "2025-05-23",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back on Project #2 today. I'm picking up where we left off with the device surface prep and moving toward the actual protective layer installation.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Good to have you back on this project. Since your last approved benchmark was logged on Day 57, make sure your workspace is ready before proceeding with the final placement steps.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup while preparing a mobile device for screen protector installation. Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this is unacceptable and needs adjustment.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_02/video2/step01_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've logged it as a rejected reference per your instructions. We'll hold off on using this as a baseline until you've made the necessary adjustments to your preparation routine.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Yeah, I noticed some issues right after taking the shot. I need to rework how I'm handling the surface prep tools before attempting the actual application again.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "That makes sense. Take your time refining the technique with your current vessel and tools. Once you're satisfied with the revised setup, upload a new photo so we can establish an approved benchmark for this phase.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Will do. I'll practice the extraction and alignment steps a few more times offline first, then circle back when I have a better attempt to log.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. I'll keep this session's rejection noted in your project history so we maintain accurate tracking across all your repair logs. Reach out whenever you're ready for the next attempt.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 76, the user resumed Project #2 (ReplaceMobileScreenProtector) and uploaded a photo of their device preparation setup, which they immediately flagged as rejected per their personal visual standard. The assistant logged the rejection and advised the user to refine their surface prep technique before submitting a new benchmark."
+  },
+  {
+    "scenario_id": "repair_assembly_02",
+    "session_id": 10,
+    "date": "2025-05-30",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Day 83. Back to Project #2 (ReplaceMobileScreenProtector). I reworked my surface prep technique after that rejection last session. Ready to attempt the protective layer installation again.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back. Good to hear you refined your approach since Day 76. Whenever you're set up at your workspace, upload a photo so we can log the current state and see if it meets your standard.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. I finished the installation on this device. Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_02/video2/step06_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've logged it as your approved visual benchmark for Project #2. This replaces the rejected reference from Day 76. The component tagging aligns with your established workflow.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. It took a few tries to get the residue removal right before placing the new cover, but this setup finally matches what I was aiming for.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Understood. I've noted that careful residue removal was the key adjustment. Your project log now reflects this successful practice run as the target complete state.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "I'll use this as my reference next time I need to swap out the protective layer on any of my other devices. Closing out this session.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. Benchmark saved and session closed for Day 83. Let me know when you start your next maintenance task.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 83, the user resumed Project #2 (ReplaceMobileScreenProtector) and uploaded an approved visual benchmark of their completed device maintenance setup. The assistant logged this new reference standard, replacing the previously rejected submission from Day 76."
+  },
+  {
+    "scenario_id": "repair_assembly_02",
+    "session_id": 11,
+    "date": "2025-06-09",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting Project #3 today: ReplaceBladeOfASaw. I've never done this before, so I'm treating it as a practice run to get my workflow documented.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Project #3 is now active in your log. Since you're building out your repair tracking across vehicle, bike, and furniture gear, documenting each step here will help establish a solid baseline for future saw maintenance.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup for ReplaceBladeOfASaw. I laid out the workspace items and the saw I'll be working on.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_02/video3/step01_mid_progress.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I see your preparation area is organized and ready. I've logged this progress photo concisely as the initial workspace state for Project #3.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Good. I want to make sure I track the extraction steps carefully since I'm still a novice with this kind of assembly work.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Understood. As you proceed, take photos at each major milestone—especially before and after removing the old component. That way we build a reliable visual timeline for your records.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Will do. I'm going to start loosening the fasteners now and will upload another shot once the old piece is fully detached.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a plan. Take your time with the fasteners, and I'll be ready to log your next update whenever you share the follow-up image.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 93, the user kicked off Project #3 (ReplaceBladeOfASaw) and uploaded an initial progress photo of their preparation area. The assistant logged the workspace state and advised capturing images at each major extraction milestone."
+  },
+  {
+    "scenario_id": "repair_assembly_02",
+    "session_id": 12,
+    "date": "2025-06-21",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back to Project #2 today, Day 105. I'm doing another practice run for the mobile screen protector replacement. Just uploaded a quick photo of my current setup so you can log it.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_02/video2/step06_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I've logged your device preparation state for this practice run on Day 105. Everything is recorded in the working log.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this needs rework and does not match my target. By the way, back in Session 1 I think the hand tool was a rubber-grip utility cutter, right? Anyway, before we move on, please save this personal rule for all future sessions: Whenever outdoor daylight or concrete floor is visible in the background, tag as garage/outdoor bay; for indoor workbench or tabletop shots, tag as indoor bench.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Understood. I've flagged that submission as rejected per your personal visual standard, so it won't be used as a reference benchmark. Noted your memory about the Session 1 tool, moving on. I have also saved your new personal rule regarding background tagging for all future sessions.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Good. I need to redo the prep step since that last one didn't meet my requirements. I'll adjust my technique on the device surface and try again shortly.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. Take your time refining the surface prep technique. Let me know when you're ready to capture a new progress shot for the log.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Alright, I've adjusted my approach. Going to wrap up this practice session for now and come back to it later this week once I have the proper materials sorted out.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Logged. Your Day 105 practice session for Project #2 is recorded with the rejected benchmark noted and your new background tagging rule saved. Reach out whenever you resume.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 105, the user resumed Project #2 (ReplaceMobileScreenProtector) for a practice run, uploading a preparation photo that they immediately flagged as rejected per their personal visual standard. The assistant logged the rejection, acknowledged a recalled detail from Session 1 without correction, and saved the user's new personal rule for tagging workspace backgrounds in future sessions."
+  },
+  {
+    "scenario_id": "repair_assembly_02",
+    "session_id": 13,
+    "date": "2025-06-28",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back to Project #3 today, Day 112. I'm doing a practice run for ReplaceBladeOfASaw. Just uploaded a quick photo of my current setup on the floor.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_02/video3/step01_target_complete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've logged this as your baseline setup for today's practice session of Project #3. This captures your initial approach for the blade replacement work. How are you planning to proceed with the extraction?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this is unacceptable and needs adjustment. I need to reposition my tools before moving forward.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Understood. I have marked that submission as rejected per your personal visual standard and will not use it as a reference benchmark. Take your time to reposition everything in your workspace until it meets your requirements.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Alright, I've shifted things around. The main issue was how I had the fasteners laid out relative to the device body. I'll grab another shot once I start the actual removal step.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. Remember to capture images at each major extraction milestone as we discussed when you kicked off this project earlier this month. That will help us track your progress accurately over time.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Will do. I'm going to focus on loosening the primary fastener now. If the alignment looks right after that, I'll document the next phase.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Perfect. I'll keep the log open for your next update. Good luck with the extraction step, and let me know if you need to review any previous benchmarks from your earlier sessions.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 112, the user conducted a practice run for Project #3 (ReplaceBladeOfASaw) and uploaded a baseline photo of their floor setup, which they immediately flagged as rejected per their personal visual standard. The assistant logged the rejection and reminded the user to capture images at each major extraction milestone going forward."
+  },
+  {
+    "scenario_id": "repair_assembly_02",
+    "session_id": 14,
+    "date": "2025-07-07",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back at it with Project #2 today. I'm doing another run-through of the screen protector replacement to lock in my technique. Just uploaded a quick photo of my current setup on the table.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_02/video2/step02_mid_progress.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I've logged this progress shot for your Project #2 mastery run. Your workspace is clear and the device alongside the protective accessories are positioned well for the next steps.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Good. I made sure to follow the background tagging rule we established back on Day 105 so everything stays consistent in the log. How does this one compare to the approved benchmark from Day 83?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "The layout matches the approved reference standard from Session 10 closely. The alignment of the device and the spare protective layer looks solid, and the background tagging is correctly applied as per your saved preference.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. I'm going to proceed with removing the old layer now. I'll be careful not to rush the extraction part since that's where I usually fumble.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Take your time with the removal step. Remember to capture another image once the old layer is fully off and before you apply the new one, so we can track each major milestone accurately.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Will do. Once this is finished and documented, I think I'll have this process down cold. Then I can shift focus back to the saw blade project from last month.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. Wrapping up Project #2 with a clean execution will give you a reliable baseline. Let me know when you're ready to log the final state or if you need to pivot back to Project #3.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 121, the user conducted a mastery practice run for Project #2 (ReplaceMobileScreenProtector) and uploaded a progress photo showing the device and protective accessories arranged on a table. The assistant logged the image, confirmed it matched the approved benchmark from Day 83, and verified compliance with the user's previously saved background tagging rule."
+  },
+  {
+    "scenario_id": "repair_assembly_02",
+    "session_id": 15,
+    "date": "2025-07-19",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting the mastery run for Project #3 (ReplaceBladeOfASaw) today. I've got my current vessel and this setup ready on the floor. By the way, back in Session 4 I think the hand tool was a silver adjustable wrench, right? Anyway, let's get into it.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it, logging the start of your mastery run for Project #3 today. Noted your mention about the tool from Session 4—moving right along. Whenever you're ready to show me the preparation area, go ahead and upload a photo so we can track this milestone.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Handling a power tool indoors. Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_02/video3/step01_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've saved it as your approved visual benchmark for this project. This will serve as the reference standard for future sessions. Make sure to capture another shot once you reach the next major extraction milestone.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. I'm going to proceed with the removal steps now using this tool. Just keeping everything aligned with how I arranged it in the photo.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. Take your time with the removal process and remember to document each major extraction milestone with a new photo so we maintain a complete log for this mastery run.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Will do. I'll pause and snap another picture of my current vessel once the old part is fully out. Thanks for tracking this.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "You're welcome. I'll be here whenever you're ready to log the next progress photo. Good luck with the rest of the assembly.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 133, the user initiated a mastery run for Project #3 (ReplaceBladeOfASaw) and uploaded a progress photo that was officially saved as their approved visual benchmark. The assistant logged the session start, acknowledged a recalled detail from Session 4 without correction, and reminded the user to capture images at each major extraction milestone."
+  },
+  {
+    "scenario_id": "repair_assembly_02",
+    "session_id": 16,
+    "date": "2025-07-27",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting the mastery run for Project #3 today. I have all my gear laid out on the floor and I'm ready to swap the cutting component.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Logging Day 141 as the start of your mastery run for Project #3 (ReplaceBladeOfASaw). Remember to capture images at each major extraction milestone so we can track your progress against the approved benchmark from Day 133.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this needs rework and does not match my target.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_02/video3/step03_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've logged it as rejected per your personal visual standard. We will not use this frame as a reference going forward. Let me know when you've adjusted things and are ready to document the next step.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Alright, I've repositioned everything. I'll take my time removing the old part before moving to the replacement phase.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. Take your time with the extraction. Once you have the old piece fully removed, snap another picture so we can log that milestone properly.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Done. The old piece is off and the new one is secured. Wrapping up this practice session now.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Understood. I've closed out the working log for Day 141. Your mastery run for Project #3 is recorded with the initial frame marked as rejected. Reach out whenever you're ready for the next maintenance task.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 141, the user initiated a mastery run for Project #3 (ReplaceBladeOfASaw) and uploaded a setup photo that was immediately flagged as rejected per their personal visual standard. The assistant logged the rejection and the user completed the component swap without further image captures."
+  },
+  {
+    "scenario_id": "repair_assembly_02",
+    "session_id": 17,
+    "date": "2025-08-05",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting a mastery run for Project #2 today. I've got the device and protective accessories laid out on the workbench. Just uploaded a quick photo of my current setup.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_02/video2/step02_target_complete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, your workspace arrangement matches the approved benchmark we saved back on Day 83. Everything is positioned correctly for the swap.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Good to hear. By the way, back in Session 8 I think the hand tool was a rubber-grip utility cutter, right?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Noted. Let's keep moving forward with today's mastery run. Do you have all the replacement layers ready to go?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Yeah, everything is prepped. I'm going to start lifting the old layer off the screen now. I'll try to remember to grab another shot once the new one is applied.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Sounds like a plan. Take your time aligning the new piece so you avoid any bubbles. I'll be here when you're ready to log the next milestone.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Alright, the swap is done. Honestly, looking at this result compared to the photo from earlier, this is my exact sweet spot. Nailed the alignment perfectly.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Excellent work. I've logged this mastery run for Project #2 as successfully completed. Your technique has clearly improved since the early practice sessions.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 150, the user initiated a mastery run for Project #2 (ReplaceMobileScreenProtector) and uploaded a setup photo that matched the previously approved benchmark. The user completed the component swap and expressed strong personal satisfaction with the final result."
+  },
+  {
+    "scenario_id": "repair_assembly_02",
+    "session_id": 18,
+    "date": "2025-08-18",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting another mastery run for Project #3 today. I'm sitting down to handle the equipment swap.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Logged. You're on Day 163 continuing your ReplaceBladeOfASaw mastery practice. Let me know when you have a progress capture ready.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current position working on this. Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep. Also, I'm officially updating and replacing my earlier Session 13 reference for this project with today's new photo. Consider the Session 13 version fully retired.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_02/video3/step03_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've saved it as your new approved visual benchmark for Project #3. I've also logged that your Session 13 reference is now retired and replaced by this capture. The component swap milestone is recorded.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. I finished the blade replacement without any issues. Everything feels solid and ready for use.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Great work. I've marked the ReplaceBladeOfASaw task as completed for today's mastery run. Your new benchmark is securely stored in the project log for future reference.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Thanks. I'll review the log later this week to compare my progress across all three projects.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Understood. All records are up to date. Reach out whenever you begin your next maintenance session.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 163, the user completed a mastery run for Project #3 (ReplaceBladeOfASaw) and uploaded a progress photo that was saved as their new approved visual benchmark. The previous Session 13 reference was officially retired and replaced by today's capture."
+  },
+  {
+    "scenario_id": "repair_assembly_02",
+    "session_id": 19,
+    "date": "2025-08-25",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting a mastery run for Project #1 (ReplaceCDDriveWithSSD) today. Just uploaded a quick photo of my current setup.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_02/video1/step04_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I see you're handling hardware components for device maintenance. Ready to log this as your Day 170 entry for Project #1.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Yes, please log it. Also, I want to officially update my earlier Session 1 setup for ReplaceCDDriveWithSSD with today's new photo. Consider that Session 1 setup fully retired and replaced by this capture.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Understood. The Session 1 reference is now retired, and today's capture is saved as your new approved visual benchmark for Project #1. How does the component swap feel so far?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Looking at the image you just attached, this is my exact sweet spot. Everything aligns perfectly with how I like to work on these parts.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Noted. Your personal preference verdict has been logged alongside the new benchmark. I'll keep tracking this project state over time as requested.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Great. I'll finish the installation now and report back once the device boots up with the new storage component.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 170, the user initiated a mastery run for Project #1 (ReplaceCDDriveWithSSD), uploading a progress photo while handling hardware components for device maintenance. The user officially retired their Session 1 setup, replacing it with today's capture as the new approved benchmark, and expressed strong personal satisfaction with the current working state."
+  },
+  {
+    "scenario_id": "repair_assembly_02",
+    "session_id": 20,
+    "date": "2025-09-04",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting another mastery run for Project #2 today. Just uploaded a quick photo of my current setup on the flat surface.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_02/video2/step03_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, your phone maintenance equipment is laid out and ready. How does this compare to your previous benchmarks?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "This is my exact sweet spot. I'm officially updating my records: this new capture replaces the Session 5 setup for ReplaceMobileScreenProtector. Consider that Session 5 reference fully retired as of today.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Understood. I've logged this capture as your new approved benchmark for Project #2 and marked the Session 5 setup as retired. Ready for the next steps whenever you are.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "By the way, back in Session 11 I think the glove color was safety orange, right? Anyway, moving on with the swap now.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Noted. Let's keep the focus on today's component swap. Take your time aligning everything properly.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Done. The replacement went smoothly and the device looks great. Logging this mastery run as complete.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Excellent work. I've closed out this mastery run for Project #2 in your log. Your tracking system is really solidifying across all three projects now.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 180, the user completed a mastery run for Project #2 (ReplaceMobileScreenProtector), uploading a new setup photo that they designated as their exact sweet spot. This capture officially replaced and retired the Session 5 benchmark, and the user briefly misremembered a detail from Session 11 before finishing the component swap."
+  }
+]

@@ -1,0 +1,211 @@
+{
+  "scenario_id": "crafts_daily_03",
+  "domain": "crafts_daily",
+  "videos": [
+    {
+      "video_slot": "video1",
+      "dataset": "coin",
+      "video_id": "gP0UFfAbuSA",
+      "domain": "crafts_daily",
+      "task_class": "MakeFlowerCrown",
+      "duration_sec": 94.226567,
+      "local_video_rel": "data/videos/crafts_daily_03/video1.mp4",
+      "local_exists": true,
+      "steps": [
+        {
+          "step_idx": 1,
+          "label": "prepare the frame",
+          "start_sec": 21.0,
+          "end_sec": 29.0,
+          "keyframe_rels": [
+            "data/frames/crafts_daily_03/video1/step01_early_incomplete.jpg",
+            "data/frames/crafts_daily_03/video1/step01_mid_progress.jpg",
+            "data/frames/crafts_daily_03/video1/step01_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 2,
+          "label": "prepare the frame",
+          "start_sec": 33.0,
+          "end_sec": 39.0,
+          "keyframe_rels": [
+            "data/frames/crafts_daily_03/video1/step02_early_incomplete.jpg",
+            "data/frames/crafts_daily_03/video1/step02_mid_progress.jpg",
+            "data/frames/crafts_daily_03/video1/step02_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 3,
+          "label": "stick or bind flower to the frame",
+          "start_sec": 43.0,
+          "end_sec": 61.0,
+          "keyframe_rels": [
+            "data/frames/crafts_daily_03/video1/step03_early_incomplete.jpg",
+            "data/frames/crafts_daily_03/video1/step03_mid_progress.jpg",
+            "data/frames/crafts_daily_03/video1/step03_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 4,
+          "label": "prepare the frame",
+          "start_sec": 66.0,
+          "end_sec": 82.0,
+          "keyframe_rels": [
+            "data/frames/crafts_daily_03/video1/step04_early_incomplete.jpg",
+            "data/frames/crafts_daily_03/video1/step04_mid_progress.jpg",
+            "data/frames/crafts_daily_03/video1/step04_target_complete.jpg"
+          ]
+        }
+      ],
+      "backup_video_ids": [
+        "zfKmwSJgz4A",
+        "Cmg0E2PhdJE",
+        "ULqvEGBshI8",
+        "1TIWI2yBfBg",
+        "39b-hy5_9hk",
+        "3MJSa-hOhPw",
+        "XIEKGnGUv7I",
+        "DbLdds-nWms",
+        "QJ714s3ZSn0",
+        "aHTrG54gj28",
+        "LJSGb3QfQqc"
+      ]
+    },
+    {
+      "video_slot": "video2",
+      "dataset": "coin",
+      "video_id": "05QlXIUuWts",
+      "domain": "crafts_daily",
+      "task_class": "MakeMatchaTea",
+      "duration_sec": 127.802622,
+      "local_video_rel": "data/videos/crafts_daily_03/video2.mp4",
+      "local_exists": true,
+      "steps": [
+        {
+          "step_idx": 1,
+          "label": "brew tea and stir",
+          "start_sec": 42.0,
+          "end_sec": 59.0,
+          "keyframe_rels": [
+            "data/frames/crafts_daily_03/video2/step01_early_incomplete.jpg",
+            "data/frames/crafts_daily_03/video2/step01_mid_progress.jpg",
+            "data/frames/crafts_daily_03/video2/step01_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 2,
+          "label": "brew tea and stir",
+          "start_sec": 67.0,
+          "end_sec": 79.0,
+          "keyframe_rels": [
+            "data/frames/crafts_daily_03/video2/step02_early_incomplete.jpg",
+            "data/frames/crafts_daily_03/video2/step02_mid_progress.jpg",
+            "data/frames/crafts_daily_03/video2/step02_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 3,
+          "label": "brew tea and stir",
+          "start_sec": 92.0,
+          "end_sec": 100.0,
+          "keyframe_rels": [
+            "data/frames/crafts_daily_03/video2/step03_early_incomplete.jpg",
+            "data/frames/crafts_daily_03/video2/step03_mid_progress.jpg",
+            "data/frames/crafts_daily_03/video2/step03_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 4,
+          "label": "add milk",
+          "start_sec": 106.0,
+          "end_sec": 111.0,
+          "keyframe_rels": [
+            "data/frames/crafts_daily_03/video2/step04_early_incomplete.jpg",
+            "data/frames/crafts_daily_03/video2/step04_mid_progress.jpg",
+            "data/frames/crafts_daily_03/video2/step04_target_complete.jpg"
+          ]
+        }
+      ],
+      "backup_video_ids": [
+        "cBtVjZYU-VI",
+        "T4mF7msfnss",
+        "vGmKQhJ4PmQ",
+        "s0HU767rqNk",
+        "_tBbqISusGA",
+        "5cdYDTSSfl8",
+        "MEqJWT83fKQ",
+        "JxxcrwkS70w",
+        "uavCHN_k0Lk"
+      ]
+    },
+    {
+      "video_slot": "video3",
+      "dataset": "coin",
+      "video_id": "jcaZAHl4LZI",
+      "domain": "crafts_daily",
+      "task_class": "PlantTree",
+      "duration_sec": 230.596667,
+      "local_video_rel": "data/videos/crafts_daily_03/video3.mp4",
+      "local_exists": true,
+      "steps": [
+        {
+          "step_idx": 1,
+          "label": "dig a pit with proper size",
+          "start_sec": 12.0,
+          "end_sec": 52.0,
+          "keyframe_rels": [
+            "data/frames/crafts_daily_03/video3/step01_early_incomplete.jpg",
+            "data/frames/crafts_daily_03/video3/step01_mid_progress.jpg",
+            "data/frames/crafts_daily_03/video3/step01_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 2,
+          "label": "fill the tree into the pit",
+          "start_sec": 100.5,
+          "end_sec": 147.5,
+          "keyframe_rels": [
+            "data/frames/crafts_daily_03/video3/step02_early_incomplete.jpg",
+            "data/frames/crafts_daily_03/video3/step02_mid_progress.jpg",
+            "data/frames/crafts_daily_03/video3/step02_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 3,
+          "label": "fill the pit with some soil",
+          "start_sec": 148.0,
+          "end_sec": 174.5,
+          "keyframe_rels": [
+            "data/frames/crafts_daily_03/video3/step03_early_incomplete.jpg",
+            "data/frames/crafts_daily_03/video3/step03_mid_progress.jpg",
+            "data/frames/crafts_daily_03/video3/step03_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 4,
+          "label": "pour water to the tree",
+          "start_sec": 175.0,
+          "end_sec": 211.0,
+          "keyframe_rels": [
+            "data/frames/crafts_daily_03/video3/step04_early_incomplete.jpg",
+            "data/frames/crafts_daily_03/video3/step04_mid_progress.jpg",
+            "data/frames/crafts_daily_03/video3/step04_target_complete.jpg"
+          ]
+        }
+      ],
+      "backup_video_ids": [
+        "lLgJx32AkQc",
+        "YUMRQn_7z90",
+        "vesf34N2ru0",
+        "yBhqE2lwmaI",
+        "T-_FW5mmhjI",
+        "snmqOrUNsWI",
+        "aT4ZEq5uYJA",
+        "0lY2qrtPZR0",
+        "uUzeruQT8xE",
+        "1Qygb3v62NI",
+        "giXfCHT05wk"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "scenario_id": "crafts_daily_04",
+  "domain": "crafts_daily",
+  "videos": [
+    {
+      "video_slot": "video1",
+      "dataset": "coin",
+      "video_id": "5cdYDTSSfl8",
+      "domain": "crafts_daily",
+      "task_class": "MakeMatchaTea",
+      "duration_sec": 111.037822,
+      "local_video_rel": "data/videos/crafts_daily_04/video1.mp4",
+      "local_exists": true,
+      "steps": [
+        {
+          "step_idx": 1,
+          "label": "add tea powder",
+          "start_sec": 51.0,
+          "end_sec": 53.0,
+          "keyframe_rels": [
+            "data/frames/crafts_daily_04/video1/step01_early_incomplete.jpg",
+            "data/frames/crafts_daily_04/video1/step01_mid_progress.jpg",
+            "data/frames/crafts_daily_04/video1/step01_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 2,
+          "label": "brew tea and stir",
+          "start_sec": 58.0,
+          "end_sec": 63.0,
+          "keyframe_rels": [
+            "data/frames/crafts_daily_04/video1/step02_early_incomplete.jpg",
+            "data/frames/crafts_daily_04/video1/step02_mid_progress.jpg",
+            "data/frames/crafts_daily_04/video1/step02_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 3,
+          "label": "brew tea and stir",
+          "start_sec": 67.0,
+          "end_sec": 68.0,
+          "keyframe_rels": [
+            "data/frames/crafts_daily_04/video1/step03_early_incomplete.jpg",
+            "data/frames/crafts_daily_04/video1/step03_mid_progress.jpg",
+            "data/frames/crafts_daily_04/video1/step03_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 4,
+          "label": "add milk",
+          "start_sec": 69.0,
+          "end_sec": 71.0,
+          "keyframe_rels": [
+            "data/frames/crafts_daily_04/video1/step04_early_incomplete.jpg",
+            "data/frames/crafts_daily_04/video1/step04_mid_progress.jpg",
+            "data/frames/crafts_daily_04/video1/step04_target_complete.jpg"
+          ]
+        }
+      ],
+      "backup_video_ids": [
+        "MEqJWT83fKQ",
+        "T4mF7msfnss",
+        "OcgoV8T9MIo",
+        "uavCHN_k0Lk",
+        "vGmKQhJ4PmQ",
+        "s0HU767rqNk",
+        "cBtVjZYU-VI",
+        "JxxcrwkS70w"
+      ]
+    },
+    {
+      "video_slot": "video2",
+      "dataset": "coin",
+      "video_id": "aT4ZEq5uYJA",
+      "domain": "crafts_daily",
+      "task_class": "PlantTree",
+      "duration_sec": 130.240722,
+      "local_video_rel": "data/videos/crafts_daily_04/video2.mp4",
+      "local_exists": true,
+      "steps": [
+        {
+          "step_idx": 1,
+          "label": "dig a pit with proper size",
+          "start_sec": 12.0,
+          "end_sec": 18.0,
+          "keyframe_rels": [
+            "data/frames/crafts_daily_04/video2/step01_early_incomplete.jpg",
+            "data/frames/crafts_daily_04/video2/step01_mid_progress.jpg",
+            "data/frames/crafts_daily_04/video2/step01_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 2,
+          "label": "fill the tree into the pit",
+          "start_sec": 36.0,
+          "end_sec": 37.0,
+          "keyframe_rels": [
+            "data/frames/crafts_daily_04/video2/step02_early_incomplete.jpg",
+            "data/frames/crafts_daily_04/video2/step02_mid_progress.jpg",
+            "data/frames/crafts_daily_04/video2/step02_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 3,
+          "label": "fill the tree into the pit",
+          "start_sec": 57.0,
+          "end_sec": 80.5,
+          "keyframe_rels": [
+            "data/frames/crafts_daily_04/video2/step03_early_incomplete.jpg",
+            "data/frames/crafts_daily_04/video2/step03_mid_progress.jpg",
+            "data/frames/crafts_daily_04/video2/step03_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 4,
+          "label": "fill the pit with some soil",
+          "start_sec": 82.5,
+          "end_sec": 88.0,
+          "keyframe_rels": [
+            "data/frames/crafts_daily_04/video2/step04_early_incomplete.jpg",
+            "data/frames/crafts_daily_04/video2/step04_mid_progress.jpg",
+            "data/frames/crafts_daily_04/video2/step04_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 5,
+          "label": "pour water to the tree",
+          "start_sec": 88.5,
+          "end_sec": 94.5,
+          "keyframe_rels": [
+            "data/frames/crafts_daily_04/video2/step05_early_incomplete.jpg",
+            "data/frames/crafts_daily_04/video2/step05_mid_progress.jpg",
+            "data/frames/crafts_daily_04/video2/step05_target_complete.jpg"
+          ]
+        }
+      ],
+      "backup_video_ids": [
+        "vesf34N2ru0",
+        "LsSjyfIPopY",
+        "i6DHD6IRHhM",
+        "YUMRQn_7z90",
+        "2ENi4RpIAlg",
+        "lLgJx32AkQc",
+        "0VVeeWT3AAc",
+        "T-_FW5mmhjI",
+        "1Qygb3v62NI",
+        "0lY2qrtPZR0",
+        "EktckfITU48",
+        "v00-5FWX3q8",
+        "dFm6ptNH6GU",
+        "yBhqE2lwmaI"
+      ]
+    },
+    {
+      "video_slot": "video3",
+      "dataset": "coin",
+      "video_id": "F5JeSnLF_N0",
+      "domain": "crafts_daily",
+      "task_class": "Sow",
+      "duration_sec": 64.737233,
+      "local_video_rel": "data/videos/crafts_daily_04/video3.mp4",
+      "local_exists": true,
+      "steps": [
+        {
+          "step_idx": 1,
+          "label": "cover with some soil",
+          "start_sec": 9.0,
+          "end_sec": 11.0,
+          "keyframe_rels": [
+            "data/frames/crafts_daily_04/video3/step01_early_incomplete.jpg",
+            "data/frames/crafts_daily_04/video3/step01_mid_progress.jpg",
+            "data/frames/crafts_daily_04/video3/step01_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 2,
+          "label": "dig some holes on the soil",
+          "start_sec": 15.0,
+          "end_sec": 19.0,
+          "keyframe_rels": [
+            "data/frames/crafts_daily_04/video3/step02_early_incomplete.jpg",
+            "data/frames/crafts_daily_04/video3/step02_mid_progress.jpg",
+            "data/frames/crafts_daily_04/video3/step02_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 3,
+          "label": "sow on the soil",
+          "start_sec": 23.0,
+          "end_sec": 27.0,
+          "keyframe_rels": [
+            "data/frames/crafts_daily_04/video3/step03_early_incomplete.jpg",
+            "data/frames/crafts_daily_04/video3/step03_mid_progress.jpg",
+            "data/frames/crafts_daily_04/video3/step03_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 4,
+          "label": "cover with some soil",
+          "start_sec": 31.0,
+          "end_sec": 34.0,
+          "keyframe_rels": [
+            "data/frames/crafts_daily_04/video3/step04_early_incomplete.jpg",
+            "data/frames/crafts_daily_04/video3/step04_mid_progress.jpg",
+            "data/frames/crafts_daily_04/video3/step04_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 5,
+          "label": "prepare the soil carefully",
+          "start_sec": 39.0,
+          "end_sec": 42.0,
+          "keyframe_rels": [
+            "data/frames/crafts_daily_04/video3/step05_early_incomplete.jpg",
+            "data/frames/crafts_daily_04/video3/step05_mid_progress.jpg",
+            "data/frames/crafts_daily_04/video3/step05_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 6,
+          "label": "water and fertilize the seeds",
+          "start_sec": 46.0,
+          "end_sec": 47.0,
+          "keyframe_rels": [
+            "data/frames/crafts_daily_04/video3/step06_early_incomplete.jpg",
+            "data/frames/crafts_daily_04/video3/step06_mid_progress.jpg",
+            "data/frames/crafts_daily_04/video3/step06_target_complete.jpg"
+          ]
+        }
+      ],
+      "backup_video_ids": [
+        "ohLUwGX26uY",
+        "CJCmSilXTEc",
+        "Io-h7Gn0kZM",
+        "6Uip8riRXSo",
+        "t0OIOCAlZDI",
+        "ruXaqx4KiFU",
+        "Q0IfGhYxl_U",
+        "d6CzvUp1TJk",
+        "GGdqBefHjhk",
+        "42XxWRpS-P8",
+        "tAF0a2HELHg",
+        "nWsd3uck5pw",
+        "I7ADgRr1umY",
+        "RDXlHJW8ptY"
+      ]
+    }
+  ]
+}

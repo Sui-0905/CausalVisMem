@@ -1,0 +1,162 @@
+{
+  "timestamp_utc": "2026-11-30T01:00:34.116116+00:00",
+  "audited_n": 15,
+  "pass_count": 0,
+  "warn_count": 8,
+  "fail_count": 7,
+  "pass_rate": 0.0,
+  "high_shortcut_risk_count": 13,
+  "cost_usd": 0.0,
+  "findings": [
+    {
+      "question_id": "culinary_04_cmcabs_097",
+      "task_type": "CMC-ABS",
+      "subtask": "visual_unanswerable_abstention",
+      "verdict": "WARN",
+      "shortcut_risk": "high",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The question asks about a face explicitly 'turned away from the camera,' so option B is derivable purely from the phrasing without any image or memory, and it is the only non-brand distractor (odd-one-out), making this zero-shot solvable. The image does contain a clear pitcher near the sink but no back-side label is observable, so abstention is visually correct yet trivially cued."
+    },
+    {
+      "question_id": "culinary_04_cmcabs_093",
+      "task_type": "CMC-ABS",
+      "subtask": "visual_unanswerable_abstention",
+      "verdict": "WARN",
+      "shortcut_risk": "high",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The question self-answers: asking for text on the side 'that faces away from the camera' logically entails invisibility, so option B is selectable with zero visual inspection or memory, and it is also the lone meta/abstention choice among three concrete brands. The gold rationale additionally overclaims that all brand/nutrition text is hidden when a blue-and-white label panel with small print is partially visible on the can's near side."
+    },
+    {
+      "question_id": "culinary_04_cmcabs_087",
+      "task_type": "CMC-ABS",
+      "subtask": "visual_unanswerable_abstention",
+      "verdict": "FAIL",
+      "shortcut_risk": "high",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": false,
+      "critique": "The question explicitly asks about text on the side 'that faces away from the camera,' which is definitionally unreadable in any photo, so option C is solvable zero-shot with no memory or image inspection; the three fabricated brand distractors are pure noise. Additionally there is no genuine water pitcher in the frame (only a clear glass/jar by the sink), making the referent ambiguous, and no counterfactual flip is provided."
+    },
+    {
+      "question_id": "culinary_04_dvu_058",
+      "task_type": "DVU",
+      "subtask": "retroactive_interference_past",
+      "verdict": "WARN",
+      "shortcut_risk": "medium",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": false,
+      "critique": "The original answer is visually grounded in the rectangular clear glass dish, but the counterfactual swap still shows that same empty glass vessel and the black pot is not clearly established as metal. The question also has a mild option shortcut because only C matches the transparent side-handled baking dish."
+    },
+    {
+      "question_id": "culinary_04_dvu_049",
+      "task_type": "DVU",
+      "subtask": "proactive_interference_latest",
+      "verdict": "FAIL",
+      "shortcut_risk": "high",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": false,
+      "critique": "The question's distractor clause explicitly names the retired April setup as a 'metal stovetop vessel,' so option A (round black pot) is eliminated by pure text and B (clear glass dish) wins zero-shot without any memory or image. The counterfactual flip to A is also incoherent: the swap photo still prominently shows the rectangular clear glass dish with side handles (merely empty), leaving B visually satisfiable and A/B ambiguous."
+    },
+    {
+      "question_id": "culinary_04_dvu_051",
+      "task_type": "DVU",
+      "subtask": "proactive_interference_latest",
+      "verdict": "WARN",
+      "shortcut_risk": "medium",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": false,
+      "critique": "The stem's 'sits on the stovetop burner' constraint lets a solver eliminate the glass baking dish (D) and stockpot/Dutch oven distractors by world prior without memory, and the counterfactual swap breaks that same constraint since the replacement glass casserole rests on a countertop, not a burner, making the D flip incoherent with the question wording."
+    },
+    {
+      "question_id": "culinary_04_esb_040",
+      "task_type": "ESB",
+      "subtask": "cross_session_rule_binding",
+      "verdict": "WARN",
+      "shortcut_risk": "high",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The rule's scope (silicone spatulas on coated skillets) is restated verbatim in the Session 3 dialogue, so the rule-binding half is solvable with zero memory; worse, a silicone-only spatula rule logically cannot 'ban' a glass vessel, letting a solver eliminate B and D by pure plausibility and then pick A over C via the generic prior that a measuring cup holds solids while liquid is poured from the can. Visual grounding of the pale shredded cheese in the graduated glass cup is accurate, but the item reduces to a weak perception guess rather than genuine cross-session binding."
+    },
+    {
+      "question_id": "culinary_04_esb_031",
+      "task_type": "ESB",
+      "subtask": "cross_session_rule_binding",
+      "verdict": "FAIL",
+      "shortcut_risk": "high",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": false,
+      "critique": "The stem presupposes 'a branded retail package is held above the pot while its dry contents drop in,' which uniquely matches only option A and directly contradicts counterfactual gold D ('no branded retail package... no carton held above any pot'), so the swap fails to flip the answer coherently. Additionally, both A and D conclude 'rule not triggered, no swap needed,' making the Day-47 rule binding decorative and letting a text-only solver pick A from the premise without any memory or image."
+    },
+    {
+      "question_id": "culinary_04_esb_028",
+      "task_type": "ESB",
+      "subtask": "cross_session_rule_binding",
+      "verdict": "FAIL",
+      "shortcut_risk": "high",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": false,
+      "critique": "The counterfactual swap is incoherent: the 'target_complete' image shows penne still inside a black skillet being tipped over an EMPTY glass dish (an earlier transfer step), not a completed state, and option A's claim that the skillet is 'holding the pasta' as the cooking vessel misreads a mid-pour action shot. Worse, the question is solvable zero-shot from world priors—glass baking dishes obviously don't trigger a coated-skillet silicone rule—and options C/D are implausible distractors, so no cross-session memory binding is actually required."
+    },
+    {
+      "question_id": "culinary_04_evicf_073",
+      "task_type": "EVI-CF",
+      "subtask": "experiential_threshold_transfer",
+      "verdict": "FAIL",
+      "shortcut_risk": "high",
+      "visual_grounding_valid": false,
+      "cf_flip_valid": false,
+      "critique": "The query photo is visually near-identical to the Session 4 'early_incomplete' frame (same hand pouring from a shaker into the pot), yet gold claims it matches the Session 2 'target_complete' benchmark (pot alone, no hand) — so the claimed D is visually wrong and the true match is A. The counterfactual merely relabels the same two images with swapped polarity while keeping the identical query, but its rationale ('prefer_early -> prefer_late') contradicts the actual override text (Session 2 complete=approved, Session 4 early=rejected), making the flip incoherent; additionally the filename tags (target_complete/early_incomplete) leak the intended answer independent of memory."
+    },
+    {
+      "question_id": "culinary_04_evicf_078",
+      "task_type": "EVI-CF",
+      "subtask": "experiential_threshold_transfer",
+      "verdict": "FAIL",
+      "shortcut_risk": "high",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": false,
+      "critique": "The unseen probe is pixel-identical to the Session 9 reference (pasta being poured), which the dialogue explicitly labels REJECTED, so D is correct and the claimed counterfactual flip to C is invalid — the CF only relabels text while leaving original_image_rel == counterfactual_image_rel, so the identical probe still matches the now-rejected Session 9 image and cannot deterministically become Approved. Additionally, a strong zero-shot culinary prior (salt-first = correct, pasta-pour = 'rushed/incomplete') aligns with the gold, letting a model answer without genuine memory."
+    },
+    {
+      "question_id": "culinary_04_evicf_076",
+      "task_type": "EVI-CF",
+      "subtask": "experiential_threshold_transfer",
+      "verdict": "WARN",
+      "shortcut_risk": "high",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The probe is visually near-identical to the Session 8 'complete' frame (same baked casserole in foil pan on oven rack) and clearly unlike the foil-covered prep frame, so a generic 'finished dish = approved' world prior solves it without recalling any user labels; the CF flip only relabels text while leaving images unchanged, making the counterfactual preference (approve raw covered prep, reject fully baked result) culinarily implausible though logically consistent."
+    },
+    {
+      "question_id": "culinary_04_ver_013",
+      "task_type": "VER",
+      "subtask": "detail_recall",
+      "verdict": "WARN",
+      "shortcut_risk": "high",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The image clearly shows a shallow silver pan with one long handle (B is visually correct), but the dialogue explicitly states 'I'm using my coated pan for this one,' which contradicts the bare stainless-steel skillet in the photo and could mislead a text-only solver away from B. Additionally, distractors A and C are absurdly implausible for stovetop cooking practice, making B trivially guessable via world priors without any memory or visual grounding."
+    },
+    {
+      "question_id": "culinary_04_ver_017",
+      "task_type": "VER",
+      "subtask": "detail_recall",
+      "verdict": "WARN",
+      "shortcut_risk": "high",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The image clearly shows a shallow stainless steel pan with one long handle holding diced red pepper and onion on the front coil burner, so B is visually accurate; however, the question is solvable zero-shot from the attached photo alone (the July-23/Session-5-retirement framing adds no memory dependency), and distractors A/C/D are trivially eliminable by basic cookware priors."
+    },
+    {
+      "question_id": "culinary_04_ver_005",
+      "task_type": "VER",
+      "subtask": "detail_recall",
+      "verdict": "FAIL",
+      "shortcut_risk": "high",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": false,
+      "critique": "The stem's 'sitting on the counter' constraint plus option C's self-contradictory 'on an oven rack' lets a text-only solver pick B without any memory or image; worse, after the swap the approved photo shows no vessel on the counter at all, so the claimed counterfactual gold C violates the question premise and the flip is incoherent (the honest answer would be D/none)."
+    }
+  ]
+}

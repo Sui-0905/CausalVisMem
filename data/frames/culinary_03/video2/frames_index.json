@@ -1,0 +1,202 @@
+[
+  {
+    "frame_rel": "data/frames/culinary_03/video2/step01_early_incomplete.jpg",
+    "step_idx": 1,
+    "step_label": "add the corn flour baking powder salt paprika pepper turmeric and soy milk to a bowl",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 53.25,
+    "blur_var": 346.6
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video2/step01_mid_progress.jpg",
+    "step_idx": 1,
+    "step_label": "add the corn flour baking powder salt paprika pepper turmeric and soy milk to a bowl",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 65.5,
+    "blur_var": 502.0
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video2/step01_target_complete.jpg",
+    "step_idx": 1,
+    "step_label": "add the corn flour baking powder salt paprika pepper turmeric and soy milk to a bowl",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 77.75,
+    "blur_var": 457.4
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video2/step02_early_incomplete.jpg",
+    "step_idx": 2,
+    "step_label": "mix the ingredients",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 87.15,
+    "blur_var": 326.2
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video2/step02_mid_progress.jpg",
+    "step_idx": 2,
+    "step_label": "mix the ingredients",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 94.5,
+    "blur_var": 392.7
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video2/step02_target_complete.jpg",
+    "step_idx": 2,
+    "step_label": "mix the ingredients",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 101.85,
+    "blur_var": 194.1
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video2/step03_early_incomplete.jpg",
+    "step_idx": 3,
+    "step_label": "cut the tofu into strips",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 110.35,
+    "blur_var": 678.5
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video2/step03_mid_progress.jpg",
+    "step_idx": 3,
+    "step_label": "cut the tofu into strips",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 120.5,
+    "blur_var": 711.7
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video2/step03_target_complete.jpg",
+    "step_idx": 3,
+    "step_label": "cut the tofu into strips",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 130.65,
+    "blur_var": 722.9
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video2/step04_early_incomplete.jpg",
+    "step_idx": 4,
+    "step_label": "stick the tofu in the wooden stick and spread the batter on the tofu",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 144.15,
+    "blur_var": 493.9
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video2/step04_mid_progress.jpg",
+    "step_idx": 4,
+    "step_label": "stick the tofu in the wooden stick and spread the batter on the tofu",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 151.5,
+    "blur_var": 463.9
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video2/step04_target_complete.jpg",
+    "step_idx": 4,
+    "step_label": "stick the tofu in the wooden stick and spread the batter on the tofu",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 158.85,
+    "blur_var": 486.9
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video2/step05_early_incomplete.jpg",
+    "step_idx": 5,
+    "step_label": "fry the corn dogs on each side",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 172.2,
+    "blur_var": 733.4
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video2/step05_mid_progress.jpg",
+    "step_idx": 5,
+    "step_label": "fry the corn dogs on each side",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 189.0,
+    "blur_var": 682.6
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video2/step05_target_complete.jpg",
+    "step_idx": 5,
+    "step_label": "fry the corn dogs on each side",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 205.8,
+    "blur_var": 728.2
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_03\\video2\\step01_early_probe.jpg",
+    "step_idx": 1,
+    "step_label": "add the corn flour baking powder salt paprika pepper turmeric and soy milk to a bowl",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 56.4,
+    "blur_var": 567.8
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_03\\video2\\step01_target_probe.jpg",
+    "step_idx": 1,
+    "step_label": "add the corn flour baking powder salt paprika pepper turmeric and soy milk to a bowl",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 74.6,
+    "blur_var": 390.2
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_03\\video2\\step02_early_probe.jpg",
+    "step_idx": 2,
+    "step_label": "mix the ingredients",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 89.04,
+    "blur_var": 337.1
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_03\\video2\\step02_target_probe.jpg",
+    "step_idx": 2,
+    "step_label": "mix the ingredients",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 99.96,
+    "blur_var": 368.6
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_03\\video2\\step03_early_probe.jpg",
+    "step_idx": 3,
+    "step_label": "cut the tofu into strips",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 112.96,
+    "blur_var": 710.9
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_03\\video2\\step03_target_probe.jpg",
+    "step_idx": 3,
+    "step_label": "cut the tofu into strips",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 128.04,
+    "blur_var": 737.0
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_03\\video2\\step04_early_probe.jpg",
+    "step_idx": 4,
+    "step_label": "stick the tofu in the wooden stick and spread the batter on the tofu",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 146.04,
+    "blur_var": 446.5
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_03\\video2\\step04_target_probe.jpg",
+    "step_idx": 4,
+    "step_label": "stick the tofu in the wooden stick and spread the batter on the tofu",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 156.96,
+    "blur_var": 506.4
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_03\\video2\\step05_early_probe.jpg",
+    "step_idx": 5,
+    "step_label": "fry the corn dogs on each side",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 176.52,
+    "blur_var": 701.8
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_03\\video2\\step05_target_probe.jpg",
+    "step_idx": 5,
+    "step_label": "fry the corn dogs on each side",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 201.48,
+    "blur_var": 669.9
+  }
+]

@@ -1,0 +1,58 @@
+{
+  "scenario_id": "culinary_02",
+  "domain": "culinary",
+  "total_candidates": 104,
+  "all_passed_count": 38,
+  "verified_count": 36,
+  "overflow_count": 2,
+  "rejected_count": 66,
+  "overall_pass_rate": 0.3654,
+  "gate1_pass_rate": 0.9615,
+  "gate2_pass_rate": 0.3942,
+  "gate3_caption_pass_rate": 0.2596,
+  "gate3_oracle_pass_rate": 0.3654,
+  "gate4_prior_pass_rate": 0.375,
+  "caption_proof_pixel_share_in_verified": 0.7222,
+  "funnel": {
+    "raw_candidates": 104,
+    "after_gate1_lexical": 100,
+    "after_gate2_blind": 41,
+    "after_gate3_oracle": 38,
+    "after_gate4_prior": 38,
+    "final_balanced_verified": 36
+  },
+  "verified_counterfactuals": 12,
+  "verified_cf_by_type": {
+    "feedback_flip": 5,
+    "image_swap": 7
+  },
+  "by_task": {
+    "VER": {
+      "candidates": 24,
+      "passed_all_gates": 14,
+      "verified_selected": 12
+    },
+    "ESB": {
+      "candidates": 24,
+      "passed_all_gates": 6,
+      "verified_selected": 6
+    },
+    "DVU": {
+      "candidates": 24,
+      "passed_all_gates": 3,
+      "verified_selected": 3
+    },
+    "EVI-CF": {
+      "candidates": 8,
+      "passed_all_gates": 5,
+      "verified_selected": 5
+    },
+    "CMC-ABS": {
+      "candidates": 24,
+      "passed_all_gates": 10,
+      "verified_selected": 10
+    }
+  },
+  "stage05_rejected_clarity_frames": 5,
+  "total_cost_usd": 0.0
+}

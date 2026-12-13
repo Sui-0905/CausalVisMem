@@ -1,0 +1,91 @@
+[
+  {
+    "question_id": "culinary_04_ver_023",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "color",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video1/step03_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 19 photo you uploaded on 2025-09-10 as your new primary benchmark for recipe_106, what color is the solid block-shaped ingredient held in the hand above the pot?",
+    "choices": {
+      "A": "A pale ivory-white block with a smooth waxy surface",
+      "B": "A yellowish orange block with a firm matte surface",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "A deep reddish-brown block with a glossy glazed surface"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The block held above the pot is a yellowish orange cheese block with a firm matte cut surface.",
+    "atomic_nuggets": [
+      "Block ingredient color: yellowish orange",
+      "Block is partially unwrapped from silver foil and held over the stainless pot"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2222,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 3,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "culinary_04_cmcabs_088",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      11,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video2/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 11 baseline photo uploaded on 2025-06-25 for recipe_202, what cooking vessel is actually shown resting on the appliance before any ingredients were added?",
+    "choices": {
+      "A": "A white ceramic mixing bowl with rounded sides",
+      "B": "A dark cast iron skillet with a short handle",
+      "C": "A stainless steel skillet with a long handle",
+      "D": "A copper saucepan with two small loop handles"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The Session 11 baseline photo shows an empty stainless steel skillet with a long metal handle sitting on a white electric coil stovetop.",
+    "atomic_nuggets": [
+      "The vessel in the Session 11 photo is a shiny silver stainless steel skillet, not ceramic.",
+      "The skillet has a single long straight metal handle and shallow flared sides, and is empty."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0625,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  }
+]

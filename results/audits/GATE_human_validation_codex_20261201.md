@@ -1,0 +1,11 @@
+- **P1 — Bulk gold leakage:** partial exports contain gold answers for **every untouched item**, bypassing Stage 1 ([export code](<C:/Users/21782/OneDrive/Desktop/Y1_summer vacation/research/procvismem/scripts/human_validation.py:655>), CF equivalent at L1029).
+- **P1 — Cross-workbench contamination:** **35 questions overlap**. Revealing either workbench exposes answers needed for the other’s blind responses; annotator assignment must prevent this.
+- **P1 — Annotator isolation failure:** changing annotator ID preserves existing answers and revealed gold. Shared-browser use can produce copied “independent” annotations ([draft handling](<C:/Users/21782/OneDrive/Desktop/Y1_summer vacation/research/procvismem/scripts/human_validation.py:534>)).
+- **P1 — Unlocked drafts enter scores:** exports compute correctness before locking; scorers ignore `revealed`. Reproduced **0 completed items but 100% blind accuracy** from one unlocked selection ([scorer](<C:/Users/21782/OneDrive/Desktop/Y1_summer vacation/research/procvismem/scripts/human_validation.py:1089>)).
+- **P2 — Destructive import:** a matching-workbench JSON with zero matching IDs silently clears existing answers and reports success ([import](<C:/Users/21782/OneDrive/Desktop/Y1_summer vacation/research/procvismem/scripts/human_validation.py:622>)).
+- **P2 — Undefined κ reported as perfect:** unanimous single-category ratings yield `κ=1`; expected agreement is 1, making κ undefined ([nominal calculation](<C:/Users/21782/OneDrive/Desktop/Y1_summer vacation/research/procvismem/scripts/human_validation.py:68>)); binary scoring does likewise.
+- **P2 — Regression coverage gap:** tests check JS syntax/hooks but never execute lock, reveal, persistence, or import/export transitions.
+
+Read-only verification: generated artifacts match source; all **395 card images** match their files; feedback-flip rendering uses `_resolve_session_turns`. JS parsed and normal state transitions passed an in-memory DOM harness; browser rendering was not tested.
+
+VERDICT: BLOCK

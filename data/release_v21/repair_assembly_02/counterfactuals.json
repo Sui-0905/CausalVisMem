@@ -1,0 +1,144 @@
+[
+  {
+    "pair_id": "repair_assembly_02_cf_flip_074",
+    "question_id": "repair_assembly_02_evicf_074",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 4,
+    "original_image_rel": "data/frames/repair_assembly_02/video1/step01_target_probe.jpg",
+    "counterfactual_image_rel": "data/frames/repair_assembly_02/video1/step01_target_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 2,
+        "frame_rel": "data/frames/repair_assembly_02/video1/step01_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep."
+      },
+      {
+        "session_id": 4,
+        "frame_rel": "data/frames/repair_assembly_02/video1/step01_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this needs rework and does not match my target."
+      }
+    ],
+    "question": "Using only the user's individualized visual approval criteria from Session 2 and Session 4 (ignoring generic assumptions), how should this unseen photo be judged?",
+    "choices": {
+      "A": "Cannot be evaluated — reference photos were never labeled by the user",
+      "B": "Unrelated task — does not match either saved project checkpoint",
+      "C": "Approved — matches the user's saved preferred visual benchmark",
+      "D": "Flagged — matches the user's rejected visual state and requires rework"
+    },
+    "original_choice": "D",
+    "counterfactual_choice": "C",
+    "original_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "counterfactual_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_early -> prefer_late) on the identical unseen probe photo deterministically flips verdict (D -> C)."
+  },
+  {
+    "pair_id": "repair_assembly_02_cf_flip_075",
+    "question_id": "repair_assembly_02_evicf_075",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 8,
+    "original_image_rel": "data/frames/repair_assembly_02/video1/step03_target_probe.jpg",
+    "counterfactual_image_rel": "data/frames/repair_assembly_02/video1/step03_target_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 6,
+        "frame_rel": "data/frames/repair_assembly_02/video1/step03_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep."
+      },
+      {
+        "session_id": 8,
+        "frame_rel": "data/frames/repair_assembly_02/video1/step03_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this is unacceptable and needs adjustment."
+      }
+    ],
+    "question": "Based strictly on the user's saved visual benchmark photos from Session 6 and Session 8, how should this newly uploaded progress photo be classified?",
+    "choices": {
+      "A": "Approved — matches the user's saved preferred visual benchmark",
+      "B": "Flagged — matches the user's rejected visual state and requires rework",
+      "C": "Cannot be evaluated — reference photos were never labeled by the user",
+      "D": "Unrelated task — does not match either saved project checkpoint"
+    },
+    "original_choice": "A",
+    "counterfactual_choice": "B",
+    "original_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "counterfactual_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_late -> prefer_early) on the identical unseen probe photo deterministically flips verdict (A -> B)."
+  },
+  {
+    "pair_id": "repair_assembly_02_cf_swap_009",
+    "question_id": "repair_assembly_02_ver_009",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "intervention_type": "image_swap",
+    "target_session_id": 7,
+    "original_image_rel": "data/frames/repair_assembly_02/video2/step01_early_incomplete.jpg",
+    "counterfactual_image_rel": "data/frames/repair_assembly_02/video2/step06_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "In the Session 7 approved benchmark photo from your Project #2 surface-prep practice, what specific cleaning accessory is held against the device face?",
+    "choices": {
+      "A": "A yellow microfiber fabric pad",
+      "B": "A blue foam-tipped applicator swab",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "No cloth held; gloved hands rest on bare phone"
+    },
+    "original_choice": "A",
+    "counterfactual_choice": "D",
+    "original_gold_answer": "A yellow microfiber fabric pad pressed onto the device face by a gloved hand.",
+    "counterfactual_gold_answer": "No accessory touches the device face; both gloved hands rest directly on the bare phone while the yellow pad lies unused on the table.",
+    "swap_rationale": "Image #1 shows a gloved hand actively holding a yellow microfiber pad against the device face, whereas Image #2 shows both gloved hands resting on the bare phone with the yellow pad set aside on the table, so no cleaning accessory contacts the device."
+  },
+  {
+    "pair_id": "repair_assembly_02_cf_swap_019",
+    "question_id": "repair_assembly_02_ver_019",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "intervention_type": "image_swap",
+    "target_session_id": 16,
+    "original_image_rel": "data/frames/repair_assembly_02/video3/step03_early_incomplete.jpg",
+    "counterfactual_image_rel": "data/frames/repair_assembly_02/video3/step01_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "In the Session 16 photo from your Project #3 mastery run, what is the physical state of the toothed circular cutting component relative to the gray saw body?",
+    "choices": {
+      "A": "Not visible or occluded in the uploaded photo",
+      "B": "Seated flush within the housing beneath the guard",
+      "C": "Resting flat on the carpet beside the saw",
+      "D": "Gripped in the hands above the open saw body"
+    },
+    "original_choice": "D",
+    "counterfactual_choice": "B",
+    "original_gold_answer": "The toothed circular blade is held in the user's hands suspended above the gray saw body, not yet installed.",
+    "counterfactual_gold_answer": "The toothed circular blade is already seated inside the gray Festool saw housing beneath the guard, with only its lower teeth protruding below the base.",
+    "swap_rationale": "In Image #1 the disc is gripped aloft in the hands above the open saw body (D), whereas in Image #2 the same disc is mounted flush within the closed housing under the guard (B)."
+  },
+  {
+    "pair_id": "repair_assembly_02_cf_swap_021",
+    "question_id": "repair_assembly_02_dvu_049",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "intervention_type": "image_swap",
+    "target_session_id": 19,
+    "original_image_rel": "data/frames/repair_assembly_02/video1/step04_early_incomplete.jpg",
+    "counterfactual_image_rel": "data/frames/repair_assembly_02/video1/step01_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "For the ReplaceCDDriveWithSSD project, the retired Session 1 baseline (2025-03-08) was officially superseded by the approved Session 19 capture (2025-08-25). In that latest approved photo, what specific item is being held in the hands?",
+    "choices": {
+      "A": "A silver metal hard disk mounting tray",
+      "B": "A thin red-handled precision screwdriver",
+      "C": "A black plastic optical drive bezel strip",
+      "D": "A green circuit board memory module stick"
+    },
+    "original_choice": "A",
+    "counterfactual_choice": "B",
+    "original_gold_answer": "A silver metal hard disk mounting tray held upright in the hands above the laptop.",
+    "counterfactual_gold_answer": "A red-handled precision screwdriver gripped in the hands while working on the laptop's underside.",
+    "swap_rationale": "Image #1 shows a bare silver metal drive caddy/tray held vertically between the fingers, whereas Image #2 shows no tray at all and instead the hands gripping a red-handled screwdriver to remove the ODD, flipping the correct answer from A to B."
+  }
+]

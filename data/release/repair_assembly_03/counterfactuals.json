@@ -1,0 +1,216 @@
+[
+  {
+    "pair_id": "repair_assembly_03_cf_flip_076",
+    "question_id": "repair_assembly_03_evicf_076",
+    "scenario_id": "repair_assembly_03",
+    "domain": "repair_assembly",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 8,
+    "original_image_rel": "data/frames/repair_assembly_03/video1/step04_target_probe.jpg",
+    "counterfactual_image_rel": "data/frames/repair_assembly_03/video1/step04_target_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 6,
+        "frame_rel": "data/frames/repair_assembly_03/video1/step04_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep."
+      },
+      {
+        "session_id": 8,
+        "frame_rel": "data/frames/repair_assembly_03/video1/step04_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this is unacceptable and needs adjustment."
+      }
+    ],
+    "question": "Comparing this newly uploaded progress photo against the user's labeled reference photos logged in Session 6 and Session 8, which verdict follows the user's personal standard?",
+    "choices": {
+      "A": "Approved — matches the user's saved preferred visual benchmark",
+      "B": "Flagged — matches the user's rejected visual state and requires rework",
+      "C": "Unrelated task — does not match either saved project checkpoint",
+      "D": "Cannot be evaluated — reference photos were never labeled by the user"
+    },
+    "original_choice": "A",
+    "counterfactual_choice": "B",
+    "original_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "counterfactual_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_late -> prefer_early) on the identical unseen probe photo deterministically flips verdict (A -> B)."
+  },
+  {
+    "pair_id": "repair_assembly_03_cf_flip_080",
+    "question_id": "repair_assembly_03_evicf_080",
+    "scenario_id": "repair_assembly_03",
+    "domain": "repair_assembly",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 15,
+    "original_image_rel": "data/frames/repair_assembly_03/video3/step01_early_probe.jpg",
+    "counterfactual_image_rel": "data/frames/repair_assembly_03/video3/step01_early_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 13,
+        "frame_rel": "data/frames/repair_assembly_03/video3/step01_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep."
+      },
+      {
+        "session_id": 15,
+        "frame_rel": "data/frames/repair_assembly_03/video3/step01_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this needs rework and does not match my target."
+      }
+    ],
+    "question": "Using only the user's individualized visual approval criteria from Session 13 and Session 15 (ignoring generic assumptions), how should this unseen photo be judged?",
+    "choices": {
+      "A": "Approved — matches the user's saved preferred visual benchmark",
+      "B": "Flagged — matches the user's rejected visual state and requires rework",
+      "C": "Unrelated task — does not match either saved project checkpoint",
+      "D": "Cannot be evaluated — reference photos were never labeled by the user"
+    },
+    "original_choice": "A",
+    "counterfactual_choice": "B",
+    "original_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "counterfactual_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_early -> prefer_late) on the identical unseen probe photo deterministically flips verdict (A -> B)."
+  },
+  {
+    "pair_id": "repair_assembly_03_cf_swap_001",
+    "question_id": "repair_assembly_03_ver_001",
+    "scenario_id": "repair_assembly_03",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "intervention_type": "image_swap",
+    "target_session_id": 1,
+    "original_image_rel": "data/frames/repair_assembly_03/video1/step01_early_incomplete.jpg",
+    "counterfactual_image_rel": "data/frames/repair_assembly_03/video1/step04_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "In the Session 1 baseline photo from 2025-03-15 for the ReplaceMobileScreenProtector project, how is the device being prepped positioned relative to the work surface?",
+    "choices": {
+      "A": "Device resting directly on a plain white work surface in portrait orientation",
+      "B": "Device lying flat in landscape orientation on a dark mat",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "Device held aloft in portrait orientation by two hands above the work surface"
+    },
+    "original_choice": "A",
+    "counterfactual_choice": "D",
+    "original_gold_answer": "The phone lies flat on the white work surface in portrait orientation while a hand wipes it.",
+    "counterfactual_gold_answer": "The phone is lifted off the surface and gripped in portrait orientation by two hands applying alignment tabs.",
+    "swap_rationale": "In Image #1 the device rests directly on the white table (A), whereas in Image #2 both hands hold the device suspended above the surface (D), so the same question text yields a different correct choice."
+  },
+  {
+    "pair_id": "repair_assembly_03_cf_swap_025",
+    "question_id": "repair_assembly_03_dvu_053",
+    "scenario_id": "repair_assembly_03",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "intervention_type": "image_swap",
+    "target_session_id": 19,
+    "original_image_rel": "data/frames/repair_assembly_03/video1/step01_target_complete.jpg",
+    "counterfactual_image_rel": "data/frames/repair_assembly_03/video1/step04_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "Your Session 1 baseline for the ReplaceMobileScreenProtector project was officially retired and superseded by the Session 19 mastery entry. In that latest approved Session 19 photo, what is the color of the small handheld surface-prep accessory held in the hand?",
+    "choices": {
+      "A": "A plain white accessory with no colored markings",
+      "B": "A bright blue accessory with a solid uniform hue",
+      "C": "A pale green accessory with a soft matte finish",
+      "D": "A dark black accessory with a glossy smooth sheen"
+    },
+    "original_choice": "B",
+    "counterfactual_choice": "A",
+    "original_gold_answer": "Bright blue handheld prep accessory held in the hand.",
+    "counterfactual_gold_answer": "Plain white handheld tab/accessory held between the fingers, with no colored markings on it.",
+    "swap_rationale": "Image #1 shows a solid bright blue prep accessory gripped in the hand (B), whereas Image #2 shows only a plain white pull-tab held between the fingertips with no blue object present, making A the visually correct choice."
+  },
+  {
+    "pair_id": "repair_assembly_03_cf_swap_026",
+    "question_id": "repair_assembly_03_dvu_054",
+    "scenario_id": "repair_assembly_03",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "intervention_type": "image_swap",
+    "target_session_id": 1,
+    "original_image_rel": "data/frames/repair_assembly_03/video1/step01_early_incomplete.jpg",
+    "counterfactual_image_rel": "data/frames/repair_assembly_03/video1/step04_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "Before the Session 3 update retired it, what spare cleaning item was visible in the original Session 1 baseline photo of the ReplaceMobileScreenProtector project?",
+    "choices": {
+      "A": "A small square pad with serrated edges",
+      "B": "A round cotton disc with smooth edges",
+      "C": "A folded paper strip with straight edges",
+      "D": "A narrow rectangular tab with an orange rounded end"
+    },
+    "original_choice": "A",
+    "counterfactual_choice": "D",
+    "original_gold_answer": "A spare white square cleaning pad with serrated (zigzag) edges lies on the work surface to the right of the phone.",
+    "counterfactual_gold_answer": "A spare narrow rectangular tab with a white body and an orange rounded end lies on the work surface to the right of the phone.",
+    "swap_rationale": "Image #1 shows a white square pad with zigzag/serrated edges beside the device (matching A), whereas Image #2 has no such pad and instead shows a slim rectangular sticker/tab with an orange rounded tip resting to the right (matching D)."
+  },
+  {
+    "pair_id": "repair_assembly_03_cf_swap_029",
+    "question_id": "repair_assembly_03_dvu_057",
+    "scenario_id": "repair_assembly_03",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "intervention_type": "image_swap",
+    "target_session_id": 19,
+    "original_image_rel": "data/frames/repair_assembly_03/video1/step01_target_complete.jpg",
+    "counterfactual_image_rel": "data/frames/repair_assembly_03/video1/step04_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "Your Session 19 photo from Day 171 officially retired the earlier Session 1 baseline for the ReplaceMobileScreenProtector project. In that latest approved Session 19 setup, what is the color of the small handheld accessory held in the hand?",
+    "choices": {
+      "A": "White",
+      "B": "Blue",
+      "C": "Green",
+      "D": "Yellow"
+    },
+    "original_choice": "B",
+    "counterfactual_choice": "A",
+    "original_gold_answer": "Blue — the small handheld accessory gripped in the hand is a blue plastic squeegee/card.",
+    "counterfactual_gold_answer": "White — the small handheld accessory pinched between the fingers is a white peel-off tab/sticker.",
+    "swap_rationale": "Image #1 shows a distinctly blue handheld card held beside the phone, whereas Image #2 shows only a small white tab being pinched and peeled from the screen, flipping the correct color from Blue to White."
+  },
+  {
+    "pair_id": "repair_assembly_03_cf_swap_031",
+    "question_id": "repair_assembly_03_dvu_059",
+    "scenario_id": "repair_assembly_03",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "intervention_type": "image_swap",
+    "target_session_id": 20,
+    "original_image_rel": "data/frames/repair_assembly_03/video2/step03_early_incomplete.jpg",
+    "counterfactual_image_rel": "data/frames/repair_assembly_03/video2/step01_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "Your Session 20 upload officially retired the Session 5 baseline as your current benchmark. In that latest valid Session 20 photo, what is shown at the central hub area of the power tool?",
+    "choices": {
+      "A": "A bare threaded spindle with no disc anywhere nearby",
+      "B": "A toothed disc held in hand beside the central hub",
+      "C": "A long dark bar tool engaged on the central bolt",
+      "D": "A toothed disc already bolted flush onto the central hub"
+    },
+    "original_choice": "B",
+    "counterfactual_choice": "C",
+    "original_gold_answer": "A loose toothed replacement blade is held in the user's hand right beside the saw's central mounting hub, not yet bolted on.",
+    "counterfactual_gold_answer": "A long dark bar/wrench tool is engaged across the exposed central blade bolt at the hub, with the guard rotated back.",
+    "swap_rationale": "Image #1 shows a separate toothed disc held in hand next to the hub (B), whereas Image #2 shows a long dark bar tool engaged on the central bolt with no loose disc in hand (C)."
+  },
+  {
+    "pair_id": "repair_assembly_03_cf_swap_038",
+    "question_id": "repair_assembly_03_dvu_066",
+    "scenario_id": "repair_assembly_03",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "intervention_type": "image_swap",
+    "target_session_id": 1,
+    "original_image_rel": "data/frames/repair_assembly_03/video1/step01_early_incomplete.jpg",
+    "counterfactual_image_rel": "data/frames/repair_assembly_03/video1/step04_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "Before the Session 3 update retired it, what cleaning item was resting on the work surface in the original Session 1 baseline photo?",
+    "choices": {
+      "A": "A white rectangular pad with scalloped edges",
+      "B": "A blue rectangular pad with straight edges",
+      "C": "A gray circular pad with fringed edges",
+      "D": "A small orange-and-white tab strip with a rounded end and straight edges"
+    },
+    "original_choice": "A",
+    "counterfactual_choice": "D",
+    "original_gold_answer": "A white rectangular cleaning pad with scalloped (zigzag) edges lying flat on the surface to the right of the phone.",
+    "counterfactual_gold_answer": "A small orange-and-white adhesive tab strip with a rounded end resting on the surface to the right of the phone; no scalloped white pad is present.",
+    "swap_rationale": "Image #1 shows a white rectangular pad with scalloped edges beside the device, whereas Image #2 has that pad absent and instead shows only a small orange-and-white rounded-end tab strip on the work surface."
+  }
+]

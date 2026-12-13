@@ -1,0 +1,162 @@
+[
+  {
+    "frame_rel": "data/frames/crafts_daily_03/video3/step01_early_incomplete.jpg",
+    "step_idx": 1,
+    "step_label": "dig a pit with proper size",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 18.0,
+    "blur_var": 1696.7
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_03/video3/step01_mid_progress.jpg",
+    "step_idx": 1,
+    "step_label": "dig a pit with proper size",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 32.0,
+    "blur_var": 1292.1
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_03/video3/step01_target_complete.jpg",
+    "step_idx": 1,
+    "step_label": "dig a pit with proper size",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 46.0,
+    "blur_var": 1028.8
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_03/video3/step02_early_incomplete.jpg",
+    "step_idx": 2,
+    "step_label": "fill the tree into the pit",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 107.55,
+    "blur_var": 487.3
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_03/video3/step02_mid_progress.jpg",
+    "step_idx": 2,
+    "step_label": "fill the tree into the pit",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 124.0,
+    "blur_var": 560.3
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_03/video3/step02_target_complete.jpg",
+    "step_idx": 2,
+    "step_label": "fill the tree into the pit",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 140.45,
+    "blur_var": 1323.2
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_03/video3/step03_early_incomplete.jpg",
+    "step_idx": 3,
+    "step_label": "fill the pit with some soil",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 151.97,
+    "blur_var": 883.8
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_03/video3/step03_mid_progress.jpg",
+    "step_idx": 3,
+    "step_label": "fill the pit with some soil",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 161.25,
+    "blur_var": 906.0
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_03/video3/step03_target_complete.jpg",
+    "step_idx": 3,
+    "step_label": "fill the pit with some soil",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 170.53,
+    "blur_var": 1018.7
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_03/video3/step04_early_incomplete.jpg",
+    "step_idx": 4,
+    "step_label": "pour water to the tree",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 180.4,
+    "blur_var": 1229.7
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_03/video3/step04_mid_progress.jpg",
+    "step_idx": 4,
+    "step_label": "pour water to the tree",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 193.0,
+    "blur_var": 1567.0
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_03/video3/step04_target_complete.jpg",
+    "step_idx": 4,
+    "step_label": "pour water to the tree",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 205.6,
+    "blur_var": 825.5
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_03\\video3\\step01_early_probe.jpg",
+    "step_idx": 1,
+    "step_label": "dig a pit with proper size",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 21.6,
+    "blur_var": 1202.8
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_03\\video3\\step01_target_probe.jpg",
+    "step_idx": 1,
+    "step_label": "dig a pit with proper size",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 42.4,
+    "blur_var": 781.5
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_03\\video3\\step02_early_probe.jpg",
+    "step_idx": 2,
+    "step_label": "fill the tree into the pit",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 111.78,
+    "blur_var": 625.1
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_03\\video3\\step02_target_probe.jpg",
+    "step_idx": 2,
+    "step_label": "fill the tree into the pit",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 136.22,
+    "blur_var": 524.9
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_03\\video3\\step03_early_probe.jpg",
+    "step_idx": 3,
+    "step_label": "fill the pit with some soil",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 154.36,
+    "blur_var": 721.1
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_03\\video3\\step03_target_probe.jpg",
+    "step_idx": 3,
+    "step_label": "fill the pit with some soil",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 168.14,
+    "blur_var": 740.2
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_03\\video3\\step04_early_probe.jpg",
+    "step_idx": 4,
+    "step_label": "pour water to the tree",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 183.64,
+    "blur_var": 809.8
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_03\\video3\\step04_target_probe.jpg",
+    "step_idx": 4,
+    "step_label": "pour water to the tree",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 202.36,
+    "blur_var": 1372.9
+  }
+]

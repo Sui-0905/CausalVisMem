@@ -1,0 +1,132 @@
+{
+  "timestamp_utc": "2026-11-30T01:15:33.846007+00:00",
+  "audited_n": 12,
+  "pass_count": 9,
+  "warn_count": 3,
+  "fail_count": 0,
+  "pass_rate": 0.75,
+  "high_shortcut_risk_count": 0,
+  "cost_usd": 0.0,
+  "findings": [
+    {
+      "question_id": "culinary_04_cmcabs_097",
+      "task_type": "CMC-ABS",
+      "subtask": "visual_unanswerable_abstention",
+      "verdict": "WARN",
+      "shortcut_risk": "medium",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The gold abstention is visually correct (the clear pitcher near the sink shows no legible brand text), but the option set is asymmetric: three distractors assert specific brands plus capacity/measurement markings while only B is a generic 'not visible' catch-all, letting a solver pick B via meta-reasoning without retrieving the photo. The stem also presupposes a 'clear pitcher standing near the sink,' mildly leaking scene content."
+    },
+    {
+      "question_id": "culinary_04_cmcabs_093",
+      "task_type": "CMC-ABS",
+      "subtask": "visual_unanswerable_abstention",
+      "verdict": "WARN",
+      "shortcut_risk": "medium",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The image does show the can's nutrition panel and barcode rather than a readable brand name, so B is visually supported; however, three plausible branded distractors versus a single abstention option creates an option-asymmetry shortcut (solvers can guess 'not visible' without retrieving the photo), and the gold rationale's claim that the panel 'faces away' is slightly inaccurate since it actually faces the camera but carries no brand."
+    },
+    {
+      "question_id": "culinary_04_cmcabs_087",
+      "task_type": "CMC-ABS",
+      "subtask": "visual_unanswerable_abstention",
+      "verdict": "WARN",
+      "shortcut_risk": "medium",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The image does show a clear pitcher near the sink with no legible brand text (the TARLA DALAL mark is a channel watermark), so gold C is visually defensible; however, the three distractors are hyper-specific invented brand+label strings while C is the lone abstention, letting a solver pick C via option asymmetry without ever retrieving the photo. Additionally the stock Tarla Dalal cooking-show frame clashes with the 'my personal recipe_202 practice setup' framing."
+    },
+    {
+      "question_id": "culinary_04_dvu_063",
+      "task_type": "DVU",
+      "subtask": "proactive_interference_latest",
+      "verdict": "PASS",
+      "shortcut_risk": "low",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The stem and dialogue establish only the recency/replacement rule without describing cookware, so identifying the shiny long-handled skillet requires retrieving Session 14's photo; distractor A matches the retired Session 5 pot, making retrieval essential rather than optional. Gold B is visually accurate and no counterfactual applies."
+    },
+    {
+      "question_id": "culinary_04_dvu_067",
+      "task_type": "DVU",
+      "subtask": "proactive_interference_latest",
+      "verdict": "PASS",
+      "shortcut_risk": "low",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The stem and dialogue only establish recency (Session 14 supersedes Session 5) without describing the vessel, so the answer genuinely requires retrieving the Session 14 photo; option A is a deliberate distractor matching the retired Session 5 stockpot, and C/D are plausible cookware types, giving no text-only or world-prior shortcut. Gold B accurately matches the shallow stainless skillet with a single long handle in Evidence Image #2, and no counterfactual applies."
+    },
+    {
+      "question_id": "culinary_04_dvu_056",
+      "task_type": "DVU",
+      "subtask": "retroactive_interference_past",
+      "verdict": "PASS",
+      "shortcut_risk": "low",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The stem and dialogue never describe the vessel's shape or handle configuration, so identifying the retired Session 11 baseline as a shallow single-long-handle skillet (B) genuinely requires retrieving that photo; distractors A/C/D are plausible cookware types with no text or world-prior elimination. The image_swap counterfactual coherently replaces the Session 11 photo with a glass baking dish (D), correctly flipping the answer while leaving the query text intact."
+    },
+    {
+      "question_id": "culinary_04_evicf_079",
+      "task_type": "EVI-CF",
+      "subtask": "experiential_threshold_transfer",
+      "verdict": "PASS",
+      "shortcut_risk": "low",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The unseen probe is visually identical to the Session 12 rejected state (penne with partial cheese topping) and clearly distinct from the Session 10 approved pepperoni-topped dish, so C is correctly grounded and requires retrieving both evidence photos. The feedback_flip overrides cleanly reverse the labels on the same images, deterministically yielding B; no text leak or option asymmetry lets a solver pick between B and C without the photos."
+    },
+    {
+      "question_id": "culinary_04_evicf_080",
+      "task_type": "EVI-CF",
+      "subtask": "experiential_threshold_transfer",
+      "verdict": "PASS",
+      "shortcut_risk": "low",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The unseen probe (pepperoni-topped pasta) matches the Session 10 approved benchmark and differs from the Session 12 rejected state (cheese-only), so A is visually grounded and requires retrieving both evidence photos; no text leak or option asymmetry lets a solver pick A without them. The feedback_flip overrides cleanly reverse the labels on identical photos, deterministically yielding B."
+    },
+    {
+      "question_id": "culinary_04_evicf_078",
+      "task_type": "EVI-CF",
+      "subtask": "experiential_threshold_transfer",
+      "verdict": "PASS",
+      "shortcut_risk": "low",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The unseen probe is visually identical to the Session 9 photo explicitly labeled REJECTED in the dialogue, so D is correctly grounded and requires retrieving that evidence; no text leak or option asymmetry lets a solver pick D without the images. The feedback_flip overrides cleanly reverse both labels (S7 rejected, S9 approved), deterministically flipping the verdict to C on the same probe."
+    },
+    {
+      "question_id": "culinary_04_ver_013",
+      "task_type": "VER",
+      "subtask": "detail_recall",
+      "verdict": "PASS",
+      "shortcut_risk": "low",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The dialogue only mentions a generic 'cooking vessel' without leaking material or shape, and the distractors (stockpot, wok, occluded) are all plausible priors for an unseen baseline photo, so retrieval of the evidence image is genuinely required. The gold description matches the image: an empty shallow stainless skillet with one long straight handle on an electric coil stovetop."
+    },
+    {
+      "question_id": "culinary_04_ver_011",
+      "task_type": "VER",
+      "subtask": "detail_recall",
+      "verdict": "PASS",
+      "shortcut_risk": "low",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The dialogue only labels the photo as rejected without describing pot placement, so the answer requires retrieving and viewing the evidence image; distractors (countertop, sink, occluded) are plausible and not eliminable by priors. The gold is visually accurate: the dark pot rests on a coil element of the white electric range."
+    },
+    {
+      "question_id": "culinary_04_ver_017",
+      "task_type": "VER",
+      "subtask": "detail_recall",
+      "verdict": "PASS",
+      "shortcut_risk": "low",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The dialogue contains no cookware description, so the answer requires retrieving and inspecting the Session 14 photo; distractors (cast iron, Dutch oven, occluded) are plausible priors for a cooking scene and not eliminable from text alone. Gold A matches the image: a shallow stainless steel pan with a long straight metal handle holding diced red pepper and red onion."
+    }
+  ]
+}

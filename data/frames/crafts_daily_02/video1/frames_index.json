@@ -1,0 +1,242 @@
+[
+  {
+    "frame_rel": "data/frames/crafts_daily_02/video1/step01_early_incomplete.jpg",
+    "step_idx": 1,
+    "step_label": "fold the edges of the paper",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 16.9,
+    "blur_var": 168.4
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_02/video1/step01_mid_progress.jpg",
+    "step_idx": 1,
+    "step_label": "fold the edges of the paper",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 19.0,
+    "blur_var": 166.7
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_02/video1/step01_target_complete.jpg",
+    "step_idx": 1,
+    "step_label": "fold the edges of the paper",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 21.1,
+    "blur_var": 184.7
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_02/video1/step02_early_incomplete.jpg",
+    "step_idx": 2,
+    "step_label": "cut along the edges",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 23.45,
+    "blur_var": 179.1
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_02/video1/step02_mid_progress.jpg",
+    "step_idx": 2,
+    "step_label": "cut along the edges",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 24.5,
+    "blur_var": 171.7
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_02/video1/step02_target_complete.jpg",
+    "step_idx": 2,
+    "step_label": "cut along the edges",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 25.55,
+    "blur_var": 181.8
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_02/video1/step03_early_incomplete.jpg",
+    "step_idx": 3,
+    "step_label": "fold the edges of the paper",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 30.5,
+    "blur_var": 208.4
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_02/video1/step03_mid_progress.jpg",
+    "step_idx": 3,
+    "step_label": "fold the edges of the paper",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 34.0,
+    "blur_var": 201.4
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_02/video1/step03_target_complete.jpg",
+    "step_idx": 3,
+    "step_label": "fold the edges of the paper",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 37.5,
+    "blur_var": 179.6
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_02/video1/step04_early_incomplete.jpg",
+    "step_idx": 4,
+    "step_label": "cut along the edges",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 42.25,
+    "blur_var": 170.4
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_02/video1/step04_mid_progress.jpg",
+    "step_idx": 4,
+    "step_label": "cut along the edges",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 47.5,
+    "blur_var": 169.0
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_02/video1/step04_target_complete.jpg",
+    "step_idx": 4,
+    "step_label": "cut along the edges",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 52.75,
+    "blur_var": 180.5
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_02/video1/step05_early_incomplete.jpg",
+    "step_idx": 5,
+    "step_label": "fold the squares inward and fix them",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 64.3,
+    "blur_var": 165.7
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_02/video1/step05_mid_progress.jpg",
+    "step_idx": 5,
+    "step_label": "fold the squares inward and fix them",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 72.0,
+    "blur_var": 193.7
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_02/video1/step05_target_complete.jpg",
+    "step_idx": 5,
+    "step_label": "fold the squares inward and fix them",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 79.7,
+    "blur_var": 231.1
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_02/video1/step06_early_incomplete.jpg",
+    "step_idx": 6,
+    "step_label": "fix the wind mill on the bracket",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 111.75,
+    "blur_var": 189.9
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_02/video1/step06_mid_progress.jpg",
+    "step_idx": 6,
+    "step_label": "fix the wind mill on the bracket",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 113.5,
+    "blur_var": 172.5
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_02/video1/step06_target_complete.jpg",
+    "step_idx": 6,
+    "step_label": "fix the wind mill on the bracket",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 115.25,
+    "blur_var": 189.4
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_02\\video1\\step01_early_probe.jpg",
+    "step_idx": 1,
+    "step_label": "fold the edges of the paper",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 17.44,
+    "blur_var": 167.9
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_02\\video1\\step01_target_probe.jpg",
+    "step_idx": 1,
+    "step_label": "fold the edges of the paper",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 20.56,
+    "blur_var": 191.0
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_02\\video1\\step02_early_probe.jpg",
+    "step_idx": 2,
+    "step_label": "cut along the edges",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 23.72,
+    "blur_var": 177.9
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_02\\video1\\step02_target_probe.jpg",
+    "step_idx": 2,
+    "step_label": "cut along the edges",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 25.28,
+    "blur_var": 183.5
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_02\\video1\\step03_early_probe.jpg",
+    "step_idx": 3,
+    "step_label": "fold the edges of the paper",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 31.4,
+    "blur_var": 208.3
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_02\\video1\\step03_target_probe.jpg",
+    "step_idx": 3,
+    "step_label": "fold the edges of the paper",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 36.6,
+    "blur_var": 185.0
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_02\\video1\\step04_early_probe.jpg",
+    "step_idx": 4,
+    "step_label": "cut along the edges",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 43.6,
+    "blur_var": 180.3
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_02\\video1\\step04_target_probe.jpg",
+    "step_idx": 4,
+    "step_label": "cut along the edges",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 51.4,
+    "blur_var": 169.4
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_02\\video1\\step05_early_probe.jpg",
+    "step_idx": 5,
+    "step_label": "fold the squares inward and fix them",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 66.28,
+    "blur_var": 162.3
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_02\\video1\\step05_target_probe.jpg",
+    "step_idx": 5,
+    "step_label": "fold the squares inward and fix them",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 77.72,
+    "blur_var": 205.1
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_02\\video1\\step06_early_probe.jpg",
+    "step_idx": 6,
+    "step_label": "fix the wind mill on the bracket",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 112.2,
+    "blur_var": 174.0
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_02\\video1\\step06_target_probe.jpg",
+    "step_idx": 6,
+    "step_label": "fix the wind mill on the bracket",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 114.8,
+    "blur_var": 195.9
+  }
+]

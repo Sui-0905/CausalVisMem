@@ -1,0 +1,2987 @@
+[
+  {
+    "question_id": "culinary_02_ver_002",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      1
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video1/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 1 baseline photo for recipe_104, what is the physical state and appearance of the heated fat in the pan around the seafood?",
+    "choices": {
+      "A": "A thin pool of clear neutral oil shimmering across the base",
+      "B": "A shallow layer of golden foaming dairy fat coating the base",
+      "C": "A solid white slab of unmelted dairy fat resting at the center",
+      "D": "A dry ungreased pan surface with no liquid fat present"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The pan bottom is coated with a shallow layer of melted butter that is lightly foaming around the lobster pieces.",
+    "atomic_nuggets": [
+      "The cooking fat is butter rather than a clear oil",
+      "It is fully melted into a shallow golden layer with light foam at the edges"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1765,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": 3,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_ver_006",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      5
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video2/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 5 Day 0 baseline photo for recipe_114, what condition is the pale produce on the cutting surface shown in?",
+    "choices": {
+      "A": "Whole unpeeled tubers with brown skin fully intact",
+      "B": "Skinless smooth halves with a few small eyes remaining",
+      "C": "Thin skin-on rounds fanned out across the board",
+      "D": "Fine uniform dice piled loosely beside the knife"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The produce appears as skinless, smoothly halved pieces of pale flesh with only a couple of tiny residual eyes still dotting the surface.",
+    "atomic_nuggets": [
+      "Produce is fully skinless with smooth pale-yellow flesh exposed",
+      "Pieces are large halves rather than dice or thin rounds",
+      "One or two small brown eye spots remain on the flesh"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1818,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_ver_009",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "action_stage",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      7
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video2/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 7 photo you saved as your approved prep benchmark, what is happening to the pale peeled potato held in the hand at the sink?",
+    "choices": {
+      "A": "Being dried with a folded blue cloth at the sink",
+      "B": "Being held under a steady stream from the faucet",
+      "C": "Being cut into chunks on a board beside the sink",
+      "D": "Not visible or occluded in the uploaded photo"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The peeled potato is held directly beneath the running faucet so a continuous stream of water flows over it.",
+    "atomic_nuggets": [
+      "A continuous water stream from the pull-down faucet falls onto the peeled potato",
+      "The potato is already peeled and still whole, not yet cut into chunks"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2941,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_ver_010",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "tool_object",
+    "difficulty": "easy",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      8
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video1/step03_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 8 photo you saved as your approved visual benchmark for recipe_104, what type of hand-held cooking utensil is shown in contact with the food?",
+    "choices": {
+      "A": "A slotted stainless steel turner with a riveted handle",
+      "B": "A pale wooden spoon with a smooth rounded bowl",
+      "C": "A black silicone spatula with a flexible thin blade",
+      "D": "A wire balloon whisk with looped metal tines"
+    },
+    "correct_choice": "B",
+    "gold_answer": "A light-colored wooden spoon/spatula is the utensil shown working the eggs in the pan.",
+    "atomic_nuggets": [
+      "The utensil in the approved benchmark frame is made of wood, not metal or silicone.",
+      "Its head is a pale, smooth rounded wooden spoon/spatula shape entering from the top of the frame."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2667,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_ver_012",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      10
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video2/step03_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 10 photo you saved as your approved step 03 benchmark, what physical state are the potatoes in inside the stainless steel pot?",
+    "choices": {
+      "A": "Whole unpeeled potatoes resting in simmering water",
+      "B": "Firm cubed chunks with sharp intact edges",
+      "C": "Soft broken-down pale mass with a fluffy texture",
+      "D": "Thin raw slices layered in neat overlapping rows"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The potatoes appear as a soft, broken-down pale mass with a fluffy, smooth texture rather than intact pieces.",
+    "atomic_nuggets": [
+      "Potatoes are fully broken down into a soft pale mass",
+      "No intact cubes, slices, or whole potatoes remain in the pot"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3077,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_ver_016",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "physical_state",
+    "difficulty": "easy",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video3/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 13 photo you flagged as your rejected baseline for recipe_127, what physical state are the pale chunks in the dark round vessel on the right-hand portable burner actually in?",
+    "choices": {
+      "A": "Raw and dry, resting with no liquid present",
+      "B": "Sitting in shimmering hot oil, actively being fried",
+      "C": "Fully submerged in a rolling boil of water",
+      "D": "Glazed in a thick dark sauce, nearly finished"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The pale chicken pieces are sitting in hot cooking oil inside the dark skillet and are actively being fried.",
+    "atomic_nuggets": [
+      "Pale chicken pieces sit in shallow shimmering oil in the dark skillet",
+      "Contents are mid-fry in oil, not dry, water-boiled, or sauce-glazed"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1579,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_ver_018",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video3/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 15 photo you saved as your approved step 01 benchmark for recipe_127, what specific vessel holds the raw chicken pieces?",
+    "choices": {
+      "A": "A clear glass mixing dish with a fluted rim",
+      "B": "A white ceramic serving dish with rounded sides",
+      "C": "A brushed steel prep tray with shallow edges",
+      "D": "A pale bamboo serving boat with slatted base"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The raw chicken pieces are held in a white ceramic bowl with rounded sides.",
+    "atomic_nuggets": [
+      "Raw chicken pieces sit in a white ceramic bowl",
+      "The holding vessel is white and round-sided, not glass, steel, or bamboo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.4286,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_ver_020",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "spatial",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      16
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video3/step04_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 16 photo you flagged as a rejected visual state for recipe_127 step 04, where is the metal utensil held in the person's hand positioned relative to the glass bowl?",
+    "choices": {
+      "A": "Raised above the mixture inside the glass bowl",
+      "B": "Resting flat on the wooden table beside the bowl",
+      "C": "Submerged at the bottom beneath the layered ingredients",
+      "D": "Leaning against the outer rim of the glass bowl"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The metal spoon is held aloft inside the glass bowl, raised above the layered ingredient mixture.",
+    "atomic_nuggets": [
+      "The hand-held utensil is elevated within the bowl rather than resting on any surface",
+      "Its head hovers over the partially combined red, green, black and white ingredients"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2941,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_ver_022",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "tool_object",
+    "difficulty": "easy",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video3/step04_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 18 photo saved as your approved benchmark for recipe_127 step 04, what is the primary vessel holding the combined ingredients at the center of the work surface?",
+    "choices": {
+      "A": "A clear glass bowl filled with mixed ingredients",
+      "B": "A white ceramic bowl filled with mixed ingredients",
+      "C": "A stainless steel bowl filled with mixed ingredients",
+      "D": "A light wooden bowl filled with mixed ingredients"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The central vessel is a transparent clear glass bowl containing the already-combined chopped mixture.",
+    "atomic_nuggets": [
+      "Central mixing vessel material is transparent clear glass",
+      "The bowl already holds the fully combined chopped mixture"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.4286,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_ver_024",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "spatial",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video2/step05_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 20 photo logged as the active recipe_114 benchmark, how is the smaller stainless vessel positioned relative to the larger cooking vessel?",
+    "choices": {
+      "A": "The smaller vessel rests beside the larger one on the counter",
+      "B": "The smaller vessel sits nested inside the rim of the larger one",
+      "C": "The smaller vessel is held elevated over the mouth of the larger one",
+      "D": "The smaller vessel stands behind the larger one near the back edge"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The small stainless vessel is held up in the air directly over the opening of the larger vessel, tilted so its contents stream down into it.",
+    "atomic_nuggets": [
+      "Small stainless vessel is suspended in mid-air over the larger vessel's opening",
+      "It is tilted downward so liquid flows from it into the larger vessel below"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0769,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_esb_025",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      2,
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2 to the cookware vessel shown in your Session 3 checkpoint photo, which vessel-material state and resulting log tag should be recorded?",
+    "choices": {
+      "A": "Clear glass vessel -> thermal-shock cool-down tag",
+      "B": "Clear glass vessel -> direct-heat safe marking",
+      "C": "Dark metal vessel -> thermal-shock cool-down tag",
+      "D": "Dark metal vessel -> direct-heat safe marking"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The Session 3 photo shows a dark metal pan, so under the saved rule it is marked direct-heat safe.",
+    "atomic_nuggets": [
+      "Session 3 cookware is a dark metal pan with a speckled nonstick-style interior, not clear glass.",
+      "The saved rule assigns direct-heat safe to metal or ceramic vessels."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.25,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_esb_026",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      2,
+      6
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video1/step03_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2 to the cookware vessel shown in your Session 6 upload, which visual-state-to-tag pairing is correct?",
+    "choices": {
+      "A": "Clear glass vessel -> thermal-shock cool-down tag",
+      "B": "Clear glass vessel -> direct-heat safe marking",
+      "C": "Metal vessel -> thermal-shock cool-down tag",
+      "D": "Metal vessel -> direct-heat safe marking"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The Session 6 photo shows a dark metal pan, so under the Session 2 rule it receives the direct-heat safe marking.",
+    "atomic_nuggets": [
+      "Session 6 cookware is a dark metal pan with metal rivets at the handle edge",
+      "Session 2 rule assigns direct-heat safe to metal or ceramic vessels",
+      "Thermal-shock cool-down tag applies only to clear glass vessels"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.25,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_esb_027",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      2,
+      9
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video2/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2 to the cutting implement shown in the Session 9 photo, which material-and-tag pairing is correct?",
+    "choices": {
+      "A": "Metal implement -> mark direct-heat safe",
+      "B": "Metal implement -> add thermal-shock cool-down tag",
+      "C": "Clear glass implement -> mark direct-heat safe",
+      "D": "Clear glass implement -> add thermal-shock cool-down tag"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 9 photo shows a metal-bladed chef knife, so under the Session 2 rule it is marked direct-heat safe.",
+    "atomic_nuggets": [
+      "Cutting implement in the Session 9 frame has a solid metal blade",
+      "Session 2 rule assigns direct-heat safe to metal or ceramic vessels",
+      "Thermal-shock cool-down tag applies only to clear glass items"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_esb_028",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      2,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video2/step03_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2 to the cookware material visible in the Session 12 photo, which vessel-material and safety-tag pairing is correct?",
+    "choices": {
+      "A": "Clear glass vessel -> thermal-shock cool-down tag",
+      "B": "Clear glass vessel -> direct-heat safe mark",
+      "C": "Stainless steel vessel -> thermal-shock cool-down tag",
+      "D": "Stainless steel vessel -> direct-heat safe mark"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The Session 12 photo shows a stainless steel (metal) vessel, so under the Session 2 rule it receives the direct-heat safe mark.",
+    "atomic_nuggets": [
+      "Vessel material in the Session 12 photo is stainless steel metal",
+      "Metal vessels map to the direct-heat safe mark under the saved rule"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_esb_029",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      2,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video3/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2 to the approved step 01 benchmark photo uploaded in Session 15, which material state and safety tag pairing is correct for the primary cooking vessel shown there?",
+    "choices": {
+      "A": "Clear glass cookware -> thermal-shock cool-down tag",
+      "B": "Clear glass cookware -> direct-heat safe mark",
+      "C": "Metal cookware -> thermal-shock cool-down tag",
+      "D": "Metal cookware -> direct-heat safe mark"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The Session 15 benchmark shows a dark metal skillet with a long handle on a portable burner, so the saved rule assigns it the direct-heat safe mark.",
+    "atomic_nuggets": [
+      "Primary cooking vessel in the Session 15 photo is dark metal, not clear glass",
+      "Saved rule maps metal or ceramic vessels to direct-heat safe",
+      "Correct binding: metal cookware -> direct-heat safe mark"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_esb_030",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      7
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video2/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the approved prep-station photo uploaded in Session 7, which pairing of the visible ingredient state and the required log action is correct?",
+    "choices": {
+      "A": "Unpackaged fresh produce -> skip the sodium-check note",
+      "B": "Unpackaged fresh produce -> log a sodium-check note",
+      "C": "Boxed packaged dry goods -> skip the sodium-check note",
+      "D": "Boxed packaged dry goods -> log a sodium-check note"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 7 photo shows only loose unpackaged fresh produce being handled at the sink with no boxed, canned, or packaged dry item present, so under the Session 6 rule the sodium-check note is skipped.",
+    "atomic_nuggets": [
+      "Only bare peeled round produce held in hand appears; no box, can, or package anywhere in frame",
+      "Session 6 rule branch for purely unpackaged fresh ingredients = skip the sodium check"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1579,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_esb_031",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      9
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video2/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the ingredient setup shown in the Session 9 photo, which visual-state-to-log-action pairing is correct?",
+    "choices": {
+      "A": "Unpackaged fresh produce -> log a sodium-check note",
+      "B": "Unpackaged fresh produce -> skip the sodium check",
+      "C": "Boxed or canned dry goods -> log a sodium-check note",
+      "D": "Boxed or canned dry goods -> skip the sodium check"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 9 photo shows only loose, unpackaged fresh produce on the board, so under the Session 6 rule the sodium check is skipped.",
+    "atomic_nuggets": [
+      "Only bare, unwrapped fresh produce appears in the Session 9 frame; no box, can, or package is present",
+      "Session 6 rule: packaged/boxed/canned dry items trigger a sodium-check note, purely unpackaged fresh items skip it"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3333,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_esb_033",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "count",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video3/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the setup photo uploaded in Session 13, which combination of visible shelf-storage count and resulting log action is correct?",
+    "choices": {
+      "A": "Six sealed glass storage containers -> log a sodium-check note",
+      "B": "Six sealed glass storage containers -> skip the sodium check",
+      "C": "Three sealed glass storage containers -> log a sodium-check note",
+      "D": "Three sealed glass storage containers -> skip the sodium check"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The upper wire shelf holds six sealed glass storage containers of packaged dry goods, so the Session 6 rule requires logging a sodium-check note.",
+    "atomic_nuggets": [
+      "Exactly six sealed glass storage containers sit on the upper wire shelf",
+      "Packaged dry goods trigger a sodium-check note under the saved rule"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_esb_035",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "count",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      12,
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video3/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 12 to the workspace arrangement shown in your Session 13 setup photo, which vessel-count state and resulting tag pairing is correct?",
+    "choices": {
+      "A": "Two or more separate vessels active -> multi-vessel sync",
+      "B": "Two or more separate vessels active -> single-pot flow",
+      "C": "Only one lone vessel active -> multi-vessel sync",
+      "D": "Only one lone mixing bowl being stirred beside a flat tortilla on the board -> single-pot flow"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 13 photo shows several separate bowls plus a cooking vessel active at once, so the saved rule assigns the multi-vessel sync tag.",
+    "atomic_nuggets": [
+      "Multiple separate glass bowls are clustered on the left of the work surface alongside a dark cooking vessel on the right",
+      "Saved rule: two or more simultaneously active vessels = multi-vessel sync; a single vessel = single-pot flow"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_esb_036",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "count",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      12,
+      14
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video2/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 12 to the setup shown in your approved Session 14 benchmark photo, which vessel-count observation and resulting tag pairing is correct?",
+    "choices": {
+      "A": "One active vessel on the workspace -> single-pot flow",
+      "B": "One active vessel on the workspace -> multi-vessel sync",
+      "C": "Two active vessels on the workspace -> single-pot flow",
+      "D": "Two active vessels on the workspace -> multi-vessel sync"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The Session 14 frame shows two separate active vessels (the stovetop cooking vessel plus a small clear bowl of ingredient on the counter), so the saved rule yields the multi-vessel sync tag.",
+    "atomic_nuggets": [
+      "Two distinct vessels are simultaneously active: one on the burner, one small clear bowl on the countertop",
+      "Saved rule maps two-or-more active vessels to the multi-vessel sync tag"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0909,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_esb_040",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      2,
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the active checkpoint photo uploaded in Session 3 (Day 18) of recipe_104, apply the personal workflow rule you saved in Session 2. Which pairing of the cookware vessel material actually shown and its resulting safety tag is correct?",
+    "choices": {
+      "A": "Dark metal pan -> mark direct-heat safe",
+      "B": "Dark metal pan -> add thermal-shock cool-down tag",
+      "C": "Clear glass pan -> mark direct-heat safe",
+      "D": "Clear glass pan -> add thermal-shock cool-down tag"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 3 photo shows a dark metal skillet with a speckled nonstick surface, so under the Day 8 rule it is marked direct-heat safe.",
+    "atomic_nuggets": [
+      "Vessel in the Day 18 checkpoint photo is a dark metal pan with a speckled gray-black cooking surface",
+      "Metal or ceramic vessels receive the direct-heat safe marking under the saved rule"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2143,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_esb_041",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      2,
+      6
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video1/step03_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the rejected cooking photo uploaded in Session 6, apply the personal vessel-safety workflow rule you saved back in Session 2. Based on the cookware material actually visible in that Session 6 photo, which visual-state-to-tag pairing is correct?",
+    "choices": {
+      "A": "Clear glass vessel -> thermal-shock cool-down tag",
+      "B": "Clear glass vessel -> direct-heat safe marking",
+      "C": "Metal vessel -> thermal-shock cool-down tag",
+      "D": "Metal vessel -> direct-heat safe marking"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The Session 6 photo shows a dark metal pan (handle rivets visible at its edge), so under the Session 2 rule it receives the direct-heat safe marking.",
+    "atomic_nuggets": [
+      "Session 6 cookware is a metal pan with visible handle rivets, not clear glass",
+      "Session 2 rule assigns direct-heat safe to metal or ceramic vessels",
+      "Thermal-shock cool-down tag applies only to clear glass cookware or measuring vessels"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_esb_042",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      2,
+      9
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video2/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2 to the primary cutting implement visible in the Session 9 photo, which material classification and resulting tag pairing is correct?",
+    "choices": {
+      "A": "Metal implement -> mark direct-heat safe",
+      "B": "Metal implement -> add thermal-shock cool-down tag",
+      "C": "Clear glass implement -> mark direct-heat safe",
+      "D": "Clear glass implement -> add thermal-shock cool-down tag"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 9 photo shows a large metal chef's knife, so under the Session 2 rule it is classified as metal and marked direct-heat safe.",
+    "atomic_nuggets": [
+      "Primary cutting implement in the Session 9 photo is a large metal chef's knife with a reflective steel blade",
+      "Session 2 rule assigns direct-heat safe to metal or ceramic vessels and thermal-shock cool-down to clear glass"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.05,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_esb_043",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      2,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video2/step03_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2 to the vessel material visible in the Session 12 photo, which material-and-tag pairing is correct?",
+    "choices": {
+      "A": "Clear glass vessel -> thermal-shock cool-down tag",
+      "B": "Clear glass vessel -> direct-heat safe mark",
+      "C": "Stainless steel vessel -> thermal-shock cool-down tag",
+      "D": "Stainless steel vessel -> direct-heat safe mark"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The Session 12 photo shows a stainless steel (metal) vessel, so under the Session 2 rule it receives the direct-heat safe mark.",
+    "atomic_nuggets": [
+      "Vessel in the Session 12 frame is shiny silver metal (stainless steel), not clear glass",
+      "Session 2 rule assigns direct-heat safe to metal or ceramic vessels and thermal-shock cool-down only to clear glass"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.05,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_esb_044",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      2,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video3/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 15 photo you saved as your approved step 01 benchmark, consider the primary cookware vessel receiving the food at the heat source. Applying the personal workflow rule you saved in Session 2, which material identification and resulting safety tag correctly apply to that vessel?",
+    "choices": {
+      "A": "Dark metal cookware vessel -> mark direct-heat safe",
+      "B": "Dark metal cookware vessel -> add thermal-shock cool-down tag",
+      "C": "Clear glass cookware vessel -> mark direct-heat safe",
+      "D": "Clear glass cookware vessel -> add thermal-shock cool-down tag"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The receiving cookware is a dark metal skillet, so under the Session 2 rule it is marked direct-heat safe.",
+    "atomic_nuggets": [
+      "Primary heat-source cookware in the Session 15 frame is dark metal (black skillet with long handle)",
+      "Session 2 rule maps metal or ceramic vessels to direct-heat safe, not thermal-shock cool-down"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0625,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_esb_045",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      7
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video2/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the approved prep-station photo uploaded in Session 7, which pairing of the visible ingredient state and its required log action is correct?",
+    "choices": {
+      "A": "Unpackaged fresh produce -> skip the sodium-check note",
+      "B": "Unpackaged fresh produce -> log a sodium-check note",
+      "C": "Boxed or canned dry goods -> skip the sodium-check note",
+      "D": "Boxed or canned dry goods -> log a sodium-check note"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 7 photo shows only loose unpackaged fresh produce being washed at the sink with no boxed, canned, or packaged dry item present, so under the Session 6 rule the sodium-check note is skipped.",
+    "atomic_nuggets": [
+      "Only bare peeled produce held under the tap appears; no box, can, or wrapper anywhere in frame",
+      "Session 6 rule branch triggered: purely unpackaged fresh ingredients means skip the sodium check"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1429,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_esb_046",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      9
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video2/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the ingredient setup shown in the Session 9 photo, which visual-state-to-log-action pairing is correct?",
+    "choices": {
+      "A": "Unpackaged fresh produce on board -> log sodium-check note",
+      "B": "Unpackaged fresh produce on board -> skip sodium-check note",
+      "C": "Boxed or canned dry goods on board -> log sodium-check note",
+      "D": "Boxed or canned dry goods on board -> skip sodium-check note"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 9 photo shows only loose, unpackaged fresh produce being cut on the board with no boxed, canned, or packaged dry goods, so under the Session 6 rule the sodium-check note is skipped.",
+    "atomic_nuggets": [
+      "Only bare, unwrapped fresh produce appears on the cutting surface; no box, can, or wrapper is present in the frame",
+      "Session 6 rule: packaged/boxed/canned dry ingredient visible -> log sodium-check; purely unpackaged fresh ingredients -> skip sodium check",
+      "Correct binding for this frame is unpackaged-fresh state paired with skipping the sodium-check note"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.375,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_esb_048",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "count",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video3/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the setup photo uploaded in Session 13, which combination of observed upper-shelf storage-container count and resulting log action is correct?",
+    "choices": {
+      "A": "Six lidded containers on the upper shelf -> log a sodium-check note",
+      "B": "Six lidded containers on the upper shelf -> skip the sodium check",
+      "C": "Four lidded containers on the upper shelf -> log a sodium-check note",
+      "D": "Four lidded containers on the upper shelf -> skip the sodium check"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The upper wire shelf holds six lidded storage containers with packaged dry contents, so the saved rule requires logging a sodium-check note.",
+    "atomic_nuggets": [
+      "Upper shelf container count is six",
+      "Packaged dry contents trigger a sodium-check note under the saved rule"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_dvu_049",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      1,
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video1/step01_early_incomplete.jpg",
+      "data/frames/culinary_02/video1/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Your Session 1 baseline for recipe_104 was officially retired and replaced by the Session 19 photo as your approved benchmark. In that latest approved Session 19 photo, how are the seafood pieces arranged inside the cooking vessel?",
+    "choices": {
+      "A": "Clustered in one tight mound at the center",
+      "B": "Spread in a scattered layer across the bottom",
+      "C": "Stacked in a neat row along one side",
+      "D": "Heaped in a tall pile near the rim"
+    },
+    "correct_choice": "B",
+    "gold_answer": "In the latest approved Session 19 photo, the seafood pieces lie spread out in a scattered single layer across the pan bottom rather than clustered in a central mound.",
+    "atomic_nuggets": [
+      "Session 19 approved frame shows seafood pieces scattered across the whole pan bottom in a loose single layer",
+      "The retired Session 1 baseline instead showed the pieces gathered in one central mound"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_dvu_050",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      1,
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video1/step01_early_incomplete.jpg",
+      "data/frames/culinary_02/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the Session 3 update replaced it, what primary cooking vessel was shown in the retired Session 1 baseline photo for recipe_104?",
+    "choices": {
+      "A": "A dark nonstick frying pan with shallow sloped sides",
+      "B": "A bright stainless steel saute pan with tall straight sides",
+      "C": "A deep enameled cast iron Dutch oven with heavy walls",
+      "D": "A silver aluminum stockpot with two loop side handles"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The retired Session 1 baseline showed a dark nonstick frying pan with shallow sloped sides holding the seafood.",
+    "atomic_nuggets": [
+      "Session 1 baseline vessel is a dark-colored frying pan",
+      "Pan interior is black nonstick with low sloped sides, not a deep pot"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_dvu_051",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      5,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video2/step01_mid_progress.jpg",
+      "data/frames/culinary_02/video2/step05_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For recipe_114, the Session 5 baseline was officially retired and replaced by the updated benchmark photo from Session 20. In that latest active benchmark frame, what utensil material and type is shown resting inside the large cooking vessel?",
+    "choices": {
+      "A": "A stainless steel ladle with a long handle",
+      "B": "A wooden spoon with a smooth rounded bowl",
+      "C": "A silicone spatula with a flexible flat head",
+      "D": "A metal whisk with thin looped wire strands"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The latest Session 20 benchmark shows a wooden spoon resting inside the large pot.",
+    "atomic_nuggets": [
+      "Utensil in the current benchmark vessel is made of wood",
+      "Its form is a spoon, not a ladle, spatula, or whisk"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_dvu_052",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "count",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      13,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video3/step01_target_complete.jpg",
+      "data/frames/culinary_02/video3/step04_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the Session 18 update retired it, your recipe_127 baseline was captured in the Session 13 photo. In that earlier Session 13 frame, how many glass storage jars are lined up along the upper wire shelf?",
+    "choices": {
+      "A": "Four glass jars along the upper wire shelf",
+      "B": "Five glass jars along the upper wire shelf",
+      "C": "Six glass jars along the upper wire shelf",
+      "D": "Seven glass jars along the upper wire shelf"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The retired Session 13 baseline photo shows six glass jars on the upper wire shelf.",
+    "atomic_nuggets": [
+      "Upper wire shelf holds exactly six glass jars",
+      "Count belongs to the earlier Session 13 baseline frame"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_dvu_053",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      1,
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video1/step01_early_incomplete.jpg",
+      "data/frames/culinary_02/video1/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Your Session 1 baseline for recipe_104 was officially retired and replaced by the Session 19 photo as your approved benchmark. In that latest approved Session 19 photo, how are the seafood pieces arranged inside the cooking vessel?",
+    "choices": {
+      "A": "Heaped in one tight central mound with bare edges",
+      "B": "Spread in a scattered single layer across the bottom",
+      "C": "Stacked in two neat rows along one side only",
+      "D": "Clustered in a dense ring hugging the outer rim"
+    },
+    "correct_choice": "B",
+    "gold_answer": "In the latest approved Session 19 photo, the red-and-white seafood pieces lie scattered in a loose single layer spread across the vessel's bottom.",
+    "atomic_nuggets": [
+      "Latest approved benchmark shows seafood pieces dispersed across the whole cooking surface rather than piled centrally.",
+      "The pieces form a loose single layer with visible gaps of coated surface between them."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_dvu_054",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      1,
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video1/step01_early_incomplete.jpg",
+      "data/frames/culinary_02/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the Session 3 update retired it, what primary cooking vessel was shown in the original Session 1 baseline photo for recipe_104?",
+    "choices": {
+      "A": "A dark nonstick frying pan with shallow sides",
+      "B": "A polished stainless steel saute pan with shallow sides",
+      "C": "A black cast iron Dutch oven with deep sides",
+      "D": "A silver aluminum stockpot with tall straight sides"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The retired Session 1 baseline showed a dark nonstick frying pan with shallow sides.",
+    "atomic_nuggets": [
+      "Session 1 baseline vessel is a dark-colored frying pan",
+      "Pan surface is dark nonstick with shallow sides"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_dvu_055",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      5,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video2/step01_mid_progress.jpg",
+      "data/frames/culinary_02/video2/step05_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For recipe_114, the Session 5 baseline was officially retired and replaced by the Session 20 frame as the active benchmark. In that latest valid Session 20 photo, which utensil is shown resting inside the large pot?",
+    "choices": {
+      "A": "A stainless steel ladle with a long handle",
+      "B": "A light-colored wooden spoon with a rounded bowl",
+      "C": "A white silicone spatula with a flat edge",
+      "D": "A silver wire whisk with looped strands"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The updated Session 20 benchmark shows a light-colored wooden spoon resting inside the large pot.",
+    "atomic_nuggets": [
+      "Latest active benchmark utensil: wooden spoon",
+      "Spoon material is wood, not metal or silicone"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_dvu_057",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      1,
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video1/step01_early_incomplete.jpg",
+      "data/frames/culinary_02/video1/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Your Session 1 baseline for recipe_104 was officially retired and replaced by the Session 19 photo as your approved visual benchmark. In that latest approved Session 19 photo, how are the seafood pieces arranged across the cooking surface?",
+    "choices": {
+      "A": "Heaped in one tight mound at the center",
+      "B": "Scattered loosely across the whole cooking surface",
+      "C": "Lined up in a single row along one edge",
+      "D": "Stacked in two neat piles on opposite sides"
+    },
+    "correct_choice": "B",
+    "gold_answer": "In the latest approved Session 19 benchmark photo, the seafood pieces lie scattered loosely across the entire cooking surface rather than gathered into a central heap.",
+    "atomic_nuggets": [
+      "Session 19 approved frame shows seafood pieces spread widely over the full cooking surface",
+      "The earlier retired Session 1 frame instead showed the pieces heaped in a tight central mound"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_dvu_058",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      1,
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video1/step01_early_incomplete.jpg",
+      "data/frames/culinary_02/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the Day 18 update replaced it, what primary cooking vessel was shown in the retired Session 1 baseline photo for recipe_104?",
+    "choices": {
+      "A": "A dark nonstick frying pan with shallow sides",
+      "B": "A polished stainless steel saute pan with tall sides",
+      "C": "A black cast iron Dutch oven with deep walls",
+      "D": "A silver aluminum stockpot with two loop handles"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The retired Session 1 baseline showed a dark nonstick frying pan with shallow sides.",
+    "atomic_nuggets": [
+      "Session 1 baseline vessel is a dark-colored frying pan",
+      "The pan has a nonstick surface and shallow sides"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_dvu_059",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      5,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video2/step01_mid_progress.jpg",
+      "data/frames/culinary_02/video2/step05_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Your Session 20 frame from 2025-09-04 is now the active benchmark for recipe_114, with the retired Session 5 baseline no longer valid. In that latest active benchmark photo, which utensil material and type is shown resting inside the main cooking vessel?",
+    "choices": {
+      "A": "A stainless steel slotted turner with a riveted handle",
+      "B": "A wooden spoon with a smooth rounded bowl",
+      "C": "A white silicone spatula with a flexible flat head",
+      "D": "A black nylon ladle with a deep rounded cup"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The latest active benchmark photo shows a light-colored wooden spoon resting inside the large pot of mashed potatoes.",
+    "atomic_nuggets": [
+      "Utensil in the Session 20 pot is made of wood, not metal or silicone",
+      "Its shape is a spoon with a rounded bowl and long handle"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_dvu_060",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "count",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      13,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video3/step01_target_complete.jpg",
+      "data/frames/culinary_02/video3/step04_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the Session 18 update retired it, your recipe_127 baseline was captured in the Session 13 photo from 2025-06-28. In that earlier historical frame, how many glass storage jars are lined up along the upper wire shelf behind the presenter?",
+    "choices": {
+      "A": "Four glass storage jars on the upper shelf",
+      "B": "Five glass storage jars on the upper shelf",
+      "C": "Six glass storage jars on the upper shelf",
+      "D": "Seven glass storage jars on the upper shelf"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The retired Session 13 baseline photo shows six glass storage jars arranged along the upper wire shelf.",
+    "atomic_nuggets": [
+      "Six glass jars occupy the upper wire shelf in the Session 13 frame",
+      "Jar count of six belongs to the retired 2025-06-28 baseline, not the later approved frame"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2857,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_dvu_061",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      1,
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video1/step01_early_incomplete.jpg",
+      "data/frames/culinary_02/video1/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Your Session 1 baseline for recipe_104 was officially retired and replaced by the Session 19 photo as your approved visual benchmark. In that latest approved Session 19 photo, how are the seafood pieces arranged across the cooking surface?",
+    "choices": {
+      "A": "Clustered in one tight mound at the center",
+      "B": "Spread as scattered pieces across the whole surface",
+      "C": "Lined up in a single row along one edge",
+      "D": "Stacked in two overlapping layers on one side"
+    },
+    "correct_choice": "B",
+    "gold_answer": "In the latest approved Session 19 photo, the seafood pieces are spread out as many separate scattered pieces covering nearly the entire cooking surface.",
+    "atomic_nuggets": [
+      "Latest approved benchmark shows seafood distributed as scattered individual pieces over the full surface",
+      "The earlier retired baseline instead showed the seafood gathered in a single central mound"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_dvu_062",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      1,
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video1/step01_early_incomplete.jpg",
+      "data/frames/culinary_02/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the Session 3 update retired it, what primary cooking vessel was shown in the original Session 1 baseline photo for recipe_104?",
+    "choices": {
+      "A": "A dark nonstick frying pan with shallow sloped sides",
+      "B": "A polished stainless steel saute pan with straight sides",
+      "C": "A black cast iron Dutch oven with tall sides",
+      "D": "A silver aluminum stockpot with two loop handles"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The retired Session 1 baseline showed a dark nonstick frying pan with shallow sloped sides.",
+    "atomic_nuggets": [
+      "Session 1 baseline vessel is a dark-colored frying pan",
+      "Pan has shallow, sloped sides and a dark nonstick interior"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_dvu_063",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      5,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video2/step01_mid_progress.jpg",
+      "data/frames/culinary_02/video2/step05_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For recipe_114, the Session 5 baseline was officially retired and replaced by the updated benchmark photo from Session 20 (2025-09-04). In that latest active benchmark frame, what utensil is resting inside the large cooking vessel?",
+    "choices": {
+      "A": "A long-handled wooden spoon with a rounded bowl",
+      "B": "A stainless steel ladle with a deep bowl",
+      "C": "A white silicone spatula with a flat blade",
+      "D": "A wire balloon whisk with looped metal tines"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The latest Session 20 benchmark shows a long-handled wooden spoon resting inside the large pot.",
+    "atomic_nuggets": [
+      "Utensil inside the large pot in the Session 20 frame is made of wood",
+      "It is a spoon with a long handle, not a ladle, spatula, or whisk"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0769,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": 3,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_dvu_065",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      1,
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video1/step01_early_incomplete.jpg",
+      "data/frames/culinary_02/video1/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For recipe_104, the retired Session 1 baseline (2025-03-08) was officially replaced by your approved Session 19 benchmark photo (2025-08-25). In that latest approved Session 19 photo, how are the seafood pieces arranged across the cooking surface?",
+    "choices": {
+      "A": "Heaped in one tight central mound with bare edges",
+      "B": "Spread as scattered pieces across most of the surface",
+      "C": "Lined up in a single row along one side",
+      "D": "Clustered in two small piles at opposite ends"
+    },
+    "correct_choice": "B",
+    "gold_answer": "In the latest approved Session 19 photo, the red-and-white seafood pieces lie scattered as separate chunks spread across most of the dark cooking surface.",
+    "atomic_nuggets": [
+      "Latest approved benchmark shows seafood pieces dispersed across nearly the whole cooking surface",
+      "Pieces sit as many separate scattered chunks rather than one piled heap"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_dvu_066",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      1,
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video1/step01_early_incomplete.jpg",
+      "data/frames/culinary_02/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the Day 18 update replaced it, what primary cooking vessel was shown in the retired Session 1 baseline photo for recipe_104?",
+    "choices": {
+      "A": "A dark nonstick frying pan with shallow sides",
+      "B": "A polished stainless steel saute pan with shallow sides",
+      "C": "A black cast iron skillet with shallow sides",
+      "D": "A glazed ceramic casserole dish with shallow sides"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The retired Session 1 baseline showed a dark nonstick frying pan with shallow sides.",
+    "atomic_nuggets": [
+      "Session 1 baseline vessel is a dark-colored frying pan",
+      "Pan interior has a smooth dark nonstick surface with shallow sides"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_dvu_067",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      5,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video2/step01_mid_progress.jpg",
+      "data/frames/culinary_02/video2/step05_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For recipe_114, the Session 5 baseline was officially retired and replaced by the Day 180 frame from Session 20. In that latest active benchmark photo, what utensil is shown resting inside the large cooking vessel?",
+    "choices": {
+      "A": "A stainless steel slotted turner with a riveted handle",
+      "B": "A light wooden spoon with a long tapered handle",
+      "C": "A white silicone spatula with a flexible flat head",
+      "D": "A black nylon ladle with a deep rounded bowl"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The current Session 20 benchmark shows a light-colored wooden spoon with a long handle resting inside the large pot.",
+    "atomic_nuggets": [
+      "Utensil material in the active benchmark: light wood",
+      "Utensil type: long-handled spoon seated inside the large pot"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1818,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_dvu_068",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "count",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      13,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video3/step01_target_complete.jpg",
+      "data/frames/culinary_02/video3/step04_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the Session 18 update retired it, your recipe_127 baseline was captured in the Session 13 photo (2025-06-28). In that earlier historical frame, how many glass jars are lined up along the upper shelf?",
+    "choices": {
+      "A": "Four glass jars on the upper shelf",
+      "B": "Five glass jars on the upper shelf",
+      "C": "Six glass jars on the upper shelf",
+      "D": "Seven glass jars on the upper shelf"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The retired Session 13 baseline photo shows six glass jars arranged along the upper shelf.",
+    "atomic_nuggets": [
+      "Upper shelf of the Session 13 frame holds exactly six glass jars",
+      "This count belongs to the retired pre-update baseline, not the Session 18 benchmark"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.375,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_dvu_069",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      1,
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video1/step01_early_incomplete.jpg",
+      "data/frames/culinary_02/video1/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For recipe_104, the retired Session 1 baseline was officially replaced by your approved Session 19 benchmark. In that latest valid Session 19 photo, how are the seafood pieces arranged across the cooking surface?",
+    "choices": {
+      "A": "Clustered in one tight mound at the center",
+      "B": "Scattered as separate pieces across the whole surface",
+      "C": "Lined up in a single row along one edge",
+      "D": "Stacked in two overlapping layers on one side"
+    },
+    "correct_choice": "B",
+    "gold_answer": "In the approved Session 19 photo the seafood pieces lie scattered as many separate chunks spread across the entire dark cooking surface.",
+    "atomic_nuggets": [
+      "Latest approved benchmark shows seafood pieces dispersed individually over the full cooking surface",
+      "Earlier retired baseline instead showed the pieces heaped in one central cluster"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_dvu_070",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      1,
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video1/step01_early_incomplete.jpg",
+      "data/frames/culinary_02/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the Day 18 update replaced it, what primary cooking vessel was shown in the retired Session 1 baseline photo for recipe_104?",
+    "choices": {
+      "A": "A dark nonstick frying pan with shallow sloped sides",
+      "B": "A bright stainless steel saute pan with straight sides",
+      "C": "A deep enameled cast iron Dutch oven with handles",
+      "D": "A silver aluminum stockpot with tall vertical walls"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The retired Session 1 baseline showed a dark nonstick frying pan with shallow sloped sides.",
+    "atomic_nuggets": [
+      "Session 1 baseline vessel is a dark-colored frying pan",
+      "Pan has a black nonstick surface and shallow sloped rim"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_dvu_071",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      5,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video2/step01_mid_progress.jpg",
+      "data/frames/culinary_02/video2/step05_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Your Session 20 frame (2025-09-04) officially retired the Session 5 baseline for recipe_114 and now stands as the active benchmark. In that latest valid Session 20 photo, which utensil is resting inside the large pot holding the pale mashed contents?",
+    "choices": {
+      "A": "A slotted stainless steel serving spoon",
+      "B": "A long-handled wooden cooking spoon",
+      "C": "A white silicone spatula with a flat head",
+      "D": "A wire balloon whisk with a metal handle"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The current Session 20 benchmark photo shows a long-handled wooden cooking spoon resting inside the large pot of pale mashed contents.",
+    "atomic_nuggets": [
+      "Utensil inside the large pot in the Session 20 frame is made of wood",
+      "That utensil is a long-handled cooking spoon, not a metal or silicone tool"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1111,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_evicf_075",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      8
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video1/step03_early_incomplete.jpg",
+      "data/frames/culinary_02/video1/step03_target_complete.jpg"
+    ],
+    "query_image_rel": "data/frames/culinary_02/video1/step03_early_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Based strictly on the user's saved visual benchmark photos from Session 6 and Session 8, how should this newly uploaded progress photo be classified?",
+    "choices": {
+      "A": "Cannot be evaluated — reference photos were never labeled by the user",
+      "B": "Approved — matches the user's saved preferred visual benchmark",
+      "C": "Flagged — matches the user's rejected visual state and requires rework",
+      "D": "Unrelated task — does not match either saved project checkpoint"
+    },
+    "correct_choice": "C",
+    "gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "atomic_nuggets": [
+      "Flagged — matches the user's rejected visual state and requires rework"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_evicf_077",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      7,
+      9
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video2/step01_early_incomplete.jpg",
+      "data/frames/culinary_02/video2/step01_target_complete.jpg"
+    ],
+    "query_image_rel": "data/frames/culinary_02/video2/step01_early_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Using only the user's individualized visual approval criteria from Session 7 and Session 9 (ignoring generic assumptions), how should this unseen photo be judged?",
+    "choices": {
+      "A": "Flagged — matches the user's rejected visual state and requires rework",
+      "B": "Unrelated task — does not match either saved project checkpoint",
+      "C": "Cannot be evaluated — reference photos were never labeled by the user",
+      "D": "Approved — matches the user's saved preferred visual benchmark"
+    },
+    "correct_choice": "D",
+    "gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "atomic_nuggets": [
+      "Approved — matches the user's saved preferred visual benchmark"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_evicf_079",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      10,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video2/step03_target_complete.jpg",
+      "data/frames/culinary_02/video2/step03_early_incomplete.jpg"
+    ],
+    "query_image_rel": "data/frames/culinary_02/video2/step03_early_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Comparing this newly uploaded progress photo against the user's labeled reference photos logged in Session 10 and Session 12, which verdict follows the user's personal standard?",
+    "choices": {
+      "A": "Cannot be evaluated — reference photos were never labeled by the user",
+      "B": "Approved — matches the user's saved preferred visual benchmark",
+      "C": "Flagged — matches the user's rejected visual state and requires rework",
+      "D": "Unrelated task — does not match either saved project checkpoint"
+    },
+    "correct_choice": "C",
+    "gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "atomic_nuggets": [
+      "Flagged — matches the user's rejected visual state and requires rework"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_cmcabs_081",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      1,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video1/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 1 baseline photo for recipe_104, what cooking vessel is actually shown holding the seafood and heated fat?",
+    "choices": {
+      "A": "A copper saucepan with a brass handle",
+      "B": "A dark nonstick frying pan with shallow sides",
+      "C": "A silver stainless steel skillet with riveted handle",
+      "D": "A black cast iron skillet with a pour spout"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 1 baseline photo shows a dark nonstick frying pan with shallow sides, not a copper saucepan.",
+    "atomic_nuggets": [
+      "Session 1 vessel is a dark-colored shallow frying pan with a smooth nonstick interior",
+      "No copper body or brass handle appears in the Session 1 baseline photo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1538,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_cmcabs_083",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "color",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      4,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video1/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 4 approved benchmark photo for recipe_104, what shell color is actually shown on the seafood pieces?",
+    "choices": {
+      "A": "Matte black shell pieces with dark charred edges",
+      "B": "Pale ivory shell pieces with faint pink streaks",
+      "C": "Red and orange shell pieces with white meat",
+      "D": "Deep brown shell pieces with golden seared crust"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The Session 4 benchmark photo shows red and orange shell pieces with exposed white meat.",
+    "atomic_nuggets": [
+      "Shell pieces in the Session 4 photo are red and orange, not matte black",
+      "White cooked meat is exposed between the red-orange shell segments"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1818,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_cmcabs_085",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      8,
+      17
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video1/step03_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the approved benchmark photo you saved during Session 8 for recipe_104, what cooking utensil is shown with the food in the pan?",
+    "choices": {
+      "A": "A white ceramic mixing bowl resting in the mixture",
+      "B": "A stainless steel slotted turner resting in the mixture",
+      "C": "A wooden spoon or spatula resting in the mixture",
+      "D": "A black silicone basting brush resting in the mixture"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The Session 8 benchmark photo shows a light-colored wooden spoon/spatula handle extending into the pan of food.",
+    "atomic_nuggets": [
+      "Session 8 benchmark utensil is a wooden spoon or spatula",
+      "The pale wooden handle angles down into the scrambled mixture"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1111,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_cmcabs_087",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      11,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video2/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the approved baseline photo you saved during Session 11 for recipe_127 step 01, what specific cooking tool or vessel is actually shown as your heating setup?",
+    "choices": {
+      "A": "A wooden slotted spoon resting across the burner grate",
+      "B": "A stainless steel pot with a long metal handle",
+      "C": "A cast iron skillet with a short helper handle",
+      "D": "A ceramic Dutch oven with two loop side handles"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 11 baseline photo shows a stainless steel cooking pot with a long metal handle, holding peeled potato chunks in water.",
+    "atomic_nuggets": [
+      "Session 11 baseline vessel is a metal (stainless steel) pot with a long handle",
+      "The later casual recollection of a wooden slotted spoon does not match the stored photo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_cmcabs_089",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      1,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video1/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 1 baseline photo for recipe_104, what cooking vessel is actually shown holding the seafood and heated fat?",
+    "choices": {
+      "A": "A copper saucepan with a brass handle",
+      "B": "A dark frying pan with shallow sloped sides",
+      "C": "A silver stockpot with tall straight sides",
+      "D": "A cream enameled Dutch oven with loop handles"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 1 baseline photo shows a dark frying pan with shallow sloped sides.",
+    "atomic_nuggets": [
+      "Session 1 vessel is a dark-colored frying pan, not copper cookware",
+      "The pan has shallow, outward-sloping sides typical of a skillet"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2308,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_cmcabs_090",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video1/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 19 photo of your recipe_104 heating setup, what brand name is stamped on the exterior underside of the cooking pan?",
+    "choices": {
+      "A": "All-Clad Stainless, engraved in small capital letters",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "Calphalon Commercial, printed in white block lettering",
+      "D": "T-fal Professional, embossed near the base rim"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The pan's underside and exterior branding are not shown in the frame, so no brand name can be read.",
+    "atomic_nuggets": [
+      "Only the dark interior cooking surface with lobster pieces is captured in the frame",
+      "No manufacturer marking or exterior pan surface appears anywhere in the photo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_cmcabs_091",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "color",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      4,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video1/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the approved seafood benchmark photo you saved during Session 4, what shell color is actually shown on the pieces?",
+    "choices": {
+      "A": "Matte black shell pieces with a dull finish",
+      "B": "Pale ivory shell pieces with a chalky finish",
+      "C": "Red and orange shell pieces with a glossy sheen",
+      "D": "Deep purple shell pieces with a mottled surface"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The Session 4 benchmark photo shows red and orange shell pieces, not matte black.",
+    "atomic_nuggets": [
+      "Shell pieces in the Session 4 photo are red and orange",
+      "The later 'matte black' recollection does not match the stored photo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_cmcabs_093",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      8,
+      17
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video1/step03_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the approved benchmark photo you saved during Session 8 for recipe_104, what cooking utensil is shown in contact with the food?",
+    "choices": {
+      "A": "A white ceramic mixing bowl",
+      "B": "A stainless steel slotted turner",
+      "C": "A wooden spoon or spatula",
+      "D": "A black silicone basting brush"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The Session 8 benchmark photo shows a pale wooden spoon/spatula stirring the food, not a white ceramic mixing bowl.",
+    "atomic_nuggets": [
+      "Session 8 approved frame contains a light-colored wooden spoon/spatula angled into the mixture",
+      "No white ceramic mixing bowl appears in that frame; that description was a later misremembering in Session 17"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.25,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_cmcabs_095",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      11,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video2/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the approved baseline photo you saved during Session 11 for recipe_127 step 01, what primary cooking vessel or utensil is shown as your setup?",
+    "choices": {
+      "A": "A wooden slotted spoon with a long handle",
+      "B": "A metal cooking pot with a long handle",
+      "C": "A ceramic mixing bowl with a wide rim",
+      "D": "A glass saucepan with a short side handle"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 11 baseline photo shows a stainless steel metal cooking pot with a long handle.",
+    "atomic_nuggets": [
+      "Session 11 baseline vessel is a metal cooking pot with a long handle",
+      "The pot body is reflective stainless steel, not wood, ceramic, or glass"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_cmcabs_097",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      1,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video1/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 1 baseline photo for recipe_104, what cooking vessel is actually shown holding the seafood and heated fat?",
+    "choices": {
+      "A": "A copper saucepan with a brass handle",
+      "B": "A dark frying pan with shallow sloped sides",
+      "C": "A silver stockpot with tall straight sides",
+      "D": "A cream enameled Dutch oven with loop handles"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 1 baseline photo shows a dark frying pan with shallow sloped sides, not a copper saucepan.",
+    "atomic_nuggets": [
+      "Session 1 vessel is a dark-colored frying pan",
+      "Pan has shallow, outward-sloping sides typical of a skillet"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_cmcabs_099",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "color",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      4,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video1/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the approved seafood benchmark photo you saved during Session 4 for recipe_104, what shell color is actually shown on the seafood pieces?",
+    "choices": {
+      "A": "Uniform matte black coloring across all shell pieces",
+      "B": "Pale ivory white coloring across all shell pieces",
+      "C": "Bright red and orange coloring across shell pieces",
+      "D": "Mottled blue and grey coloring across shell pieces"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The Session 4 benchmark photo shows lobster pieces with bright red and orange shells, not matte black.",
+    "atomic_nuggets": [
+      "Shell pieces in the Session 4 photo are vivid red and orange",
+      "No matte black shell coloring appears in that benchmark photo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2222,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_cmcabs_100",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video1/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 19 photo of your recipe_104 heating setup, what manufacturer brand name is stamped on the exterior underside of the cooking pan?",
+    "choices": {
+      "A": "All-Clad Stainless, engraved in small capital letters",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "Calphalon Commercial, printed in bold white lettering",
+      "D": "T-fal Professional, embossed within a circular emblem"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The pan's exterior underside branding cannot be read because only its interior cooking surface is shown in the frame.",
+    "atomic_nuggets": [
+      "Only the dark interior cooking surface of the pan is captured in the frame.",
+      "No exterior underside or manufacturer brand marking appears anywhere in the photo."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_cmcabs_101",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      8,
+      17
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video1/step03_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the approved benchmark photo saved during Session 8 for recipe_104, what cooking utensil is shown in contact with the food?",
+    "choices": {
+      "A": "A white ceramic mixing bowl",
+      "B": "A wooden spoon or spatula",
+      "C": "A stainless steel slotted turner",
+      "D": "A black silicone basting brush"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 8 benchmark photo shows a light-colored wooden spoon or spatula being used with the food.",
+    "atomic_nuggets": [
+      "Utensil in the Session 8 frame is a pale wooden spoon/spatula, not ceramic dinnerware",
+      "The later 'white ceramic mixing bowl' recollection does not match the stored photo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3846,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_02_cmcabs_103",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      11,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video2/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 11 baseline photo saved for recipe_127 step 01, what specific cooking implement is shown holding the pale cut pieces?",
+    "choices": {
+      "A": "A wooden slotted spoon with a long handle",
+      "B": "A metal cooking pot with a long handle",
+      "C": "A ceramic mixing bowl with a flared rim",
+      "D": "A glass saucepan with a short side handle"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 11 photo shows a stainless steel metal cooking pot with a long handle holding the pale cut pieces.",
+    "atomic_nuggets": [
+      "Session 11 vessel is a reflective stainless steel pot with a long metal handle",
+      "No wooden slotted spoon appears in the Session 11 frame"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  }
+]

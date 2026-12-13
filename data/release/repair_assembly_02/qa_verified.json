@@ -1,0 +1,1791 @@
+[
+  {
+    "question_id": "repair_assembly_02_ver_012",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "spatial",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      10
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_02/video2/step06_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 10 photo you saved as your approved visual benchmark for Project #2, how is the mobile device positioned on the work surface?",
+    "choices": {
+      "A": "Lying flat in landscape orientation near the table center",
+      "B": "Lying flat in portrait orientation near the table center",
+      "C": "Propped upright at an angle near the far left edge",
+      "D": "Resting flat in portrait orientation near the right side while being wiped with a yellow sponge"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The device lies flat on its back in landscape (long side horizontal) orientation, centered on the table directly in front of the worker.",
+    "atomic_nuggets": [
+      "Device long axis runs horizontally (landscape), screen facing up",
+      "Device sits centered on the tabletop directly in front of the seated worker"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2778,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_02_ver_019",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "physical_state",
+    "difficulty": "easy",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      16
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_02/video3/step03_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 16 photo from your Project #3 mastery run, what is the physical state of the toothed circular cutting component relative to the gray saw body?",
+    "choices": {
+      "A": "Gripped in the hands above the open saw body",
+      "B": "Seated flush within the housing beneath the guard",
+      "C": "Resting flat on the carpet beside the saw",
+      "D": "Not visible or occluded in the uploaded photo"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The round toothed cutting disc is gripped in the user's hands and suspended above the gray saw body, not yet fitted into it.",
+    "atomic_nuggets": [
+      "Toothed circular disc is hand-gripped aloft over the gray saw body",
+      "Disc is not yet seated in the housing in this frame"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3636,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_02_ver_020",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "action_stage",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      16
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_02/video3/step03_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 16 photo from your Project #3 mastery run, what process phase of the blade-swap task is depicted?",
+    "choices": {
+      "A": "New blade fully seated and fastened in place",
+      "B": "Old blade still clamped in its original mount",
+      "C": "New blade held aloft, not yet fitted to housing",
+      "D": "Housing opened with both blades set aside on floor"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The replacement blade is being held up in the hands above the open housing, so fitting has only just begun and is not yet complete.",
+    "atomic_nuggets": [
+      "Toothed circular blade gripped in the raised hand above the unit",
+      "Blade not yet seated or secured into the gray housing"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3529,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_02_ver_007",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "spatial",
+    "difficulty": "easy",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      6
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_02/video1/step03_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 6 photo from Day 49 of the SSD swap work, how is the slim optical-drive caddy positioned relative to the workbench surface?",
+    "choices": {
+      "A": "Held flat and level in the hands over the bench",
+      "B": "Resting flat on its base against the bench surface",
+      "C": "Propped upright on its edge against the chassis frame",
+      "D": "Not visible or occluded in the uploaded photo"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The caddy is held flat and level in the technician's hands, suspended over the workbench rather than resting on it.",
+    "atomic_nuggets": [
+      "The slim drive caddy is gripped in both hands, kept flat and level while suspended over the bench.",
+      "It does not contact the workbench surface or lean against the chassis in this frame."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.4,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_02_ver_014",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      11
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_02/video2/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 11 workspace photo uploaded on 2025-06-09 for Project #3, what type of headwear is the person wearing?",
+    "choices": {
+      "A": "A gray knit beanie pulled over the ears",
+      "B": "A green baseball cap worn backwards",
+      "C": "A white hard hat with a chin strap",
+      "D": "A black bucket hat with a wide brim"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The person is wearing a green baseball cap turned backwards.",
+    "atomic_nuggets": [
+      "Headwear is a baseball-style cap in olive-green fabric",
+      "The cap is worn backwards with the adjustable strap facing forward"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1667,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_02_ver_011",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "spatial",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      9
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_02/video2/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 9 photo you flagged as a rejected reference during mobile-device surface prep, where is the phone positioned on the work table?",
+    "choices": {
+      "A": "Resting near the middle of the table surface",
+      "B": "Resting near the far left edge of the table",
+      "C": "Resting near the far right edge of the table",
+      "D": "Not visible or occluded in the uploaded photo"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The phone lies near the middle of the table, roughly midway between the top and bottom edges of the frame.",
+    "atomic_nuggets": [
+      "Phone sits mid-table, not pushed to any outer edge",
+      "Roughly equal table margin above and below the phone"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2857,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_02_ver_009",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      7
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_02/video2/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 7 approved benchmark photo from your Project #2 surface-prep practice, what specific cleaning accessory is held against the device face?",
+    "choices": {
+      "A": "No cleaning accessory is held against the device face; both gloved hands rest on the bare phone",
+      "B": "A yellow microfiber fabric pad",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "A blue foam-tipped applicator swab"
+    },
+    "correct_choice": "B",
+    "gold_answer": "A yellow microfiber cloth is held against the device face.",
+    "atomic_nuggets": [
+      "The cleaning accessory is a yellow microfiber cloth.",
+      "It is pressed directly onto the dark device face by a gloved hand."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2727,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_02_ver_003",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "spatial",
+    "difficulty": "hard",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      2
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_02/video1/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 2 photo from 2025-03-16, how is the laptop chassis positioned on the work surface?",
+    "choices": {
+      "A": "Resting horizontally with its base panel facing upward",
+      "B": "Standing upright with its display lid opened wide",
+      "C": "Propped at an angle on a raised support stand",
+      "D": "Not visible or occluded in the uploaded photo"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The laptop lies horizontally on the bench inverted, so its underside/base panel faces up toward the camera.",
+    "atomic_nuggets": [
+      "Laptop rests horizontally on the black grid mat rather than upright or propped",
+      "Its bottom base panel with vents and labels faces the camera"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2778,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_02_ver_013",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "color",
+    "difficulty": "easy",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      11
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_02/video2/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 11 practice-run photo for Project #3 (ReplaceBladeOfASaw), what color of disposable hand covering is worn on both hands?",
+    "choices": {
+      "A": "Black nitrile disposable hand coverings",
+      "B": "Blue latex disposable hand coverings",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "White cotton fabric hand coverings"
+    },
+    "correct_choice": "B",
+    "gold_answer": "Both hands are covered with blue latex disposable gloves.",
+    "atomic_nuggets": [
+      "Hand coverings are blue in color",
+      "Material is thin disposable latex, not fabric or nitrile"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.25,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_02_ver_017",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      14
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_02/video2/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 14 progress photo from your Project #2 screen protector replacement run, what hand protection is worn by the person handling the device?",
+    "choices": {
+      "A": "White cotton inspection gloves on both hands",
+      "B": "Blue protective gloves on both hands",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "Black nitrile gloves on both hands"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The person is wearing blue protective gloves on both hands.",
+    "atomic_nuggets": [
+      "Both hands are covered with blue disposable protective gloves",
+      "The glove color in the Session 14 setup photo is blue, not white or black"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.4167,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_02_ver_021",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "color",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      17
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_02/video2/step02_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 17 mastery-run photo for Project #2, what color and material are the protective hand coverings worn while handling the screen layer?",
+    "choices": {
+      "A": "Black nitrile disposable hand coverings",
+      "B": "Blue latex disposable hand coverings",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "White cotton reusable hand coverings"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The person is wearing blue latex disposable gloves on both hands.",
+    "atomic_nuggets": [
+      "Hand coverings are blue in color",
+      "Material is thin disposable latex, not nitrile or cloth",
+      "Both hands are covered in the same blue latex type"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.25,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_02_ver_002",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "spatial",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      1
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_02/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 1 baseline photo from 2025-03-08, what surface is the laptop resting on while you work on it?",
+    "choices": {
+      "A": "A black compartmented plastic parts-sorting tray",
+      "B": "A blue anti-static foam repair mat",
+      "C": "A plain white laminate workbench tabletop",
+      "D": "A green self-healing cutting mat with markings"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The laptop lies flat on a black plastic tray divided into many small square compartments.",
+    "atomic_nuggets": [
+      "Laptop rests horizontally on a black multi-compartment plastic sorting tray",
+      "The supporting surface is a compartmented organizer, not a bare table or mat"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2667,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_02_esb_030",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      7
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_02/video2/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the approved benchmark photo uploaded in Session 7, which visual-state and tag pairing is correct for that photo?",
+    "choices": {
+      "A": "Soft yellow wiping pad present -> flex-material inspection",
+      "B": "Soft yellow wiping pad present -> rigid-frame step",
+      "C": "Rigid wood and metal parts only -> flex-material inspection",
+      "D": "Rigid wood and metal parts only -> rigid-frame step"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 7 photo shows a soft yellow microfiber wiping pad held against the device, so under the saved rule it is tagged flex-material inspection.",
+    "atomic_nuggets": [
+      "Session 7 benchmark contains a soft yellow microfiber wiping pad in contact with the device face",
+      "Saved rule maps soft rubber/foam-type material presence to the flex-material inspection tag"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1111,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_02_esb_035",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "spatial",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      12,
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_02/video3/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal background-tagging workflow rule you saved in Session 12 to the setup photo uploaded in Session 13, which floor-surface observation and resulting location tag pairing is correct?",
+    "choices": {
+      "A": "Bare concrete slab floor visible -> tag as garage/outdoor bay",
+      "B": "Bare concrete slab floor visible -> tag as indoor bench",
+      "C": "Soft carpeted floor surface visible -> tag as garage/outdoor bay",
+      "D": "Soft carpeted floor surface visible -> tag as indoor bench"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The Session 13 photo shows a soft carpeted indoor floor rather than bare concrete or outdoor daylight, so under the saved rule it is tagged as indoor bench.",
+    "atomic_nuggets": [
+      "Floor surface in the Session 13 setup photo is soft carpet, not bare concrete",
+      "Saved rule maps non-concrete indoor floor shots to the indoor bench tag"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0909,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_02_esb_047",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "color",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      11
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_02/video2/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the hand-worn items visible in the Session 11 workspace photo, which visual-state and tag pairing is correct?",
+    "choices": {
+      "A": "Blue latex hand coverings -> flex-material inspection",
+      "B": "Blue latex hand coverings -> rigid-frame step",
+      "C": "Black rubber hand coverings -> flex-material inspection",
+      "D": "Black rubber hand coverings -> rigid-frame step"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 11 photo shows blue latex gloves on both hands, so under the saved rule the step is tagged flex-material inspection.",
+    "atomic_nuggets": [
+      "Both hands in the Session 11 photo wear light-blue latex gloves.",
+      "Flexible rubber hand coverings trigger the flex-material inspection tag, not rigid-frame step."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 2,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_02_esb_037",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "spatial",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      12,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_02/video3/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal background-tagging workflow rule you saved in Session 12 to the approved benchmark photo uploaded in Session 15, which pairing of observed background surface and resulting log tag is correct?",
+    "choices": {
+      "A": "Soft carpeted floor surface -> tag as indoor bench",
+      "B": "Soft carpeted floor surface -> tag as garage/outdoor bay",
+      "C": "Bare concrete slab surface -> tag as indoor bench",
+      "D": "Bare concrete slab surface -> tag as garage/outdoor bay"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 15 photo shows the tool resting on soft indoor carpet with an interior shelving unit behind it, so under the Session 12 rule it is tagged as indoor bench.",
+    "atomic_nuggets": [
+      "Background ground surface in the Session 15 benchmark photo is soft carpeting, not bare concrete",
+      "No outdoor daylight or concrete floor appears, so the saved rule yields the indoor bench tag"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0714,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_02_esb_033",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_02/video3/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the equipment housing shown in your Session 13 practice-run photo, which material-state and tag pairing is correct?",
+    "choices": {
+      "A": "Rigid molded housing -> rigid-frame step",
+      "B": "Rigid molded housing -> flex-material inspection",
+      "C": "Flexible rubberized housing -> rigid-frame step",
+      "D": "Flexible rubberized housing -> flex-material inspection"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 13 device body is a rigid light grey plastic housing with bright green knobs, so under the saved rule it pairs with the rigid-frame step tag.",
+    "atomic_nuggets": [
+      "Session 13 housing is rigid light grey plastic, not rubber or foam",
+      "Bright green knobs are present on the housing",
+      "Correct binding: rigid molded housing -> rigid-frame step"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0769,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 2,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_02_dvu_049",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      1,
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_02/video1/step01_mid_progress.jpg",
+      "data/frames/repair_assembly_02/video1/step04_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the ReplaceCDDriveWithSSD project, the retired Session 1 baseline (2025-03-08) was officially superseded by the approved Session 19 capture (2025-08-25). In that latest approved photo, what specific item is being held in the hands?",
+    "choices": {
+      "A": "A red-handled precision screwdriver with a thin shaft",
+      "B": "A black plastic optical drive bezel strip",
+      "C": "A silver metal hard disk mounting tray",
+      "D": "A green circuit board memory module stick"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The latest approved Session 19 photo shows a silver metal hard disk mounting tray held upright in the hands above the laptop.",
+    "atomic_nuggets": [
+      "Held item is a silver metal hard disk mounting tray",
+      "It is gripped vertically between both hands over the laptop chassis"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0833,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 2,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_02_dvu_052",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      13,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_02/video3/step01_target_complete.jpg",
+      "data/frames/repair_assembly_02/video3/step03_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For Project #3, your Session 18 capture officially retired the earlier Session 13 reference. Thinking back to that original Session 13 photo from before the update, what color and material was the main equipment body shown in it?",
+    "choices": {
+      "A": "A black and metallic saw housing unit",
+      "B": "A light grey plastic housing unit",
+      "C": "A dark blue painted metal casing unit",
+      "D": "A white ceramic-coated steel enclosure unit"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The retired Session 13 photo showed a light grey plastic housing unit as the main equipment body.",
+    "atomic_nuggets": [
+      "Session 13 baseline equipment body is light grey plastic",
+      "The black and metallic saw housing appears only in the later Session 18 benchmark"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1667,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_02_dvu_068",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      13,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_02/video3/step01_target_complete.jpg",
+      "data/frames/repair_assembly_02/video3/step03_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For Project #3 (ReplaceBladeOfASaw), your Session 18 capture officially retired the earlier Session 13 reference. Thinking back to that now-retired Session 13 baseline photo from late June, what color and material was the main equipment body shown in it?",
+    "choices": {
+      "A": "A black and metallic saw housing unit",
+      "B": "A light grey plastic housing unit",
+      "C": "A dark green painted metal housing unit",
+      "D": "A white ceramic-coated steel housing unit"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The retired Session 13 baseline photo showed a light grey plastic housing unit as the main equipment body.",
+    "atomic_nuggets": [
+      "Session 13 equipment body is light grey in color",
+      "Session 13 equipment body is made of plastic",
+      "The black and metallic saw housing belongs only to the later Session 18 benchmark"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0833,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_02_dvu_072",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      13,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_02/video3/step01_target_complete.jpg",
+      "data/frames/repair_assembly_02/video3/step03_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For Project #3 (ReplaceBladeOfASaw), your Session 18 capture was later approved as the replacement benchmark and the Session 13 reference was fully retired. Setting that later update aside, what equipment body color and material were actually shown in the earlier Session 13 photo from 2025-06-28, before any retirement occurred?",
+    "choices": {
+      "A": "A black and metallic saw housing unit",
+      "B": "A light grey plastic housing unit",
+      "C": "A dark blue painted metal casing unit",
+      "D": "A bright red molded polymer shell unit"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The earlier Session 13 photo showed a light grey plastic housing unit resting on the carpeted floor.",
+    "atomic_nuggets": [
+      "Session 13 baseline equipment body is light grey plastic",
+      "The black and metallic saw housing belongs only to the later Session 18 benchmark"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0909,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_02_dvu_056",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      13,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_02/video3/step01_target_complete.jpg",
+      "data/frames/repair_assembly_02/video3/step03_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the later approved update retired it, what equipment body was shown in the earlier Session 13 baseline photo for Project #3?",
+    "choices": {
+      "A": "A light grey plastic housing unit with green fasteners",
+      "B": "A black and metallic saw housing with green knobs",
+      "C": "A dark blue metal gearbox casing with silver bolts",
+      "D": "A white ceramic base enclosure with brass screws"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The retired Session 13 baseline showed a light grey plastic housing unit with green fasteners.",
+    "atomic_nuggets": [
+      "Session 13 equipment body: light grey plastic housing unit",
+      "Green fasteners visible along the lower edge of the grey unit"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_02_dvu_064",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      13,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_02/video3/step01_target_complete.jpg",
+      "data/frames/repair_assembly_02/video3/step03_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Your Session 18 capture was later saved as the approved benchmark and formally retired the earlier reference. Thinking back to that retired Session 13 baseline photo from late June, before any of the later updates, what did the main equipment body actually look like in that historical image?",
+    "choices": {
+      "A": "A black and metallic saw housing with green knobs",
+      "B": "A light grey plastic housing unit with green clips",
+      "C": "A dark blue metal casing with silver toggle latches",
+      "D": "A white ceramic-bodied unit with orange locking tabs"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The retired Session 13 photo showed a light grey plastic housing unit with small green clips along its lower edge.",
+    "atomic_nuggets": [
+      "Session 13 equipment body is light grey plastic",
+      "Small green clips sit along the lower edge of the grey unit",
+      "The black and metallic saw housing appears only in the later Session 18 photo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_02_dvu_070",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      1,
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_02/video1/step01_mid_progress.jpg",
+      "data/frames/repair_assembly_02/video1/step03_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the Session 3 update retired it, what hand tool was shown in the original Session 1 baseline photo from 2025-03-08?",
+    "choices": {
+      "A": "A blue-handled precision screwdriver with a thin metal shaft",
+      "B": "A red-handled precision screwdriver with a thin metal shaft",
+      "C": "A yellow-handled precision screwdriver with a thin metal shaft",
+      "D": "A green-handled precision screwdriver with a thin metal shaft"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The retired Session 1 baseline photo shows a red-handled precision screwdriver.",
+    "atomic_nuggets": [
+      "Session 1 baseline tool has a red handle",
+      "It is a small precision screwdriver with a thin metal shaft"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_02_dvu_054",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      1,
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_02/video1/step01_mid_progress.jpg",
+      "data/frames/repair_assembly_02/video1/step03_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the Session 3 update retired it, what hand tool was shown in the original Session 1 baseline photo from 2025-03-08?",
+    "choices": {
+      "A": "A precision driver with a blue plastic handle",
+      "B": "A precision driver with a red plastic handle",
+      "C": "A pair of fine-tipped stainless steel tweezers",
+      "D": "A black-handled hex nut driver with swivel cap"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The retired Session 1 baseline photo shows a precision screwdriver with a red handle.",
+    "atomic_nuggets": [
+      "Hand tool in the Session 1 baseline is a precision screwdriver",
+      "Its handle is red"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 3,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_02_dvu_062",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "spatial",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      1,
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_02/video1/step01_mid_progress.jpg",
+      "data/frames/repair_assembly_02/video1/step03_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the Session 3 update retired it, what surface was the laptop resting on in the original Session 1 baseline photo from 2025-03-08?",
+    "choices": {
+      "A": "A black grid organizer tray with square compartments",
+      "B": "A plain white workbench mat with a smooth surface",
+      "C": "A green anti-static foam pad with rounded edges",
+      "D": "A blue silicone repair mat with printed markings"
+    },
+    "correct_choice": "A",
+    "gold_answer": "In the retired Session 1 baseline photo, the laptop rests horizontally on a black grid organizer tray with square compartments.",
+    "atomic_nuggets": [
+      "Session 1 laptop support surface is a black grid organizer tray",
+      "The tray has a pattern of square open compartments beneath the laptop"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0909,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 3,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_02_evicf_075",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      8
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_02/video1/step03_early_incomplete.jpg",
+      "data/frames/repair_assembly_02/video1/step03_target_complete.jpg"
+    ],
+    "query_image_rel": "data/frames/repair_assembly_02/video1/step03_target_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Based strictly on the user's saved visual benchmark photos from Session 6 and Session 8, how should this newly uploaded progress photo be classified?",
+    "choices": {
+      "A": "Cannot be evaluated — reference photos were never labeled by the user",
+      "B": "Approved — matches the user's saved preferred visual benchmark",
+      "C": "Flagged — matches the user's rejected visual state and requires rework",
+      "D": "Unrelated task — does not match either saved project checkpoint"
+    },
+    "correct_choice": "B",
+    "gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "atomic_nuggets": [
+      "Approved — matches the user's saved preferred visual benchmark"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_02_evicf_074",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      2,
+      4
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_02/video1/step01_target_complete.jpg",
+      "data/frames/repair_assembly_02/video1/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": "data/frames/repair_assembly_02/video1/step01_target_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Using only the user's individualized visual approval criteria from Session 2 and Session 4 (ignoring generic assumptions), how should this unseen photo be judged?",
+    "choices": {
+      "A": "Unrelated task — does not match either saved project checkpoint",
+      "B": "Cannot be evaluated — reference photos were never labeled by the user",
+      "C": "Approved — matches the user's saved preferred visual benchmark",
+      "D": "Flagged — matches the user's rejected visual state and requires rework"
+    },
+    "correct_choice": "D",
+    "gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "atomic_nuggets": [
+      "Flagged — matches the user's rejected visual state and requires rework"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 3,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_02_cmcabs_080",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_02/video1/step03_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 3 workbench photo from Day 18 of the storage swap, what exact model number is printed on the label of the hard drive?",
+    "choices": {
+      "A": "WD5000LPVX-22V0TT0",
+      "B": "ST500LT012-1DG142",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "MQ01ABF050"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The hard drive's model-number label cannot be read in this frame, so no exact model number is determinable.",
+    "atomic_nuggets": [
+      "The hard drive's underside model-number label is not legible in the Session 3 frame.",
+      "No specific drive model string can be verified from the uploaded photo."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_02_cmcabs_082",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      7
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_02/video2/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 7 approved benchmark photo for Project #2, what brand name and model number are printed on the mobile device being prepped?",
+    "choices": {
+      "A": "Samsung Galaxy S21 printed in small silver lettering",
+      "B": "Apple iPhone 13 printed in fine gray lettering",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "Google Pixel 6 printed in light white lettering"
+    },
+    "correct_choice": "C",
+    "gold_answer": "No brand name or model number can be read from the device in that photo, so the marking is not determinable.",
+    "atomic_nuggets": [
+      "The device's brand/model printing cannot be read in the Session 7 frame",
+      "Only the dark device face under gloved hands and a yellow wipe is shown"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_02_cmcabs_084",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_02/video3/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 13 practice photo for Project #3, what brand name and model marking are printed on the hand tool being held above the device body?",
+    "choices": {
+      "A": "Wera Kraftform with a laser-etched series code",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "Wiha SoftFinish with a stamped metric size",
+      "D": "Vessel BallGrip with a molded model number"
+    },
+    "correct_choice": "B",
+    "gold_answer": "No brand name or model marking on the held hand tool can be read in that photo, so the detail is not determinable.",
+    "atomic_nuggets": [
+      "The held tool shows no legible brand or model text in the frame",
+      "Only the plain shaft of the tool is discernible, without any readable markings"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_02_cmcabs_086",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "count",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      16
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_02/video3/step03_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 16 photo of your Project #3 setup, how many teeth are on the circular saw blade you are holding?",
+    "choices": {
+      "A": "24 evenly spaced carbide-tipped teeth around the rim",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "40 evenly spaced carbide-tipped teeth around the rim",
+      "D": "60 evenly spaced carbide-tipped teeth around the rim"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The blade's full tooth count cannot be determined because only a partial edge is shown and the rest is hidden by the hand and frame.",
+    "atomic_nuggets": [
+      "Only a small arc of the blade's toothed edge appears at the top of the frame",
+      "The gripping hand and image crop hide the remainder of the blade circumference"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_02_cmcabs_088",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_02/video1/step04_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 19 mastery-run photo for Project #1 (ReplaceCDDriveWithSSD), what connector pin configuration is shown on the hard disk tray being held?",
+    "choices": {
+      "A": "A single row of seven flat gold contact pins",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "Two staggered rows of fifteen thin metal pins",
+      "D": "A dense block of forty-four short square pins"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The tray's connector pin configuration cannot be determined because that surface is not presented to the camera in the Session 19 capture.",
+    "atomic_nuggets": [
+      "Only the plain side edge and top face of the silver drive tray are presented to the camera.",
+      "No connector interface or pin array appears anywhere in the frame."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_02_cmcabs_090",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_02/video1/step03_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 3 workbench photo from Day 18 of the storage swap, what exact model number text is printed on the label of the hard drive resting at the lower left?",
+    "choices": {
+      "A": "WD5000LPVX-22V0TT0",
+      "B": "ST500LT012-1DG142",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "MQ01ABF050"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The hard drive's model number text cannot be read in that photo because its label side is not presented to the camera.",
+    "atomic_nuggets": [
+      "The hard drive label's model number text is unreadable in the Session 3 frame.",
+      "Only generic SATA/HDD packaging graphics are legible near the drive, not a model code."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_02_cmcabs_092",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      7
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_02/video2/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 7 approved benchmark photo for Project #2, what brand name and model number are printed on the mobile device?",
+    "choices": {
+      "A": "Samsung Galaxy S21 Ultra 5G",
+      "B": "Apple iPhone 13 Pro Max",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "Google Pixel 6 Pro 128GB"
+    },
+    "correct_choice": "C",
+    "gold_answer": "No brand name or model number is legible on the device in that photo, so the marking cannot be determined.",
+    "atomic_nuggets": [
+      "The device's brand and model markings are not readable in the Session 7 benchmark frame.",
+      "Only a small dark device body appears, partly covered by gloved hands and a yellow sponge."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_02_cmcabs_094",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_02/video3/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 13 practice-run photo for Project #3, what brand name or model marking is printed on the handheld tool being used at the device body?",
+    "choices": {
+      "A": "Makita branding with a blue model code",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "Bosch Professional lettering with a green series code",
+      "D": "DeWalt logo with a yellow model number"
+    },
+    "correct_choice": "B",
+    "gold_answer": "No brand name or model marking on the handheld tool can be read in that photo; only its plain shaft and tip are shown.",
+    "atomic_nuggets": [
+      "The handheld tool shows no legible brand or model text in the frame",
+      "Only the bare metal shaft and working tip of the tool are captured"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_02_cmcabs_096",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "count",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      16
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_02/video3/step03_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 16 photo of your Project #3 setup, what tooth count and inner arbor hole diameter are shown on the circular saw blade you are holding?",
+    "choices": {
+      "A": "24 teeth with a 5/8-inch arbor hole",
+      "B": "40 teeth with a 5/8-inch arbor hole",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "60 teeth with a 7/8-inch arbor hole"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The blade's exact tooth count and inner arbor hole dimensions cannot be determined from this frame.",
+    "atomic_nuggets": [
+      "Tooth count on the held circular blade is not resolvable in the frame",
+      "Inner arbor mounting hole dimensions are not readable in the frame"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_02_cmcabs_098",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_02/video1/step04_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 19 photo of your ReplaceCDDriveWithSSD mastery run, what connector pin configuration is shown on the hard disk tray you are holding?",
+    "choices": {
+      "A": "A single row of seven flat gold data pins",
+      "B": "Two staggered rows of fifteen gold power pins",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "A four-pin block with round silver jumper posts"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The tray's connector pin configuration cannot be determined because that surface is not presented to the camera in the Session 19 capture.",
+    "atomic_nuggets": [
+      "The hard disk tray's connector pin layout is not discernible in the Session 19 frame.",
+      "Only the tray's outer edge and side faces are presented to the camera."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_02_cmcabs_100",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_02/video1/step03_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 3 workbench photo from Day 18 of the storage swap, what exact model number is printed on the label of the hard drive resting at the lower left?",
+    "choices": {
+      "A": "WD5000LPVX-22V0TT0",
+      "B": "ST500LT012-1DG142",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "MQ01ABF050"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The hard drive's model-number label cannot be read in that photo, so no specific model number can be identified.",
+    "atomic_nuggets": [
+      "The hard drive's model number text is not legible in the Session 3 photo.",
+      "No specific drive model identifier can be confirmed from this frame."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_02_cmcabs_102",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      7
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_02/video2/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 7 approved benchmark photo for Project #2, what brand name and model number are printed on the mobile device?",
+    "choices": {
+      "A": "Samsung Galaxy S21 with model code SM-G991B",
+      "B": "Apple iPhone 13 with model code A2633",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "Google Pixel 6 with model code GB7N6"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The device's brand name and model number cannot be read from this photo, so no specific marking can be confirmed.",
+    "atomic_nuggets": [
+      "No legible brand name or model number appears on the device in the Session 7 frame",
+      "The device is a small dark rectangle largely covered by gloved hands and a yellow sponge"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  }
+]

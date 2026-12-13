@@ -1,0 +1,248 @@
+{
+  "scenario_id": "repair_assembly_04",
+  "domain": "repair_assembly",
+  "videos": [
+    {
+      "video_slot": "video1",
+      "dataset": "coin",
+      "video_id": "Avd8kUU7Ycg",
+      "domain": "repair_assembly",
+      "task_class": "ReplaceBladeOfASaw",
+      "duration_sec": 110.6663,
+      "local_video_rel": "data/videos/repair_assembly_04/video1.mp4",
+      "local_exists": true,
+      "steps": [
+        {
+          "step_idx": 1,
+          "label": "turn off the balde screw",
+          "start_sec": 49.0,
+          "end_sec": 66.0,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_04/video1/step01_early_incomplete.jpg",
+            "data/frames/repair_assembly_04/video1/step01_mid_progress.jpg",
+            "data/frames/repair_assembly_04/video1/step01_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 2,
+          "label": "take out the blade",
+          "start_sec": 67.0,
+          "end_sec": 74.0,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_04/video1/step02_early_incomplete.jpg",
+            "data/frames/repair_assembly_04/video1/step02_mid_progress.jpg",
+            "data/frames/repair_assembly_04/video1/step02_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 3,
+          "label": "install the new blade",
+          "start_sec": 75.0,
+          "end_sec": 81.0,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_04/video1/step03_early_incomplete.jpg",
+            "data/frames/repair_assembly_04/video1/step03_mid_progress.jpg",
+            "data/frames/repair_assembly_04/video1/step03_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 4,
+          "label": "tighten the blade screw",
+          "start_sec": 82.0,
+          "end_sec": 101.0,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_04/video1/step04_early_incomplete.jpg",
+            "data/frames/repair_assembly_04/video1/step04_mid_progress.jpg",
+            "data/frames/repair_assembly_04/video1/step04_target_complete.jpg"
+          ]
+        }
+      ],
+      "backup_video_ids": [
+        "mQiMd0c1h1w",
+        "Vp3CO9_vKOI",
+        "HFeyuqBkG28",
+        "hSOA-LwnPB4",
+        "yXNsKmTBYX4",
+        "2LH_9QGC5LA",
+        "NjE4AlmNR0I",
+        "snz-E4m4zRA",
+        "5A3ePw_Uo3I",
+        "z_q8HssWV1M",
+        "Sn1u89HXAlU",
+        "u9rJLBnojtY",
+        "Rtty7sq-Jqw",
+        "Xvf1_7g291Y"
+      ]
+    },
+    {
+      "video_slot": "video2",
+      "dataset": "coin",
+      "video_id": "VBIX9uFqcUg",
+      "domain": "repair_assembly",
+      "task_class": "ReplaceABulb",
+      "duration_sec": 130.008333,
+      "local_video_rel": "data/videos/repair_assembly_04/video2.mp4",
+      "local_exists": true,
+      "steps": [
+        {
+          "step_idx": 1,
+          "label": "remove the light shell/housing/support",
+          "start_sec": 8.0,
+          "end_sec": 50.5,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_04/video2/step01_early_incomplete.jpg",
+            "data/frames/repair_assembly_04/video2/step01_mid_progress.jpg",
+            "data/frames/repair_assembly_04/video2/step01_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 2,
+          "label": "take out the old bulb",
+          "start_sec": 79.5,
+          "end_sec": 88.0,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_04/video2/step02_early_incomplete.jpg",
+            "data/frames/repair_assembly_04/video2/step02_mid_progress.jpg",
+            "data/frames/repair_assembly_04/video2/step02_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 3,
+          "label": "install the new bulb",
+          "start_sec": 94.0,
+          "end_sec": 96.0,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_04/video2/step03_early_incomplete.jpg",
+            "data/frames/repair_assembly_04/video2/step03_mid_progress.jpg",
+            "data/frames/repair_assembly_04/video2/step03_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 4,
+          "label": "install the new bulb",
+          "start_sec": 102.0,
+          "end_sec": 105.5,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_04/video2/step04_early_incomplete.jpg",
+            "data/frames/repair_assembly_04/video2/step04_mid_progress.jpg",
+            "data/frames/repair_assembly_04/video2/step04_target_complete.jpg"
+          ]
+        }
+      ],
+      "backup_video_ids": [
+        "AduxV1PjTSI",
+        "YI4Q5zBu4gw",
+        "7S3l-IpOuY4",
+        "VnF4IRIVN30",
+        "YsFKfA5CphU",
+        "9CWtsSGAReQ",
+        "Vfkj4EzYQuE",
+        "LuNAPo2B_7c",
+        "jokMXZF5MZg",
+        "631s9K0x-fU",
+        "cD1MMnU1RcU",
+        "Et7F_jbtEgs",
+        "806QkI8fC9c",
+        "xlKA5JJBZJk"
+      ]
+    },
+    {
+      "video_slot": "video3",
+      "dataset": "coin",
+      "video_id": "H6yov9Xp2Ek",
+      "domain": "repair_assembly",
+      "task_class": "ChangeBikeChain",
+      "duration_sec": 188.638333,
+      "local_video_rel": "data/videos/repair_assembly_04/video3.mp4",
+      "local_exists": true,
+      "steps": [
+        {
+          "step_idx": 1,
+          "label": "cut the old chain",
+          "start_sec": 34.0,
+          "end_sec": 40.0,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_04/video3/step01_early_incomplete.jpg",
+            "data/frames/repair_assembly_04/video3/step01_mid_progress.jpg",
+            "data/frames/repair_assembly_04/video3/step01_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 2,
+          "label": "take old chain away",
+          "start_sec": 42.0,
+          "end_sec": 45.0,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_04/video3/step02_early_incomplete.jpg",
+            "data/frames/repair_assembly_04/video3/step02_mid_progress.jpg",
+            "data/frames/repair_assembly_04/video3/step02_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 3,
+          "label": "install the new chain",
+          "start_sec": 51.0,
+          "end_sec": 65.0,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_04/video3/step03_early_incomplete.jpg",
+            "data/frames/repair_assembly_04/video3/step03_mid_progress.jpg",
+            "data/frames/repair_assembly_04/video3/step03_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 4,
+          "label": "link the new chain",
+          "start_sec": 66.0,
+          "end_sec": 94.0,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_04/video3/step04_early_incomplete.jpg",
+            "data/frames/repair_assembly_04/video3/step04_mid_progress.jpg",
+            "data/frames/repair_assembly_04/video3/step04_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 5,
+          "label": "link the new chain",
+          "start_sec": 96.0,
+          "end_sec": 100.0,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_04/video3/step05_early_incomplete.jpg",
+            "data/frames/repair_assembly_04/video3/step05_mid_progress.jpg",
+            "data/frames/repair_assembly_04/video3/step05_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 6,
+          "label": "ajust the chain length",
+          "start_sec": 107.0,
+          "end_sec": 119.0,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_04/video3/step06_early_incomplete.jpg",
+            "data/frames/repair_assembly_04/video3/step06_mid_progress.jpg",
+            "data/frames/repair_assembly_04/video3/step06_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 7,
+          "label": "link the new chain",
+          "start_sec": 127.0,
+          "end_sec": 145.0,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_04/video3/step07_early_incomplete.jpg",
+            "data/frames/repair_assembly_04/video3/step07_mid_progress.jpg",
+            "data/frames/repair_assembly_04/video3/step07_target_complete.jpg"
+          ]
+        }
+      ],
+      "backup_video_ids": [
+        "SjcR9qgPEaQ",
+        "VO2M8OoKHmc",
+        "OdCNs7nFw60",
+        "LC8_ndnXJUY",
+        "OY7zONvkGR0",
+        "j-bwhTYw79A",
+        "HIL9xDzWV9M"
+      ]
+    }
+  ]
+}

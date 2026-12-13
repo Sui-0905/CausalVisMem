@@ -1,0 +1,38 @@
+\begin{table}[t]
+\centering\scriptsize\setlength{\tabcolsep}{2.8pt}\renewcommand{\arraystretch}{0.86}
+\caption{Unified \texttt{v2.1} cross-protocol bridge (canonical prompt, repaired S11, balanced options, \& \texttt{v2.1} nuggets; $n{=}159$, 44 CFs).}
+\label{tab:v21_bridge}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lccccccccc}
+\toprule
+\textbf{Architecture (v2.1)} & \textbf{Acc} & \textbf{DVU} & \textbf{EVI} & \textbf{CVC} & \textbf{MPFR} & \textbf{ECE$\downarrow$} & \textbf{J2} & \textbf{J1} & \textbf{Tok} \\
+\midrule
+\multicolumn{10}{l}{\textit{\textbf{Backbone: gpt-4.1-mini (Unified v2.1)} ($n{=}159$, 44 CFs)}} \\
+  Memory-Blind & \textbf{33.3} & 13.6 & 0.0 & -- & -- & 0.628 & -- & -- & 0.2K \\
+  Text-Blind & \textbf{42.8} & 13.6 & 33.3 & -- & -- & 0.571 & -- & -- & 7.1K \\
+  Caption-Only & \textbf{67.3} & 50.0 & 56.7 & -- & -- & 0.325 & -- & -- & 7.7K \\
+  CaptionRAG & \textbf{69.8} & 50.0 & 53.3 & 43.2 & 43.3 & 0.296 & -- & -- & 1.8K \\
+  FullContext (20 img) & \textbf{84.3} & 86.4 & 70.0 & 59.1 & 56.7 & 0.157 & 70.4 & 47.8 & 15.1K \\
+  RawPixelDelivery & \textbf{86.2} & 86.4 & 83.3 & 77.3 & 83.3 & 0.138 & 73.0 & 56.0 & 3.3K \\
+  \textbf{VisStateMem v3 (Ours)} & \textbf{89.9} & 90.9 & 90.0 & 77.3 & 86.7 & 0.099 & 80.5 & 58.5 & 3.1K \\
+  \quad w/o Native Visual Units & \textbf{67.9} & 50.0 & 70.0 & 56.8 & 66.7 & 0.312 & -- & -- & 1.7K \\
+  \quad w/o Bi-Temporal Tracking & \textbf{90.6} & 95.5 & 93.3 & 81.8 & 86.7 & 0.093 & -- & -- & 3.0K \\
+  \quad w/o Contrastive EVI & \textbf{88.7} & 90.9 & 83.3 & 72.7 & 80.0 & 0.113 & -- & -- & 3.4K \\
+  Oracle Retrieval (Gold Sess.) & \textbf{86.2} & 81.8 & 86.7 & 77.3 & 83.3 & 0.137 & 81.1 & 57.9 & 1.4K \\
+\midrule
+\multicolumn{10}{l}{\textit{\textbf{Backbone: gemini-3.5-flash-lite (Unified v2.1)} ($n{=}159$, 44 CFs)}} \\
+  Memory-Blind & \textbf{27.7} & 27.3 & 0.0 & -- & -- & 0.597 & -- & -- & 0.4K \\
+  Text-Blind & \textbf{40.9} & 36.4 & 33.3 & -- & -- & 0.586 & -- & -- & 7.7K \\
+  Caption-Only & \textbf{71.7} & 63.6 & 70.0 & -- & -- & 0.278 & -- & -- & 8.5K \\
+  CaptionRAG & \textbf{69.2} & 59.1 & 60.0 & 50.0 & 53.3 & 0.295 & -- & -- & 2.1K \\
+  FullContext (20 img) & \textbf{91.2} & 95.5 & 86.7 & 84.1 & 86.7 & 0.088 & -- & -- & 30.0K \\
+  RawPixelDelivery & \textbf{91.2} & 95.5 & 83.3 & 77.3 & 80.0 & 0.088 & -- & -- & 6.4K \\
+  \textbf{VisStateMem v3 (Ours)} & \textbf{91.2} & 90.9 & 83.3 & 77.3 & 80.0 & 0.082 & -- & -- & 5.9K \\
+  \quad w/o Native Visual Units & \textbf{76.1} & 68.2 & 86.7 & 79.5 & 83.3 & 0.238 & -- & -- & 2.0K \\
+  \quad w/o Bi-Temporal Tracking & \textbf{91.8} & 95.5 & 83.3 & 81.8 & 80.0 & 0.081 & -- & -- & 5.8K \\
+  \quad w/o Contrastive EVI & \textbf{91.8} & 90.9 & 86.7 & 77.3 & 80.0 & 0.076 & -- & -- & 6.4K \\
+  Oracle Retrieval (Gold Sess.) & \textbf{93.1} & 90.9 & 90.0 & 81.8 & 86.7 & 0.068 & -- & -- & 2.5K \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

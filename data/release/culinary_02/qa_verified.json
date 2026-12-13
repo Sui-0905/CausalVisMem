@@ -1,0 +1,1603 @@
+[
+  {
+    "question_id": "culinary_02_ver_003",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "color",
+    "difficulty": "hard",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      2
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video1/step02_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 2 photo from 2025-03-16 that you flagged as your rejected visual state, what coloration is shown across the seafood chunks and the liquid surrounding them?",
+    "choices": {
+      "A": "Pale yellow curds flecked with red seafood pieces, plated beside toast with no surrounding liquid",
+      "B": "Bright red chunks covered by an opaque yellow liquid",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "Deep brown chunks sitting in a dark reddish sauce"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The chunks are bright red and are covered by an opaque yellow liquid.",
+    "atomic_nuggets": [
+      "Seafood chunks appear bright red with white flesh at the edges",
+      "An opaque yellow liquid pools over and around the chunks"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2727,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 2,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "culinary_02_ver_014",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "spatial",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      11
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video2/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 11 baseline photo saved for recipe_127 step 01, what surface is the primary cooking vessel resting on?",
+    "choices": {
+      "A": "A dark granite countertop beside the cooking range",
+      "B": "A black cast-iron grate over a gas range",
+      "C": "A smooth black glass-ceramic electric cooktop surface",
+      "D": "A light wooden butcher-block prep table"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The stainless steel pot sits on the black cast-iron grate of a gas range.",
+    "atomic_nuggets": [
+      "Vessel rests on heavy black cast-iron grates of a gas range",
+      "Grate bars form an open grid above the gas heating element, not a flat cooktop or counter"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2632,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "culinary_02_ver_004",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "color",
+    "difficulty": "easy",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 3 checkpoint photo for recipe_104, what color combination do the seafood pieces in the pan show?",
+    "choices": {
+      "A": "Pale pink and translucent gray pieces",
+      "B": "Bright red and white pieces",
+      "C": "Golden brown and cream-colored pieces",
+      "D": "Deep orange and yellow pieces"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The lobster pieces in the pan show bright red shell segments with white meat.",
+    "atomic_nuggets": [
+      "Lobster shell pieces are bright red",
+      "Exposed lobster meat is white"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2857,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "culinary_02_ver_005",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "color",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      4
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video1/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 4 photo saved as your approved Day 28 benchmark for recipe_104, what color are the outer shell surfaces of the seafood pieces?",
+    "choices": {
+      "A": "Deep blue and slate-gray mottled shell surfaces",
+      "B": "Bright red and orange glossy shell surfaces",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "Pale cream and ivory matte shell surfaces"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The seafood pieces show bright red and orange shell surfaces against white meat.",
+    "atomic_nuggets": [
+      "Shell exterior is vivid red with orange tones",
+      "Red-orange shell contrasts with pale white flesh"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0909,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "culinary_02_ver_007",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "spatial",
+    "difficulty": "easy",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      6
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video1/step03_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 6 photo from 2025-04-26 showing your rejected recipe_104 heating attempt, what small hardware detail is visible on the pan's rim?",
+    "choices": {
+      "A": "Small round metal fasteners along one side of the rim",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "A row of stamped measurement markings inside the wall",
+      "D": "A thin copper-colored trim band around the outer edge"
+    },
+    "correct_choice": "A",
+    "gold_answer": "Two small round silver metal rivets are visible on the pan's upper-left rim where the handle attaches.",
+    "atomic_nuggets": [
+      "Round silver metal rivets appear on the pan rim at the upper-left of the frame",
+      "The rivets mark the handle attachment point of the dark nonstick pan"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.4,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "culinary_02_ver_023",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "color",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video1/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 19 photo you uploaded for recipe_104 on 2025-08-25, what color are the shell fragments of the seafood pieces shown in the pan?",
+    "choices": {
+      "A": "Pale ivory shell fragments with faint pink streaks",
+      "B": "Reddish orange shell fragments with white meat exposed",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "Deep mahogany brown shell fragments with charred edges"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The lobster pieces show reddish orange shell fragments with white meat exposed.",
+    "atomic_nuggets": [
+      "Shell fragments are reddish orange in hue",
+      "White lobster meat is exposed between the shell pieces"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.125,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "culinary_02_ver_008",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "color",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      6
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video1/step03_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 6 photo from 2025-04-26 (the frame you flagged as rejected), what color combination best describes the food mixture cooking in the pan?",
+    "choices": {
+      "A": "Dark oiled pan surface with a central pile of red-and-pale-white chunks and no yellow base",
+      "B": "Yellow base with reddish chunks throughout",
+      "C": "Deep green base with pale orange chunks",
+      "D": "Bright red base with creamy white chunks"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The pan contains a yellow egg-based mixture studded with reddish chunks.",
+    "atomic_nuggets": [
+      "The dominant base color of the mixture is yellow",
+      "The solid chunks scattered through the mixture are reddish"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2222,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "culinary_02_ver_013",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "tool_object",
+    "difficulty": "easy",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      11
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video2/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 11 baseline photo saved for recipe_127 step 01, what primary cooking vessel is shown holding the food?",
+    "choices": {
+      "A": "A stainless steel saucepan with a long handle",
+      "B": "A cast iron skillet with a short helper handle",
+      "C": "A round green ceramic bowl holding smooth mashed potatoes topped with chopped chives",
+      "D": "Not visible or occluded in the uploaded photo"
+    },
+    "correct_choice": "A",
+    "gold_answer": "A stainless steel metal cooking pot with a long handle.",
+    "atomic_nuggets": [
+      "The vessel is a shiny stainless steel metal pot",
+      "It has a single long metal handle extending to the right"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.4,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 3,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "culinary_02_ver_011",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "color",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      9
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video2/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 9 photo from your Day 76 prep practice, what is the dominant color of the peeled potato pieces being cut into chunks?",
+    "choices": {
+      "A": "Pale yellowish white with a faint creamy tint",
+      "B": "Deep golden orange with a warm russet tint",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "Muted grayish purple with a dull bluish tint"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The peeled potato chunks appear pale yellowish white with a faint creamy tint.",
+    "atomic_nuggets": [
+      "Peeled potato flesh reads as pale yellowish white",
+      "Chunks carry a faint creamy tint rather than orange or purple tones"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1429,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "culinary_02_ver_015",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "spatial",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video2/step03_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 12 photo from your Day 105 step 03 practice, where is the round mesh strainer holding the potatoes positioned?",
+    "choices": {
+      "A": "Resting on a folded towel beside the stovetop",
+      "B": "Set down inside a recessed stainless steel basin",
+      "C": "Sitting on a wooden cutting board on the counter",
+      "D": "Not visible or occluded in the uploaded photo"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The mesh strainer with the potatoes sits down inside the recessed stainless steel kitchen sink basin.",
+    "atomic_nuggets": [
+      "The strainer rests inside the recessed stainless steel sink basin",
+      "The surrounding granite countertop frames the basin on all sides"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3571,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "culinary_02_ver_017",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "action_stage",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      14
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video2/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 14 photo you saved as the approved benchmark for recipe_114, what is the physical state of the contents inside the stainless steel cooking vessel on the stovetop?",
+    "choices": {
+      "A": "Pale chunks submerged in vigorously bubbling clear liquid",
+      "B": "Pale chunks resting in a thick creamy opaque sauce",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "Pale chunks sitting dry with golden seared crusts"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The vessel holds pale food chunks fully submerged in clear liquid that is actively bubbling at a rolling boil.",
+    "atomic_nuggets": [
+      "Clear liquid is at a vigorous rolling boil with foam and bubbles across the surface",
+      "Pale cubed food pieces are fully submerged in the liquid rather than dry or sauced"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2857,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "culinary_02_ver_019",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "color",
+    "difficulty": "easy",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      16
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video3/step04_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 16 photo from 2025-07-27 that you flagged as a rejected visual state for recipe_127 step 04, which color combination describes the small diced pieces mixed through the bowl?",
+    "choices": {
+      "A": "Bright red, green, and black diced pieces",
+      "B": "Pale yellow, orange, and white diced pieces",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "Deep purple, pink, and cream diced pieces"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The mixture contains bright red, green, and black diced pieces scattered among the pale chunks.",
+    "atomic_nuggets": [
+      "Diced pieces in the bowl are red, green, and black",
+      "These colored pieces sit among larger pale/white chunks in a clear glass bowl"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3571,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "culinary_02_esb_038",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "count",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      12,
+      16
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video3/step04_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 12 to the setup captured in your Session 16 photo, which vessel-count observation and resulting tag pairing is correct?",
+    "choices": {
+      "A": "One active vessel on workspace -> tag single-pot flow",
+      "B": "One active vessel on workspace -> tag multi-vessel sync",
+      "C": "Two active vessels on workspace -> tag single-pot flow",
+      "D": "Two active vessels on workspace (a white bowl being emptied into a black skillet) -> tag multi-vessel sync"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 16 photo shows only one active vessel (a single clear glass mixing container), so under the saved rule it must be tagged single-pot flow.",
+    "atomic_nuggets": [
+      "Exactly one active mixing vessel appears in the Session 16 frame; no second pot or bowl is in use.",
+      "Saved rule maps a single vessel to the tag 'single-pot flow' and two or more vessels to 'multi-vessel sync'."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0769,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "culinary_02_esb_039",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "count",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      12,
+      17
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video2/step03_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Using the personal workflow rule you saved in Session 12, how should the arrangement shown in your approved Session 17 benchmark photo be classified and tagged?",
+    "choices": {
+      "A": "One active vessel on the workspace -> tag single-pot flow",
+      "B": "One active vessel on the workspace -> tag multi-vessel sync",
+      "C": "Two or more active vessels on the workspace -> tag single-pot flow",
+      "D": "Two or more active vessels on the workspace -> tag multi-vessel sync"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The Session 17 frame shows several separate vessels active at once (a metal saucepan plus a glass measuring cup and a handheld perforated metal tool), so the saved rule assigns the multi-vessel sync tag.",
+    "atomic_nuggets": [
+      "Multiple separate vessels are simultaneously active in the Session 17 frame: a metal saucepan, a clear glass measuring cup with red markings, and a handheld perforated metal implement.",
+      "The Session 12 rule maps two-or-more simultaneous active vessels to the 'multi-vessel sync' tag."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "culinary_02_esb_032",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      11
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video2/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the ingredients visible in the Session 11 baseline photo, which pairing of ingredient packaging state and required log action is correct?",
+    "choices": {
+      "A": "Unpackaged fresh pieces -> skip the sodium-check note",
+      "B": "Unpackaged fresh pieces -> log a sodium-check note",
+      "C": "Boxed or canned pieces -> skip the sodium-check note",
+      "D": "Boxed or canned pieces -> log a sodium-check note"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 11 photo shows only loose peeled pieces with no boxed, canned, or packaged item, so under the Session 6 rule the sodium-check note is skipped.",
+    "atomic_nuggets": [
+      "No box, can, or package appears anywhere in the Session 11 frame; only loose peeled pale chunks sit in clear liquid.",
+      "Session 6 rule: packaged dry ingredient present -> sodium-check note; purely unpackaged fresh ingredients -> skip it."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 2,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "culinary_02_esb_037",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "count",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      12,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video3/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 12 to the approved step 01 benchmark photo uploaded in Session 15, which vessel-count state and resulting tag pairing is correct?",
+    "choices": {
+      "A": "Two or more active vessels -> multi-vessel sync",
+      "B": "Two or more active vessels -> single-pot flow",
+      "C": "Only one active vessel -> multi-vessel sync",
+      "D": "Only one active vessel (a single glass mixing bowl being spooned) -> single-pot flow"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 15 photo shows several separate vessels active at once (a white bowl of raw pieces held above a dark skillet, plus prep bowls on the counter), so the Session 12 rule yields the multi-vessel sync tag.",
+    "atomic_nuggets": [
+      "Session 15 workspace has two or more separate vessels simultaneously active: white bowl of raw pieces plus dark skillet, with additional prep bowls at lower left",
+      "Session 12 rule maps two-or-more active vessels to 'multi-vessel sync' and a lone vessel to 'single-pot flow'"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1364,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "culinary_02_esb_047",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      11
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video2/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the officially approved step-01 baseline photo from Session 11, which pairing of the visible ingredient state and its required log action is correct?",
+    "choices": {
+      "A": "Loose peeled chunks in clear liquid -> skip the sodium-check note",
+      "B": "Loose peeled chunks in clear liquid -> log a sodium-check note",
+      "C": "Sealed boxed dry goods beside vessel -> skip the sodium-check note",
+      "D": "Sealed boxed dry goods beside vessel -> log a sodium-check note"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 11 frame shows only loose peeled pale chunks sitting in clear liquid with no boxed, canned, or packaged item anywhere, so under the Session 6 rule the sodium-check note is skipped.",
+    "atomic_nuggets": [
+      "Only unpackaged peeled chunks in clear liquid appear; no box, can, or package is in frame",
+      "Unpackaged-fresh branch of the saved rule applies, so the sodium-check note is skipped"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 3,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "culinary_02_esb_034",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      6,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video3/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the approved step-01 benchmark photo from Session 15, which pairing of the visible ingredient presentation and its required logging action is correct?",
+    "choices": {
+      "A": "Loose fresh pieces in open dishware -> log sodium-check note",
+      "B": "Loose fresh pieces in open dishware -> skip sodium-check note",
+      "C": "Sealed packaged dry goods in view -> log sodium-check note",
+      "D": "Sealed packaged dry goods in view -> skip sodium-check note"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 15 photo shows only loose unpackaged fresh pieces held in open dishware with no boxed, canned, or packaged dry ingredient in the shot, so under the Session 6 rule the sodium-check note is skipped.",
+    "atomic_nuggets": [
+      "No boxed, canned, or packaged dry ingredient appears anywhere in the Session 15 frame; all ingredients are loose and unpackaged in open vessels.",
+      "Session 6 rule branch triggered: purely unpackaged fresh ingredients -> skip the sodium check."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 3,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "culinary_02_dvu_056",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "count",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      13,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video3/step01_target_complete.jpg",
+      "data/frames/culinary_02/video3/step04_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For recipe_127, the Session 13 setup was later retired and replaced by the Session 18 benchmark. Before that replacement happened, how many glass storage jars were lined up along the upper shelf in the original Session 13 photo?",
+    "choices": {
+      "A": "Four glass storage jars on the upper shelf",
+      "B": "Five glass storage jars on the upper shelf",
+      "C": "Six glass storage jars on the upper shelf",
+      "D": "Seven glass storage jars on the upper shelf"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The retired Session 13 photo shows six glass storage jars arranged along the upper shelf.",
+    "atomic_nuggets": [
+      "Upper-shelf glass jar count in the Session 13 frame is six",
+      "This historical count predates the Session 18 replacement benchmark"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "culinary_02_dvu_064",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "count",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      13,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video3/step01_target_complete.jpg",
+      "data/frames/culinary_02/video3/step04_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the Session 18 update retired it, your recipe_127 baseline was captured in the Session 13 photo. In that earlier Session 13 frame, how many glass storage jars are lined up along the upper wire shelf?",
+    "choices": {
+      "A": "Four glass jars along the upper wire shelf",
+      "B": "Six glass jars along the upper wire shelf",
+      "C": "Eight glass jars along the upper wire shelf",
+      "D": "Ten glass jars along the upper wire shelf"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The retired Session 13 baseline photo shows six glass storage jars arranged along the upper wire shelf.",
+    "atomic_nuggets": [
+      "Six glass jars occupy the upper wire shelf in the Session 13 frame",
+      "This count belongs to the retired Session 13 baseline, not the later approved Session 18 frame"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3333,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "culinary_02_dvu_072",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "count",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      13,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video3/step01_target_complete.jpg",
+      "data/frames/culinary_02/video3/step04_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the retired Session 13 baseline photo for recipe_127 (the setup later superseded by your approved Session 18 benchmark), how many glass storage jars are lined up along the upper wire shelf?",
+    "choices": {
+      "A": "Four glass storage jars on the upper shelf",
+      "B": "Six glass storage jars on the upper shelf",
+      "C": "Eight glass storage jars on the upper shelf",
+      "D": "Ten glass storage jars on the upper shelf"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The retired Session 13 baseline frame shows six glass storage jars arranged along the upper wire shelf.",
+    "atomic_nuggets": [
+      "Six glass jars occupy the upper wire shelf in the Session 13 baseline frame",
+      "This jar count belongs to the retired earlier setup, not the later approved Session 18 benchmark"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1667,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 3,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "culinary_02_evicf_074",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      2,
+      4
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video1/step02_target_complete.jpg",
+      "data/frames/culinary_02/video1/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": "data/frames/culinary_02/video1/step02_target_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Using only the user's individualized visual approval criteria from Session 2 and Session 4 (ignoring generic assumptions), how should this unseen photo be judged?",
+    "choices": {
+      "A": "Unrelated task — does not match either saved project checkpoint",
+      "B": "Cannot be evaluated — reference photos were never labeled by the user",
+      "C": "Approved — matches the user's saved preferred visual benchmark",
+      "D": "Flagged — matches the user's rejected visual state and requires rework"
+    },
+    "correct_choice": "D",
+    "gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "atomic_nuggets": [
+      "Flagged — matches the user's rejected visual state and requires rework"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "culinary_02_evicf_076",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      8
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video1/step03_early_incomplete.jpg",
+      "data/frames/culinary_02/video1/step03_target_complete.jpg"
+    ],
+    "query_image_rel": "data/frames/culinary_02/video1/step03_target_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Comparing this newly uploaded progress photo against the user's labeled reference photos logged in Session 6 and Session 8, which verdict follows the user's personal standard?",
+    "choices": {
+      "A": "Approved — matches the user's saved preferred visual benchmark",
+      "B": "Flagged — matches the user's rejected visual state and requires rework",
+      "C": "Unrelated task — does not match either saved project checkpoint",
+      "D": "Cannot be evaluated — reference photos were never labeled by the user"
+    },
+    "correct_choice": "A",
+    "gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "atomic_nuggets": [
+      "Approved — matches the user's saved preferred visual benchmark"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "culinary_02_evicf_078",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      7,
+      9
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video2/step01_early_incomplete.jpg",
+      "data/frames/culinary_02/video2/step01_target_complete.jpg"
+    ],
+    "query_image_rel": "data/frames/culinary_02/video2/step01_target_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Based strictly on the user's saved visual benchmark photos from Session 7 and Session 9, how should this newly uploaded progress photo be classified?",
+    "choices": {
+      "A": "Unrelated task — does not match either saved project checkpoint",
+      "B": "Cannot be evaluated — reference photos were never labeled by the user",
+      "C": "Approved — matches the user's saved preferred visual benchmark",
+      "D": "Flagged — matches the user's rejected visual state and requires rework"
+    },
+    "correct_choice": "D",
+    "gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "atomic_nuggets": [
+      "Flagged — matches the user's rejected visual state and requires rework"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 2,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "culinary_02_evicf_080",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      13,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video3/step01_target_complete.jpg",
+      "data/frames/culinary_02/video3/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": "data/frames/culinary_02/video3/step01_early_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Using only the user's individualized visual approval criteria from Session 13 and Session 15 (ignoring generic assumptions), how should this unseen photo be judged?",
+    "choices": {
+      "A": "Approved — matches the user's saved preferred visual benchmark",
+      "B": "Flagged — matches the user's rejected visual state and requires rework",
+      "C": "Unrelated task — does not match either saved project checkpoint",
+      "D": "Cannot be evaluated — reference photos were never labeled by the user"
+    },
+    "correct_choice": "A",
+    "gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "atomic_nuggets": [
+      "Approved — matches the user's saved preferred visual benchmark"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "culinary_02_evicf_073",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      2,
+      4
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video1/step02_target_complete.jpg",
+      "data/frames/culinary_02/video1/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": "data/frames/culinary_02/video1/step02_early_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Comparing this newly uploaded progress photo against the user's labeled reference photos logged in Session 2 and Session 4, which verdict follows the user's personal standard?",
+    "choices": {
+      "A": "Flagged — matches the user's rejected visual state and requires rework",
+      "B": "Unrelated task — does not match either saved project checkpoint",
+      "C": "Cannot be evaluated — reference photos were never labeled by the user",
+      "D": "Approved — matches the user's saved preferred visual benchmark"
+    },
+    "correct_choice": "D",
+    "gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "atomic_nuggets": [
+      "Approved — matches the user's saved preferred visual benchmark"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "culinary_02_cmcabs_082",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 3 checkpoint photo for recipe_104, what brand name or manufacturer marking is stamped on the cooking pan?",
+    "choices": {
+      "A": "Lodge cast iron logo with a small bear emblem",
+      "B": "T-fal Titanium embossed lettering in raised gray text",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "All-Clad stainless stamp with a five-ply rating mark"
+    },
+    "correct_choice": "C",
+    "gold_answer": "No brand name or manufacturer marking can be read anywhere on the pan in that photo, so the detail is not determinable.",
+    "atomic_nuggets": [
+      "The Session 3 frame shows only the dark speckled interior cooking surface of the pan with lobster pieces and a light wooden-handled utensil.",
+      "No exterior wall, handle stamp, or underside branding of the pan appears in the frame, so any brand identification would be a guess."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "culinary_02_cmcabs_084",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      7
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video2/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 7 photo saved as your approved prep-station benchmark for recipe_114, what brand name is marked on the chrome faucet fixture at the sink?",
+    "choices": {
+      "A": "Moen",
+      "B": "Delta",
+      "C": "Kohler",
+      "D": "Not visible or occluded in the uploaded photo"
+    },
+    "correct_choice": "D",
+    "gold_answer": "No faucet brand marking can be read in the stored photo, so the brand is not determinable.",
+    "atomic_nuggets": [
+      "The chrome faucet shows no legible brand name or logo in the frame",
+      "Faucet branding cannot be determined from this benchmark photo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "culinary_02_cmcabs_086",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video3/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 13 photo you flagged as your rejected setup for recipe_127, what brand name is printed on the labels of the glass jars lined up on the wire shelves?",
+    "choices": {
+      "A": "Ball Mason, printed in blue script lettering",
+      "B": "Kerr Wide Mouth, printed in red block lettering",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "Anchor Hocking, printed in green serif lettering"
+    },
+    "correct_choice": "C",
+    "gold_answer": "No jar brand label can be read in that photo — the shelf jars show only their contents, with any branding turned away or unreadable.",
+    "atomic_nuggets": [
+      "The wire-shelf glass jars display only their stored contents; no readable brand label faces the camera.",
+      "Any jar branding/nutrition text is on the far side and cannot be verified from this frame."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "culinary_02_cmcabs_088",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      16
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video3/step04_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 16 photo of your recipe_127 step 04 attempt, what brand name is stamped on the handle of the silver utensil resting on the wooden surface?",
+    "choices": {
+      "A": "Oneida, stamped in small serif lettering",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "OXO, engraved in bold sans-serif lettering",
+      "D": "KitchenAid, embossed in italic script lettering"
+    },
+    "correct_choice": "B",
+    "gold_answer": "No brand name can be read on the silver utensil handle in that photo, so the detail is not determinable from the image.",
+    "atomic_nuggets": [
+      "The silver utensil handle shows no legible brand marking in the stored frame",
+      "Any specific brand attribution for that handle would be a guess rather than visual evidence"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "culinary_02_cmcabs_092",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 3 checkpoint photo for recipe_104, what manufacturer brand marking is stamped on the exterior base of the cooking pan?",
+    "choices": {
+      "A": "An embossed All-Clad stainless steel maker's stamp",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "A laser-etched T-fal logo with size code",
+      "D": "A printed Calphalon name with induction symbol"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The pan's exterior base marking cannot be determined because only the interior cooking surface is shown in the photo.",
+    "atomic_nuggets": [
+      "Only the dark speckled interior cooking surface of the pan is captured in the frame",
+      "No exterior base or underside brand stamp appears anywhere in the image"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "culinary_02_cmcabs_094",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      7
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video2/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 7 photo of your prep station at the sink, what brand name is marked on the chrome faucet fixture?",
+    "choices": {
+      "A": "Moen",
+      "B": "Delta",
+      "C": "Kohler",
+      "D": "Not visible or occluded in the uploaded photo"
+    },
+    "correct_choice": "D",
+    "gold_answer": "No brand name or logo can be read on the chrome faucet in that photo, so the maker cannot be identified.",
+    "atomic_nuggets": [
+      "The chrome faucet in the Session 7 sink photo shows no legible brand marking or logo.",
+      "The faucet's manufacturer is unidentifiable from the stored benchmark image."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "culinary_02_cmcabs_096",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video3/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 13 photo you flagged as your rejected baseline for recipe_127, what brand name is printed on the glass storage jars lined up along the wire shelving?",
+    "choices": {
+      "A": "Ball Mason, embossed in raised lettering on the glass",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "Kerr Preserve, printed in red script on the glass",
+      "D": "Anchor Hocking, etched in small block letters on the glass"
+    },
+    "correct_choice": "B",
+    "gold_answer": "No brand name can be read on those shelf jars in that photo — their label/branding side is not presented to the camera, so the detail is unanswerable from the stored image.",
+    "atomic_nuggets": [
+      "The glass storage jars on the wire shelves show no readable brand marking in the Session 13 frame.",
+      "Any specific jar brand (Ball, Kerr, Anchor Hocking) would be a fabricated guess rather than observed evidence."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "culinary_02_cmcabs_098",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      16
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video3/step04_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 16 photo of your recipe_127 step 04 attempt, what brand name is stamped on the handle of the silver utensil resting on the wooden surface?",
+    "choices": {
+      "A": "Oneida, stamped in small letters near the handle end",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "KitchenAid, engraved along the middle of the handle",
+      "D": "OXO, printed in dark lettering near the handle base"
+    },
+    "correct_choice": "B",
+    "gold_answer": "No brand name can be read on the silver utensil handle in that photo, so the detail is not determinable from the image.",
+    "atomic_nuggets": [
+      "The silver utensil handle in the Session 16 frame shows no legible brand marking.",
+      "Any specific brand attribution for that utensil would be an unsupported guess."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "culinary_02_cmcabs_102",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 3 checkpoint photo for recipe_104, what manufacturer brand marking is stamped on the cooking pan used in this setup?",
+    "choices": {
+      "A": "All-Clad stainless branding stamped into the base metal",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "T-fal red thermo-spot emblem printed at the center",
+      "D": "Lodge cast iron logo embossed along the outer rim"
+    },
+    "correct_choice": "B",
+    "gold_answer": "No manufacturer brand marking can be read anywhere on the pan in that photo, so the brand is not determinable from the image.",
+    "atomic_nuggets": [
+      "The pan's underside and any exterior stamping are never shown in the Session 3 frame.",
+      "Only the dark speckled interior cooking surface with lobster pieces and a white silicone brush is captured."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "culinary_02_cmcabs_104",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      7
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video2/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 7 photo saved as your approved prep-station benchmark for recipe_114, what brand name is marked on the chrome faucet fixture at the sink?",
+    "choices": {
+      "A": "Moen",
+      "B": "Delta",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "Kohler"
+    },
+    "correct_choice": "C",
+    "gold_answer": "No faucet brand marking can be read in the stored photo, so the fixture's brand is not determinable.",
+    "atomic_nuggets": [
+      "The chrome faucet in the Session 7 benchmark photo shows no legible brand name or logo.",
+      "Any specific faucet brand attribution for this prep-station checkpoint would be an unsupported guess."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  }
+]

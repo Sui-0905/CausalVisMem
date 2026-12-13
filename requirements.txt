@@ -1,0 +1,17 @@
+# Core CausalVisMem v2.1 runtime & evaluation dependencies
+pydantic>=2.6
+pyyaml>=6.0
+openai>=1.40
+pillow>=10.0
+opencv-python-headless>=4.9
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+pytest>=8.0
+# Optional GPU / open-ecosystem multimodal retrieval & baseline extras:
+# vllm>=0.7
+# sentence-transformers>=3.0
+# transformers>=4.49
+# timm>=1.0
+# mem0ai>=0.1
+# qdrant-client>=1.12

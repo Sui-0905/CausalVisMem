@@ -1,0 +1,242 @@
+[
+  {
+    "frame_rel": "data/frames/crafts_daily_02/video3/step01_early_incomplete.jpg",
+    "step_idx": 1,
+    "step_label": "add tea powder",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 18.75,
+    "blur_var": 676.5
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_02/video3/step01_mid_progress.jpg",
+    "step_idx": 1,
+    "step_label": "add tea powder",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 20.5,
+    "blur_var": 792.5
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_02/video3/step01_target_complete.jpg",
+    "step_idx": 1,
+    "step_label": "add tea powder",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 22.25,
+    "blur_var": 708.8
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_02/video3/step02_early_incomplete.jpg",
+    "step_idx": 2,
+    "step_label": "brew tea and stir",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 34.75,
+    "blur_var": 674.3
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_02/video3/step02_mid_progress.jpg",
+    "step_idx": 2,
+    "step_label": "brew tea and stir",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 57.5,
+    "blur_var": 197.7
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_02/video3/step02_target_complete.jpg",
+    "step_idx": 2,
+    "step_label": "brew tea and stir",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 80.25,
+    "blur_var": 279.6
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_02/video3/step03_early_incomplete.jpg",
+    "step_idx": 3,
+    "step_label": "brew tea and stir",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 107.2,
+    "blur_var": 3376.4
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_02/video3/step03_mid_progress.jpg",
+    "step_idx": 3,
+    "step_label": "brew tea and stir",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 117.0,
+    "blur_var": 3508.0
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_02/video3/step03_target_complete.jpg",
+    "step_idx": 3,
+    "step_label": "brew tea and stir",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 126.8,
+    "blur_var": 1269.2
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_02/video3/step04_early_incomplete.jpg",
+    "step_idx": 4,
+    "step_label": "brew tea and stir",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 135.2,
+    "blur_var": 2675.0
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_02/video3/step04_mid_progress.jpg",
+    "step_idx": 4,
+    "step_label": "brew tea and stir",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 138.0,
+    "blur_var": 2229.3
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_02/video3/step04_target_complete.jpg",
+    "step_idx": 4,
+    "step_label": "brew tea and stir",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 140.8,
+    "blur_var": 2038.5
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_02/video3/step05_early_incomplete.jpg",
+    "step_idx": 5,
+    "step_label": "brew tea and stir",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 145.9,
+    "blur_var": 489.6
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_02/video3/step05_mid_progress.jpg",
+    "step_idx": 5,
+    "step_label": "brew tea and stir",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 148.0,
+    "blur_var": 122.7
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_02/video3/step05_target_complete.jpg",
+    "step_idx": 5,
+    "step_label": "brew tea and stir",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 150.1,
+    "blur_var": 155.6
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_02/video3/step06_early_incomplete.jpg",
+    "step_idx": 6,
+    "step_label": "brew tea and stir",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 217.45,
+    "blur_var": 1951.1
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_02/video3/step06_mid_progress.jpg",
+    "step_idx": 6,
+    "step_label": "brew tea and stir",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 218.5,
+    "blur_var": 2464.9
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_02/video3/step06_target_complete.jpg",
+    "step_idx": 6,
+    "step_label": "brew tea and stir",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 219.55,
+    "blur_var": 2470.0
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_02\\video3\\step01_early_probe.jpg",
+    "step_idx": 1,
+    "step_label": "add tea powder",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 19.2,
+    "blur_var": 781.1
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_02\\video3\\step01_target_probe.jpg",
+    "step_idx": 1,
+    "step_label": "add tea powder",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 21.8,
+    "blur_var": 663.6
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_02\\video3\\step02_early_probe.jpg",
+    "step_idx": 2,
+    "step_label": "brew tea and stir",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 40.6,
+    "blur_var": 434.4
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_02\\video3\\step02_target_probe.jpg",
+    "step_idx": 2,
+    "step_label": "brew tea and stir",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 74.4,
+    "blur_var": 595.2
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_02\\video3\\step03_early_probe.jpg",
+    "step_idx": 3,
+    "step_label": "brew tea and stir",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 109.72,
+    "blur_var": 2735.0
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_02\\video3\\step03_target_probe.jpg",
+    "step_idx": 3,
+    "step_label": "brew tea and stir",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 124.28,
+    "blur_var": 1834.3
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_02\\video3\\step04_early_probe.jpg",
+    "step_idx": 4,
+    "step_label": "brew tea and stir",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 135.92,
+    "blur_var": 2800.2
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_02\\video3\\step04_target_probe.jpg",
+    "step_idx": 4,
+    "step_label": "brew tea and stir",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 140.08,
+    "blur_var": 2264.8
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_02\\video3\\step05_early_probe.jpg",
+    "step_idx": 5,
+    "step_label": "brew tea and stir",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 146.44,
+    "blur_var": 264.4
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_02\\video3\\step05_target_probe.jpg",
+    "step_idx": 5,
+    "step_label": "brew tea and stir",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 149.56,
+    "blur_var": 108.7
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_02\\video3\\step06_early_probe.jpg",
+    "step_idx": 6,
+    "step_label": "brew tea and stir",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 217.72,
+    "blur_var": 1944.4
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_02\\video3\\step06_target_probe.jpg",
+    "step_idx": 6,
+    "step_label": "brew tea and stir",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 219.28,
+    "blur_var": 2463.8
+  }
+]

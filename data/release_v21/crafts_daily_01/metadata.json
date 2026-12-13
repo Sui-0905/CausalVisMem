@@ -1,0 +1,213 @@
+{
+  "scenario_id": "crafts_daily_01",
+  "domain": "crafts_daily",
+  "videos": [
+    {
+      "video_slot": "video1",
+      "dataset": "coin",
+      "video_id": "2xzq5Jp2uxo",
+      "domain": "crafts_daily",
+      "task_class": "Sow",
+      "duration_sec": 155.782667,
+      "local_video_rel": "data/videos/crafts_daily_01/video1.mp4",
+      "local_exists": true,
+      "steps": [
+        {
+          "step_idx": 1,
+          "label": "prepare the soil carefully",
+          "start_sec": 41.0,
+          "end_sec": 89.0,
+          "keyframe_rels": [
+            "data/frames/crafts_daily_01/video1/step01_early_incomplete.jpg",
+            "data/frames/crafts_daily_01/video1/step01_mid_progress.jpg",
+            "data/frames/crafts_daily_01/video1/step01_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 2,
+          "label": "sow on the soil",
+          "start_sec": 92.0,
+          "end_sec": 115.0,
+          "keyframe_rels": [
+            "data/frames/crafts_daily_01/video1/step02_early_incomplete.jpg",
+            "data/frames/crafts_daily_01/video1/step02_mid_progress.jpg",
+            "data/frames/crafts_daily_01/video1/step02_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 3,
+          "label": "cover with some soil",
+          "start_sec": 115.0,
+          "end_sec": 118.0,
+          "keyframe_rels": [
+            "data/frames/crafts_daily_01/video1/step03_early_incomplete.jpg",
+            "data/frames/crafts_daily_01/video1/step03_mid_progress.jpg",
+            "data/frames/crafts_daily_01/video1/step03_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 4,
+          "label": "water and fertilize the seeds",
+          "start_sec": 120.0,
+          "end_sec": 142.0,
+          "keyframe_rels": [
+            "data/frames/crafts_daily_01/video1/step04_early_incomplete.jpg",
+            "data/frames/crafts_daily_01/video1/step04_mid_progress.jpg",
+            "data/frames/crafts_daily_01/video1/step04_target_complete.jpg"
+          ]
+        }
+      ],
+      "backup_video_ids": [
+        "CJCmSilXTEc",
+        "tAF0a2HELHg",
+        "nWsd3uck5pw",
+        "FSKSkZzpqR8",
+        "oztdEZ-Vcb0",
+        "sKmt6oNr0Fw",
+        "ruXaqx4KiFU",
+        "RDXlHJW8ptY",
+        "F5JeSnLF_N0",
+        "fFVyzXBs1kQ",
+        "3FGxEYWAPf8"
+      ]
+    },
+    {
+      "video_slot": "video2",
+      "dataset": "coin",
+      "video_id": "ZCxYhx-qpL0",
+      "domain": "crafts_daily",
+      "task_class": "MakePaperWindMill",
+      "duration_sec": 203.0585,
+      "local_video_rel": "data/videos/crafts_daily_01/video2.mp4",
+      "local_exists": true,
+      "steps": [
+        {
+          "step_idx": 1,
+          "label": "fold the edges of the paper",
+          "start_sec": 34.0,
+          "end_sec": 108.0,
+          "keyframe_rels": [
+            "data/frames/crafts_daily_01/video2/step01_early_incomplete.jpg",
+            "data/frames/crafts_daily_01/video2/step01_mid_progress.jpg",
+            "data/frames/crafts_daily_01/video2/step01_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 2,
+          "label": "cut along the edges",
+          "start_sec": 109.0,
+          "end_sec": 111.0,
+          "keyframe_rels": [
+            "data/frames/crafts_daily_01/video2/step02_early_incomplete.jpg",
+            "data/frames/crafts_daily_01/video2/step02_mid_progress.jpg",
+            "data/frames/crafts_daily_01/video2/step02_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 3,
+          "label": "fold the squares inward and fix them",
+          "start_sec": 112.0,
+          "end_sec": 127.0,
+          "keyframe_rels": [
+            "data/frames/crafts_daily_01/video2/step03_early_incomplete.jpg",
+            "data/frames/crafts_daily_01/video2/step03_mid_progress.jpg",
+            "data/frames/crafts_daily_01/video2/step03_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 4,
+          "label": "fix the wind mill on the bracket",
+          "start_sec": 128.0,
+          "end_sec": 139.0,
+          "keyframe_rels": [
+            "data/frames/crafts_daily_01/video2/step04_early_incomplete.jpg",
+            "data/frames/crafts_daily_01/video2/step04_mid_progress.jpg",
+            "data/frames/crafts_daily_01/video2/step04_target_complete.jpg"
+          ]
+        }
+      ],
+      "backup_video_ids": [
+        "ZCxYhx-qpL0",
+        "wtEQ0vsNaFo",
+        "xvKS2c9PdCQ",
+        "8GTQOUbBSH8",
+        "5af8SYOdpTk",
+        "DmlOKaRS57s",
+        "7Kkf5AD0pqk",
+        "4ufBW5Cfpgw",
+        "v7VEhtLpXlg",
+        "S13ah0yuT5A",
+        "4W8Xkld5ciQ"
+      ]
+    },
+    {
+      "video_slot": "video3",
+      "dataset": "coin",
+      "video_id": "NfFGpEYIYLY",
+      "domain": "crafts_daily",
+      "task_class": "MakeFlowerCrown",
+      "duration_sec": 210.001311,
+      "local_video_rel": "data/videos/crafts_daily_01/video3.mp4",
+      "local_exists": true,
+      "steps": [
+        {
+          "step_idx": 1,
+          "label": "prepare the frame",
+          "start_sec": 28.0,
+          "end_sec": 68.0,
+          "keyframe_rels": [
+            "data/frames/crafts_daily_01/video3/step01_early_incomplete.jpg",
+            "data/frames/crafts_daily_01/video3/step01_mid_progress.jpg",
+            "data/frames/crafts_daily_01/video3/step01_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 2,
+          "label": "prepare flower",
+          "start_sec": 74.0,
+          "end_sec": 88.0,
+          "keyframe_rels": [
+            "data/frames/crafts_daily_01/video3/step02_early_incomplete.jpg",
+            "data/frames/crafts_daily_01/video3/step02_mid_progress.jpg",
+            "data/frames/crafts_daily_01/video3/step02_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 3,
+          "label": "prepare flower",
+          "start_sec": 96.0,
+          "end_sec": 146.0,
+          "keyframe_rels": [
+            "data/frames/crafts_daily_01/video3/step03_early_incomplete.jpg",
+            "data/frames/crafts_daily_01/video3/step03_mid_progress.jpg",
+            "data/frames/crafts_daily_01/video3/step03_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 4,
+          "label": "stick or bind flower to the frame",
+          "start_sec": 155.0,
+          "end_sec": 186.0,
+          "keyframe_rels": [
+            "data/frames/crafts_daily_01/video3/step04_early_incomplete.jpg",
+            "data/frames/crafts_daily_01/video3/step04_mid_progress.jpg",
+            "data/frames/crafts_daily_01/video3/step04_target_complete.jpg"
+          ]
+        }
+      ],
+      "backup_video_ids": [
+        "QJ714s3ZSn0",
+        "nG_3YK-KAlc",
+        "qoWFvyXXWvs",
+        "DbLdds-nWms",
+        "VG6I4D6oznc",
+        "LJSGb3QfQqc",
+        "zfKmwSJgz4A",
+        "RC0jWJR1GOc",
+        "aHTrG54gj28",
+        "mPRhSakDBA4",
+        "Ql0H19rhI5E"
+      ]
+    }
+  ]
+}

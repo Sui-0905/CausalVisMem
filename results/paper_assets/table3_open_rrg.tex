@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering\small
+\caption{WMS/CVLT Recognition--Recall Gap (\textsc{RRG}) with cross-family dual judges (J1: strict nugget \texttt{gpt-4.1-mini}; J2: semantic \texttt{deepseek-chat}, $n{=}355$).}
+\label{tab:open_rrg}
+\begin{tabular}{lcccccc}
+\toprule
+\textbf{Architecture} & \textbf{MCQ} & \textbf{Open J1} & \textbf{Open J2} & \textbf{RRG$_1$} & \textbf{RRG$_2$} & \textbf{EVI J2} \\
+\midrule
+\multicolumn{7}{l}{\textit{\textbf{Backbone: gpt-4.1-mini}}} \\
+  FullContext (20 img) & 86.5 & 38.0 & 62.5 & +48.5 & +23.9 & 62.2 \\
+  RawPixelDelivery & 90.1 & 45.9 & 71.5 & +44.2 & +18.6 & 86.5 \\
+  \textbf{VisStateMem v3 (Ours)} & 87.6 & 45.1 & 71.0 & +42.5 & +16.6 & 97.3 \\
+  Oracle Retrieval (Gold Sess.) & 90.1 & 44.5 & 71.5 & +45.6 & +18.6 & 86.5 \\
+\midrule
+\multicolumn{7}{l}{\textit{\textbf{Backbone: gpt-5.4}}} \\
+  FullContext (20 img) & 94.4 & 52.4 & 76.3 & +42.0 & +18.0 & 94.6 \\
+  \textbf{VisStateMem v3 (Ours)} & 94.4 & 50.1 & 78.9 & +44.2 & +15.5 & 97.3 \\
+\bottomrule
+\end{tabular}
+\end{table}

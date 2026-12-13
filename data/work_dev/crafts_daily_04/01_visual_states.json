@@ -1,0 +1,2461 @@
+[
+  {
+    "frame_rel": "data/frames/crafts_daily_04/video1/step01_early_incomplete.jpg",
+    "video_slot": "video1",
+    "step_idx": 1,
+    "step_label": "add tea powder",
+    "progress_stage": "early_incomplete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The workspace, cup, bowl, and powder being added are clearly visible from an overhead angle.",
+    "public_context": "preparing ingredients in a beverage vessel",
+    "minimal_caption": "A person pours green powder from a small dish into a mug.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "crafts_daily_04_video1_s1_ear_f1",
+        "category": "action_stage",
+        "attribute": "pouring_powder_stage",
+        "value": "green powder falling into mug",
+        "forbidden_terms": [
+          "powder",
+          "green"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step01_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video1_s1_ear_f2",
+        "category": "tool_object",
+        "attribute": "container_type",
+        "value": "light blue ceramic mug",
+        "forbidden_terms": [
+          "mug",
+          "ceramic"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step01_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video1_s1_ear_f3",
+        "category": "count",
+        "attribute": "number_of_bowls",
+        "value": "one small dish and one small bowl",
+        "forbidden_terms": [
+          "dish",
+          "bowl"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step01_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video1_s1_ear_f4",
+        "category": "spatial",
+        "attribute": "powder_location",
+        "value": "mound resting at bottom of mug",
+        "forbidden_terms": [
+          "bottom",
+          "mound"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step01_early_incomplete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact brand name or label printed on the bottom exterior of the mug"
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_04/video1/step01_mid_progress.jpg",
+    "video_slot": "video1",
+    "step_idx": 1,
+    "step_label": "add tea powder",
+    "progress_stage": "mid_progress",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The workspace and ingredients are clearly visible from an overhead angle.",
+    "public_context": "Preparing a beverage by adding dry ingredients into a container",
+    "minimal_caption": "A person pours green powder from a small dish into a mug.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "crafts_daily_04_video1_s1_mid_f1",
+        "category": "action_stage",
+        "attribute": "powder_pouring_state",
+        "value": "green powder falling into mug",
+        "forbidden_terms": [
+          "pouring",
+          "powder"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step01_mid_progress.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video1_s1_mid_f2",
+        "category": "tool_object",
+        "attribute": "container_type",
+        "value": "ceramic mug with handle",
+        "forbidden_terms": [
+          "mug",
+          "handle"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step01_mid_progress.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video1_s1_mid_f3",
+        "category": "count",
+        "attribute": "dish_count",
+        "value": "two small dishes present",
+        "forbidden_terms": [
+          "dishes",
+          "two"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step01_mid_progress.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video1_s1_mid_f4",
+        "category": "spatial",
+        "attribute": "text_overlay_position",
+        "value": "text overlay on upper left",
+        "forbidden_terms": [
+          "text",
+          "overlay"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step01_mid_progress.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact brand name printed on the bottom of the mug is out of view."
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_04/video1/step01_target_complete.jpg",
+    "video_slot": "video1",
+    "step_idx": 1,
+    "step_label": "add tea powder",
+    "progress_stage": "target_complete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The workspace, cup, and hands adding powder are clearly visible and well-focused.",
+    "public_context": "Preparing a hot beverage by dispensing ingredients into a container.",
+    "minimal_caption": "Hands pouring powder into a mug.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "crafts_daily_04_video1_s1_tar_f1",
+        "category": "color",
+        "attribute": "powder_color",
+        "value": "vibrant green mound in cup",
+        "forbidden_terms": [
+          "green",
+          "matcha"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step01_target_complete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video1_s1_tar_f2",
+        "category": "tool_object",
+        "attribute": "container_type",
+        "value": "light blue ceramic mug",
+        "forbidden_terms": [
+          "mug",
+          "cup"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step01_target_complete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video1_s1_tar_f3",
+        "category": "spatial",
+        "attribute": "dish_position",
+        "value": "angled above the mug opening",
+        "forbidden_terms": [
+          "above",
+          "pouring"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step01_target_complete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video1_s1_tar_f4",
+        "category": "action_stage",
+        "attribute": "ingredient_transfer_state",
+        "value": "powder rests inside the bottom",
+        "forbidden_terms": [
+          "inside",
+          "powder"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step01_target_complete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact brand logo stamped on the bottom underside of the pouring dish."
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_04/video1/step02_early_incomplete.jpg",
+    "video_slot": "video1",
+    "step_idx": 2,
+    "step_label": "brew tea and stir",
+    "progress_stage": "early_incomplete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The workspace, cup containing green powder, and hands holding a bowl are clearly visible from above.",
+    "public_context": "Preparing a beverage by adding liquid to a powdered ingredient in a container.",
+    "minimal_caption": "A person pours liquid from a small bowl into a cup containing green powder.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "crafts_daily_04_video1_s2_ear_f1",
+        "category": "tool_object",
+        "attribute": "container_type",
+        "value": "light blue ceramic cup",
+        "forbidden_terms": [
+          "cup",
+          "ceramic"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step02_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video1_s2_ear_f2",
+        "category": "color",
+        "attribute": "powder_hue",
+        "value": "vibrant green powder mound",
+        "forbidden_terms": [
+          "green",
+          "powder"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step02_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video1_s2_ear_f3",
+        "category": "spatial",
+        "attribute": "bowl_position",
+        "value": "held directly above the cup",
+        "forbidden_terms": [
+          "above",
+          "held"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step02_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video1_s2_ear_f4",
+        "category": "action_stage",
+        "attribute": "pouring_action",
+        "value": "about to pour hot water",
+        "forbidden_terms": [
+          "pour",
+          "water"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step02_early_incomplete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact water temperature and the inner bottom surface of the pouring bowl are occluded or out of view."
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_04/video1/step02_mid_progress.jpg",
+    "video_slot": "video1",
+    "step_idx": 2,
+    "step_label": "brew tea and stir",
+    "progress_stage": "mid_progress",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The container and its contents are clearly visible from an overhead angle.",
+    "public_context": "Liquid is being added to a container holding dry ingredients during a beverage preparation process.",
+    "minimal_caption": "Liquid is poured into a mug with green powder.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "crafts_daily_04_video1_s2_mid_f1",
+        "category": "tool_object",
+        "attribute": "container_type",
+        "value": "ceramic mug with handle",
+        "forbidden_terms": [
+          "mug",
+          "handle"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step02_mid_progress.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video1_s2_mid_f2",
+        "category": "spatial",
+        "attribute": "handle_position",
+        "value": "left side of container",
+        "forbidden_terms": [
+          "left"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step02_mid_progress.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video1_s2_mid_f3",
+        "category": "physical_state",
+        "attribute": "ingredient_state",
+        "value": "powder partially mixed with liquid",
+        "forbidden_terms": [
+          "powder",
+          "mixed"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step02_mid_progress.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video1_s2_mid_f4",
+        "category": "color",
+        "attribute": "powder_color",
+        "value": "vibrant green",
+        "forbidden_terms": [
+          "green"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step02_mid_progress.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact brand name printed on the bottom exterior of the mug."
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_04/video1/step02_target_complete.jpg",
+    "video_slot": "video1",
+    "step_idx": 2,
+    "step_label": "brew tea and stir",
+    "progress_stage": "target_complete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The hands, mug, and stirring tool are clearly visible from an overhead angle.",
+    "public_context": "Preparing a beverage in a container on a surface.",
+    "minimal_caption": "A person stirs contents inside a mug with a tool.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "crafts_daily_04_video1_s2_tar_f1",
+        "category": "tool_object",
+        "attribute": "container_type",
+        "value": "ceramic mug with handle",
+        "forbidden_terms": [
+          "mug",
+          "handle"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step02_target_complete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video1_s2_tar_f2",
+        "category": "color",
+        "attribute": "powder_color",
+        "value": "vibrant green paste",
+        "forbidden_terms": [
+          "green",
+          "paste"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step02_target_complete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video1_s2_tar_f3",
+        "category": "spatial",
+        "attribute": "hand_positioning",
+        "value": "holding mug and stirring",
+        "forbidden_terms": [
+          "stirring",
+          "holding"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step02_target_complete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video1_s2_tar_f4",
+        "category": "action_stage",
+        "attribute": "mixing_process",
+        "value": "blending powder in cup",
+        "forbidden_terms": [
+          "blending",
+          "powder"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step02_target_complete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact type of pattern or logo stamped on the underside of the mug base."
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_04/video1/step03_early_incomplete.jpg",
+    "video_slot": "video1",
+    "step_idx": 3,
+    "step_label": "brew tea and stir",
+    "progress_stage": "early_incomplete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The hands, cup, and stirring tool are clearly visible from above during the mixing process.",
+    "public_context": "Preparing a warm beverage in a container on a textured surface.",
+    "minimal_caption": "A person stirs liquid inside a ceramic mug.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "crafts_daily_04_video1_s3_ear_f1",
+        "category": "action_stage",
+        "attribute": "stirring_process",
+        "value": "hand mixing liquid in mug",
+        "forbidden_terms": [
+          "stir",
+          "mixing"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step03_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video1_s3_ear_f2",
+        "category": "tool_object",
+        "attribute": "container_type",
+        "value": "ceramic mug with handle",
+        "forbidden_terms": [
+          "mug",
+          "handle"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step03_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video1_s3_ear_f3",
+        "category": "color",
+        "attribute": "liquid_shade",
+        "value": "dark green liquid inside",
+        "forbidden_terms": [
+          "green",
+          "dark"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step03_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video1_s3_ear_f4",
+        "category": "spatial",
+        "attribute": "hand_position",
+        "value": "both hands holding and stirring",
+        "forbidden_terms": [
+          "hands",
+          "holding"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step03_early_incomplete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact brand marking or pattern on the bottom exterior of the mug is hidden from view."
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_04/video1/step03_mid_progress.jpg",
+    "video_slot": "video1",
+    "step_idx": 3,
+    "step_label": "brew tea and stir",
+    "progress_stage": "mid_progress",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The hands, cup, and stirring tool are clearly visible from an overhead angle.",
+    "public_context": "preparing and blending a beverage in a container",
+    "minimal_caption": "A pair of hands stirs a liquid inside a ceramic mug.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "crafts_daily_04_video1_s3_mid_f1",
+        "category": "action_stage",
+        "attribute": "mixing_liquid",
+        "value": "stirring green liquid in mug",
+        "forbidden_terms": [
+          "stirring",
+          "liquid",
+          "mug"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step03_mid_progress.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video1_s3_mid_f2",
+        "category": "tool_object",
+        "attribute": "stirring_implement",
+        "value": "using wire whisk to blend",
+        "forbidden_terms": [
+          "wire",
+          "whisk"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step03_mid_progress.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video1_s3_mid_f3",
+        "category": "color",
+        "attribute": "cup_color",
+        "value": "light blue ceramic mug",
+        "forbidden_terms": [
+          "blue",
+          "ceramic"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step03_mid_progress.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video1_s3_mid_f4",
+        "category": "spatial",
+        "attribute": "hand_position",
+        "value": "holding cup and stirring tool",
+        "forbidden_terms": [
+          "holding",
+          "hands"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step03_mid_progress.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video1_s3_mid_f5",
+        "category": "physical_state",
+        "attribute": "mixture_texture",
+        "value": "dark green blended beverage",
+        "forbidden_terms": [
+          "dark",
+          "green"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step03_mid_progress.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The bottom underside of the mug and any maker's stamp on it are cropped out of frame."
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_04/video1/step03_target_complete.jpg",
+    "video_slot": "video1",
+    "step_idx": 3,
+    "step_label": "brew tea and stir",
+    "progress_stage": "target_complete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The hands, mug, and stirring tool are clearly visible from an overhead angle.",
+    "public_context": "Preparing a beverage in a container on a countertop.",
+    "minimal_caption": "A person stirs liquid inside a mug.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "crafts_daily_04_video1_s3_tar_f1",
+        "category": "tool_object",
+        "attribute": "container_type",
+        "value": "ceramic mug with handle",
+        "forbidden_terms": [
+          "mug",
+          "cup"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step03_target_complete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video1_s3_tar_f2",
+        "category": "color",
+        "attribute": "liquid_hue",
+        "value": "dark green liquid",
+        "forbidden_terms": [
+          "green",
+          "dark"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step03_target_complete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video1_s3_tar_f3",
+        "category": "action_stage",
+        "attribute": "stirring_activity",
+        "value": "stirring liquid with whisk",
+        "forbidden_terms": [
+          "whisk",
+          "stir"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step03_target_complete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video1_s3_tar_f4",
+        "category": "spatial",
+        "attribute": "handle_position",
+        "value": "handle on the left side",
+        "forbidden_terms": [
+          "left",
+          "handle"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step03_target_complete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact brand imprint or logo on the exterior bottom base of the mug."
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_04/video1/step04_early_incomplete.jpg",
+    "video_slot": "video1",
+    "step_idx": 4,
+    "step_label": "add milk",
+    "progress_stage": "early_incomplete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The workspace, cup, measuring container, and pouring action are clearly visible and well-lit.",
+    "public_context": "Pouring liquid from a container into a mug during beverage preparation.",
+    "minimal_caption": "A person pouring liquid from a pitcher into a mug.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "crafts_daily_04_video1_s4_ear_f1",
+        "category": "action_stage",
+        "attribute": "pouring_stream",
+        "value": "stream of liquid pouring into cup",
+        "forbidden_terms": [
+          "stream",
+          "pouring"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step04_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video1_s4_ear_f2",
+        "category": "tool_object",
+        "attribute": "container_type",
+        "value": "clear measuring pitcher",
+        "forbidden_terms": [
+          "pitcher",
+          "measuring"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step04_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video1_s4_ear_f3",
+        "category": "color",
+        "attribute": "mug_hue",
+        "value": "light blue ceramic mug",
+        "forbidden_terms": [
+          "blue",
+          "ceramic"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step04_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video1_s4_ear_f4",
+        "category": "spatial",
+        "attribute": "pitcher_position",
+        "value": "tilted above the mug",
+        "forbidden_terms": [
+          "tilted",
+          "above"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step04_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video1_s4_ear_f5",
+        "category": "physical_state",
+        "attribute": "cup_contents",
+        "value": "green liquid base inside cup",
+        "forbidden_terms": [
+          "green",
+          "liquid"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step04_early_incomplete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The measurement markings and brand logo on the far side of the pitcher are cropped out of frame."
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_04/video1/step04_mid_progress.jpg",
+    "video_slot": "video1",
+    "step_idx": 4,
+    "step_label": "add milk",
+    "progress_stage": "mid_progress",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The keyframe clearly shows a cup receiving liquid from a tilted container on a countertop surface.",
+    "public_context": "Pouring liquid into a cup on a countertop.",
+    "minimal_caption": "A person pours liquid from a container into a ceramic mug.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "crafts_daily_04_video1_s4_mid_f1",
+        "category": "action_stage",
+        "attribute": "liquid_pouring_state",
+        "value": "liquid streaming from container into mug",
+        "forbidden_terms": [
+          "pouring",
+          "streaming"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step04_mid_progress.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video1_s4_mid_f2",
+        "category": "tool_object",
+        "attribute": "cup_type",
+        "value": "light blue ceramic mug with handle",
+        "forbidden_terms": [
+          "ceramic",
+          "mug"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step04_mid_progress.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video1_s4_mid_f3",
+        "category": "color",
+        "attribute": "mug_interior_color",
+        "value": "dark green liquid inside the cup",
+        "forbidden_terms": [
+          "green",
+          "liquid"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step04_mid_progress.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video1_s4_mid_f4",
+        "category": "spatial",
+        "attribute": "container_position",
+        "value": "tilted above the mug opening",
+        "forbidden_terms": [
+          "tilted",
+          "above"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step04_mid_progress.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact brand logo or measurement markings printed on the far side of the pouring pitcher."
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_04/video1/step04_target_complete.jpg",
+    "video_slot": "video1",
+    "step_idx": 4,
+    "step_label": "add milk",
+    "progress_stage": "target_complete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The workspace, measuring container, cup, and pouring action are clearly visible from an overhead angle.",
+    "public_context": "Pouring a liquid ingredient into a beverage container during a preparation process.",
+    "minimal_caption": "A person pours liquid from a container into a mug.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "crafts_daily_04_video1_s4_tar_f1",
+        "category": "tool_object",
+        "attribute": "container_type",
+        "value": "clear glass measuring cup",
+        "forbidden_terms": [
+          "glass",
+          "measuring cup"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step04_target_complete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video1_s4_tar_f2",
+        "category": "physical_state",
+        "attribute": "liquid_pouring",
+        "value": "white stream flowing down",
+        "forbidden_terms": [
+          "pouring",
+          "stream",
+          "white"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step04_target_complete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video1_s4_tar_f3",
+        "category": "color",
+        "attribute": "cup_color",
+        "value": "light blue ceramic mug",
+        "forbidden_terms": [
+          "blue",
+          "ceramic"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step04_target_complete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video1_s4_tar_f4",
+        "category": "spatial",
+        "attribute": "cup_orientation",
+        "value": "handle pointing to the left",
+        "forbidden_terms": [
+          "handle",
+          "left"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video1/step04_target_complete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The brand name and measurement markings on the reverse side of the measuring cup are turned away and occluded."
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_04/video2/step01_early_incomplete.jpg",
+    "video_slot": "video2",
+    "step_idx": 1,
+    "step_label": "dig a pit with proper size",
+    "progress_stage": "early_incomplete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The outdoor planting environment and tree are clearly visible against the sky.",
+    "public_context": "Preparing to plant a tree outdoors.",
+    "minimal_caption": "A person stands near a young tree outdoors.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "crafts_daily_04_video2_s1_ear_f1",
+        "category": "tool_object",
+        "attribute": "tree_presence",
+        "value": "central tall sapling tree",
+        "forbidden_terms": [
+          "sapling",
+          "tree"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step01_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s1_ear_f2",
+        "category": "spatial",
+        "attribute": "person_position",
+        "value": "person standing on right side",
+        "forbidden_terms": [
+          "right",
+          "person"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step01_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s1_ear_f3",
+        "category": "action_stage",
+        "attribute": "preparation_phase",
+        "value": "early stage before pit completion",
+        "forbidden_terms": [
+          "early",
+          "completion"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step01_early_incomplete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact type and depth of the hole being dug in the ground below the frame."
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_04/video2/step01_mid_progress.jpg",
+    "video_slot": "video2",
+    "step_idx": 1,
+    "step_label": "dig a pit with proper size",
+    "progress_stage": "mid_progress",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The outdoor planting scene and tree are clearly visible against the sky.",
+    "public_context": "preparing for planting a tree outdoors",
+    "minimal_caption": "A person stands near a young tree outdoors.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "crafts_daily_04_video2_s1_mid_f1",
+        "category": "tool_object",
+        "attribute": "tree_presence",
+        "value": "tall slender tree sapling",
+        "forbidden_terms": [
+          "tree",
+          "sapling"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step01_mid_progress.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s1_mid_f2",
+        "category": "action_stage",
+        "attribute": "activity_progress",
+        "value": "person working near base",
+        "forbidden_terms": [
+          "working",
+          "base"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step01_mid_progress.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s1_mid_f3",
+        "category": "spatial",
+        "attribute": "background_elements",
+        "value": "houses and trees in distance",
+        "forbidden_terms": [
+          "houses",
+          "distance"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step01_mid_progress.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s1_mid_f4",
+        "category": "color",
+        "attribute": "clothing_color",
+        "value": "light green shirt worn",
+        "forbidden_terms": [
+          "green",
+          "shirt"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step01_mid_progress.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact depth and shape of the excavated pit are cropped out at the bottom of the frame."
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_04/video2/step01_target_complete.jpg",
+    "video_slot": "video2",
+    "step_idx": 1,
+    "step_label": "dig a pit with proper size",
+    "progress_stage": "target_complete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The outdoor workspace showing a dug pit and gardening bag is clearly visible in the frame.",
+    "public_context": "A person working with soil outdoors near a vehicle.",
+    "minimal_caption": "A person is digging in the ground next to a bag of soil.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "crafts_daily_04_video2_s1_tar_f1",
+        "category": "tool_object",
+        "attribute": "digging_tool",
+        "value": "metal shovel with wooden handle",
+        "forbidden_terms": [
+          "shovel",
+          "spade"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step01_target_complete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s1_tar_f2",
+        "category": "spatial",
+        "attribute": "bag_location",
+        "value": "white bag in foreground center",
+        "forbidden_terms": [
+          "bag",
+          "foreground"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step01_target_complete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s1_tar_f3",
+        "category": "action_stage",
+        "attribute": "ground_preparation",
+        "value": "soil dug out and piled up",
+        "forbidden_terms": [
+          "dug",
+          "pit"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step01_target_complete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s1_tar_f4",
+        "category": "color",
+        "attribute": "vehicle_color",
+        "value": "dark sedan parked in background",
+        "forbidden_terms": [
+          "car",
+          "vehicle"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step01_target_complete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact contents inside the opened white bag on the ground are cropped out of frame."
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_04/video2/step02_early_incomplete.jpg",
+    "video_slot": "video2",
+    "step_idx": 2,
+    "step_label": "fill the tree into the pit",
+    "progress_stage": "early_incomplete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The planting container, soil, tree tag, and surrounding ground are clearly visible.",
+    "public_context": "Handling plant materials outdoors near an excavation site",
+    "minimal_caption": "A person kneeling near a potted tree next to a hole in the ground.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "crafts_daily_04_video2_s2_ear_f1",
+        "category": "action_stage",
+        "attribute": "planting_progress",
+        "value": "potted plant positioned by pit",
+        "forbidden_terms": [
+          "potted",
+          "pit"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step02_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s2_ear_f2",
+        "category": "tool_object",
+        "attribute": "container_type",
+        "value": "black plastic round pot",
+        "forbidden_terms": [
+          "plastic",
+          "pot"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step02_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s2_ear_f3",
+        "category": "color",
+        "attribute": "tag_color",
+        "value": "pink and white label",
+        "forbidden_terms": [
+          "pink",
+          "white",
+          "label"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step02_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s2_ear_f4",
+        "category": "spatial",
+        "attribute": "worker_position",
+        "value": "kneeling on ground",
+        "forbidden_terms": [
+          "kneeling"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step02_early_incomplete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The root structure and soil composition inside the bottom of the container"
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_04/video2/step02_mid_progress.jpg",
+    "video_slot": "video2",
+    "step_idx": 2,
+    "step_label": "fill the tree into the pit",
+    "progress_stage": "mid_progress",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The planting container, soil, and person placing it are clearly visible outdoors.",
+    "public_context": "A person handles gardening equipment outdoors near a lawn.",
+    "minimal_caption": "A person places a potted plant into the ground.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "crafts_daily_04_video2_s2_mid_f1",
+        "category": "tool_object",
+        "attribute": "container_type",
+        "value": "round black plastic pot",
+        "forbidden_terms": [
+          "black plastic",
+          "pot"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step02_mid_progress.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s2_mid_f2",
+        "category": "physical_state",
+        "attribute": "signage_status",
+        "value": "pink informative tag attached",
+        "forbidden_terms": [
+          "pink",
+          "tag",
+          "royal raindrops"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step02_mid_progress.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s2_mid_f3",
+        "category": "spatial",
+        "attribute": "pot_position",
+        "value": "positioned inside dug pit",
+        "forbidden_terms": [
+          "pit",
+          "dug",
+          "hole"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step02_mid_progress.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s2_mid_f4",
+        "category": "action_stage",
+        "attribute": "planting_progress",
+        "value": "container resting in soil opening",
+        "forbidden_terms": [
+          "container",
+          "soil"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step02_mid_progress.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact root system structure and soil moisture level inside the container are out of view."
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_04/video2/step02_target_complete.jpg",
+    "video_slot": "video2",
+    "step_idx": 2,
+    "step_label": "fill the tree into the pit",
+    "progress_stage": "target_complete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The planting container, soil, and person placing it are clearly visible in the outdoor setting.",
+    "public_context": "A person handles a plant in soil outdoors.",
+    "minimal_caption": "A person places a potted plant into soil.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "crafts_daily_04_video2_s2_tar_f1",
+        "category": "tool_object",
+        "attribute": "container_type",
+        "value": "round black plastic pot",
+        "forbidden_terms": [
+          "pot",
+          "plastic",
+          "black"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step02_target_complete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s2_tar_f2",
+        "category": "action_stage",
+        "attribute": "placement_status",
+        "value": "potted plant positioned in ground pit",
+        "forbidden_terms": [
+          "pit",
+          "ground",
+          "potted"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step02_target_complete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s2_tar_f3",
+        "category": "color",
+        "attribute": "shirt_color",
+        "value": "light green short sleeve shirt",
+        "forbidden_terms": [
+          "green",
+          "shirt"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step02_target_complete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s2_tar_f4",
+        "category": "spatial",
+        "attribute": "signage_position",
+        "value": "tall pink product tag standing upright",
+        "forbidden_terms": [
+          "tag",
+          "pink",
+          "signage"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step02_target_complete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact root ball structure and soil moisture levels inside the container."
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_04/video2/step03_early_incomplete.jpg",
+    "video_slot": "video2",
+    "step_idx": 3,
+    "step_label": "fill the tree into the pit",
+    "progress_stage": "early_incomplete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The individual handling the root ball and the planting area are clearly visible in the outdoor setting.",
+    "public_context": "A person handles a plant outdoors near a landscaped area.",
+    "minimal_caption": "A person is positioning a plant with a root ball outdoors.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "crafts_daily_04_video2_s3_ear_f1",
+        "category": "action_stage",
+        "attribute": "planting_progress",
+        "value": "root ball near soil",
+        "forbidden_terms": [
+          "root ball",
+          "soil"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step03_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s3_ear_f2",
+        "category": "tool_object",
+        "attribute": "headwear",
+        "value": "baseball cap",
+        "forbidden_terms": [
+          "cap"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step03_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s3_ear_f3",
+        "category": "spatial",
+        "attribute": "tree_position",
+        "value": "leaning to the right",
+        "forbidden_terms": [
+          "leaning"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step03_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s3_ear_f4",
+        "category": "color",
+        "attribute": "shirt_color",
+        "value": "bright yellow green",
+        "forbidden_terms": [
+          "yellow",
+          "green"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step03_early_incomplete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact texture and condition of the root ball's bottom side resting against the soil."
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_04/video2/step03_mid_progress.jpg",
+    "video_slot": "video2",
+    "step_idx": 3,
+    "step_label": "fill the tree into the pit",
+    "progress_stage": "mid_progress",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The workspace and person working on planting a tree are clearly visible outdoors.",
+    "public_context": "A person working on positioning a young tree in the ground.",
+    "minimal_caption": "A person is kneeling next to a young tree planted in the ground.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "crafts_daily_04_video2_s3_mid_f1",
+        "category": "tool_object",
+        "attribute": "headwear",
+        "value": "person wearing a cap",
+        "forbidden_terms": [
+          "cap",
+          "hat"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step03_mid_progress.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s3_mid_f2",
+        "category": "physical_state",
+        "attribute": "worker_posture",
+        "value": "person kneeling on ground",
+        "forbidden_terms": [
+          "kneeling",
+          "crouching"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step03_mid_progress.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s3_mid_f3",
+        "category": "spatial",
+        "attribute": "container_position",
+        "value": "empty pot on left side",
+        "forbidden_terms": [
+          "pot",
+          "bucket"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step03_mid_progress.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s3_mid_f4",
+        "category": "color",
+        "attribute": "shirt_color",
+        "value": "light green top",
+        "forbidden_terms": [
+          "green",
+          "lime"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step03_mid_progress.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact type of soil fertilizer or amendment being used inside the container."
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_04/video2/step03_target_complete.jpg",
+    "video_slot": "video2",
+    "step_idx": 3,
+    "step_label": "fill the tree into the pit",
+    "progress_stage": "target_complete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The workspace shows a person kneeling and working with a plant in soil clearly.",
+    "public_context": "A person working on an outdoor gardening task",
+    "minimal_caption": "A person handles a plant in the dirt outdoors.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "crafts_daily_04_video2_s3_tar_f1",
+        "category": "action_stage",
+        "attribute": "planting_progress",
+        "value": "tree placed in pit",
+        "forbidden_terms": [
+          "placed",
+          "pit"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step03_target_complete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s3_tar_f2",
+        "category": "tool_object",
+        "attribute": "plant_trunk",
+        "value": "upright woody stem",
+        "forbidden_terms": [
+          "trunk",
+          "stem"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step03_target_complete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s3_tar_f3",
+        "category": "spatial",
+        "attribute": "hand_position",
+        "value": "resting near trunk base",
+        "forbidden_terms": [
+          "hand",
+          "base"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step03_target_complete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s3_tar_f4",
+        "category": "physical_state",
+        "attribute": "soil_condition",
+        "value": "loose dug earth",
+        "forbidden_terms": [
+          "soil",
+          "earth"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step03_target_complete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact root ball wrapping material underneath the soil mound"
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_04/video2/step04_early_incomplete.jpg",
+    "video_slot": "video2",
+    "step_idx": 4,
+    "step_label": "fill the pit with some soil",
+    "progress_stage": "early_incomplete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The workspace and person handling the soil bag are clearly visible in daylight.",
+    "public_context": "A person handles a bag of planting material outdoors near a garden area.",
+    "minimal_caption": "A person holds a bag of soil near a planting site.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "crafts_daily_04_video2_s4_ear_f1",
+        "category": "tool_object",
+        "attribute": "bag_type",
+        "value": "plastic soil bag",
+        "forbidden_terms": [
+          "soil",
+          "bag",
+          "compost"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step04_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s4_ear_f2",
+        "category": "color",
+        "attribute": "shirt_color",
+        "value": "bright yellow green",
+        "forbidden_terms": [
+          "yellow",
+          "green",
+          "lime"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step04_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s4_ear_f3",
+        "category": "spatial",
+        "attribute": "cart_position",
+        "value": "green cart in background",
+        "forbidden_terms": [
+          "cart",
+          "background"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step04_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s4_ear_f4",
+        "category": "physical_state",
+        "attribute": "bag_handling",
+        "value": "holding bag over ground",
+        "forbidden_terms": [
+          "holding",
+          "bag"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step04_early_incomplete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact brand name and nutritional composition printed on the back side of the soil bag."
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_04/video2/step04_mid_progress.jpg",
+    "video_slot": "video2",
+    "step_idx": 4,
+    "step_label": "fill the pit with some soil",
+    "progress_stage": "mid_progress",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The workspace and the person handling material near the tree are clearly visible outdoors.",
+    "public_context": "A person handles material outdoors near vegetation and vehicles.",
+    "minimal_caption": "A person shovels material from a bag into an outdoor ground area.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "crafts_daily_04_video2_s4_mid_f1",
+        "category": "tool_object",
+        "attribute": "bag_type",
+        "value": "large white and purple bag",
+        "forbidden_terms": [
+          "bag",
+          "purple"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step04_mid_progress.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s4_mid_f2",
+        "category": "spatial",
+        "attribute": "cart_position",
+        "value": "green cart parked behind the hole",
+        "forbidden_terms": [
+          "cart",
+          "green"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step04_mid_progress.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s4_mid_f3",
+        "category": "action_stage",
+        "attribute": "shovel_action",
+        "value": "holding wooden handled tool",
+        "forbidden_terms": [
+          "shovel",
+          "wooden"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step04_mid_progress.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s4_mid_f4",
+        "category": "color",
+        "attribute": "shirt_color",
+        "value": "bright lime green shirt",
+        "forbidden_terms": [
+          "shirt",
+          "lime"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step04_mid_progress.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact ingredient percentages or guarantees printed on the back label of the bag."
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_04/video2/step04_target_complete.jpg",
+    "video_slot": "video2",
+    "step_idx": 4,
+    "step_label": "fill the pit with some soil",
+    "progress_stage": "target_complete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The outdoor gardening workspace, tree, person, and soil bag are clearly visible in daylight.",
+    "public_context": "Working with soil outdoors in a parking lot setting.",
+    "minimal_caption": "A person shovels material near a tree.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "crafts_daily_04_video2_s4_tar_f1",
+        "category": "action_stage",
+        "attribute": "shovel_position",
+        "value": "shovel blade embedded in earth",
+        "forbidden_terms": [
+          "shovel",
+          "embedded"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step04_target_complete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s4_tar_f2",
+        "category": "tool_object",
+        "attribute": "bag_type",
+        "value": "large white printed compost bag",
+        "forbidden_terms": [
+          "bag",
+          "compost"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step04_target_complete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s4_tar_f3",
+        "category": "spatial",
+        "attribute": "tree_placement",
+        "value": "young tree planted on right",
+        "forbidden_terms": [
+          "tree",
+          "right"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step04_target_complete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s4_tar_f4",
+        "category": "color",
+        "attribute": "shirt_color",
+        "value": "light green collared shirt",
+        "forbidden_terms": [
+          "green",
+          "shirt"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step04_target_complete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact printed brand name and weight specifications on the lower half of the compost bag."
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_04/video2/step05_early_incomplete.jpg",
+    "video_slot": "video2",
+    "step_idx": 5,
+    "step_label": "pour water to the tree",
+    "progress_stage": "early_incomplete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The planting area, tree base, hose, and surrounding soil are clearly visible.",
+    "public_context": "Watering soil around a planted tree outdoors.",
+    "minimal_caption": "A hose is watering the base of a newly planted tree.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "crafts_daily_04_video2_s5_ear_f1",
+        "category": "tool_object",
+        "attribute": "watering_hose_color",
+        "value": "vibrant green hose",
+        "forbidden_terms": [
+          "green",
+          "hose"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step05_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s5_ear_f2",
+        "category": "spatial",
+        "attribute": "hose_position",
+        "value": "curved across the grass",
+        "forbidden_terms": [
+          "grass",
+          "curved"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step05_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s5_ear_f3",
+        "category": "physical_state",
+        "attribute": "soil_moisture_state",
+        "value": "pooling water near base",
+        "forbidden_terms": [
+          "pooling",
+          "water"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step05_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s5_ear_f4",
+        "category": "action_stage",
+        "attribute": "watering_progress",
+        "value": "water soaking into dirt",
+        "forbidden_terms": [
+          "soaking",
+          "dirt"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step05_early_incomplete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact source connection and water spigot attached to the other end of the green hose are cropped out of frame."
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_04/video2/step05_mid_progress.jpg",
+    "video_slot": "video2",
+    "step_idx": 5,
+    "step_label": "pour water to the tree",
+    "progress_stage": "mid_progress",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The workspace around the tree trunk and watering area is clearly visible.",
+    "public_context": "Adding moisture to planted vegetation outdoors.",
+    "minimal_caption": "A hose is watering the soil around a newly planted tree trunk.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "crafts_daily_04_video2_s5_mid_f1",
+        "category": "tool_object",
+        "attribute": "watering_equipment",
+        "value": "green hose discharging water",
+        "forbidden_terms": [
+          "hose",
+          "green"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step05_mid_progress.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s5_mid_f2",
+        "category": "physical_state",
+        "attribute": "soil_condition",
+        "value": "muddy pooled water in trench",
+        "forbidden_terms": [
+          "water",
+          "muddy"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step05_mid_progress.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s5_mid_f3",
+        "category": "spatial",
+        "attribute": "tree_position",
+        "value": "vertical trunk on left side",
+        "forbidden_terms": [
+          "trunk",
+          "left"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step05_mid_progress.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s5_mid_f4",
+        "category": "color",
+        "attribute": "object_hue",
+        "value": "bright green watering tube",
+        "forbidden_terms": [
+          "green"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step05_mid_progress.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact water flow rate and nozzle type attached to the end of the green hose"
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_04/video2/step05_target_complete.jpg",
+    "video_slot": "video2",
+    "step_idx": 5,
+    "step_label": "pour water to the tree",
+    "progress_stage": "target_complete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The planting area, tree trunk, soil mound, and watering hose are clearly visible in the daylight shot.",
+    "public_context": "Watering a newly planted tree in the ground",
+    "minimal_caption": "Water is being poured onto the soil surrounding a planted tree.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "crafts_daily_04_video2_s5_tar_f1",
+        "category": "tool_object",
+        "attribute": "watering_hose_color",
+        "value": "green hose resting on soil",
+        "forbidden_terms": [
+          "green",
+          "hose"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step05_target_complete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s5_tar_f2",
+        "category": "physical_state",
+        "attribute": "soil_moisture_state",
+        "value": "pooling water around planting hole",
+        "forbidden_terms": [
+          "water",
+          "pooling"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step05_target_complete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s5_tar_f3",
+        "category": "spatial",
+        "attribute": "hose_position",
+        "value": "extending from right side into soil",
+        "forbidden_terms": [
+          "right",
+          "extending"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step05_target_complete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video2_s5_tar_f4",
+        "category": "action_stage",
+        "attribute": "irrigation_status",
+        "value": "actively pouring water into ground",
+        "forbidden_terms": [
+          "pouring",
+          "water"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video2/step05_target_complete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact source end of the hose connected to a water spigot or pump outside the frame"
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_04/video3/step01_early_incomplete.jpg",
+    "video_slot": "video3",
+    "step_idx": 1,
+    "step_label": "cover with some soil",
+    "progress_stage": "early_incomplete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The hands, sifter, and planting container are clearly visible on the metal workspace surface.",
+    "public_context": "Preparing a planting container by adding material from a sifter tool.",
+    "minimal_caption": "A person holds a sifter above a planting container on a workbench.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "crafts_daily_04_video3_s1_ear_f1",
+        "category": "action_stage",
+        "attribute": "process_state",
+        "value": "material being sifted into container",
+        "forbidden_terms": [
+          "sift",
+          "sifter"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step01_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s1_ear_f2",
+        "category": "tool_object",
+        "attribute": "container_type",
+        "value": "green square planting tray",
+        "forbidden_terms": [
+          "green",
+          "tray"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step01_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s1_ear_f3",
+        "category": "spatial",
+        "attribute": "sifter_position",
+        "value": "held directly above green tray",
+        "forbidden_terms": [
+          "above",
+          "tray"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step01_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s1_ear_f4",
+        "category": "color",
+        "attribute": "sifter_color",
+        "value": "beige round mesh sifter",
+        "forbidden_terms": [
+          "beige",
+          "sifter"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step01_early_incomplete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact texture and dampness level of the soil underneath the sifter mesh."
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_04/video3/step01_mid_progress.jpg",
+    "video_slot": "video3",
+    "step_idx": 1,
+    "step_label": "cover with some soil",
+    "progress_stage": "mid_progress",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The hands holding the sifter over the tray are clearly visible in the workspace.",
+    "public_context": "Handling soil with gardening equipment.",
+    "minimal_caption": "A person holds a sifter over a tray filled with soil.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "crafts_daily_04_video3_s1_mid_f1",
+        "category": "tool_object",
+        "attribute": "container_type",
+        "value": "round plastic sifter",
+        "forbidden_terms": [
+          "sifter",
+          "strainer"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step01_mid_progress.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s1_mid_f2",
+        "category": "color",
+        "attribute": "tray_color",
+        "value": "bright green",
+        "forbidden_terms": [
+          "green"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step01_mid_progress.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s1_mid_f3",
+        "category": "physical_state",
+        "attribute": "soil_distribution",
+        "value": "layer of dark soil inside sifter",
+        "forbidden_terms": [
+          "soil",
+          "dirt"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step01_mid_progress.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s1_mid_f4",
+        "category": "spatial",
+        "attribute": "object_placement",
+        "value": "sifter held directly above green tray",
+        "forbidden_terms": [
+          "above",
+          "over"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step01_mid_progress.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact type of seeds or contents buried underneath the soil layer inside the green tray."
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_04/video3/step01_target_complete.jpg",
+    "video_slot": "video3",
+    "step_idx": 1,
+    "step_label": "cover with some soil",
+    "progress_stage": "target_complete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The green planting tray filled with dark soil is clearly visible in the workspace.",
+    "public_context": "Adding material into a container for a gardening task.",
+    "minimal_caption": "A green tray filled with dark soil sits on a table.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "crafts_daily_04_video3_s1_tar_f1",
+        "category": "color",
+        "attribute": "container_color",
+        "value": "vibrant green tray",
+        "forbidden_terms": [
+          "green",
+          "tray"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step01_target_complete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s1_tar_f2",
+        "category": "physical_state",
+        "attribute": "soil_coverage",
+        "value": "filled with dark soil",
+        "forbidden_terms": [
+          "soil",
+          "filled"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step01_target_complete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s1_tar_f3",
+        "category": "tool_object",
+        "attribute": "background_storage",
+        "value": "large black container in background",
+        "forbidden_terms": [
+          "black",
+          "container"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step01_target_complete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s1_tar_f4",
+        "category": "spatial",
+        "attribute": "tray_position",
+        "value": "centered on the white table surface",
+        "forbidden_terms": [
+          "table",
+          "surface"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step01_target_complete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The brand label or drainage holes on the bottom of the green tray are cropped out of frame."
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_04/video3/step02_early_incomplete.jpg",
+    "video_slot": "video3",
+    "step_idx": 2,
+    "step_label": "dig some holes on the soil",
+    "progress_stage": "early_incomplete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The soil container and wooden tool are clearly visible and well-lit.",
+    "public_context": "preparing soil for planting by making indentations",
+    "minimal_caption": "A wooden stick creates indentations in soil.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "crafts_daily_04_video3_s2_ear_f1",
+        "category": "tool_object",
+        "attribute": "tool_type",
+        "value": "wooden stick with horizontal ridges",
+        "forbidden_terms": [
+          "wooden",
+          "stick",
+          "ridges"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step02_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s2_ear_f2",
+        "category": "physical_state",
+        "attribute": "soil_texture",
+        "value": "dark coarse soil surface",
+        "forbidden_terms": [
+          "dark",
+          "soil",
+          "coarse"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step02_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s2_ear_f3",
+        "category": "spatial",
+        "attribute": "tool_position",
+        "value": "inserted into hole in soil",
+        "forbidden_terms": [
+          "inserted",
+          "hole"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step02_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s2_ear_f4",
+        "category": "action_stage",
+        "attribute": "process_stage",
+        "value": "creating impressions in soil",
+        "forbidden_terms": [
+          "impressions",
+          "soil"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step02_early_incomplete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact depth of the holes and the full extent of the container are cropped out of frame."
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_04/video3/step02_mid_progress.jpg",
+    "video_slot": "video3",
+    "step_idx": 2,
+    "step_label": "dig some holes on the soil",
+    "progress_stage": "mid_progress",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The planting tray filled with soil and the tool being used are clearly visible in the workspace.",
+    "public_context": "Preparing a container for planting by making indentations in the growing medium.",
+    "minimal_caption": "A tool is used to make holes in soil inside a container.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "crafts_daily_04_video3_s2_mid_f1",
+        "category": "tool_object",
+        "attribute": "dibber_tool_position",
+        "value": "wooden dibber inserted into soil",
+        "forbidden_terms": [
+          "dibber",
+          "wooden"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step02_mid_progress.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s2_mid_f2",
+        "category": "color",
+        "attribute": "tray_color",
+        "value": "bright green rectangular tray",
+        "forbidden_terms": [
+          "green",
+          "bright"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step02_mid_progress.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s2_mid_f3",
+        "category": "action_stage",
+        "attribute": "hole_making_progress",
+        "value": "several depressions formed in soil",
+        "forbidden_terms": [
+          "depressions",
+          "formed"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step02_mid_progress.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s2_mid_f4",
+        "category": "spatial",
+        "attribute": "spilled_soil_location",
+        "value": "loose soil scattered on metal table",
+        "forbidden_terms": [
+          "scattered",
+          "metal table"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step02_mid_progress.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The complete shape and markings on the other side of the planting tool handle are cropped out of frame."
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_04/video3/step02_target_complete.jpg",
+    "video_slot": "video3",
+    "step_idx": 2,
+    "step_label": "dig some holes on the soil",
+    "progress_stage": "target_complete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The green tray filled with soil and the gardening tool are clearly visible on the workspace.",
+    "public_context": "Working with planting medium in a tray for gardening.",
+    "minimal_caption": "A tool is used to make indentations in soil inside a tray.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "crafts_daily_04_video3_s2_tar_f1",
+        "category": "tool_object",
+        "attribute": "dibber_position",
+        "value": "inserted vertically into the soil tray",
+        "forbidden_terms": [
+          "dibber",
+          "inserted"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step02_target_complete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s2_tar_f2",
+        "category": "action_stage",
+        "attribute": "hole_formation",
+        "value": "multiple depressions pressed into the surface",
+        "forbidden_terms": [
+          "depressions",
+          "holes"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step02_target_complete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s2_tar_f3",
+        "category": "color",
+        "attribute": "tray_color",
+        "value": "bright green rectangular container",
+        "forbidden_terms": [
+          "green",
+          "container"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step02_target_complete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s2_tar_f4",
+        "category": "spatial",
+        "attribute": "spill_location",
+        "value": "scattered loose dirt on the metal table surface",
+        "forbidden_terms": [
+          "dirt",
+          "table"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step02_target_complete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The specific manufacturer markings and scale measurements printed on the side of the wooden dibber handle."
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_04/video3/step03_early_incomplete.jpg",
+    "video_slot": "video3",
+    "step_idx": 3,
+    "step_label": "sow on the soil",
+    "progress_stage": "early_incomplete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The hands and soil container are clearly visible from an overhead angle.",
+    "public_context": "Placing items into a soil container for planting",
+    "minimal_caption": "Hands holding small items above a container filled with dark material.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "crafts_daily_04_video3_s3_ear_f1",
+        "category": "tool_object",
+        "attribute": "container_color",
+        "value": "bright green plastic tray",
+        "forbidden_terms": [
+          "green",
+          "plastic",
+          "tray"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step03_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s3_ear_f2",
+        "category": "physical_state",
+        "attribute": "soil_surface_state",
+        "value": "loose dark soil with small indentations",
+        "forbidden_terms": [
+          "soil",
+          "indentations",
+          "holes"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step03_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s3_ear_f3",
+        "category": "action_stage",
+        "attribute": "sowing_process",
+        "value": "holding small particles above tray",
+        "forbidden_terms": [
+          "holding",
+          "particles",
+          "seeds"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step03_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s3_ear_f4",
+        "category": "spatial",
+        "attribute": "hand_position",
+        "value": "one hand open palm up with small items",
+        "forbidden_terms": [
+          "palm",
+          "open",
+          "hand"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step03_early_incomplete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact type and branding printed on the underside of the green container base."
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_04/video3/step03_mid_progress.jpg",
+    "video_slot": "video3",
+    "step_idx": 3,
+    "step_label": "sow on the soil",
+    "progress_stage": "mid_progress",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The hands, container, and planting medium are clearly visible in the workspace.",
+    "public_context": "Placing seeds into pre-made holes in a container filled with planting medium.",
+    "minimal_caption": "Hands dropping items into holes in a soil-filled tray.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "crafts_daily_04_video3_s3_mid_f1",
+        "category": "color",
+        "attribute": "container_color",
+        "value": "bright green plastic tray",
+        "forbidden_terms": [
+          "green",
+          "tray"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step03_mid_progress.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s3_mid_f2",
+        "category": "physical_state",
+        "attribute": "soil_surface",
+        "value": "dark soil with multiple spaced indentations",
+        "forbidden_terms": [
+          "soil",
+          "indentations"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step03_mid_progress.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s3_mid_f3",
+        "category": "action_stage",
+        "attribute": "hand_action",
+        "value": "fingers pinching and releasing items over holes",
+        "forbidden_terms": [
+          "pinching",
+          "releasing"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step03_mid_progress.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s3_mid_f4",
+        "category": "tool_object",
+        "attribute": "background_tool",
+        "value": "wooden tapered dibber tool on upper left",
+        "forbidden_terms": [
+          "dibber",
+          "wooden"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step03_mid_progress.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact type and count of seeds held inside the palm of the lower hand."
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_04/video3/step03_target_complete.jpg",
+    "video_slot": "video3",
+    "step_idx": 3,
+    "step_label": "sow on the soil",
+    "progress_stage": "target_complete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The hands and items are clearly visible in close-up.",
+    "public_context": "Handling small objects during a planting task.",
+    "minimal_caption": "Hands holding small items above a surface.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "crafts_daily_04_video3_s3_tar_f1",
+        "category": "color",
+        "attribute": "seed_color",
+        "value": "light brown or beige",
+        "forbidden_terms": [
+          "brown",
+          "beige"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step03_target_complete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s3_tar_f2",
+        "category": "count",
+        "attribute": "visible_item_count",
+        "value": "approximately ten items",
+        "forbidden_terms": [
+          "ten",
+          "count"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step03_target_complete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s3_tar_f3",
+        "category": "spatial",
+        "attribute": "hand_placement",
+        "value": "open palm supporting items",
+        "forbidden_terms": [
+          "palm",
+          "supporting"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step03_target_complete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s3_tar_f4",
+        "category": "physical_state",
+        "attribute": "fingers_action",
+        "value": "pinching a single item",
+        "forbidden_terms": [
+          "pinching",
+          "single"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step03_target_complete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact type of seed packet or container being used is cropped out of frame."
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_04/video3/step05_early_incomplete.jpg",
+    "video_slot": "video3",
+    "step_idx": 5,
+    "step_label": "prepare the soil carefully",
+    "progress_stage": "early_incomplete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The workspace containing the container and tool is clearly visible.",
+    "public_context": "preparing soil in a container for planting",
+    "minimal_caption": "A person uses a wooden tool to press soil in a container.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "crafts_daily_04_video3_s5_ear_f1",
+        "category": "tool_object",
+        "attribute": "press_tool_material",
+        "value": "light colored wooden handle and flat base",
+        "forbidden_terms": [
+          "wooden",
+          "wood"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step05_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s5_ear_f2",
+        "category": "color",
+        "attribute": "container_color",
+        "value": "bright green plastic tray",
+        "forbidden_terms": [
+          "green"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step05_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s5_ear_f3",
+        "category": "physical_state",
+        "attribute": "soil_surface_texture",
+        "value": "dark compressed soil blocks",
+        "forbidden_terms": [
+          "compressed",
+          "blocks"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step05_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s5_ear_f4",
+        "category": "spatial",
+        "attribute": "hand_position",
+        "value": "grip holding vertical handle",
+        "forbidden_terms": [
+          "handle"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step05_early_incomplete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "Any engraved branding or text on the bottom face of the wooden press block is cropped out or occluded from this angle."
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_04/video3/step05_mid_progress.jpg",
+    "video_slot": "video3",
+    "step_idx": 5,
+    "step_label": "prepare the soil carefully",
+    "progress_stage": "mid_progress",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The workspace, container, soil, and handheld wooden tool are clearly visible.",
+    "public_context": "Preparing soil in a container for planting.",
+    "minimal_caption": "A person uses a wooden tool to tamp soil inside a container.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "crafts_daily_04_video3_s5_mid_f1",
+        "category": "tool_object",
+        "attribute": "tamp_tool_material",
+        "value": "light wood hand tamper",
+        "forbidden_terms": [
+          "wood",
+          "tamper",
+          "wooden"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step05_mid_progress.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s5_mid_f2",
+        "category": "color",
+        "attribute": "container_color",
+        "value": "bright green plastic tray",
+        "forbidden_terms": [
+          "green",
+          "plastic"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step05_mid_progress.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s5_mid_f3",
+        "category": "physical_state",
+        "attribute": "soil_condition",
+        "value": "dark compressed soil surface",
+        "forbidden_terms": [
+          "soil",
+          "compressed"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step05_mid_progress.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s5_mid_f4",
+        "category": "spatial",
+        "attribute": "hand_position",
+        "value": "fingers holding vertical handle",
+        "forbidden_terms": [
+          "handle",
+          "vertical"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step05_mid_progress.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact texture and brand markings on the bottom underside of the green container are out of frame."
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_04/video3/step05_target_complete.jpg",
+    "video_slot": "video3",
+    "step_idx": 5,
+    "step_label": "prepare the soil carefully",
+    "progress_stage": "target_complete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The planting tray and soil tool are clearly visible on the workspace.",
+    "public_context": "Working with planting soil in a tray using a hand tool.",
+    "minimal_caption": "A wooden tamper is placed on soil inside a green tray.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "crafts_daily_04_video3_s5_tar_f1",
+        "category": "tool_object",
+        "attribute": "tamper_material",
+        "value": "light wood",
+        "forbidden_terms": [
+          "wood",
+          "wooden"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step05_target_complete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s5_tar_f2",
+        "category": "spatial",
+        "attribute": "tamper_position",
+        "value": "resting on soil surface",
+        "forbidden_terms": [
+          "surface",
+          "resting"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step05_target_complete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s5_tar_f3",
+        "category": "color",
+        "attribute": "tray_color",
+        "value": "bright green",
+        "forbidden_terms": [
+          "green"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step05_target_complete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s5_tar_f4",
+        "category": "physical_state",
+        "attribute": "soil_preparation",
+        "value": "pressed flat in sections",
+        "forbidden_terms": [
+          "flat",
+          "pressed"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step05_target_complete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact brand stamp or text on the top face of the wooden tamper is illegible due to resolution and angle."
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_04/video3/step06_early_incomplete.jpg",
+    "video_slot": "video3",
+    "step_idx": 6,
+    "step_label": "water and fertilize the seeds",
+    "progress_stage": "early_incomplete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The tray filled with soil and the surrounding gravel ground are clearly visible from an overhead angle.",
+    "public_context": "Preparing a planting container outdoors.",
+    "minimal_caption": "A rectangular planting tray rests on a gravel surface.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "crafts_daily_04_video3_s6_ear_f1",
+        "category": "color",
+        "attribute": "container_color",
+        "value": "bright green rectangular tray",
+        "forbidden_terms": [
+          "green",
+          "lime"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step06_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s6_ear_f2",
+        "category": "tool_object",
+        "attribute": "surface_background",
+        "value": "small grey gravel stones",
+        "forbidden_terms": [
+          "gravel",
+          "stones",
+          "pebbles"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step06_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s6_ear_f3",
+        "category": "physical_state",
+        "attribute": "soil_moisture",
+        "value": "dark moist soil surface",
+        "forbidden_terms": [
+          "moist",
+          "wet",
+          "dark"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step06_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s6_ear_f4",
+        "category": "spatial",
+        "attribute": "tray_orientation",
+        "value": "angled diagonally on gravel",
+        "forbidden_terms": [
+          "diagonal",
+          "angled"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step06_early_incomplete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact type of fertilizer or watering implement being used above the frame is cropped out."
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_04/video3/step06_mid_progress.jpg",
+    "video_slot": "video3",
+    "step_idx": 6,
+    "step_label": "water and fertilize the seeds",
+    "progress_stage": "mid_progress",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The workspace containing the container and surrounding stones is clearly visible and well-lit.",
+    "public_context": "Performing a gardening activity involving a tray and ground materials.",
+    "minimal_caption": "A green tray rests on a bed of small stones.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "crafts_daily_04_video3_s6_mid_f1",
+        "category": "color",
+        "attribute": "container_color",
+        "value": "vibrant green rectangular tray",
+        "forbidden_terms": [
+          "green",
+          "tray"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step06_mid_progress.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s6_mid_f2",
+        "category": "spatial",
+        "attribute": "container_placement",
+        "value": "positioned on a bed of stones",
+        "forbidden_terms": [
+          "stones",
+          "bed"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step06_mid_progress.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s6_mid_f3",
+        "category": "tool_object",
+        "attribute": "ground_surface",
+        "value": "numerous small pebbles surrounding container",
+        "forbidden_terms": [
+          "pebbles",
+          "stones"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step06_mid_progress.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s6_mid_f4",
+        "category": "action_stage",
+        "attribute": "process_state",
+        "value": "water droplets or spray actively falling",
+        "forbidden_terms": [
+          "water",
+          "spraying"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step06_mid_progress.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact type of soil or substrate inside the green tray is obscured from this angle."
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_04/video3/step06_target_complete.jpg",
+    "video_slot": "video3",
+    "step_idx": 6,
+    "step_label": "water and fertilize the seeds",
+    "progress_stage": "target_complete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The planting tray and surrounding gravel are clearly visible from an overhead angle.",
+    "public_context": "Watering and treating planted seeds in a container",
+    "minimal_caption": "A rectangular container filled with dark material rests on a bed of small stones.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "crafts_daily_04_video3_s6_tar_f1",
+        "category": "tool_object",
+        "attribute": "container_type",
+        "value": "bright green rectangular planting tray",
+        "forbidden_terms": [
+          "green",
+          "tray",
+          "container"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step06_target_complete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s6_tar_f2",
+        "category": "spatial",
+        "attribute": "surrounding_surface",
+        "value": "bed of loose gravel stones",
+        "forbidden_terms": [
+          "gravel",
+          "stones"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step06_target_complete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s6_tar_f3",
+        "category": "physical_state",
+        "attribute": "soil_moisture",
+        "value": "damp and dark surface appearance",
+        "forbidden_terms": [
+          "damp",
+          "moist",
+          "wet"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step06_target_complete.jpg"
+      },
+      {
+        "fact_id": "crafts_daily_04_video3_s6_tar_f4",
+        "category": "action_stage",
+        "attribute": "watering_action",
+        "value": "fine spray mist falling over soil",
+        "forbidden_terms": [
+          "spray",
+          "mist",
+          "watering"
+        ],
+        "frame_rel": "data/frames/crafts_daily_04/video3/step06_target_complete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The underside of the container and any drainage holes on the bottom."
+  }
+]

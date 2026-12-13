@@ -1,0 +1,162 @@
+{
+  "timestamp_utc": "2026-11-29T17:04:34.763624+00:00",
+  "audited_n": 15,
+  "pass_count": 1,
+  "warn_count": 8,
+  "fail_count": 6,
+  "pass_rate": 0.0667,
+  "high_shortcut_risk_count": 10,
+  "cost_usd": 0.0,
+  "findings": [
+    {
+      "question_id": "culinary_04_cmcabs_112",
+      "task_type": "CMC-ABS",
+      "subtask": "visual_unanswerable_abstention",
+      "verdict": "WARN",
+      "shortcut_risk": "high",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The 'cannot be determined' option is solvable zero-shot: exact internal pan temperature is never readable from any ordinary cooking photo, so a model can pick B without ever retrieving the Day 114 memory, and B is also the longest, most meta/epistemic choice—a classic abstention tell. Visual grounding itself is sound (no thermometer or readout in the Tarla Dalal frame), but the item tests generic physical常识 rather than memory; consider asking for a visually recoverable detail instead."
+    },
+    {
+      "question_id": "culinary_04_cmcabs_108",
+      "task_type": "CMC-ABS",
+      "subtask": "visual_unanswerable_abstention",
+      "verdict": "WARN",
+      "shortcut_risk": "medium",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The abstention gold is defensible (brand/nutrition text is genuinely illegible), but the three distractors are not parallel to the question: they name product types and panel colors rather than brand names, and option A's 'blue-and-white' descriptor matches the visibly blue/white label, creating a salient lure that lets a model partially pattern-match without memory. The stem also presupposes readable printed nutrition info, mildly biasing against the correct 'cannot be determined' choice."
+    },
+    {
+      "question_id": "culinary_04_cmcabs_102",
+      "task_type": "CMC-ABS",
+      "subtask": "visual_unanswerable_abstention",
+      "verdict": "WARN",
+      "shortcut_risk": "high",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The exact internal temperature is genuinely unobservable (no thermometer/readout), so B is visually correct; however the item is solvable zero-shot via a strong linguistic shortcut—'exact internal temperature in degrees Celsius' of pan contents is inherently non-visual, and B is the only abstention option, letting models answer without any memory retrieval. Additionally the stock Tarla Dalal cooking-show frame clashes with the fabricated personal 'Day 114 overshoot upload' narrative, weakening grounding authenticity."
+    },
+    {
+      "question_id": "culinary_04_dvu_057",
+      "task_type": "DVU",
+      "subtask": "proactive_interference_latest",
+      "verdict": "FAIL",
+      "shortcut_risk": "high",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": false,
+      "critique": "The stem's 'baked dish'/'setup photo' framing plus three implausible distractors lets B be picked zero-shot without any memory of the retirement event, and option A ('round black pot...holding the sauced penne') matches neither attached image (Image #1 is a stainless pot receiving poured milk), so the declared counterfactual gold A is visually ungrounded and the referenced step05 swap asset is absent. The original B is correctly grounded in Image #2's rectangular clear glass handled baking dish, but the broken flip and linguistic shortcut invalidate the item."
+    },
+    {
+      "question_id": "culinary_04_dvu_056",
+      "task_type": "DVU",
+      "subtask": "retroactive_interference_past",
+      "verdict": "FAIL",
+      "shortcut_risk": "high",
+      "visual_grounding_valid": false,
+      "cf_flip_valid": false,
+      "critique": "The attached images do not match the claimed gold or the counterfactual metadata: Image #1 (step02) is the shallow long-handled stainless skillet described by B, yet the CF's original_image_rel points to step03_mid_progress.jpg, which actually shows a deep two-loop-handle stockpot (matching distractor A), and no supplied image contains the aluminum foil pan on an oven rack that D/counterfactual_gold asserts. Thus the gold is ungrounded against the referenced frame, the swap flip is invalid, and the 'on the burner' phrasing lets a solver eliminate D zero-shot while the visible skillet trivially yields B without any memory."
+    },
+    {
+      "question_id": "culinary_04_dvu_068",
+      "task_type": "DVU",
+      "subtask": "retroactive_interference_past",
+      "verdict": "WARN",
+      "shortcut_risk": "medium",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The question asks about the 'original June baseline' but only two images are provided (step02_early_incomplete.jpg and step03_mid_progress.jpg), neither explicitly labeled as the Session 11 June baseline. Image #1 shows a stainless steel skillet matching option B, but without clear temporal labeling linking it to the retired June photo versus the September replacement, the memory retrieval task is ambiguous—solvers could guess based on visual inspection alone rather than recalling which specific upload was retired."
+    },
+    {
+      "question_id": "culinary_04_esb_040",
+      "task_type": "ESB",
+      "subtask": "cross_session_rule_binding",
+      "verdict": "WARN",
+      "shortcut_risk": "medium",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The spatial answer (measuring cup with shredded cheese sits behind the pot) is visually correct but fully solvable from the single attached image, so the Day 7 silicone-spatula rule and cross-session dialogue are decorative rather than necessary; the gold rationale's appeal to that rule is a non-sequitur for a positional question. Distractors are also weak since 'directly in front' is occluded by the pot and far-left/right are plainly empty burner space."
+    },
+    {
+      "question_id": "culinary_04_esb_047",
+      "task_type": "ESB",
+      "subtask": "cross_session_rule_binding",
+      "verdict": "WARN",
+      "shortcut_risk": "medium",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The image clearly shows a polished stainless steel pan with a long riveted handle on the front coil burner, so gold B is visually accurate; however, the elaborate glaze-rule cross-session binding is pure decorative misdirection since the question reduces to single-image object recognition solvable zero-shot without any memory. The filename 'step02_early_incomplete.jpg' also mismatches the recipe_202 baseline framing, hinting at asset reuse from the recipe_106 early-stage shot."
+    },
+    {
+      "question_id": "culinary_04_esb_027",
+      "task_type": "ESB",
+      "subtask": "cross_session_rule_binding",
+      "verdict": "FAIL",
+      "shortcut_risk": "high",
+      "visual_grounding_valid": false,
+      "cf_flip_valid": false,
+      "critique": "The claimed gold (B) is visually and logically invalid: riveted side handles do not establish that a pot is uncoated—rivets are standard on nonstick cookware too—so the stated reasoning chain from 'exposed rivets' to 'trigger condition not met' is a non-sequitur. Option A ('dark interior is a slick factory-applied nonstick coating') is at least as visually plausible given the dark pot interior visible in Image #1, creating genuine answer ambiguity; additionally, option D describes a glass baking dish that cannot physically sit on an electric coil burner, making the counterfactual scenario incoherent."
+    },
+    {
+      "question_id": "culinary_04_evicf_094",
+      "task_type": "EVI-CF",
+      "subtask": "experiential_threshold_transfer",
+      "verdict": "FAIL",
+      "shortcut_risk": "high",
+      "visual_grounding_valid": false,
+      "cf_flip_valid": false,
+      "critique": "The two reference photos are near-identical wide shots of the host at the same pan (no discernible progress difference), yet labeled 'overshot' vs 'exact sweet spot', and the probe is a different close-up camera angle with no comparable visual state—so the threshold verdict cannot be grounded visually. The CF also relabels the identical Session-13 frame from 'overshot' to 'ideal' while keeping the probe fixed, which cannot deterministically flip A->C; plus Session 13 references recipe_106 while Session 15 references recipe_202, breaking cross-session comparability."
+    },
+    {
+      "question_id": "culinary_04_evicf_089",
+      "task_type": "EVI-CF",
+      "subtask": "experiential_threshold_transfer",
+      "verdict": "FAIL",
+      "shortcut_risk": "high",
+      "visual_grounding_valid": false,
+      "cf_flip_valid": false,
+      "critique": "The unseen probe (Image #3: hand over a pot of plain boiling water, no pasta) is visually earlier than BOTH the Session-7 'sweet spot' (salt being poured) and the Session-9 'overshoot' (pasta added), so it cannot match the ideal — gold D is wrong and A is correct even in the original. The CF only relabels text while keeping identical images and an unchanged probe, so its claimed D->A flip is spurious (the true verdict is A in both branches); additionally the 'avoid refined sugar' rule clashes with the visible salt/sugar pour, adding ambiguity."
+    },
+    {
+      "question_id": "culinary_04_evicf_077",
+      "task_type": "EVI-CF",
+      "subtask": "experiential_threshold_transfer",
+      "verdict": "FAIL",
+      "shortcut_risk": "high",
+      "visual_grounding_valid": false,
+      "cf_flip_valid": false,
+      "critique": "The unseen probe (Image #3: hand over steaming water, no pasta yet) is visually near-identical to the Session 7 'sweet spot' frame (Image #1: pouring salt into boiling water), so gold D rests on a spurious match between two pre-pasta stages rather than any coherent doneness threshold; meanwhile the Session 9 'overshoot' frame (Image #2) merely shows raw penne being added, which by world prior is an early stage, not an overshot one. The CF also relabels that same raw-pasta-add frame as the 'exact ideal sweet spot' while calling the earlier salt/water frame 'too early,' an incoherent polarity flip that contradicts the actual cooking sequence and lets a model answer from generic priors or frame-similarity alone."
+    },
+    {
+      "question_id": "culinary_04_ver_024",
+      "task_type": "VER",
+      "subtask": "detail_recall",
+      "verdict": "WARN",
+      "shortcut_risk": "high",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The gold is visually accurate (thick dark-red tomato puree pooled beside diced vegetables), but the item is largely solvable without memory: a can-poured thick liquid in a sauté pan is overwhelmingly tomato-based, and distractors (grass-green, milky-white, thin pale-gold) are culinarily implausible, so 'thick' plus cooking priors alone isolate B. Minor metadata mismatch also noted: filename step03_early_incomplete.jpg vs. dialogue's 'step 4 benchmark' framing."
+    },
+    {
+      "question_id": "culinary_04_ver_003",
+      "task_type": "VER",
+      "subtask": "detail_recall",
+      "verdict": "WARN",
+      "shortcut_risk": "high",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The image does show a rolling boil (C is visually accurate), but the question is solvable zero-shot: 'before any pasta went in' plus the dialogue's explicit 'overshot/went too far' framing makes vigorous boiling the only plausible answer, while A/B/D are all pre-boil states that no memory of this specific photo is needed to reject. Additionally the filename 'step01_target_complete.jpg' contradicts the dialogue labeling this as an overshoot upper-boundary rather than the target."
+    },
+    {
+      "question_id": "culinary_04_ver_010",
+      "task_type": "VER",
+      "subtask": "detail_recall",
+      "verdict": "PASS",
+      "shortcut_risk": "low",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The image unambiguously shows a disposable aluminum foil pan with crimped/fluted sides on the oven rack, matching gold B; distractors (glass, ceramic, cast-iron) are all clearly contradicted and no linguistic shortcut or world-prior path exists since vessel type is arbitrary. Minor note: 'crimped' vs 'fluted' wording overlaps slightly between B and C, but material (aluminum vs white ceramic) fully disambiguates."
+    }
+  ]
+}

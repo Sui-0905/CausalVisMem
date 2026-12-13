@@ -1,0 +1,282 @@
+[
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video3/step01_early_incomplete.jpg",
+    "step_idx": 1,
+    "step_label": "cut the old chain",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 34.9,
+    "blur_var": 112.4
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video3/step01_mid_progress.jpg",
+    "step_idx": 1,
+    "step_label": "cut the old chain",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 37.0,
+    "blur_var": 129.1
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video3/step01_target_complete.jpg",
+    "step_idx": 1,
+    "step_label": "cut the old chain",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 39.1,
+    "blur_var": 121.8
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video3/step02_early_incomplete.jpg",
+    "step_idx": 2,
+    "step_label": "take old chain away",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 42.45,
+    "blur_var": 580.1
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video3/step02_mid_progress.jpg",
+    "step_idx": 2,
+    "step_label": "take old chain away",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 43.5,
+    "blur_var": 494.8
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video3/step02_target_complete.jpg",
+    "step_idx": 2,
+    "step_label": "take old chain away",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 44.55,
+    "blur_var": 414.3
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video3/step03_early_incomplete.jpg",
+    "step_idx": 3,
+    "step_label": "install the new chain",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 53.1,
+    "blur_var": 724.2
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video3/step03_mid_progress.jpg",
+    "step_idx": 3,
+    "step_label": "install the new chain",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 58.0,
+    "blur_var": 683.1
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video3/step03_target_complete.jpg",
+    "step_idx": 3,
+    "step_label": "install the new chain",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 62.9,
+    "blur_var": 489.7
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video3/step04_early_incomplete.jpg",
+    "step_idx": 4,
+    "step_label": "link the new chain",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 70.2,
+    "blur_var": 258.0
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video3/step04_mid_progress.jpg",
+    "step_idx": 4,
+    "step_label": "link the new chain",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 80.0,
+    "blur_var": 390.0
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video3/step04_target_complete.jpg",
+    "step_idx": 4,
+    "step_label": "link the new chain",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 89.8,
+    "blur_var": 440.7
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video3/step05_early_incomplete.jpg",
+    "step_idx": 5,
+    "step_label": "link the new chain",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 96.6,
+    "blur_var": 217.4
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video3/step05_mid_progress.jpg",
+    "step_idx": 5,
+    "step_label": "link the new chain",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 98.0,
+    "blur_var": 287.8
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video3/step05_target_complete.jpg",
+    "step_idx": 5,
+    "step_label": "link the new chain",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 99.4,
+    "blur_var": 295.9
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video3/step06_early_incomplete.jpg",
+    "step_idx": 6,
+    "step_label": "ajust the chain length",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 108.8,
+    "blur_var": 204.3
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video3/step06_mid_progress.jpg",
+    "step_idx": 6,
+    "step_label": "ajust the chain length",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 113.0,
+    "blur_var": 257.4
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video3/step06_target_complete.jpg",
+    "step_idx": 6,
+    "step_label": "ajust the chain length",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 117.2,
+    "blur_var": 252.9
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video3/step07_early_incomplete.jpg",
+    "step_idx": 7,
+    "step_label": "link the new chain",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 129.7,
+    "blur_var": 71.7
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video3/step07_mid_progress.jpg",
+    "step_idx": 7,
+    "step_label": "link the new chain",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 136.0,
+    "blur_var": 111.6
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video3/step07_target_complete.jpg",
+    "step_idx": 7,
+    "step_label": "link the new chain",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 142.3,
+    "blur_var": 131.1
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_04\\video3\\step01_early_probe.jpg",
+    "step_idx": 1,
+    "step_label": "cut the old chain",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 35.44,
+    "blur_var": 98.8
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_04\\video3\\step01_target_probe.jpg",
+    "step_idx": 1,
+    "step_label": "cut the old chain",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 38.56,
+    "blur_var": 123.1
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_04\\video3\\step02_early_probe.jpg",
+    "step_idx": 2,
+    "step_label": "take old chain away",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 42.72,
+    "blur_var": 533.0
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_04\\video3\\step02_target_probe.jpg",
+    "step_idx": 2,
+    "step_label": "take old chain away",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 44.28,
+    "blur_var": 435.5
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_04\\video3\\step03_early_probe.jpg",
+    "step_idx": 3,
+    "step_label": "install the new chain",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 54.36,
+    "blur_var": 751.0
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_04\\video3\\step03_target_probe.jpg",
+    "step_idx": 3,
+    "step_label": "install the new chain",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 61.64,
+    "blur_var": 489.9
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_04\\video3\\step04_early_probe.jpg",
+    "step_idx": 4,
+    "step_label": "link the new chain",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 72.72,
+    "blur_var": 234.0
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_04\\video3\\step04_target_probe.jpg",
+    "step_idx": 4,
+    "step_label": "link the new chain",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 87.28,
+    "blur_var": 361.5
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_04\\video3\\step05_early_probe.jpg",
+    "step_idx": 5,
+    "step_label": "link the new chain",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 96.96,
+    "blur_var": 232.6
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_04\\video3\\step05_target_probe.jpg",
+    "step_idx": 5,
+    "step_label": "link the new chain",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 99.04,
+    "blur_var": 292.7
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_04\\video3\\step06_early_probe.jpg",
+    "step_idx": 6,
+    "step_label": "ajust the chain length",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 109.88,
+    "blur_var": 216.0
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_04\\video3\\step06_target_probe.jpg",
+    "step_idx": 6,
+    "step_label": "ajust the chain length",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 116.12,
+    "blur_var": 255.3
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_04\\video3\\step07_early_probe.jpg",
+    "step_idx": 7,
+    "step_label": "link the new chain",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 131.32,
+    "blur_var": 98.5
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_04\\video3\\step07_target_probe.jpg",
+    "step_idx": 7,
+    "step_label": "link the new chain",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 140.68,
+    "blur_var": 112.1
+  }
+]

@@ -1,0 +1,2885 @@
+[
+  {
+    "question_id": "repair_assembly_01_ver_002",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "action_stage",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      1
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 1 baseline photo from 2025-03-01, which assembly stage is shown for the office-chair project?",
+    "choices": {
+      "A": "Fitting small parts onto the central hub of the base",
+      "B": "Pressing caster wheels into the outer tips of the base",
+      "C": "Bolting the seat plate onto the top of the column",
+      "D": "Inserting the pneumatic gas cylinder into the hole of the seat mechanism"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The photo shows the chrome five-star base lying upside down while the person fits small components onto its central hub by hand.",
+    "atomic_nuggets": [
+      "Hands are working at the central hub of the inverted chrome star base",
+      "No casters or gas cylinder are installed yet; loose screws lie on the floor nearby"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.4091,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_ver_006",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "spatial",
+    "difficulty": "hard",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      5
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video2/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 5 baseline photo of the flipped-over laptop, where is the long recessed bay holding the slim removable power cell located on the underside shell?",
+    "choices": {
+      "A": "Recessed along the top edge of the underside shell",
+      "B": "Recessed along the bottom edge of the underside shell",
+      "C": "Recessed along the left side of the underside shell",
+      "D": "Recessed in the center of the underside shell"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The recessed bay for the removable power cell sits along the top edge of the laptop's underside.",
+    "atomic_nuggets": [
+      "Removable power cell bay is recessed at the top edge of the underside",
+      "Bay runs horizontally across the upper portion of the base shell"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.7143,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_ver_008",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "color",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      6
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video1/step04_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 6 photo from your AssembleOfficeChair exploration, what material and color is the box-shaped support block that the seat assembly rests on?",
+    "choices": {
+      "A": "A white plastic storage crate with molded handles",
+      "B": "A brown cardboard box with taped seams",
+      "C": "A gray metal toolbox with a hinged lid",
+      "D": "A natural wood crate with slatted sides"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The seat assembly rests on a brown cardboard box.",
+    "atomic_nuggets": [
+      "The seat support block is made of cardboard, not wood, metal, or plastic",
+      "The support box is brown in color"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3333,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_ver_009",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "spatial",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      7
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video2/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 7 practice photo from 2025-04-27, where are the operator's bare digits positioned relative to the inverted laptop chassis?",
+    "choices": {
+      "A": "Gripping the outer perimeter edges of the chassis",
+      "B": "Resting flat across the central regulatory label area",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "Inserted into the open optical drive bay slot"
+    },
+    "correct_choice": "A",
+    "gold_answer": "Both bare hands are placed at the outer side edges of the upside-down laptop chassis rather than over its center or inside the drive bay.",
+    "atomic_nuggets": [
+      "Left palm and fingers brace the left outer edge of the inverted chassis",
+      "Right hand contacts the right-side edge region, not the central label panel"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2941,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 3,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_ver_010",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "tool_object",
+    "difficulty": "easy",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      8
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video1/step04_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 8 practice-run photo saved as your approved visual benchmark for the AssembleOfficeChair project, what support surface is holding the chair seat while you connect the base components?",
+    "choices": {
+      "A": "A wooden workbench with a padded protective mat",
+      "B": "A cardboard box supporting the seat from below",
+      "C": "A plastic storage crate with a foam insert",
+      "D": "A metal rolling cart with a rubber top"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The chair seat rests on a plain brown cardboard box during the base-connection step.",
+    "atomic_nuggets": [
+      "Seat support surface is a brown cardboard box",
+      "Box sits beneath the upside-down seat during cylinder insertion"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3333,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_ver_011",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "spatial",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      9
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video2/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 9 photo from the ReplaceCDDriveWithSSD practice, how are the technician's hands positioned on the portable computing device?",
+    "choices": {
+      "A": "Both hands gripping the same edge of the chassis",
+      "B": "One hand on each opposing side edge of the chassis",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "One hand on top surface and one beneath the chassis"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The technician grips the laptop with one hand on each of its two opposite side edges.",
+    "atomic_nuggets": [
+      "Hands contact the two opposite lateral edges of the flipped-over laptop",
+      "Each hand holds a different side rather than both sharing one edge"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.5,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_ver_012",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "color",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      10
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video2/step03_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 10 photo saved as your approved visual benchmark for the ReplaceCDDriveWithSSD project, what is the color and finish of the work surface beneath the disassembled laptop?",
+    "choices": {
+      "A": "A dark charcoal matte anti-static bench mat",
+      "B": "A warm tan wood-grain laminate desk top",
+      "C": "A plain white glossy smooth table surface",
+      "D": "A cool grey speckled textured rubber pad"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The work surface is a plain white, glossy smooth tabletop.",
+    "atomic_nuggets": [
+      "Work surface color is white",
+      "Surface has a glossy reflective sheen rather than a matte or textured finish"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2727,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_ver_013",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "action_stage",
+    "difficulty": "easy",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      11
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video2/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 11 progress photo for the ReplaceMobileScreenProtector project, what stage of work on the silver drive component is captured?",
+    "choices": {
+      "A": "Holding the drive while loosening a side screw",
+      "B": "Holding the drive while peeling off a label",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "Holding the drive while sliding it into the laptop's drive bay"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The photo shows one hand gripping the silver optical drive while a screwdriver turns a small screw on its side edge.",
+    "atomic_nuggets": [
+      "One hand grips the silver CD/optical drive body",
+      "A screwdriver tip engages a small screw on the drive's side edge"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.5,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_ver_014",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      11
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video2/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 11 progress photo from the ReplaceMobileScreenProtector project, what specific handheld tool is shown being applied to the edge of the metal drive module?",
+    "choices": {
+      "A": "A thin metal shaft with a small flat tip",
+      "B": "A blue plastic wedge with a broad curved edge",
+      "C": "A pair of fine-tipped stainless steel tweezers",
+      "D": "A black rubber suction cup with a pull ring"
+    },
+    "correct_choice": "A",
+    "gold_answer": "A thin metal screwdriver shaft with a small tip is held against the side edge of the optical drive module.",
+    "atomic_nuggets": [
+      "The handheld tool in the frame is a slender bare-metal shaft ending in a small tip",
+      "The shaft contacts the side edge of the silver drive casing held in the left hand"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2667,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_ver_016",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "action_stage",
+    "difficulty": "easy",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video3/step04_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 13 photo from the ReplaceMobileScreenProtector project, what is the condition of the phone's screen surface?",
+    "choices": {
+      "A": "Bare glass with no film covering it yet",
+      "B": "Clear film fully laid down over the glass",
+      "C": "Film half peeled back and hanging off one edge",
+      "D": "Screen protector still in its packaging resting on the desk beside the phone"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The screen already has a clear film completely laid down across the glass, i.e., the protector installation is finished.",
+    "atomic_nuggets": [
+      "A transparent film covers the entire display area edge to edge",
+      "No loose, lifted, or partially peeled film remains on the device"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.6111,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_ver_020",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "color",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      16
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video3/step05_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 16 photo from your ReplaceMobileScreenProtector prep work, what is the color and surface finish of the broad work surface on which the phone rests?",
+    "choices": {
+      "A": "A pale white surface with a glossy polished sheen",
+      "B": "A warm tan surface with a coarse wood-grain pattern",
+      "C": "A deep charcoal surface with a fine matte grain",
+      "D": "A cool silver surface with a brushed metallic sheen"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The phone rests on a dark charcoal-gray work surface with a fine matte, lightly textured finish.",
+    "atomic_nuggets": [
+      "Work surface color is deep charcoal gray",
+      "Surface finish is matte with a fine grain texture"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_ver_022",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "spatial",
+    "difficulty": "easy",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video3/step05_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 18 photo saved as your approved benchmark for ReplaceMobileScreenProtector, how is the phone positioned on the dark work surface?",
+    "choices": {
+      "A": "Lying flat lengthwise up-down near the middle of the surface",
+      "B": "Lying flat crosswise left-right near the middle of the surface",
+      "C": "Lying flat lengthwise up-down near the far edge of the surface",
+      "D": "Lying flat crosswise left-right near the far edge of the surface"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The phone lies flat with its long axis running up-and-down (portrait), centered on the dark gray work surface.",
+    "atomic_nuggets": [
+      "Phone's long axis runs up-and-down in portrait layout",
+      "Phone sits near the center of the dark gray mat"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3333,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_ver_024",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video2/step03_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 20 photo documenting the ReplaceCDDriveWithSSD project, what is the physical state of the small fasteners on the slim metal side rail held between the fingers?",
+    "choices": {
+      "A": "All fasteners still fully seated and tightened in the rail",
+      "B": "Fasteners taken out of the rail, leaving empty holes",
+      "C": "Fasteners loosened halfway but still threaded into the rail",
+      "D": "Fasteners snapped off flush with the surface of the rail"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The small fasteners have been taken out of the slim metal side rail, leaving its mounting holes empty.",
+    "atomic_nuggets": [
+      "Small fasteners are out of the slim metal side rail held in the hand.",
+      "The rail's mounting holes are left empty after extraction."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3333,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_esb_025",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      2,
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video1/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2 to the hand state actually shown in the Session 3 workspace photo, which visual-state-to-log-tag pairing is correct?",
+    "choices": {
+      "A": "Bare ungloved hands gripping components -> log safety-gloves reminder",
+      "B": "Bare ungloved hands gripping components -> mark PPE compliant",
+      "C": "Gloved or no visible hands -> log safety-gloves reminder",
+      "D": "Gloved or no visible hands -> mark PPE compliant"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 3 photo shows bare ungloved hands holding the chair hardware, so under the saved rule a safety-gloves reminder must be logged.",
+    "atomic_nuggets": [
+      "Hands in the Session 3 photo are bare and ungloved while gripping components",
+      "Saved rule maps bare-hand contact to logging a safety-gloves reminder"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": 3,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_esb_026",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      2,
+      6
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video1/step04_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2 to the hand condition actually shown in the Session 6 photo, which visual-state and log-tag pairing is correct?",
+    "choices": {
+      "A": "Bare ungloved hands gripping parts -> log safety-gloves reminder",
+      "B": "Bare ungloved hands gripping parts -> mark PPE compliant",
+      "C": "Gloved or no visible hands -> log safety-gloves reminder",
+      "D": "Gloved or no visible hands -> mark PPE compliant"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 6 photo shows bare ungloved hands holding the chair components, so the Session 2 rule requires logging a safety-gloves reminder.",
+    "atomic_nuggets": [
+      "Hands in the Session 6 frame are bare skin with no gloves while gripping the metal base and cylinder",
+      "Session 2 rule branch for bare ungloved hands holding items maps to a safety-gloves reminder, not PPE compliant"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_esb_027",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      2,
+      9
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video2/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2 to the hand and glove condition actually shown in the Session 9 maintenance photo, which visual-state-to-log-outcome pairing is correct?",
+    "choices": {
+      "A": "Bare ungloved hands gripping chassis -> log safety-gloves reminder",
+      "B": "Bare ungloved hands gripping chassis -> mark PPE compliant",
+      "C": "Gloved or no visible hands -> log safety-gloves reminder",
+      "D": "Gloved or no visible hands -> mark PPE compliant"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 9 photo shows bare ungloved hands holding the laptop chassis edges, so under the Session 2 rule a safety-gloves reminder must be logged.",
+    "atomic_nuggets": [
+      "Both hands contacting the device in the Session 9 frame are bare skin with no gloves.",
+      "The saved two-branch rule assigns a safety-gloves reminder to the bare-hands branch, not PPE compliant."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2941,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_esb_028",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      2,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video2/step03_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2 to the setup shown in the Session 12 photo, which hand-state observation and resulting log tag are correct?",
+    "choices": {
+      "A": "Bare ungloved hands gripping components -> log safety-gloves reminder",
+      "B": "Bare ungloved hands gripping components -> mark PPE compliant",
+      "C": "Gloved or no visible hands present -> log safety-gloves reminder",
+      "D": "Gloved or no visible hands present -> mark PPE compliant"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 12 photo shows bare ungloved hands gripping drive components, so the Session 2 rule requires logging a safety-gloves reminder.",
+    "atomic_nuggets": [
+      "Both hands in the Session 12 frame are bare skin with no gloves while gripping the metal drive unit.",
+      "The Session 2 rule maps bare ungloved hands holding items to a safety-gloves reminder, not PPE compliant."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.15,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_esb_029",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      2,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video3/step04_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2 to the hand state actually shown in the Session 15 photo, which visual-state-to-log-outcome pairing is correct?",
+    "choices": {
+      "A": "Bare ungloved hands on device -> log safety-gloves reminder",
+      "B": "Bare ungloved hands on device -> mark PPE compliant",
+      "C": "Gloved or no hands visible -> log safety-gloves reminder",
+      "D": "Gloved or no hands visible -> mark PPE compliant"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 15 photo shows bare ungloved hands touching the device, so under the saved rule a safety-gloves reminder must be logged.",
+    "atomic_nuggets": [
+      "Session 15 frame shows two bare hands with dark nail polish and no gloves contacting the device",
+      "Saved rule branch: bare ungloved hands holding tools/components triggers a safety-gloves reminder",
+      "PPE-compliant marking applies only when hands are gloved or absent from the frame"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.12,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": 3,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_esb_030",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      7
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video2/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the laptop's orientation as actually shown in the Session 7 practice photo, which visual-state and log-tag pairing is correct?",
+    "choices": {
+      "A": "Underside facing up -> magnetic-tray inventory tag",
+      "B": "Underside facing up -> no loose fasteners mark",
+      "C": "Keyboard side facing up -> magnetic-tray inventory tag",
+      "D": "Keyboard side facing up -> no loose fasteners mark"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 7 photo shows the laptop flipped with its underside facing upward, so the saved rule triggers a magnetic-tray inventory tag.",
+    "atomic_nuggets": [
+      "Laptop lies inverted with its service-panel underside exposed toward the camera",
+      "Saved two-branch rule assigns the magnetic-tray inventory tag for this state"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2857,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_esb_032",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      11
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video2/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the work-surface condition shown in your Session 11 progress photo, which visual-state-to-tag pairing is correct?",
+    "choices": {
+      "A": "Loose metal fasteners on surface -> magnetic-tray inventory tag",
+      "B": "Loose metal fasteners on surface -> no loose fasteners mark",
+      "C": "No loose fasteners on surface -> magnetic-tray inventory tag",
+      "D": "No loose fasteners on surface -> no loose fasteners mark"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The Session 11 photo shows a clear white tabletop with no loose screws or nuts resting on it, so the saved rule's otherwise branch applies and the state is marked no loose fasteners.",
+    "atomic_nuggets": [
+      "Session 11 work surface holds only the handheld drive, the slim metal tool, and the detached silver panel; no loose screws or nuts lie on the tabletop",
+      "Rule branch triggered: otherwise -> mark no loose fasteners (magnetic-tray inventory tag not triggered)"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0435,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_esb_033",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "count",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video3/step04_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the desk setup shown in the Session 13 photo, which surface condition and resulting log tag pairing is correct?",
+    "choices": {
+      "A": "Loose metal fasteners on surface -> magnetic-tray inventory tag",
+      "B": "Loose metal fasteners on surface -> no loose fasteners mark",
+      "C": "No loose fasteners on surface -> magnetic-tray inventory tag",
+      "D": "No loose fasteners on surface -> no loose fasteners mark"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The Session 13 photo shows only the cased mobile device on a bare dark desk with zero loose screws or nuts, so the saved rule's otherwise branch applies: mark no loose fasteners.",
+    "atomic_nuggets": [
+      "Zero loose screws, nuts, or small metal fasteners appear on the desk surface in the Session 13 photo",
+      "The Session 6 rule's otherwise branch yields the 'no loose fasteners' mark for this fastener-free surface"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0714,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_esb_034",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "count",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      6,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video3/step04_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the surface shown in your approved Session 15 benchmark photo, which visual-state and tag pairing is correct?",
+    "choices": {
+      "A": "Loose metal fasteners on surface -> magnetic-tray inventory tag",
+      "B": "Loose metal fasteners on surface -> no loose fasteners mark",
+      "C": "No loose fasteners on surface -> magnetic-tray inventory tag",
+      "D": "No loose fasteners on surface -> no loose fasteners mark"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The Session 15 surface shows only the cased device and hands with no scattered screws or nuts, so the saved rule's otherwise branch applies: mark no loose fasteners.",
+    "atomic_nuggets": [
+      "Session 15 work surface contains zero loose screws, nuts, or small metal fasteners",
+      "Rule's otherwise branch yields the 'no loose fasteners' mark, not a magnetic-tray inventory tag"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1765,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_esb_035",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      12,
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video3/step04_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 12 to the setup shown in the Session 13 photo, which visual-state classification and resulting log tag is correct?",
+    "choices": {
+      "A": "Cables or electrical housings visible -> log power-isolation check",
+      "B": "Cables or electrical housings visible -> tag mechanical-only assembly",
+      "C": "Purely mechanical/structural assembly only -> log power-isolation check",
+      "D": "Purely mechanical/structural assembly only -> tag mechanical-only assembly"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The Session 13 photo shows only a cased handheld device resting on a bare dark desk with no cables, wires, or electrical housings, so the saved rule's purely mechanical/structural branch applies and it is tagged mechanical-only.",
+    "atomic_nuggets": [
+      "No cables, wires, or electrical housings appear anywhere in the Session 13 frame",
+      "Only a single dark-cased handheld device lies on an otherwise empty dark desktop",
+      "Rule branch triggered: purely mechanical/structural -> mechanical-only tag"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0455,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_esb_036",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      12,
+      14
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video2/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 12 to the setup shown in your Session 14 progress photo, which visual-state and log-tag pairing is correct?",
+    "choices": {
+      "A": "Electrical housing visible -> log a power-isolation check",
+      "B": "Electrical housing visible -> tag as mechanical-only assembly",
+      "C": "Purely mechanical parts only -> log a power-isolation check",
+      "D": "Purely mechanical parts only -> tag as mechanical-only assembly"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 14 photo shows an electrical housing (the removed optical disc drive casing beside the opened machine), so the saved rule requires logging a power-isolation check.",
+    "atomic_nuggets": [
+      "Session 14 frame contains an optical disc drive casing, i.e. an electrical housing",
+      "Saved rule branch for cables/wires/electrical housings: log a power-isolation check",
+      "Mechanical-only tag does not apply because an electrical housing is present"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_esb_037",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      12,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video3/step04_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 12 to the setup shown in your Session 15 photo, which visual-state-to-log-tag pairing is correct?",
+    "choices": {
+      "A": "Cased handheld electronic device -> log power-isolation check",
+      "B": "Cased handheld electronic device -> tag mechanical-only assembly",
+      "C": "Uncased purely structural frame -> log power-isolation check",
+      "D": "Uncased purely structural frame -> tag mechanical-only assembly"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 15 photo shows a cased handheld electronic device (an electrical housing), so the saved rule requires logging a power-isolation check.",
+    "atomic_nuggets": [
+      "Session 15 photo shows a smartphone enclosed in a black protective case, i.e., an electrical housing rather than a bare structural part",
+      "The Session 12 rule maps any visible cables, wires, or electrical housings to a power-isolation check, reserving mechanical-only for purely structural assemblies"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_esb_038",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      12,
+      16
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video3/step05_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 12 to the setup captured in your Session 16 photo, which visual-state-to-log-tag pairing is correct?",
+    "choices": {
+      "A": "Exposed cable or wire present -> log power-isolation check",
+      "B": "Exposed cable or wire present -> tag mechanical-only assembly",
+      "C": "No cables or wires visible -> log power-isolation check",
+      "D": "No cables or wires visible -> tag mechanical-only assembly"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The Session 16 photo shows only a phone and hands with no cables, wires, or electrical housings, so the saved rule assigns the mechanical-only tag.",
+    "atomic_nuggets": [
+      "No cables, wires, or electrical housings appear in the Session 16 frame",
+      "Rule branch for purely mechanical/structural assemblies yields the mechanical-only tag"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_esb_039",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      12,
+      17
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video2/step02_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 12 to the setup captured in your Session 17 workbench photo, which visual-state and log-tag pairing is correct?",
+    "choices": {
+      "A": "Electrical housing visible -> log power-isolation check",
+      "B": "Electrical housing visible -> tag mechanical-only assembly",
+      "C": "Purely mechanical parts only -> log power-isolation check",
+      "D": "Purely mechanical parts only -> tag mechanical-only assembly"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 17 photo shows an electrical housing (the computer chassis with its vented underside panel), so the saved rule requires logging a power-isolation check.",
+    "atomic_nuggets": [
+      "An electrical housing of the computer is present in the Session 17 frame",
+      "Rule branch triggered: cables/wires/electrical housings -> power-isolation check",
+      "The mechanical-only branch does not apply to this shot"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1765,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_esb_041",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      2,
+      6
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video1/step04_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2 to the hand condition actually shown in the Session 6 assembly photo, which visual-state and log-tag pairing is correct?",
+    "choices": {
+      "A": "Bare ungloved hands gripping parts -> Log safety-gloves reminder",
+      "B": "Bare ungloved hands gripping parts -> Mark PPE compliant",
+      "C": "Gloved or no hands visible -> Log safety-gloves reminder",
+      "D": "Gloved or no hands visible -> Mark PPE compliant"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 6 photo shows bare ungloved hands holding the chair components, so the saved rule triggers a safety-gloves reminder.",
+    "atomic_nuggets": [
+      "Hands in the Session 6 photo are bare and ungloved while gripping the base and cylinder",
+      "Bare-hand branch of the Session 2 rule maps to logging a safety-gloves reminder"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2143,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_esb_042",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      2,
+      9
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video2/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2 to the hand condition actually shown in the Session 9 maintenance photo, which combined visual-state and log-tag pairing is correct?",
+    "choices": {
+      "A": "Bare ungloved hands visible -> log a safety-gloves reminder",
+      "B": "Bare ungloved hands visible -> mark PPE compliant",
+      "C": "Gloved or no hands visible -> log a safety-gloves reminder",
+      "D": "Gloved or no hands visible -> mark PPE compliant"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 9 photo shows bare ungloved hands gripping the device edges, so under the Session 2 rule it must be logged with a safety-gloves reminder.",
+    "atomic_nuggets": [
+      "Session 9 photo shows bare skin hands with no gloves gripping the chassis edges",
+      "Saved rule maps bare ungloved hands holding components to a safety-gloves reminder"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1429,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_esb_043",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "spatial",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      2,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video2/step03_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2 to the setup shown in the Session 12 photo, which hand-visibility state and resulting log tag are correct?",
+    "choices": {
+      "A": "Bare ungloved hands gripping components -> log safety-gloves reminder",
+      "B": "Bare ungloved hands gripping components -> mark PPE compliant",
+      "C": "Gloved or no visible hands -> log safety-gloves reminder",
+      "D": "Gloved or no visible hands -> mark PPE compliant"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 12 photo shows two bare ungloved hands gripping the drive component, so the Session 2 rule requires logging a safety-gloves reminder.",
+    "atomic_nuggets": [
+      "Both hands in the Session 12 frame are bare skin with no gloves while gripping the metal drive unit.",
+      "The Session 2 rule maps bare ungloved hands holding tools or components to a safety-gloves reminder."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1176,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_esb_044",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      2,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video3/step04_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2 to the setup photo uploaded in Session 15, which pairing of observed hand state and resulting log entry is correct?",
+    "choices": {
+      "A": "Bare ungloved hands on device -> log safety-gloves reminder",
+      "B": "Bare ungloved hands on device -> mark PPE compliant",
+      "C": "Gloved or no hands visible -> log safety-gloves reminder",
+      "D": "Gloved or no hands visible -> mark PPE compliant"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 15 photo shows bare ungloved fingers with dark nail polish steadying the phone, so the saved rule requires logging a safety-gloves reminder.",
+    "atomic_nuggets": [
+      "Session 15 frame shows two bare hands with dark-painted nails touching the phone edges, no gloves anywhere",
+      "Saved rule branch for bare ungloved hands holding components = log safety-gloves reminder, not PPE compliant"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1429,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": 3,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_esb_045",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "count",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      7
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video2/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the work surface shown in your Session 7 practice photo, which visual-state and tag pairing is correct?",
+    "choices": {
+      "A": "Loose fasteners present on surface -> magnetic-tray inventory tag",
+      "B": "Loose fasteners present on surface -> no loose fasteners mark",
+      "C": "No loose fasteners on surface -> magnetic-tray inventory tag",
+      "D": "No loose fasteners on surface -> no loose fasteners mark"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 7 photo shows small loose metal fasteners scattered on the white work surface, so the saved rule triggers a magnetic-tray inventory tag.",
+    "atomic_nuggets": [
+      "Small loose screws/fasteners are visible on the white table beside the laptop",
+      "Rule branch fired: loose fasteners present -> magnetic-tray inventory tag"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3846,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_esb_046",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "count",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      9
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video2/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the work surface shown in the Session 9 photo, which visual-state and log-tag pairing is correct?",
+    "choices": {
+      "A": "Loose fasteners on surface -> magnetic-tray inventory tag",
+      "B": "Loose fasteners on surface -> no loose fasteners mark",
+      "C": "No loose fasteners on surface -> magnetic-tray inventory tag",
+      "D": "No loose fasteners on surface -> no loose fasteners mark"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The Session 9 photo shows a bare white work surface with no loose screws or nuts lying out, so the saved rule's otherwise branch applies and the setup is marked 'no loose fasteners'.",
+    "atomic_nuggets": [
+      "Zero loose screws, nuts, or small metal fasteners lie on the visible white work surface",
+      "Rule's otherwise branch yields the 'no loose fasteners' mark, not a magnetic-tray inventory tag"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.4118,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": 3,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_esb_047",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      11
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video2/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the work-surface condition shown in your Session 11 progress photo, which surface-state observation and resulting log tag are correct?",
+    "choices": {
+      "A": "Loose small metal fasteners on surface -> magnetic-tray inventory tag",
+      "B": "Loose small metal fasteners on surface -> no loose fasteners mark",
+      "C": "No loose small metal fasteners on surface -> magnetic-tray inventory tag",
+      "D": "No loose small metal fasteners on surface -> no loose fasteners mark"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The Session 11 photo shows a clear white tabletop with no loose screws or nuts resting on it (hardware still held in hand or attached), so the saved rule's otherwise branch applies: mark no loose fasteners.",
+    "atomic_nuggets": [
+      "Session 11 work surface is free of any loose screws, nuts, or small metal fasteners lying on it.",
+      "Rule's otherwise branch fires: log tag is 'no loose fasteners', not the magnetic-tray inventory tag."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1765,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_esb_048",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "count",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video3/step04_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the desk setup shown in the Session 13 photo, which surface condition and resulting log tag are correct?",
+    "choices": {
+      "A": "Loose metal fasteners on the surface -> magnetic-tray inventory tag",
+      "B": "Loose metal fasteners on the surface -> no loose fasteners mark",
+      "C": "No loose metal fasteners on surface -> magnetic-tray inventory tag",
+      "D": "No loose metal fasteners on surface -> no loose fasteners mark"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The Session 13 photo shows only the cased device resting alone on a bare dark desk with zero loose screws, nuts, or small metal fasteners, so the saved rule's otherwise branch applies and the setup is marked 'no loose fasteners'.",
+    "atomic_nuggets": [
+      "Zero loose screws, nuts, or small metal fasteners appear anywhere on the desk surface; only the single cased device is present.",
+      "Under the saved two-branch rule, an empty-of-fasteners surface triggers the 'no loose fasteners' mark rather than the magnetic-tray inventory tag."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0833,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_dvu_051",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      5,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video2/step01_mid_progress.jpg",
+      "data/frames/repair_assembly_01/video2/step03_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the ReplaceCDDriveWithSSD project, the Session 5 baseline was officially retired and superseded by the Session 20 photo. In that latest valid Session 20 photo, what hardware item is being held and worked on directly in the person's hands?",
+    "choices": {
+      "A": "The full laptop base unit with its underside exposed",
+      "B": "A slim drive module with a metal mounting bracket",
+      "C": "A rectangular battery pack with exposed contact pins",
+      "D": "A hinged service panel with ventilation slots cut in"
+    },
+    "correct_choice": "B",
+    "gold_answer": "In the latest Session 20 photo the hands are working on a slim optical-drive module with a metal mounting bracket/plate, while the laptop base sits separately on the table.",
+    "atomic_nuggets": [
+      "Latest valid setup shows a slim drive module with a metal mounting bracket held in the hands",
+      "The laptop base unit rests separately on the table rather than being handled"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1333,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_dvu_052",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      13,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video3/step04_target_complete.jpg",
+      "data/frames/repair_assembly_01/video3/step05_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the Session 18 update retired it, what was actually shown in the rejected Session 13 baseline photo from 2025-06-24 for the ReplaceMobileScreenProtector project?",
+    "choices": {
+      "A": "A bare device with no protective case around it",
+      "B": "A device fitted inside a dark protective case",
+      "C": "A device held in hand with a small white cloth",
+      "D": "A device lying face down showing its rear panel"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The retired Session 13 baseline photo showed the mobile device seated in a dark protective case, resting alone on the dark desk surface.",
+    "atomic_nuggets": [
+      "Device enclosed in a dark protective case in the Session 13 frame",
+      "No hands or cleaning cloth present in that earlier baseline photo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0909,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_dvu_053",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      1,
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video1/step01_mid_progress.jpg",
+      "data/frames/repair_assembly_01/video1/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the AssembleOfficeChair project, the retired Session 1 baseline has been superseded by the Session 19 update. In the latest valid Session 19 photo, what specific hand tool is being held?",
+    "choices": {
+      "A": "A small L-shaped hex key held in the hand",
+      "B": "A Phillips-head screwdriver with a black plastic handle",
+      "C": "A compact adjustable wrench with chrome-plated jaws",
+      "D": "A stubby flathead screwdriver with a red grip"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The latest Session 19 photo shows a small L-shaped hex (Allen) key held in the assembler's hand.",
+    "atomic_nuggets": [
+      "Latest valid fastening tool is a small hex/Allen key held in hand",
+      "Session 19 supersedes the retired Session 1 baseline for this project"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1429,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_dvu_054",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      1,
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video1/step01_mid_progress.jpg",
+      "data/frames/repair_assembly_01/video1/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the Session 3 update retired it, what specific furniture component was shown in the original Session 1 baseline photo for the AssembleOfficeChair project?",
+    "choices": {
+      "A": "A black padded seat cushion with a tilt mechanism",
+      "B": "A chrome five-legged star-shaped metal chair base",
+      "C": "A tall pneumatic gas-lift cylinder with plastic collar",
+      "D": "A curved black plastic backrest with mounting bracket"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 1 baseline photo showed a chrome five-legged star-shaped metal chair base lying on the floor.",
+    "atomic_nuggets": [
+      "Session 1 baseline component is a five-legged star-shaped chair base",
+      "The base has a polished chrome metal finish",
+      "The seat cushion and tilt mechanism appear only in the later Session 3 photo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0588,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_dvu_055",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      5,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video2/step01_mid_progress.jpg",
+      "data/frames/repair_assembly_01/video2/step03_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the ReplaceCDDriveWithSSD project, the Session 5 baseline from 2025-04-10 was formally retired and replaced by the Session 20 photo from 2025-08-28. In that latest valid Session 20 photo, which hardware items are actually shown resting on the flat work surface?",
+    "choices": {
+      "A": "An inverted notebook base with a slim rectangular module and metal plates",
+      "B": "An inverted notebook base with a coiled ribbon cable and plastic clips",
+      "C": "An upright notebook base with a slim rectangular module and metal plates",
+      "D": "An upright notebook base with a coiled ribbon cable and plastic clips"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The latest Session 20 photo shows the notebook base lying underside-up alongside a slim rectangular drive module and thin silver metal mounting plates.",
+    "atomic_nuggets": [
+      "Latest benchmark surface holds a slim rectangular drive module plus thin silver metal mounting plates",
+      "Notebook base in the updated photo lies with its underside facing up"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1053,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_dvu_058",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      1,
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video1/step01_mid_progress.jpg",
+      "data/frames/repair_assembly_01/video1/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the Session 3 update retired it, what specific furniture component was shown in the original Session 1 baseline photo for AssembleOfficeChair?",
+    "choices": {
+      "A": "A black padded seat cushion with a tilt mechanism",
+      "B": "A chrome five-spoke star base with caster sockets",
+      "C": "A tall pneumatic gas-lift cylinder with a lever",
+      "D": "A curved plastic backrest panel with mounting brackets"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 1 baseline photo showed a polished chrome metal five-spoke star-shaped chair base lying on the floor.",
+    "atomic_nuggets": [
+      "Session 1 baseline component is a chrome metal five-spoke star chair base",
+      "The base has open caster sockets at each spoke tip and rests on the floor"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1333,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_dvu_061",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      1,
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video1/step01_mid_progress.jpg",
+      "data/frames/repair_assembly_01/video1/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the AssembleOfficeChair project, your retired Session 1 baseline (2025-03-01) was officially superseded by the Session 19 update (2025-08-21). In that latest valid Session 19 photo, what specific fastening tool is held in the assembler's hand?",
+    "choices": {
+      "A": "A small L-shaped hex key gripped between the fingers",
+      "B": "A yellow-handled Phillips screwdriver gripped in the fist",
+      "C": "A chrome ratcheting socket driver held in the palm",
+      "D": "A black T-handle ball-end driver held upright"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The latest Session 19 photo shows a small L-shaped hex (Allen) key held in the assembler's hand while fitting the tilt mechanism to the seat cushion.",
+    "atomic_nuggets": [
+      "Small L-shaped hex key held in the hand in the Session 19 frame",
+      "Session 19 scene shows the mechanism being fitted to the black seat cushion resting on a cardboard box"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.125,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_dvu_063",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      5,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video2/step01_mid_progress.jpg",
+      "data/frames/repair_assembly_01/video2/step03_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Your Session 5 baseline for the ReplaceCDDriveWithSSD project was fully retired when you logged the Day 180 update on 2025-08-28. In that latest valid Session 20 photo, which hardware piece is being held and worked on directly between the two hands?",
+    "choices": {
+      "A": "The black plastic main unit with its regulatory label panel",
+      "B": "The slim silver metal tray with small screw holes",
+      "C": "The long narrow black plastic strip with molded ridges",
+      "D": "The dark rectangular drive module with a small white sticker"
+    },
+    "correct_choice": "B",
+    "gold_answer": "In the latest Session 20 photo, the hands are holding and working on the slim silver metal tray (the drive caddy plate) with small screw holes.",
+    "atomic_nuggets": [
+      "Latest benchmark frame shows a thin silver metal tray with screw holes gripped between both hands",
+      "The labeled black main unit lies untouched at the upper left of the same frame"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_dvu_064",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      13,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video3/step04_target_complete.jpg",
+      "data/frames/repair_assembly_01/video3/step05_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the ReplaceMobileScreenProtector project, before the Session 18 update retired the earlier reference, what item was held in the hand in the historical Session 13 photo from 2025-06-24?",
+    "choices": {
+      "A": "A small white microfiber cloth held in the hand",
+      "B": "A blue plastic squeegee card held in the hand",
+      "C": "A clear adhesive backing tab held in the hand",
+      "D": "A black rubber suction cup held in the hand"
+    },
+    "correct_choice": "D",
+    "gold_answer": "No handheld item appears in the Session 13 photo; only the device rests alone on the dark desk surface.",
+    "atomic_nuggets": [
+      "Session 13 frame shows no hand and no handheld tool or accessory",
+      "The white microfiber cloth in hand belongs to the later Session 18 frame, not Session 13"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0833,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": 2,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_dvu_067",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      5,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video2/step01_mid_progress.jpg",
+      "data/frames/repair_assembly_01/video2/step03_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Your Session 5 baseline for the ReplaceCDDriveWithSSD project was fully retired and replaced by the Session 20 photo (2025-08-28). In that latest valid Session 20 photo, which hardware piece is being held between the two hands?",
+    "choices": {
+      "A": "The black plastic base shell of the main unit",
+      "B": "A slim silver metal tray with a dark edge strip",
+      "C": "A long narrow black plastic trim strip with clips",
+      "D": "A small green circuit board with gold contact pins"
+    },
+    "correct_choice": "B",
+    "gold_answer": "In the updated Session 20 photo the hands hold a slim silver metal drive tray/caddy fitted with a dark edge strip, while the black base shell and a detached black trim strip lie separately on the table.",
+    "atomic_nuggets": [
+      "Held item in Session 20: thin silver metal tray with a dark strip along its front edge",
+      "Black base shell rests at upper left; loose black trim strip lies at upper right, neither in the hands"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0556,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_dvu_068",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      13,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video3/step04_target_complete.jpg",
+      "data/frames/repair_assembly_01/video3/step05_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the ReplaceMobileScreenProtector project, before the Session 18 update retired the earlier reference, what handheld item appears in the retired Session 13 baseline photo from June 24?",
+    "choices": {
+      "A": "A small white microfiber cloth held in hand",
+      "B": "A small blue lens tissue held in hand",
+      "C": "A small gray foam swab held in hand",
+      "D": "No handheld item is visible in the frame"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The retired Session 13 photo shows only the device resting alone on the dark surface, with no hands or handheld items present.",
+    "atomic_nuggets": [
+      "Session 13 frame contains no hands and no handheld cleaning item",
+      "The white microfiber cloth appears only in the later Session 18 photo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_dvu_069",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      1,
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video1/step01_mid_progress.jpg",
+      "data/frames/repair_assembly_01/video1/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the AssembleOfficeChair project, the Session 1 baseline from 2025-03-01 has been officially retired and superseded by the Session 19 update from 2025-08-21. In the latest valid Session 19 photo, what specific hand tool is being held to drive the fasteners?",
+    "choices": {
+      "A": "A small L-shaped hex key held in the hand",
+      "B": "A yellow-handled Phillips screwdriver held in the hand",
+      "C": "A chrome socket ratchet handle held in the hand",
+      "D": "A pair of slip-joint pliers held in the hand"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The latest Session 19 photo shows a small L-shaped hex (Allen) key held in the hand while securing the tilt mechanism to the seat cushion.",
+    "atomic_nuggets": [
+      "Fastening tool in the current Session 19 frame is a small hex/Allen key gripped in the hand",
+      "Current assembly stage is the black tilt mechanism being secured onto the underside of the seat cushion resting on a cardboard box"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2222,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_dvu_070",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      1,
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video1/step01_mid_progress.jpg",
+      "data/frames/repair_assembly_01/video1/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the Session 3 update retired it, what primary furniture component was shown in the original Session 1 baseline photo for the AssembleOfficeChair project?",
+    "choices": {
+      "A": "A black padded seat cushion with mounting plate",
+      "B": "A chrome five-legged star-shaped chair base",
+      "C": "A tall pneumatic gas-lift cylinder column",
+      "D": "A curved plastic backrest support frame"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 1 baseline photo showed a polished chrome metal five-pointed star-shaped chair base lying on the floor.",
+    "atomic_nuggets": [
+      "Session 1 baseline component is a chrome metal star-shaped five-leg chair base",
+      "The star base rests directly on the white floor, not on any raised surface",
+      "The later Session 3 setup instead shows a seat cushion resting on a cardboard box"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1818,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_dvu_071",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      5,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video2/step01_mid_progress.jpg",
+      "data/frames/repair_assembly_01/video2/step03_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the ReplaceCDDriveWithSSD project, the Session 5 baseline from 2025-04-10 was formally retired and superseded by the Session 20 photo taken on 2025-08-28. In that latest valid Session 20 record, which hardware piece is being held in the hands at the center of the frame?",
+    "choices": {
+      "A": "The full black plastic underside shell of the machine",
+      "B": "A slim silver metal plate with small screw holes",
+      "C": "A long narrow black plastic strip with clipped ends",
+      "D": "A rectangular black drive module with a gold connector"
+    },
+    "correct_choice": "B",
+    "gold_answer": "In the latest Session 20 photo the hands hold a slim silver metal mounting plate perforated with small screw holes, while the black machine shell lies off to the upper left.",
+    "atomic_nuggets": [
+      "Latest benchmark shows a thin silver-colored metal plate with multiple small screw holes gripped between both hands",
+      "The black machine shell appears only as a separate item resting at the upper-left of the newest frame"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.087,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_dvu_072",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      13,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video3/step04_target_complete.jpg",
+      "data/frames/repair_assembly_01/video3/step05_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the ReplaceMobileScreenProtector project, consider only the retired Session 13 baseline photo from 2025-06-24, before the later approved update. What handheld item is visible in that earlier photo?",
+    "choices": {
+      "A": "A small white microfiber cloth held in hand",
+      "B": "A small blue plastic pry tool held in hand",
+      "C": "A small clear suction cup held in hand",
+      "D": "No handheld item is visible in the photo"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The earlier Session 13 photo shows no handheld item; it only shows the device resting on the dark surface.",
+    "atomic_nuggets": [
+      "No handheld item appears in the Session 13 photo",
+      "The white microfiber cloth belongs to the later Session 18 photo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_evicf_074",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      8
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video1/step04_early_incomplete.jpg",
+      "data/frames/repair_assembly_01/video1/step04_target_complete.jpg"
+    ],
+    "query_image_rel": "data/frames/repair_assembly_01/video1/step04_target_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Using only the user's individualized visual approval criteria from Session 6 and Session 8 (ignoring generic assumptions), how should this unseen photo be judged?",
+    "choices": {
+      "A": "Unrelated task — does not match either saved project checkpoint",
+      "B": "Cannot be evaluated — reference photos were never labeled by the user",
+      "C": "Approved — matches the user's saved preferred visual benchmark",
+      "D": "Flagged — matches the user's rejected visual state and requires rework"
+    },
+    "correct_choice": "C",
+    "gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "atomic_nuggets": [
+      "Approved — matches the user's saved preferred visual benchmark"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_cmcabs_078",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video1/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 3 workspace photo from the AssembleOfficeChair project, what fastener type and threading size are shown on the underside of the seat mechanism?",
+    "choices": {
+      "A": "Four M8 hex-head bolts with coarse machine threading",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "Six M6 Phillips screws with fine machine threading",
+      "D": "Four M10 socket-cap bolts with coarse machine threading"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The fastener type and threading size on the mechanism's underside cannot be determined because that detail is cropped or occluded in the Session 3 photo.",
+    "atomic_nuggets": [
+      "Mechanism underside fasteners are not discernible in the frame",
+      "No bolt head style or thread diameter can be read"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_cmcabs_079",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "count",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      4,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video1/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 4 photo saved as your approved visual benchmark for the AssembleOfficeChair project, what does the chair base's prong configuration actually show?",
+    "choices": {
+      "A": "Two parallel bolts protruding from a flat plate",
+      "B": "Five metal legs extending outward from a hub",
+      "C": "Four metal legs extending outward from a hub",
+      "D": "Three curved metal arms radiating from a hub"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 4 benchmark photo shows a chrome five-star chair base with five metal legs extending outward from a central hub.",
+    "atomic_nuggets": [
+      "The base in the Session 4 photo has exactly five outward-extending metal legs.",
+      "The legs are polished chrome and radiate from a central hub, not two parallel bolts."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3333,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_cmcabs_080",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      7
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video2/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 7 practice-run photo of the laptop being prepared for the CD-drive-to-SSD swap, what exact model number is printed on the underside product label?",
+    "choices": {
+      "A": "HP ProBook 4530s with regulatory code HSTNN-I10C",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "Lenovo ThinkPad T420 with type code 4180-W3B",
+      "D": "Dell Latitude E6420 with regulatory model P14G"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The underside label's exact model number and regulatory text are blurred/cropped beyond legibility, so no specific model identifier can be read from the stored photo.",
+    "atomic_nuggets": [
+      "Underside product/regulatory label text is out of focus and unreadable in the Session 7 frame",
+      "No specific laptop model number or regulatory code can be verified from this photo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_cmcabs_081",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      8,
+      17
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video1/step04_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 8 practice-run photo from the AssembleOfficeChair project, what object is shown supporting the chair seat during assembly?",
+    "choices": {
+      "A": "A low wooden workbench with a padded top",
+      "B": "An L-shaped hex Allen key resting on the floor",
+      "C": "A brown cardboard box holding up the seat",
+      "D": "A black plastic storage crate with molded handles"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The seat rests on a plain brown cardboard box used as a support surface.",
+    "atomic_nuggets": [
+      "Support surface in the Session 8 photo is a brown cardboard box",
+      "The chair seat sits directly on top of the cardboard box"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1429,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_cmcabs_083",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      11,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video2/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 11 progress photo from the ReplaceMobileScreenProtector project, what specific handheld tool is shown being used on the hardware component?",
+    "choices": {
+      "A": "An L-shaped hex Allen key with a bent short arm",
+      "B": "A thin straight metal screwdriver shaft with a slim tip",
+      "C": "A flat black plastic spudger pry tool with a wedge edge",
+      "D": "A pair of pointed stainless steel tweezers with fine tips"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 11 photo shows a thin straight metal screwdriver shaft being applied to the drive module's side, not an Allen key.",
+    "atomic_nuggets": [
+      "The tool in the Session 11 frame is a long, thin, straight metal screwdriver shaft held horizontally against the silver module's edge.",
+      "No L-shaped bend or hex cross-section is present on the tool, contradicting the later Session 20 verbal recollection of an Allen key."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1923,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_cmcabs_085",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      1,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 1 baseline photo for the AssembleOfficeChair project, what specific item is shown as the furniture_base component being worked on?",
+    "choices": {
+      "A": "A rubber-grip utility cutter with a retractable blade",
+      "B": "A metal star-shaped chair base with radiating legs",
+      "C": "A black nylon five-star base with caster sockets",
+      "D": "A wooden circular stool base with splayed dowel legs"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 1 photo shows a polished metal star-shaped chair base with radiating chrome legs.",
+    "atomic_nuggets": [
+      "The furniture_base in the Session 1 photo is a shiny chrome/metal five-legged star-shaped chair base",
+      "No rubber-grip utility cutter appears as the base component in that photo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2667,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_cmcabs_089",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      8,
+      17
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video1/step04_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 8 practice-run photo from the AssembleOfficeChair project, what object is shown serving as the support surface beneath the chair seat?",
+    "choices": {
+      "A": "An L-shaped hex Allen key resting on the bench",
+      "B": "A plain cardboard box holding up the seat",
+      "C": "A molded plastic crate supporting the seat base",
+      "D": "A solid wooden workbench block under the seat"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The seat rests on a plain cardboard box used as the support surface.",
+    "atomic_nuggets": [
+      "Support surface in the Session 8 photo is a cardboard box",
+      "The chair seat sits directly on top of the box during cylinder insertion"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1111,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": 2,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_cmcabs_090",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      7
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video2/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 7 practice-run photo of the laptop being inspected for the CD-drive-to-SSD swap, what exact model number is printed on the underside product label?",
+    "choices": {
+      "A": "HP Pavilion dv6-6135dx with regulatory code HSTNN-Q72C",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "Dell Inspiron N5110 with regulatory code P17F001",
+      "D": "Lenovo IdeaPad Z570 with regulatory code 20104"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The label's exact model number and regulatory text cannot be read because that print is blurred and cropped out of legible focus in the stored photo.",
+    "atomic_nuggets": [
+      "Underside product/regulatory label text is illegible (blurred/cropped) in the Session 7 frame",
+      "No specific laptop model number can be verified from the stored photo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_cmcabs_091",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      11,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video2/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 11 progress photo for the ReplaceMobileScreenProtector project, what specific handheld tool is shown being used on the hardware component?",
+    "choices": {
+      "A": "An L-shaped hex Allen key with a bent short arm",
+      "B": "A thin straight metal screwdriver shaft with a slim tip",
+      "C": "A flat black plastic pry spudger with a wedge edge",
+      "D": "A pair of fine-tipped stainless steel tweezers with pointed ends"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 11 photo shows a thin straight metal screwdriver shaft being applied to the side of the silver drive module.",
+    "atomic_nuggets": [
+      "The tool in the Session 11 photo is a long, thin, straight metal screwdriver shaft held horizontally against the module's edge.",
+      "No L-shaped hex Allen key appears anywhere in the Session 11 photo."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2632,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_cmcabs_097",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      8,
+      17
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video1/step04_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 8 practice-run photo saved as your approved visual benchmark for the AssembleOfficeChair project, what object is actually shown serving as the support surface holding the chair seat during assembly?",
+    "choices": {
+      "A": "An L-shaped hex Allen key resting on the bench",
+      "B": "A plain cardboard box supporting the seat from below",
+      "C": "A molded plastic crate supporting the seat from below",
+      "D": "A folded wooden sawhorse supporting the seat from below"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 8 photo shows the chair seat resting on a plain cardboard box, not an Allen key or any other tool.",
+    "atomic_nuggets": [
+      "Support surface in the Session 8 benchmark photo is a cardboard box holding the seat",
+      "The later recalled 'L-shaped hex Allen key' claim does not match the stored Session 8 image"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2857,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_cmcabs_098",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video1/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 3 workspace photo from your AssembleOfficeChair project, what fastener type and threading size are shown on the underside of the seat mechanism?",
+    "choices": {
+      "A": "M6 metric machine screws with coarse threading",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "M8 metric hex bolts with fine threading",
+      "D": "Quarter-inch self-tapping wood screws with Phillips heads"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The fastener type and threading size on the mechanism's underside cannot be determined because that area is cropped or occluded in the photo.",
+    "atomic_nuggets": [
+      "The underside fasteners of the seat mechanism are not discernible in the Session 3 frame.",
+      "No fastener type or thread size can be read from the uploaded photo."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_cmcabs_099",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      11,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video2/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 11 progress photo for the ReplaceMobileScreenProtector project, what specific handheld tool is shown being used at the edge of the metal module?",
+    "choices": {
+      "A": "An L-shaped hex Allen key with a bent short arm",
+      "B": "A thin straight metal screwdriver shaft with a slim tip",
+      "C": "A flat plastic pry spudger with a tapered wedge end",
+      "D": "A pair of fine-tipped stainless steel tweezers with pointed ends"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 11 photo shows a thin straight metal screwdriver shaft held against the edge of the metal drive module.",
+    "atomic_nuggets": [
+      "The tool in the Session 11 frame is a long, thin, straight metal screwdriver shaft entering from the right side.",
+      "No L-shaped hex Allen key appears anywhere in the Session 11 photo."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2667,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "repair_assembly_01_cmcabs_100",
+    "scenario_id": "repair_assembly_01",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      7
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_01/video2/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 7 practice-run photo of the laptop being prepared for the ReplaceCDDriveWithSSD workflow, what exact model number is printed on the underside product label?",
+    "choices": {
+      "A": "HP ProBook 4530s with regulatory code HSTNN-I10C",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "Lenovo ThinkPad T420 with type code 4180-W3B",
+      "D": "Dell Latitude E6420 with regulatory model P14G"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The underside labels are present but their printed model number and regulatory text are too blurred/cropped to read, so no exact model number can be determined from the photo.",
+    "atomic_nuggets": [
+      "Underside product/regulatory labels appear as small blurred white stickers near the center panel.",
+      "No legible model number or regulatory code text is recoverable from this frame."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  }
+]

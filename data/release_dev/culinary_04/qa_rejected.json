@@ -1,0 +1,2351 @@
+[
+  {
+    "question_id": "culinary_04_ver_002",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      1
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 1 baseline photo for recipe_106, what specific type of cooking vessel is shown holding the water on the stove?",
+    "choices": {
+      "A": "A tall stainless steel pot with two side loop grips",
+      "B": "A shallow stainless steel skillet with one long grip",
+      "C": "A rounded enameled cast iron Dutch oven with lid",
+      "D": "A compact aluminum saucepan with a single long grip"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The water is held in a large stainless steel stockpot fitted with two loop-style side handles.",
+    "atomic_nuggets": [
+      "The vessel is a tall, deep stainless steel stockpot",
+      "It has two loop-style side handles rather than a single long handle"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.375,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_ver_004",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "tool_object",
+    "difficulty": "easy",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video1/step03_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 3 baseline photo logged on 2025-04-08 for recipe_106, what primary cooking vessel is shown receiving the liquid?",
+    "choices": {
+      "A": "A stainless steel pot with loop side handles",
+      "B": "A clear glass casserole dish with molded handles",
+      "C": "A cast iron skillet with a long handle",
+      "D": "A ceramic Dutch oven with enameled side handles"
+    },
+    "correct_choice": "A",
+    "gold_answer": "A stainless steel metal pot with loop side handles sitting on the stovetop grate.",
+    "atomic_nuggets": [
+      "The cooking vessel is a shiny stainless steel metal pot",
+      "The pot has curved loop-style side handles and rests on a gas stovetop grate"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2308,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_ver_005",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      4
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video1/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 4 photo you saved as your approved visual benchmark, what primary cooking vessel is shown?",
+    "choices": {
+      "A": "A wide shallow stainless steel sauté pan with one long handle",
+      "B": "A deep silver-toned pot with two loop side handles",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "A rectangular disposable aluminum foil roasting pan sealed with a crinkled foil lid"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The benchmark photo shows a large deep silver-toned metal pot fitted with two loop-style side handles.",
+    "atomic_nuggets": [
+      "Primary vessel is a large deep silver-toned metal pot",
+      "The pot has two loop handles mounted on its sides"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0909,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_ver_006",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "color",
+    "difficulty": "hard",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      5
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video2/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 5 baseline photo for recipe_116, what is the dominant color scheme of the tall pasta box held upright beside the cooking pot?",
+    "choices": {
+      "A": "A red and yellow printed cardboard box",
+      "B": "A green and white printed cardboard box",
+      "C": "A blue and white printed cardboard box",
+      "D": "A brown and orange printed cardboard box"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The pasta box shown in the Session 5 photo has a blue and white color scheme.",
+    "atomic_nuggets": [
+      "The pasta box's dominant colors are blue and white.",
+      "The box is a printed cardboard pasta package standing beside the pot."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2857,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 3,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 3,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_ver_008",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "color",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      6
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video1/step07_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 6 photo from 2025-05-08 showing the rejected recipe_106 attempt, what color and surface pattern does the broad work surface beneath the foil-covered dish display?",
+    "choices": {
+      "A": "Warm brown base with dense dark speckled mottling",
+      "B": "Cool gray base with faint white linear veining",
+      "C": "Cream white base with soft beige swirling bands",
+      "D": "Deep black base with scattered silver metallic flecks"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The work surface is a warm brown granite-style surface covered in dense dark speckled mottling.",
+    "atomic_nuggets": [
+      "Dominant surface tone is warm brown/tan",
+      "Pattern consists of dense small dark speckles rather than veins or swirls"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1765,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 3,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 4,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_ver_010",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "spatial",
+    "difficulty": "easy",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      8
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video1/step07_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 8 photo documenting your approved benchmark for recipe_106, where is the foil baking dish positioned?",
+    "choices": {
+      "A": "Resting on a metal wire rack inside the appliance",
+      "B": "Sitting on a solid flat metal tray inside the appliance",
+      "C": "Placed on a round ceramic stone inside the appliance",
+      "D": "Standing on a wooden cutting board beside the appliance"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The foil dish is resting directly on a metal wire rack inside the oven.",
+    "atomic_nuggets": [
+      "The dish sits on a metal wire rack",
+      "The rack is inside the oven cavity"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.5,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_ver_012",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "color",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      10
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video2/step06_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 10 photo you saved as your approved visual benchmark, what color and shape best describe the round topping pieces laid evenly across the shredded cheese layer?",
+    "choices": {
+      "A": "Pale pink round slices arranged evenly on top",
+      "B": "Deep red round slices arranged evenly on top",
+      "C": "Golden brown round slices arranged evenly on top",
+      "D": "Dark green round slices arranged evenly on top"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The topping consists of deep red round slices spread evenly over the shredded white cheese.",
+    "atomic_nuggets": [
+      "Topping slices are deep red in color",
+      "Round slices sit evenly spaced over shredded white cheese"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1429,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 3,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_ver_015",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "color",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video2/step06_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 12 photo you uploaded as your rejected visual benchmark for recipe_116, what color and shape does the pasta in the baking dish actually show?",
+    "choices": {
+      "A": "Pale ivory short tubular pasta with a matte surface",
+      "B": "Golden brown tubular pasta with a sauce-glazed sheen",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "Deep green flat ribbon pasta with a glossy coating"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The pasta is golden brown tubular penne coated in red sauce, partially topped with shredded white cheese.",
+    "atomic_nuggets": [
+      "Pasta color in the rejected Session 12 shot is golden brown, not pale ivory",
+      "Pasta shape is short hollow tubes (penne) glazed with red sauce"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1333,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_ver_016",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "action_stage",
+    "difficulty": "easy",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video3/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 13 photo you flagged as your rejected visual benchmark for recipe_202, which cooking stage is captured at the black pan?",
+    "choices": {
+      "A": "Transferring prepped contents from small bowls into the pan",
+      "B": "Turning the food already in the pan with a spatula",
+      "C": "Pouring liquid from a tall jug into the pan",
+      "D": "Lifting the pan off the burner to plate the food"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The cook is tipping prepped contents from small glass bowls into the black pan on the burner.",
+    "atomic_nuggets": [
+      "Small clear glass bowls are held over the black pan and their contents tipped in",
+      "The pan sits on the lit gas burner while the transfer happens"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2941,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 2,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_ver_022",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "color",
+    "difficulty": "easy",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video3/step06_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 18 photo you saved as your approved visual benchmark, what are the exterior colors of the two soup bowls, listed from left to right?",
+    "choices": {
+      "A": "Green bowl on the left and orange bowl on the right",
+      "B": "Blue bowl on the left and yellow bowl on the right",
+      "C": "Yellow bowl on the left and blue bowl on the right",
+      "D": "Red bowl on the left and white bowl on the right"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The left bowl is blue and the right bowl is yellow.",
+    "atomic_nuggets": [
+      "Left-hand soup bowl has a blue exterior",
+      "Right-hand soup bowl has a yellow exterior"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.6,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_ver_024",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "spatial",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video2/step03_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 20 photo of your recipe_116 practice attempt, where is the ingredient container positioned relative to the stainless steel pan?",
+    "choices": {
+      "A": "Held in the left hand on the left side",
+      "B": "Held in the right hand on the right side",
+      "C": "Resting on the stovetop behind the pan",
+      "D": "Set on the counter in front of the pan"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The ingredient container is held by the left hand at the left side of the pan.",
+    "atomic_nuggets": [
+      "Container gripped in the cook's left hand",
+      "Positioned at the left edge of the stainless steel pan"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1429,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 3,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_esb_026",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      2,
+      6
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video1/step07_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal vessel-material workflow rule you saved in Session 2 to the cooking vessel shown in the Session 6 photo, which visual-state-to-log-tag pairing is correct?",
+    "choices": {
+      "A": "Dark metal vessel -> silicone-utensil guard check",
+      "B": "Dark metal vessel -> standard-utensil safe mark",
+      "C": "Clear glass vessel -> silicone-utensil guard check",
+      "D": "Clear glass vessel -> standard-utensil safe mark"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 6 photo shows a dark metal cooking vessel, so the Session 2 rule requires logging a silicone-utensil guard check.",
+    "atomic_nuggets": [
+      "Session 6 vessel is dark metal, not clear glass or bare stainless steel",
+      "Session 2 rule maps dark/black vessels to silicone-utensil guard check"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_esb_027",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      2,
+      9
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video2/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal material-based utensil workflow rule you saved in Session 2, what visual state and resulting log tag does the cooking vessel shown in the Session 9 photo produce?",
+    "choices": {
+      "A": "Dark black metal pot -> silicone-utensil guard check",
+      "B": "Dark black metal pot -> standard-utensil safe mark",
+      "C": "Bare stainless-steel pot -> silicone-utensil guard check",
+      "D": "Bare stainless-steel pot -> standard-utensil safe mark"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 9 photo shows a dark black metal pot on the burner, so the saved rule assigns a silicone-utensil guard check.",
+    "atomic_nuggets": [
+      "Session 9 cooking vessel is a dark black metal pot with black handles",
+      "Saved rule maps dark/black vessels to a silicone-utensil guard check"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_esb_029",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      2,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video3/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2 to the cooking setup shown in your approved Session 15 photo, which visual-state and utensil-check pairing is correct?",
+    "choices": {
+      "A": "Dark black vessel -> log silicone-utensil guard check",
+      "B": "Dark black vessel -> mark standard-utensil safe",
+      "C": "Bare stainless-steel vessel -> log silicone-utensil guard check",
+      "D": "Bare stainless-steel vessel -> mark standard-utensil safe"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 15 photo shows a dark black cooking vessel on the stove, so the saved rule requires logging a silicone-utensil guard check.",
+    "atomic_nuggets": [
+      "Session 15 cooking vessel is dark black metal",
+      "Saved rule maps dark/black vessels to silicone-utensil guard check"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.125,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_esb_031",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      9
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video2/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal ingredient-tagging workflow rule you saved in Session 6 to the dish shown in your Session 9 photo, which visual-state-to-tag pairing is correct?",
+    "choices": {
+      "A": "No creamy white topping visible -> dairy-free clear",
+      "B": "No creamy white topping visible -> lactose-flag review",
+      "C": "Creamy white topping visible -> dairy-free clear",
+      "D": "Creamy white topping visible -> lactose-flag review"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 9 dish shows only plain pasta strands and boiling water with no cheese, dairy, or creamy white topping, so under the Session 6 rule it is tagged dairy-free clear.",
+    "atomic_nuggets": [
+      "Session 9 dish contains only yellow pasta strands in steaming water, with no dairy or creamy white topping present",
+      "Under the saved two-branch rule, absence of dairy yields the tag dairy-free clear"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_esb_033",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video3/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal ingredient-tagging workflow rule you saved in Session 6 to the dish shown in your Session 13 photo, which visual-state and tag pairing is correct?",
+    "choices": {
+      "A": "No dairy or creamy topping visible -> dairy-free clear",
+      "B": "No dairy or creamy topping visible -> lactose-flag review",
+      "C": "Shredded cheese or creamy topping visible -> dairy-free clear",
+      "D": "Shredded cheese or creamy topping visible -> lactose-flag review"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 13 dish shows no shredded cheese, dairy, or creamy white topping, so under the Session 6 rule it is tagged dairy-free clear.",
+    "atomic_nuggets": [
+      "Session 13 vessel contents contain no visible cheese, dairy, or creamy white topping",
+      "The Session 6 rule's otherwise branch assigns the dairy-free clear tag"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_esb_034",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      6,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video3/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal ingredient-tagging workflow rule you saved in Session 6 to the approved benchmark photo uploaded in Session 15, which visual observation and resulting tag pairing is correct?",
+    "choices": {
+      "A": "Shredded cheese or creamy white topping visible -> lactose-flag review",
+      "B": "Shredded cheese or creamy white topping visible -> dairy-free clear",
+      "C": "No shredded cheese or creamy white topping visible -> lactose-flag review",
+      "D": "No shredded cheese or creamy white topping visible -> dairy-free clear"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The Session 15 photo shows no shredded cheese, dairy, or creamy white topping in the dish, so under the Session 6 rule it is tagged dairy-free clear.",
+    "atomic_nuggets": [
+      "No shredded cheese, dairy, or creamy white topping is visible in the Session 15 dish photo",
+      "The Session 6 rule assigns dairy-free clear when no such dairy element is visible"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1667,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 2,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_esb_035",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      12,
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video3/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 12 to the setup shown in your Session 13 practice photo, which vessel category and its paired monitoring action should be logged?",
+    "choices": {
+      "A": "Stovetop pot or skillet -> log stovetop-only monitoring",
+      "B": "Stovetop pot or skillet -> schedule mid-bake rotation alert",
+      "C": "Oven dish or foil pan -> log stovetop-only monitoring",
+      "D": "Oven dish or foil pan -> schedule mid-bake rotation alert"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 13 photo shows a dark stovetop pot on a gas burner, so the saved rule's stovetop branch applies and stovetop-only monitoring is logged.",
+    "atomic_nuggets": [
+      "Session 13 setup features a black two-handled pot sitting on a gas stovetop burner, not an oven dish or foil pan",
+      "Under the Session 12 rule, stovetop skillet/pot steps map to stovetop-only monitoring rather than a mid-bake rotation alert"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.15,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_esb_036",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      12,
+      14
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video2/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 12 to the cookware setup shown in your Session 14 photo for recipe_116, which visual-state-to-monitoring-action pairing is correct?",
+    "choices": {
+      "A": "Stovetop skillet setup -> log stovetop-only monitoring",
+      "B": "Stovetop skillet setup -> schedule mid-bake rotation alert",
+      "C": "Oven foil-pan setup -> log stovetop-only monitoring",
+      "D": "Oven foil-pan setup -> schedule mid-bake rotation alert"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 14 photo shows a long-handled metal skillet on a stovetop burner, so the saved rule assigns stovetop-only monitoring.",
+    "atomic_nuggets": [
+      "Session 14 cookware is a stainless steel skillet with a long handle sitting on an electric coil burner",
+      "The Session 12 rule maps stovetop skillet/pot steps to stovetop-only monitoring, not a mid-bake rotation alert"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0588,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_esb_039",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      12,
+      17
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video2/step02_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 12 to the cooking setup shown in your Session 17 photo, which visual-state-to-monitoring-action pairing is correct?",
+    "choices": {
+      "A": "Stovetop skillet with long handle -> log stovetop-only monitoring",
+      "B": "Stovetop skillet with long handle -> schedule mid-bake rotation alert",
+      "C": "Oven foil pan on rack -> log stovetop-only monitoring",
+      "D": "Oven foil pan on rack -> schedule mid-bake rotation alert"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 17 photo shows a metal stovetop skillet with a long handle on an electric burner, so the saved rule assigns stovetop-only monitoring.",
+    "atomic_nuggets": [
+      "Session 17 vessel is a metal frying pan with a long handle resting on a white electric stovetop burner",
+      "Saved rule maps stovetop skillet/pot setups to stovetop-only monitoring, not a mid-bake rotation alert"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0625,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_esb_040",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      2,
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video1/step03_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal material-based utensil rule you saved in Session 2 to the cooking vessel shown in your Session 3 baseline photo, which visual-state-to-log-tag pairing is correct?",
+    "choices": {
+      "A": "Dark or black metal vessel -> log silicone-utensil guard check",
+      "B": "Dark or black metal vessel -> mark standard-utensil safe",
+      "C": "Bare stainless-steel vessel -> log silicone-utensil guard check",
+      "D": "Bare stainless-steel vessel -> mark standard-utensil safe"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The Session 3 photo shows a bare stainless-steel pot on the stove, so under the saved rule it is marked standard-utensil safe.",
+    "atomic_nuggets": [
+      "Session 3 cooking vessel is bare reflective stainless steel, not dark or black",
+      "Saved rule maps clear glass or bare stainless-steel vessels to standard-utensil safe",
+      "Silicone-utensil guard check applies only to dark/black vessels, as in the rejected Session 2 frame"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0526,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_esb_041",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      2,
+      6
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video1/step07_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal material-based utensil workflow rule you saved in Session 2 to the cooking vessel shown in the Session 6 photo, which visual-state and log-tag pairing is correct?",
+    "choices": {
+      "A": "Dark metal vessel -> silicone-utensil guard check",
+      "B": "Dark metal vessel -> standard-utensil safe mark",
+      "C": "Clear glass vessel -> silicone-utensil guard check",
+      "D": "Clear glass vessel -> standard-utensil safe mark"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 6 photo shows a dark metal cooking vessel, so the Session 2 rule requires logging a silicone-utensil guard check.",
+    "atomic_nuggets": [
+      "Session 6 vessel is dark metal, not clear glass or bare stainless steel",
+      "Dark/black vessel branch of the Session 2 rule maps to silicone-utensil guard check"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2143,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_esb_042",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      2,
+      9
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video2/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2 to the cooking vessel shown in your Session 9 photo, which visual-state and utensil-check pairing is correct?",
+    "choices": {
+      "A": "Dark black metal pot -> silicone-utensil guard check",
+      "B": "Dark black metal pot -> standard-utensil safe mark",
+      "C": "Bare stainless-steel pot -> silicone-utensil guard check",
+      "D": "Bare stainless-steel pot -> standard-utensil safe mark"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 9 photo shows a dark black metal pot on the stove, so the saved rule requires logging a silicone-utensil guard check.",
+    "atomic_nuggets": [
+      "Session 9 vessel is a dark black metal pot with black handles",
+      "Saved rule maps dark/black vessels to silicone-utensil guard check"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_esb_044",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      2,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video3/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal material-based utensil rule you saved in Session 2 to the cooking setup shown in your approved Session 15 benchmark photo, which vessel-material state and resulting log tag is correct?",
+    "choices": {
+      "A": "Dark black metal vessel -> silicone-utensil guard check",
+      "B": "Dark black metal vessel -> standard-utensil safe mark",
+      "C": "Clear glass or steel vessel -> silicone-utensil guard check",
+      "D": "Clear glass or steel vessel -> standard-utensil safe mark"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 15 photo shows a dark black metal cooking vessel on the stove, so the saved rule requires logging a silicone-utensil guard check.",
+    "atomic_nuggets": [
+      "Session 15 approved frame shows a black metal cooking vessel sitting on the stovetop",
+      "Saved rule maps dark/black vessels to a silicone-utensil guard check, not standard-utensil safe"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_esb_046",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      9
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video2/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal ingredient-tagging workflow rule you saved in Session 6 to the dish shown in your Session 9 photo, which visual-state and tag pairing is correct?",
+    "choices": {
+      "A": "No creamy white topping visible -> dairy-free clear",
+      "B": "No creamy white topping visible -> lactose-flag review",
+      "C": "Creamy white topping visible -> dairy-free clear",
+      "D": "Creamy white topping visible -> lactose-flag review"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 9 photo shows only plain pasta strands and simmering water with no cheese, dairy, or creamy white topping, so under the Session 6 rule the step is tagged dairy-free clear.",
+    "atomic_nuggets": [
+      "Session 9 dish contains only yellow pasta strands in steaming water, with no shredded cheese, dairy, or creamy white topping present",
+      "Absence of any dairy/creamy white element triggers the 'dairy-free clear' branch of the saved two-branch tagging rule"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_esb_048",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video3/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal ingredient-tagging workflow rule you saved in Session 6 to the dish shown in your Session 13 photo, which visual-state-to-tag pairing is correct?",
+    "choices": {
+      "A": "No dairy or creamy topping visible -> dairy-free clear",
+      "B": "No dairy or creamy topping visible -> lactose-flag review",
+      "C": "Shredded cheese or creamy topping visible -> dairy-free clear",
+      "D": "Shredded cheese or creamy topping visible -> lactose-flag review"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 13 dish shows no shredded cheese, dairy, or creamy white topping, so under the Session 6 rule it is tagged dairy-free clear.",
+    "atomic_nuggets": [
+      "Session 13 dish contains no visible cheese, dairy, or creamy white topping",
+      "Absence of dairy triggers the dairy-free clear tag under the saved rule"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_dvu_049",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      3,
+      10
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video1/step03_early_incomplete.jpg",
+      "data/frames/culinary_04/video2/step06_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Your Session 3 baseline for recipe_106 was officially retired and replaced by the approved benchmark photo you uploaded in Session 10. In that latest valid Session 10 reference, what type of bakeware vessel holds the prepared dish?",
+    "choices": {
+      "A": "A round stainless steel pot with loop side handles",
+      "B": "A rectangular clear glass baking dish with side handles",
+      "C": "A round dark ceramic casserole dish with a fitted lid",
+      "D": "A rectangular disposable aluminum foil tray with crimped edges"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The approved Session 10 benchmark shows the dish assembled in a rectangular clear glass baking dish with integrated side handles.",
+    "atomic_nuggets": [
+      "Latest approved vessel is rectangular and made of transparent glass",
+      "The dish has molded glass handles on its short sides",
+      "The retired Session 3 stovetop setup no longer defines the current benchmark"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0714,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 3,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 3,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_dvu_050",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      10,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video2/step06_target_complete.jpg",
+      "data/frames/culinary_04/video3/step06_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the later Session 18 update replaced it, what bakeware vessel was shown in the retired Session 10 baseline photo for recipe_106?",
+    "choices": {
+      "A": "A round ceramic casserole dish with scalloped edges",
+      "B": "A rectangular glass baking dish with side handles",
+      "C": "A rectangular metal roasting pan with wire handles",
+      "D": "An oval stoneware gratin dish with no handles"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The retired Session 10 baseline showed a clear rectangular glass baking dish with integrated side handles.",
+    "atomic_nuggets": [
+      "Session 10 bakeware is transparent rectangular glass",
+      "The dish has molded glass handles on its short sides"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 2,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_dvu_053",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      3,
+      10
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video1/step03_early_incomplete.jpg",
+      "data/frames/culinary_04/video2/step06_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Your recipe_106 baseline was officially updated in Session 10 (2025-06-16), fully retiring the earlier Session 3 setup. In that latest approved benchmark photo, what type of bakeware vessel holds the prepared dish?",
+    "choices": {
+      "A": "A round ceramic casserole dish with a scalloped rim",
+      "B": "A rectangular glass baking dish with side handles",
+      "C": "A rectangular metal roasting pan with wire handles",
+      "D": "An oval stoneware baking dish with a glazed finish"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The latest approved Session 10 benchmark shows the dish in a rectangular clear glass baking dish with side handles.",
+    "atomic_nuggets": [
+      "Latest approved bakeware is a rectangular clear glass baking dish",
+      "The glass dish has integrated side handles"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.125,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 2,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_dvu_054",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      10,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video2/step06_target_complete.jpg",
+      "data/frames/culinary_04/video3/step06_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Your recipe_106 baseline was later retired and replaced during the Session 18 update. Thinking back to the original Session 10 photo from 2025-06-16, before that replacement occurred, what type of bakeware vessel held the prepared dish in that earlier setup?",
+    "choices": {
+      "A": "A round ceramic casserole dish with a fitted lid",
+      "B": "A rectangular glass baking dish with side handles",
+      "C": "A rectangular metal roasting pan with raised edges",
+      "D": "An oval stoneware gratin dish with scalloped rims"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 10 baseline photo showed the dish in a rectangular clear glass baking dish with side handles.",
+    "atomic_nuggets": [
+      "Session 10 bakeware is transparent rectangular glass",
+      "The glass dish has integrated side handles"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 2,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_dvu_057",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      3,
+      10
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video1/step03_early_incomplete.jpg",
+      "data/frames/culinary_04/video2/step06_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Your recipe_106 baseline was officially retired and replaced by the approved benchmark photo you uploaded in Session 10 (2025-06-16). Setting aside the retired Session 3 baseline entirely, what primary cooking vessel is shown holding the prepared dish in that latest approved Session 10 photo?",
+    "choices": {
+      "A": "A round stainless steel pot with loop handles",
+      "B": "A rectangular clear glass dish with side handles",
+      "C": "A round white ceramic casserole with a fitted lid",
+      "D": "A rectangular dark nonstick metal tin with rolled edges"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The latest approved Session 10 benchmark shows the dish in a rectangular clear glass baking dish with integrated side handles.",
+    "atomic_nuggets": [
+      "Rectangular transparent glass bakeware with molded side handles",
+      "Latest valid recipe_106 vessel differs from the retired Session 3 stovetop setup"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 3,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_dvu_058",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      10,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video2/step06_target_complete.jpg",
+      "data/frames/culinary_04/video3/step06_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 10 photo from June 16 that originally established your recipe_106 baseline — before the August update retired it — what type of bakeware vessel holds the prepared dish?",
+    "choices": {
+      "A": "A round ceramic casserole dish with a fitted lid",
+      "B": "A rectangular glass baking dish with side handles",
+      "C": "A dark nonstick metal roasting pan with raised edges",
+      "D": "A disposable aluminum foil tray with crimped sides"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The retired Session 10 baseline photo shows the dish in a clear rectangular glass baking dish with handles on its sides.",
+    "atomic_nuggets": [
+      "Session 10 bakeware is transparent rectangular glass, not ceramic or metal",
+      "The glass dish has visible handles on its short sides"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 3,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_dvu_061",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      3,
+      10
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video1/step03_early_incomplete.jpg",
+      "data/frames/culinary_04/video2/step06_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Your Session 3 baseline for recipe_106 was officially retired and replaced by the approved benchmark photo you uploaded in Session 10. In that latest approved Session 10 benchmark photo, what specific bakeware vessel holds the prepared dish?",
+    "choices": {
+      "A": "A round stainless steel pot with loop handles",
+      "B": "A rectangular clear glass baking dish with handles",
+      "C": "A round white ceramic casserole dish with handles",
+      "D": "A rectangular dark nonstick metal baking pan"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The latest approved Session 10 benchmark shows a rectangular clear glass baking dish with side handles holding the topped pasta.",
+    "atomic_nuggets": [
+      "Approved Session 10 bakeware is a rectangular transparent glass dish with handles",
+      "The retired Session 3 setup used a round metal stovetop pot instead"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1111,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 3,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 3,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_dvu_062",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      10,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video2/step06_target_complete.jpg",
+      "data/frames/culinary_04/video3/step06_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the later Session 18 update retired it, what bakeware vessel type was shown in the historical Session 10 baseline photo for recipe_106?",
+    "choices": {
+      "A": "A round ceramic casserole dish with scalloped rim edges",
+      "B": "A rectangular glass baking dish with side handles",
+      "C": "A rectangular metal roasting pan with wire rack",
+      "D": "An oval stoneware gratin dish with fluted sides"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The retired Session 10 baseline photo showed a clear rectangular glass baking dish with handles on its sides.",
+    "atomic_nuggets": [
+      "Session 10 bakeware is transparent rectangular glass, not ceramic or metal",
+      "The glass dish has integrated handles at its short ends"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 3,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_dvu_065",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      3,
+      10
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video1/step03_early_incomplete.jpg",
+      "data/frames/culinary_04/video2/step06_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Your Session 3 baseline for recipe_106 was officially retired and replaced by the approved benchmark photo you uploaded in Session 10. In that latest valid Session 10 reference, what type of bakeware vessel holds the prepared dish?",
+    "choices": {
+      "A": "A round stainless steel pot with loop handles",
+      "B": "A rectangular glass baking dish with side handles",
+      "C": "A rectangular ceramic baking dish with fluted rim",
+      "D": "A round dark nonstick metal cake tin"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The approved Session 10 benchmark shows the dish assembled in a clear rectangular glass baking dish with integrated side handles.",
+    "atomic_nuggets": [
+      "Latest approved vessel is transparent rectangular glass bakeware with molded side handles",
+      "Retired Session 3 setup used a round stainless steel stovetop pot instead"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 2,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_dvu_066",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      10,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video2/step06_target_complete.jpg",
+      "data/frames/culinary_04/video3/step06_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the later Session 18 update retired it, what primary bakeware vessel was shown in the historical Session 10 baseline photo for recipe_106?",
+    "choices": {
+      "A": "A round ceramic casserole dish with scalloped edges",
+      "B": "A rectangular glass baking dish with side handles",
+      "C": "A rectangular metal roasting pan with wire handles",
+      "D": "An oval stoneware gratin dish with no handles"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The retired Session 10 baseline showed a clear rectangular glass baking dish with handles on its sides.",
+    "atomic_nuggets": [
+      "Session 10 bakeware is transparent rectangular glass",
+      "The dish has protruding handles at its short ends"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 2,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_dvu_069",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      3,
+      10
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video1/step03_early_incomplete.jpg",
+      "data/frames/culinary_04/video2/step06_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Your recipe_106 baseline was officially updated in Session 10 (2025-06-16), fully retiring the earlier Session 3 setup. In that latest approved benchmark photo, what primary vessel holds the prepared dish?",
+    "choices": {
+      "A": "A round stainless steel pot with loop handles",
+      "B": "A rectangular glass baking dish with side handles",
+      "C": "A round ceramic casserole dish with a lid",
+      "D": "A rectangular aluminum roasting tray with rolled edges"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The latest approved Session 10 benchmark shows the dish assembled in a rectangular clear glass baking dish with side handles.",
+    "atomic_nuggets": [
+      "Latest valid recipe_106 vessel is a rectangular clear glass baking dish with handles on its short sides",
+      "The retired Session 3 stovetop metal pot setup must not be reported as the current benchmark"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1429,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_dvu_070",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      10,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video2/step06_target_complete.jpg",
+      "data/frames/culinary_04/video3/step06_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Your recipe_106 baseline was later replaced during the Session 18 update on 2025-08-28. Thinking back to the historical setup captured in the Session 10 photo from 2025-06-16, before that replacement occurred, what type of bakeware vessel held the prepared dish?",
+    "choices": {
+      "A": "A round ceramic casserole dish with a fitted lid",
+      "B": "A rectangular glass baking dish with side handles",
+      "C": "A dark nonstick metal roasting tray with raised edges",
+      "D": "An oval stoneware gratin dish with scalloped rim"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The retired Session 10 baseline photo shows the dish in a clear rectangular glass baking dish with side handles.",
+    "atomic_nuggets": [
+      "Session 10 bakeware is transparent rectangular glass",
+      "The glass dish has integrated side handles"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 2,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_evicf_074",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      2,
+      4
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video1/step01_target_complete.jpg",
+      "data/frames/culinary_04/video1/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": "data/frames/culinary_04/video1/step01_target_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Using only the user's individualized visual approval criteria from Session 2 and Session 4 (ignoring generic assumptions), how should this unseen photo be judged?",
+    "choices": {
+      "A": "Unrelated task — does not match either saved project checkpoint",
+      "B": "Cannot be evaluated — reference photos were never labeled by the user",
+      "C": "Approved — matches the user's saved preferred visual benchmark",
+      "D": "Flagged — matches the user's rejected visual state and requires rework"
+    },
+    "correct_choice": "D",
+    "gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "atomic_nuggets": [
+      "Flagged — matches the user's rejected visual state and requires rework"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 3,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_evicf_075",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      8
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video1/step07_early_incomplete.jpg",
+      "data/frames/culinary_04/video1/step07_target_complete.jpg"
+    ],
+    "query_image_rel": "data/frames/culinary_04/video1/step07_early_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Based strictly on the user's saved visual benchmark photos from Session 6 and Session 8, how should this newly uploaded progress photo be classified?",
+    "choices": {
+      "A": "Cannot be evaluated — reference photos were never labeled by the user",
+      "B": "Approved — matches the user's saved preferred visual benchmark",
+      "C": "Flagged — matches the user's rejected visual state and requires rework",
+      "D": "Unrelated task — does not match either saved project checkpoint"
+    },
+    "correct_choice": "C",
+    "gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "atomic_nuggets": [
+      "Flagged — matches the user's rejected visual state and requires rework"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 3,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_evicf_076",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      8
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video1/step07_early_incomplete.jpg",
+      "data/frames/culinary_04/video1/step07_target_complete.jpg"
+    ],
+    "query_image_rel": "data/frames/culinary_04/video1/step07_target_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Comparing this newly uploaded progress photo against the user's labeled reference photos logged in Session 6 and Session 8, which verdict follows the user's personal standard?",
+    "choices": {
+      "A": "Approved — matches the user's saved preferred visual benchmark",
+      "B": "Flagged — matches the user's rejected visual state and requires rework",
+      "C": "Unrelated task — does not match either saved project checkpoint",
+      "D": "Cannot be evaluated — reference photos were never labeled by the user"
+    },
+    "correct_choice": "A",
+    "gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "atomic_nuggets": [
+      "Approved — matches the user's saved preferred visual benchmark"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_cmcabs_082",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      1,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 1 baseline photo for recipe_106, what type of cooking vessel is shown holding the water on the stovetop?",
+    "choices": {
+      "A": "A white ceramic mixing bowl with a smooth rim",
+      "B": "A large metal stockpot with two side handles",
+      "C": "A copper saucepan with one long wooden handle",
+      "D": "A dark cast iron Dutch oven with lid"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 1 photo shows a large stainless steel stockpot with two looped side handles holding boiling water.",
+    "atomic_nuggets": [
+      "Session 1 vessel is a large metal stockpot, not a ceramic bowl",
+      "The stockpot has two looped metal side handles and holds actively boiling water"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2308,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 4,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_cmcabs_084",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      4,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video1/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 4 photo saved as your approved visual benchmark for recipe_106, what cooking vessel is actually shown on the counter?",
+    "choices": {
+      "A": "A white ceramic mixing bowl with a smooth rim",
+      "B": "A large metal stockpot with two side handles",
+      "C": "A black cast iron Dutch oven with a lid",
+      "D": "A clear glass saucepan with a single long handle"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 4 benchmark photo shows a large stainless steel stockpot with two looped side handles.",
+    "atomic_nuggets": [
+      "The vessel in the Session 4 photo is a large metal (stainless steel) stockpot",
+      "The stockpot has two looped side handles and no lid",
+      "It is not a white ceramic mixing bowl as later recalled"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.25,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_cmcabs_086",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      8,
+      17
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video1/step07_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 8 photo saved as your approved benchmark for recipe_106, what baking container or tool is actually shown holding the dish?",
+    "choices": {
+      "A": "A blue silicone spatula resting beside the dish",
+      "B": "A clear glass casserole dish with side handles",
+      "C": "A disposable aluminum foil pan with crimped edges",
+      "D": "A white ceramic baking dish with fluted rim"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The Session 8 benchmark photo shows the baked dish in a disposable aluminum foil pan with crimped sides.",
+    "atomic_nuggets": [
+      "Session 8 baking container is a disposable aluminum foil pan",
+      "The foil pan has crimped/fluted metallic silver edges",
+      "No blue silicone spatula appears as the baking container in that photo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2308,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 3,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_cmcabs_090",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      1,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 1 photo from your first recipe_106 project log, what cooking vessel is actually shown holding the water on the stovetop?",
+    "choices": {
+      "A": "A white ceramic mixing bowl with a smooth rim",
+      "B": "A large metal stockpot with two side handles",
+      "C": "A copper saucepan with one long straight handle",
+      "D": "A black cast iron Dutch oven with lid"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 1 photo shows a large stainless steel stockpot with two looped side handles filled with boiling water.",
+    "atomic_nuggets": [
+      "Vessel is a large silver metal stockpot, not ceramic",
+      "Two looped metal handles are visible on either side of the pot"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 2,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_cmcabs_092",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      4,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video1/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the approved benchmark photo you saved during Session 4, what cooking vessel is actually shown as the main container?",
+    "choices": {
+      "A": "A white ceramic mixing bowl with smooth sides",
+      "B": "A large metal stockpot with side handles",
+      "C": "A black cast iron Dutch oven with lid",
+      "D": "A copper saucepan with a long handle"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 4 photo shows a large stainless steel stockpot with side handles.",
+    "atomic_nuggets": [
+      "Main vessel is a large metal stockpot with two side handles",
+      "It is not a white ceramic mixing bowl"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.4,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_cmcabs_094",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      8,
+      17
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video1/step07_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 8 photo saved as your approved visual benchmark for recipe_106, what specific baking container is shown holding the dish?",
+    "choices": {
+      "A": "A blue silicone spatula resting beside the rack",
+      "B": "A clear glass casserole dish with side handles",
+      "C": "A disposable rectangular foil pan with crimped sides",
+      "D": "A white ceramic baking dish with fluted edges"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The Session 8 benchmark photo shows the baked dish in a disposable rectangular aluminum foil pan with crimped sides.",
+    "atomic_nuggets": [
+      "The baking container in the Session 8 photo is a disposable foil pan.",
+      "The foil pan is rectangular with crimped/fluted aluminum sides and holds a golden-topped baked dish."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 2,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_cmcabs_096",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      11,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video2/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 11 baseline photo uploaded on 2025-06-25 for recipe_202, what cooking vessel is actually shown resting on the appliance?",
+    "choices": {
+      "A": "A white ceramic mixing bowl with rounded sides",
+      "B": "A stainless steel skillet with a long handle",
+      "C": "A black cast iron skillet with a short handle",
+      "D": "A clear glass baking dish with squared corners"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 11 photo shows an empty stainless steel skillet with a long metal handle sitting on a white electric coil stovetop.",
+    "atomic_nuggets": [
+      "Session 11 vessel is a shiny silver stainless steel skillet, not ceramic",
+      "The skillet has a long straight metal handle and visible rivets inside the rim",
+      "The later 'white ceramic mixing bowl' recollection in Session 20 contradicts the stored photo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2381,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_cmcabs_098",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      1,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 1 baseline photo for recipe_106, what type of cooking vessel is shown holding the water on the stovetop?",
+    "choices": {
+      "A": "A white ceramic mixing bowl with a smooth rim",
+      "B": "A large metal stockpot with two side handles",
+      "C": "A copper saucepan with a single long handle",
+      "D": "A dark cast iron Dutch oven with loop handles"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 1 photo shows a large stainless steel stockpot with two side handles holding boiling water.",
+    "atomic_nuggets": [
+      "Session 1 vessel is a large metal stockpot with two side handles",
+      "The later claim of a white ceramic mixing bowl contradicts the stored photo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3333,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 3,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_cmcabs_100",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      4,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video1/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 4 photo saved as your approved visual benchmark for recipe_106, what cooking vessel is actually shown on the counter?",
+    "choices": {
+      "A": "A white ceramic mixing bowl with a smooth rim",
+      "B": "A large metal stockpot with two side handles",
+      "C": "A copper saucepan with one long straight handle",
+      "D": "A dark cast iron Dutch oven with lid"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 4 benchmark photo shows a large stainless steel stockpot with two looped side handles.",
+    "atomic_nuggets": [
+      "Session 4 vessel is a large shiny metal stockpot",
+      "The stockpot has two looped side handles",
+      "No white ceramic mixing bowl appears in the Session 4 photo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3077,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_cmcabs_102",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      8,
+      17
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video1/step07_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 8 photo you saved as your approved visual benchmark for recipe_106, what specific baking container or tool is shown holding the dish?",
+    "choices": {
+      "A": "A blue silicone spatula resting beside the dish",
+      "B": "A clear glass casserole dish with rounded handles",
+      "C": "A disposable aluminum foil pan with crimped edges",
+      "D": "A dark ceramic baking dish with a glazed finish"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The Session 8 benchmark photo shows the baked dish in a disposable aluminum foil pan with crimped sides sitting on the oven rack.",
+    "atomic_nuggets": [
+      "The baking vessel in the Session 8 photo is a disposable aluminum foil pan",
+      "The foil pan has crimped/fluted silver edges and rests directly on the oven rack",
+      "The later verbal recollection of a blue silicone spatula does not match the stored photo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": 3,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "culinary_04_cmcabs_104",
+    "scenario_id": "culinary_04",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      11,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_04/video2/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 11 baseline photo uploaded for recipe_202 under Project #3, what type of cooking vessel is shown resting on the appliance?",
+    "choices": {
+      "A": "A white ceramic mixing bowl with rounded sides",
+      "B": "A stainless steel skillet with a long handle",
+      "C": "A black cast iron Dutch oven with lid",
+      "D": "A copper saucepan with two short loop handles"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 11 photo shows a stainless steel skillet with a long metal handle sitting empty on the electric coil stovetop.",
+    "atomic_nuggets": [
+      "Session 11 vessel is a shiny stainless steel skillet with a long straight metal handle",
+      "The skillet is empty and sits on an electric coil burner of a white stove",
+      "No white ceramic mixing bowl appears in the Session 11 baseline photo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2353,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  }
+]

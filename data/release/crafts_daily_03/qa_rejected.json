@@ -1,0 +1,2850 @@
+[
+  {
+    "question_id": "crafts_daily_03_ver_004",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "tool_object",
+    "difficulty": "easy",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video1/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 3 photo captured on 2025-04-02 for the MakeFlowerCrown project, what type of work surface is shown beneath the craft materials?",
+    "choices": {
+      "A": "A smooth white marble countertop with grey veining",
+      "B": "A grained natural wood surface with visible knots",
+      "C": "A speckled grey laminate surface with matte finish",
+      "D": "A clear tempered glass surface over metal framing"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The craft materials rest on a grained natural wood surface with visible plank seams and knots.",
+    "atomic_nuggets": [
+      "The work surface shows pronounced wood grain and dark knots",
+      "Horizontal plank seams run across the warm brown surface"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3333,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_ver_006",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "count",
+    "difficulty": "hard",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      5
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video2/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 5 baseline photo for the MakeMatchaTea project, how many ceramic bowls are visible in the tea preparation setup?",
+    "choices": {
+      "A": "Two ceramic bowls of different sizes",
+      "B": "Three ceramic bowls arranged on the mat",
+      "C": "One ceramic bowl used as the vessel",
+      "D": "Four ceramic bowls set out for serving"
+    },
+    "correct_choice": "C",
+    "gold_answer": "Only one ceramic bowl, a large white matcha mixing bowl, is present in the setup.",
+    "atomic_nuggets": [
+      "Exactly one ceramic bowl appears in the frame",
+      "The single bowl is the large white matcha mixing vessel",
+      "The small powder dish and whisk holder are not counted as bowls"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3571,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_ver_007",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "color",
+    "difficulty": "easy",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      6
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video1/step03_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 6 photo from your MakeFlowerCrown project, what color and material is the work surface underneath the botanical elements?",
+    "choices": {
+      "A": "A white marble slab with soft grey veining",
+      "B": "A brown wooden table with visible grain lines",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "A pale grey concrete slab with a matte finish"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The work surface is a brown wooden table showing natural wood grain.",
+    "atomic_nuggets": [
+      "Work surface is brown wood with visible grain",
+      "Surface is not marble, concrete, or hidden"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3333,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_ver_008",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "action_stage",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      6
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video1/step03_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 6 photo from your MakeFlowerCrown project, what stage of the crown build is shown on the work surface?",
+    "choices": {
+      "A": "Loose botanical pieces being trimmed and sorted by hand",
+      "B": "Finished flower clusters already secured around the crown ring",
+      "C": "Completed crown wrapped in paper for workshop storage",
+      "D": "Bare wire ring being shaped before any greenery arrives"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The frame shows an early stage where loose botanical pieces are still being trimmed and sorted by hand, with nothing yet fixed to a crown frame.",
+    "atomic_nuggets": [
+      "Hands hold small scissors trimming individual botanical pieces above the work surface",
+      "Only a few detached glossy green leaves rest on the paper strip; no assembled crown ring is present"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.48,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_ver_010",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "tool_object",
+    "difficulty": "easy",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      8
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video1/step03_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 8 approved benchmark photo for the MakeFlowerCrown project, what material forms the long flat base strip that the flowers and leaves are arranged along?",
+    "choices": {
+      "A": "A narrow strip of brown kraft paper",
+      "B": "A narrow strip of white cotton fabric",
+      "C": "A narrow strip of clear plastic film",
+      "D": "A narrow strip of silver aluminum foil"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The base is a long strip of brown kraft paper laid across the wooden table.",
+    "atomic_nuggets": [
+      "Base strip material is brown kraft paper",
+      "Paper strip runs horizontally beneath the flower and leaf bundles"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_ver_011",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "count",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      9
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video2/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 9 practice photo from 2025-05-31, how many ceramic vessels are visible on the woven mat?",
+    "choices": {
+      "A": "Two ceramic vessels visible on the mat",
+      "B": "Three ceramic vessels visible on the mat",
+      "C": "Four ceramic vessels visible on the mat",
+      "D": "Not visible or occluded in the uploaded photo"
+    },
+    "correct_choice": "B",
+    "gold_answer": "Three ceramic pieces are visible: one wide white mixing vessel, one small pale-green holder, and one shallow white dish holding green powder.",
+    "atomic_nuggets": [
+      "Exactly three ceramic pieces appear on the mat",
+      "Pieces comprise a wide white mixing vessel, a pale-green holder, and a shallow white powder dish"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.4615,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_ver_012",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "spatial",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      10
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video2/step04_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 10 photo you saved as your approved MakeMatchaTea visual benchmark, how is the tall squeeze container with the black flip-top cap positioned relative to the clear handled mug?",
+    "choices": {
+      "A": "Standing upright on the mat to the right of the mug",
+      "B": "Lying on its side on the mat in front of the mug",
+      "C": "Standing upright on the mat to the left of the mug",
+      "D": "Perched upright on the shelf directly behind the mug"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The squeeze container stands upright on the woven mat to the left of the clear handled mug.",
+    "atomic_nuggets": [
+      "Squeeze container stands upright, not lying down",
+      "It sits on the mat to the left of the clear mug"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.4444,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_ver_017",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "spatial",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      14
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video2/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 14 photo from your MakeMatchaTea mastery track, how is the bamboo whisk positioned relative to the woven mat?",
+    "choices": {
+      "A": "Resting flat across the woven mat surface",
+      "B": "Standing upright inside the white ceramic bowl",
+      "C": "Propped diagonally against the kettle handle",
+      "D": "Not visible or occluded in the uploaded photo"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The bamboo whisk rests flat on its side across the woven mat, with its tines pointing toward the small dish of green powder.",
+    "atomic_nuggets": [
+      "Whisk lies flat on its side on the woven mat",
+      "Whisk tines point toward the small green-powder dish"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_ver_018",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "spatial",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video3/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 15 photo you archived as your approved PlantTree benchmark, what is the posture and placement of the person's bare right extremity relative to the dug ground?",
+    "choices": {
+      "A": "Closed fist pressed firmly against the dark soil",
+      "B": "Open palm resting flat just beside the soil",
+      "C": "Curled grip wrapped around the red tool handle",
+      "D": "Spread fingers hovering above the turned soil beside a thin upright sapling stem"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The bare right extremity is an open, spread palm held low and resting just beside the freshly dug soil.",
+    "atomic_nuggets": [
+      "Open spread palm, not a fist or grip",
+      "Positioned low, resting near the edge of the dug soil"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2857,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_ver_022",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "spatial",
+    "difficulty": "easy",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video3/step03_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 18 photo of your approved PlantTree ground-prep benchmark, where is the plant's stem positioned relative to the excavated ground opening?",
+    "choices": {
+      "A": "Stem resting flat on the loose soil mound beside the opening",
+      "B": "Stem standing upright inside the excavated opening in the ground",
+      "C": "Stem leaning against the far rim outside the excavated opening",
+      "D": "Stem lying across the undisturbed grass beyond the excavated opening"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The plant's stem is positioned down inside the dug opening in the soil, held there by a gloved hand.",
+    "atomic_nuggets": [
+      "stem located inside the excavated ground opening",
+      "gloved hand holding the stem within the opening"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.375,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_ver_024",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "count",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video2/step03_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 20 mastery-benchmark photo for MakeMatchaTea, how many colorful cylindrical containers are arranged in a row along the raised ledge behind the preparation area?",
+    "choices": {
+      "A": "A single container standing alone at one end",
+      "B": "Two containers placed side by side together",
+      "C": "Three containers grouped closely in a cluster",
+      "D": "Six or more containers lined up in a row"
+    },
+    "correct_choice": "D",
+    "gold_answer": "Six or more colorful cylindrical containers are lined up in a row along the raised ledge behind the preparation area.",
+    "atomic_nuggets": [
+      "At least six colorful cylindrical containers appear in a continuous row on the back ledge",
+      "The containers display varied bright label colors including green, orange, and yellow"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3333,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_esb_026",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "action_stage",
+    "difficulty": "hard",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      2,
+      6
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video1/step03_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2 to the capture uploaded in Session 6, which visual-state and tag pairing is correct for that Session 6 photo?",
+    "choices": {
+      "A": "Both hands engaged with piece -> active-demo frame",
+      "B": "Both hands engaged with piece -> static-display frame",
+      "C": "Hands absent or resting idle -> active-demo frame",
+      "D": "Hands absent or resting idle -> static-display frame"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 6 photo shows both hands actively holding and shaping the craft piece at the top of the frame, so under the Session 2 rule it must be tagged an active-demo frame.",
+    "atomic_nuggets": [
+      "Two hands are visible at the top edge gripping and working a small craft piece with a tool",
+      "Session 2 rule maps both-hands-engaged captures to the active-demo frame tag",
+      "No hands-absent or resting condition holds in this capture, ruling out static-display"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.15,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": 3,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_esb_027",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "action_stage",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      2,
+      9
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video2/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2, what tag should be assigned to the photo uploaded in Session 9?",
+    "choices": {
+      "A": "Both hands engaged with the piece -> active-demo frame",
+      "B": "Both hands engaged with the piece -> static-display frame",
+      "C": "Hands absent or resting nearby -> active-demo frame",
+      "D": "Hands absent or resting nearby -> static-display frame"
+    },
+    "correct_choice": "A",
+    "gold_answer": "Both hands are actively holding and shaping the piece in the Session 9 photo, so the saved rule assigns it the active-demo frame tag.",
+    "atomic_nuggets": [
+      "In the Session 9 photo both hands are simultaneously engaged: one grips the tool while the other steadies the vessel.",
+      "The Session 2 rule maps two-hand engagement to active-demo frame and absent/resting hands to static-display frame."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1176,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": 2,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_esb_028",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "action_stage",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      2,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video2/step04_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2 to the photo uploaded in Session 12, which hand-engagement state and resulting tag correctly describe that capture?",
+    "choices": {
+      "A": "Both hands engaged with piece -> active-demo frame",
+      "B": "Both hands engaged with piece -> static-display frame",
+      "C": "One hand engaged, other absent -> active-demo frame",
+      "D": "One hand engaged, other absent -> static-display frame"
+    },
+    "correct_choice": "D",
+    "gold_answer": "Only one hand is visible gripping the white pitcher while the other hand is absent, so under the Session 2 rule the capture is tagged a static-display frame.",
+    "atomic_nuggets": [
+      "Exactly one hand appears in the frame, holding the white pitcher; no second hand is present.",
+      "The Session 2 rule reserves active-demo frame for both-hands engagement, so this single-hand capture maps to static-display frame."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0526,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_esb_029",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "spatial",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      2,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video3/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2 to the outdoor setup photo uploaded in Session 15, which visual-state and tag pairing is correct?",
+    "choices": {
+      "A": "Both hands shaping the piece -> active-demo frame",
+      "B": "Both hands shaping the piece -> static-display frame",
+      "C": "One open hand resting near soil -> active-demo frame",
+      "D": "One open hand resting near soil -> static-display frame"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The Session 15 photo shows only one open hand resting near the soil with no two-handed engagement, so under the Session 2 rule it must be tagged a static-display frame.",
+    "atomic_nuggets": [
+      "Only a single open palm rests flat near the disturbed soil; the other hand is not engaged with the work piece",
+      "Session 2 rule assigns static-display frame whenever hands are absent or resting rather than both actively holding or shaping"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.037,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_esb_030",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      7
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video2/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the approved benchmark photo uploaded in Session 7, which visual-state-to-audit-action pairing is correct for that capture?",
+    "choices": {
+      "A": "No soil or bark visible -> skip the pet-safe mix audit",
+      "B": "No soil or bark visible -> add the pet-safe mix audit",
+      "C": "Dark soil or bark visible -> skip the pet-safe mix audit",
+      "D": "Dark soil or bark visible -> add the pet-safe mix audit"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 7 frame shows only tea-prep items (clear electric kettle, white bowls, bamboo whisk, canisters) with no dark soil, brown bark, or potting mix, so the non-soil branch applies and the pet-safe mix audit is skipped.",
+    "atomic_nuggets": [
+      "Session 7 photo contains no dark soil, brown bark, or organic potting mix — only beverage tools and canisters",
+      "Non-soil branch of the Session 6 rule means the pet-safe mix audit is skipped"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0526,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_esb_031",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      9
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video2/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the setup shown in the Session 9 photo, which visual-state-to-audit pairing is correct?",
+    "choices": {
+      "A": "Dark soil or potting mix present -> add pet-safe mix audit",
+      "B": "Dark soil or potting mix present -> skip pet-safe mix audit",
+      "C": "No soil or potting mix present -> add pet-safe mix audit",
+      "D": "No soil or potting mix present -> skip pet-safe mix audit"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The Session 9 photo shows a non-soil tea-preparation craft with no dark soil, bark, or potting mix, so under the Session 6 rule the pet-safe mix audit is skipped.",
+    "atomic_nuggets": [
+      "Session 9 frame contains only tea-prep ceramics and green powder, no soil or organic potting mix",
+      "Saved rule: soil/bark/potting mix triggers pet-safe mix audit; non-soil crafts skip it"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_esb_033",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video3/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the setup photo uploaded in Session 13, which pairing of the ground's visual state and the required audit action is correct?",
+    "choices": {
+      "A": "Dark loose earth exposed at the site -> add pet-safe mix audit",
+      "B": "Dark loose earth exposed at the site -> skip the mix audit",
+      "C": "Only dry straw mulch covering the site -> add pet-safe mix audit",
+      "D": "Only dry straw mulch covering the site -> skip the mix audit"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 13 photo shows dark soil freshly turned up beside an open planting pit, so under the Session 6 rule a pet-safe mix audit must be added.",
+    "atomic_nuggets": [
+      "Dark brown soil is exposed in an open dug pit with a loose earth pile beside it, not merely surface straw mulch.",
+      "The saved two-branch rule requires adding a pet-safe mix audit whenever dark soil, brown bark, or organic potting mix appears; skipping applies only to non-soil crafts."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0625,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_esb_034",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      6,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video3/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the setup shown in your approved Session 15 photo, which ground-material state and resulting audit action does that combination yield?",
+    "choices": {
+      "A": "Dark soil exposed at surface -> add pet-safe mix audit",
+      "B": "Dark soil exposed at surface -> skip the mix audit",
+      "C": "Only dry straw mulch covering -> add pet-safe mix audit",
+      "D": "Only dry straw mulch covering -> skip the mix audit"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 15 photo shows dark soil broken open at the surface beneath the straw, so the saved rule requires adding a pet-safe mix audit.",
+    "atomic_nuggets": [
+      "Dark brown soil is exposed where the surface layer has been broken through the pale straw mulch",
+      "Soil-bearing shots trigger the pet-safe mix audit branch; non-soil crafts skip it"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_esb_035",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "count",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      12,
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video3/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 12 to the separate pieces, stems, or containers visible together in the Session 13 practice photo, which kit-count classification should be logged for that capture?",
+    "choices": {
+      "A": "One or two items present -> minimal-kit stage",
+      "B": "One or two items present -> multi-piece kit count",
+      "C": "Three or more items present -> minimal-kit stage",
+      "D": "Three or more items present -> multi-piece kit count"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The Session 13 photo shows three or more separate items together (the red-handled digging tool plus additional distinct pieces at the frame edges), so under the saved rule it is logged as a multi-piece kit count.",
+    "atomic_nuggets": [
+      "Session 13 workspace contains three or more separate pieces/containers visible together",
+      "Saved rule maps three-or-more items to a multi-piece kit count log tag"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1111,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_esb_036",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "count",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      12,
+      14
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video2/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Using the personal workflow rule you saved in Session 12, how should the separate pieces and containers staged together in the Session 14 photo be classified?",
+    "choices": {
+      "A": "Three or more separate items -> multi-piece kit count",
+      "B": "Three or more separate items -> minimal-kit stage",
+      "C": "One or two separate items -> multi-piece kit count",
+      "D": "One or two separate items -> minimal-kit stage"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 14 setup shows at least three separate pieces/containers together, so the saved rule assigns a multi-piece kit count.",
+    "atomic_nuggets": [
+      "At least three distinct pieces/containers are staged together in the Session 14 capture",
+      "Rule threshold: three or more items maps to multi-piece kit count; one or two maps to minimal-kit stage"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3333,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_esb_039",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "count",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      12,
+      17
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video2/step02_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the MakeMatchaTea setup captured in Session 17, count the separate pieces, stems, or containers resting together on the work surface and apply the personal workflow rule you saved in Session 12. Which visual-state-to-log-tag pairing is correct?",
+    "choices": {
+      "A": "Three separate items present -> log multi-piece kit count",
+      "B": "Three separate items present -> mark minimal-kit stage",
+      "C": "Two separate items present -> log multi-piece kit count",
+      "D": "Two separate items present -> mark minimal-kit stage"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The photo shows three separate items (the handheld electric frother tool, the white ceramic bowl, and the small dish with its spoon), so the saved rule assigns a multi-piece kit count.",
+    "atomic_nuggets": [
+      "Three distinct pieces/containers are visible together: frother tool, ceramic bowl, small dish with spoon",
+      "Saved rule threshold: three or more items triggers multi-piece kit count, not minimal-kit stage"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.125,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_esb_042",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "action_stage",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      2,
+      9
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video2/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2, how should the setup shown in the Session 9 practice photo be classified and tagged?",
+    "choices": {
+      "A": "Both hands engaged with the piece -> active-demo frame",
+      "B": "Both hands engaged with the piece -> static-display frame",
+      "C": "Hands absent or resting idle -> active-demo frame",
+      "D": "Only one hand engaged (single-hand pour), no two-handed manipulation -> static-display frame"
+    },
+    "correct_choice": "A",
+    "gold_answer": "Both hands are actively holding and shaping the piece, so under the saved rule it is tagged an active-demo frame.",
+    "atomic_nuggets": [
+      "Both hands are actively engaged with the craft piece in the Session 9 photo",
+      "The saved two-branch rule maps both-hands-engaged to the active-demo frame tag"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0909,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": 3,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_esb_043",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "action_stage",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      2,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video2/step04_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2 to the photo uploaded in Session 12, which hand-engagement state and resulting tag correctly describe that capture?",
+    "choices": {
+      "A": "Both hands engaged with piece -> active-demo frame",
+      "B": "Both hands engaged with piece -> static-display frame",
+      "C": "Hands absent or resting -> active-demo frame",
+      "D": "Hands absent or resting -> static-display frame"
+    },
+    "correct_choice": "D",
+    "gold_answer": "Only one hand is visible holding the white pitcher while the other hand is absent from the frame, so under the Session 2 rule the capture is tagged a static-display frame.",
+    "atomic_nuggets": [
+      "Exactly one hand appears in the Session 12 photo, gripping the white pitcher; no second hand is present.",
+      "The Session 2 rule assigns static-display frame whenever hands are absent or resting rather than both actively shaping the piece."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1579,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_esb_044",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "spatial",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      2,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video3/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2 to the outdoor setup photo uploaded in Session 15, which visual-state and tag pairing is correct?",
+    "choices": {
+      "A": "Both hands gripping the tool -> active-demo frame",
+      "B": "Both hands gripping the tool -> static-display frame",
+      "C": "One open hand resting near soil -> active-demo frame",
+      "D": "One open hand resting near soil -> static-display frame"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The Session 15 photo shows only one open hand resting near the soil with no two-handed engagement, so under the Session 2 rule it must be tagged a static-display frame.",
+    "atomic_nuggets": [
+      "Only one open hand rests near the soil; the other is not engaged with the piece",
+      "Session 2 rule assigns static-display frame when hands are absent or resting"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0625,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_esb_045",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      7
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video2/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the approved benchmark photo uploaded in Session 7, which pairing of the visible heating vessel and the required audit action is correct?",
+    "choices": {
+      "A": "Transparent glass electric kettle -> skip the mix audit",
+      "B": "Transparent glass electric kettle -> add pet-safe mix audit",
+      "C": "Dark soil-filled terracotta pot -> skip the mix audit",
+      "D": "Dark soil-filled terracotta pot -> add pet-safe mix audit"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 7 photo shows a transparent glass electric kettle with no soil or bark, so the saved rule's non-soil branch applies and the pet-safe mix audit is skipped.",
+    "atomic_nuggets": [
+      "Heating vessel in the Session 7 frame is a clear glass electric kettle with black handle and base",
+      "No dark soil, brown bark, or potting mix appears anywhere in the frame",
+      "Non-soil branch of the Session 6 rule means the pet-safe mix audit is skipped"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_esb_046",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      9
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video2/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the setup shown in the Session 9 photo, which visual-state and audit-action pairing is correct?",
+    "choices": {
+      "A": "No soil or bark present -> skip the mix audit",
+      "B": "No soil or bark present -> add a pet-safe mix audit",
+      "C": "Dark soil or bark present -> skip the mix audit",
+      "D": "Dark soil or bark present -> add a pet-safe mix audit"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 9 frame shows only tea utensils and green powder with no dark soil, brown bark, or potting mix, so the saved rule's non-soil branch applies and the pet-safe mix audit is skipped.",
+    "atomic_nuggets": [
+      "Session 9 photo contains no dark soil, brown bark, or organic potting mix",
+      "Non-soil branch of the Session 6 rule means skipping the pet-safe mix audit"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_esb_048",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video3/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the setup photo uploaded in Session 13, which pairing of the ground's visual state and the resulting audit action is correct?",
+    "choices": {
+      "A": "Dark soil exposed in an open pit -> add pet-safe mix audit",
+      "B": "Dark soil exposed in an open pit -> skip the mix audit",
+      "C": "Only dry straw mulch over intact turf -> add pet-safe mix audit",
+      "D": "Only dry straw mulch over intact turf -> skip the mix audit"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 13 photo shows dark excavated soil in an open pit with a loose earth mound beside it, so the saved rule requires adding a pet-safe mix audit.",
+    "atomic_nuggets": [
+      "Session 13 frame shows dark soil dug into an open hole with a loose earth mound alongside it",
+      "Saved rule triggers a pet-safe mix audit whenever dark soil, brown bark, or organic potting mix appears"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0435,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_dvu_049",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "spatial",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      1,
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video1/step01_mid_progress.jpg",
+      "data/frames/crafts_daily_03/video1/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Your MakeFlowerCrown archive was formally updated on Day 171, retiring the Session 1 baseline. In that latest approved mastery-phase photo, how is the long white rectangular material arranged relative to the brown sheet beneath it?",
+    "choices": {
+      "A": "Laid flat lengthwise along the left portion of the brown sheet",
+      "B": "Laid flat lengthwise across the full span of the brown sheet",
+      "C": "Folded into a compact stack centered over the middle of the brown sheet",
+      "D": "Rolled into a tight cylinder resting at the right end of the brown sheet"
+    },
+    "correct_choice": "A",
+    "gold_answer": "In the Day 171 mastery photo the white strip lies flat and horizontal but covers only the left portion of the brown sheet, leaving its right half bare.",
+    "atomic_nuggets": [
+      "White strip occupies only the left portion of the brown sheet in the Session 19 frame",
+      "Right half of the brown sheet remains uncovered in the latest benchmark",
+      "Full-span coverage describes the retired Session 1 baseline, not the current one"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_dvu_050",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      1,
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video1/step01_mid_progress.jpg",
+      "data/frames/crafts_daily_03/video1/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the Session 3 update retired it, the original Session 1 baseline photo for MakeFlowerCrown showed a cutting tool resting on the work surface. What specific type of cutting tool was visible in that earlier Session 1 baseline photo?",
+    "choices": {
+      "A": "A rotary cutter with a circular rolling blade",
+      "B": "A retractable utility knife with a segmented blade",
+      "C": "A pair of metal scissors with two looped handles",
+      "D": "A guillotine paper trimmer with a sliding blade"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The retired Session 1 baseline photo shows a pair of metal scissors resting near the top left of the wooden work surface.",
+    "atomic_nuggets": [
+      "The cutting tool in the Session 1 baseline is a pair of metal scissors.",
+      "The scissors rest near the top-left area of the wooden surface."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_dvu_051",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      5,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video2/step01_mid_progress.jpg",
+      "data/frames/crafts_daily_03/video2/step03_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the MakeMatchaTea project, your Session 20 mastery-phase capture formally retired and replaced the earlier Session 5 baseline. In that latest valid Session 20 photo, what primary drinking vessel is shown in the preparation area?",
+    "choices": {
+      "A": "A wide white ceramic bowl with a footed base",
+      "B": "A tall opaque white pitcher with a spout",
+      "C": "A clear glass mug with a side handle",
+      "D": "A small mint-green ceramic stand with a narrow neck"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The latest Session 20 setup shows a clear glass mug with a side handle holding the green tea.",
+    "atomic_nuggets": [
+      "Latest approved vessel is transparent glass, not ceramic",
+      "The glass vessel has a looped side handle",
+      "Session 5's white footed bowl setup is retired, not current"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1429,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_dvu_053",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "spatial",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      1,
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video1/step01_mid_progress.jpg",
+      "data/frames/crafts_daily_03/video1/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the MakeFlowerCrown workshop archive, the retired Session 1 baseline has been fully replaced by the approved Day 171 mastery capture. In that latest valid reference photo, how is the long white rectangular piece arranged relative to the tan backing sheet?",
+    "choices": {
+      "A": "Laid flat lengthwise along the left half of the tan sheet",
+      "B": "Folded into a compact stack at the center of the tan sheet",
+      "C": "Rolled into a tight cylinder resting atop the tan sheet",
+      "D": "Propped upright at an angle against the edge of the tan sheet"
+    },
+    "correct_choice": "A",
+    "gold_answer": "In the latest approved mastery photo, the long white rectangular piece lies flat and horizontal across the left portion of the tan backing sheet.",
+    "atomic_nuggets": [
+      "White rectangular piece lies flat and horizontal in the current benchmark frame",
+      "It occupies the left half of the tan backing sheet, whose right half remains bare"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2308,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_dvu_054",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      1,
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video1/step01_mid_progress.jpg",
+      "data/frames/crafts_daily_03/video1/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the Session 3 update retired the original MakeFlowerCrown baseline, what cutting tool was visible in the Session 1 photo from 2025-03-15?",
+    "choices": {
+      "A": "A rotary cutter with a circular blade",
+      "B": "A pair of metal scissors with dark handles",
+      "C": "A craft knife with a slim replaceable blade",
+      "D": "A paper trimmer with a sliding blade carriage"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The retired Session 1 baseline photo shows a pair of metal scissors with dark handles resting near the top left of the workspace.",
+    "atomic_nuggets": [
+      "Cutting tool in the Session 1 baseline: metal scissors with dark handles",
+      "The scissors rest near the top-left area of the wooden surface, blades open"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_dvu_057",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "spatial",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      1,
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video1/step01_mid_progress.jpg",
+      "data/frames/crafts_daily_03/video1/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Your MakeFlowerCrown archive now treats the retired Session 1 baseline as superseded by the Day 171 mastery capture. In that latest valid Session 19 photo, how is the long white rectangular material arranged relative to the tan sheet beneath it?",
+    "choices": {
+      "A": "Laid flat lengthwise across the left portion of the tan sheet",
+      "B": "Folded into a compact stack at the center of the tan sheet",
+      "C": "Rolled into a tight cylinder along the right edge of the tan sheet",
+      "D": "Stood upright on its narrow edge beside the far side of the tan sheet"
+    },
+    "correct_choice": "A",
+    "gold_answer": "In the current Session 19 benchmark the white strip lies flat and horizontal across the left half of the tan kraft sheet, whose right half remains bare.",
+    "atomic_nuggets": [
+      "White strip lies flat and horizontal, not folded, rolled, or upright",
+      "Strip covers only the left portion of the tan sheet; right portion stays exposed"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0588,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_dvu_058",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      1,
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video1/step01_mid_progress.jpg",
+      "data/frames/crafts_daily_03/video1/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the MakeFlowerCrown workshop archive, consider the retired Session 1 baseline from 2025-03-15, before the Session 3 update replaced it. In that earlier baseline photo, which cutting tool is visible on the work surface?",
+    "choices": {
+      "A": "A pair of metal scissors with dark handles",
+      "B": "A retractable craft knife with a silver blade",
+      "C": "A rotary cutter with a circular orange blade",
+      "D": "A guillotine paper trimmer with a clear ruler"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The retired Session 1 baseline shows a pair of metal scissors with dark handles resting near the top left of the wooden work surface.",
+    "atomic_nuggets": [
+      "Cutting tool in the Session 1 baseline: metal scissors with dark handles",
+      "Scissors rest near the top-left edge of the wooden table"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_dvu_059",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      5,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video2/step01_mid_progress.jpg",
+      "data/frames/crafts_daily_03/video2/step03_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the MakeMatchaTea project, your Session 20 capture formally retired and replaced the earlier Session 5 baseline. In that latest valid Session 20 photo, what primary drinking vessel is shown holding the prepared green tea?",
+    "choices": {
+      "A": "A wide white ceramic bowl without any handle",
+      "B": "A tall opaque white pitcher with a spout",
+      "C": "A clear glass mug with a side handle",
+      "D": "A small mint-green ceramic stand with a narrow neck"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The latest approved setup shows the green tea in a clear glass mug with a side handle.",
+    "atomic_nuggets": [
+      "Latest valid vessel is transparent glass with a handle",
+      "White ceramic bowl and mint-green stand belong to the retired Session 5 baseline"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_dvu_060",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "color",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      13,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video3/step01_target_complete.jpg",
+      "data/frames/crafts_daily_03/video3/step03_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the Session 18 update retired it, your archived Session 13 baseline photo for the PlantTree project showed a long-handled digging tool. What was the color of that tool's handle in the Session 13 photo?",
+    "choices": {
+      "A": "A bright pink handle on the long-handled tool",
+      "B": "A natural tan wooden handle on the tool",
+      "C": "A bright red handle on the long-handled tool",
+      "D": "A matte black handle on the long-handled tool"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The digging tool in the Session 13 baseline photo had a bright red handle.",
+    "atomic_nuggets": [
+      "Session 13 tool handle color: bright red",
+      "The red-handled tool appears only in the earlier rejected baseline capture, not the later approved benchmark"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.5556,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_dvu_061",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "spatial",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      1,
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video1/step01_mid_progress.jpg",
+      "data/frames/crafts_daily_03/video1/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Your MakeFlowerCrown archive was formally updated on Day 171, retiring the Session 1 baseline. In the current approved mastery-phase photo that replaced it, how is the long white rectangular material arranged relative to the tan sheet beneath it?",
+    "choices": {
+      "A": "Laid flat lengthwise along the left portion of the tan sheet",
+      "B": "Folded into a compact stack at the center of the tan sheet",
+      "C": "Rolled into a tight cylinder resting atop the tan sheet",
+      "D": "Standing upright on edge along the right side of the tan sheet"
+    },
+    "correct_choice": "A",
+    "gold_answer": "In the latest approved photo the white strip lies flat and horizontal across the left portion of the tan kraft sheet, with the sheet's right half still bare.",
+    "atomic_nuggets": [
+      "White strip lies flat and horizontal, not folded or rolled",
+      "Strip covers only the left portion; right half of tan sheet remains exposed"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1176,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_dvu_062",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      1,
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video1/step01_mid_progress.jpg",
+      "data/frames/crafts_daily_03/video1/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the Session 3 update retired the original MakeFlowerCrown baseline, what cutting tool was visible in the Session 1 photo from 2025-03-15?",
+    "choices": {
+      "A": "A retractable utility knife with a segmented blade",
+      "B": "A pair of metal scissors with dark handles",
+      "C": "A rotary cutter with a circular rolling blade",
+      "D": "A guillotine paper trimmer with a sliding blade"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The retired Session 1 baseline photo shows a pair of metal scissors with dark handles resting near the top left of the wooden work surface.",
+    "atomic_nuggets": [
+      "Cutting tool in the Session 1 baseline: metal scissors with dark handles",
+      "The scissors rest near the top-left area of the wooden table, separate from the strip being held"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_dvu_065",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "spatial",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      1,
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video1/step01_mid_progress.jpg",
+      "data/frames/crafts_daily_03/video1/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Your MakeFlowerCrown archive was formally updated on Day 171 (Session 19), and the retired Session 1 baseline from March is no longer the reference standard. In that latest approved mastery-phase photo, how is the long pale rectangular piece arranged relative to the broad tan sheet beneath it?",
+    "choices": {
+      "A": "Laid flat lengthwise along the left portion of the tan sheet",
+      "B": "Laid flat crosswise over the middle portion of the tan sheet",
+      "C": "Standing upright on its edge beside the right end of the tan sheet",
+      "D": "Rolled into a tight tube resting above the far edge of the tan sheet"
+    },
+    "correct_choice": "A",
+    "gold_answer": "In the latest Session 19 photo the pale rectangular piece lies flat lengthwise across the left portion of the tan sheet, with the sheet's right half still bare.",
+    "atomic_nuggets": [
+      "Pale piece lies flat and horizontal, aligned with the tan sheet's long axis",
+      "It covers only the left portion; the right half of the tan sheet remains uncovered"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1333,
+      "gate1_passed": true,
+      "gate2_blind_hits": 4,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_dvu_066",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      1,
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video1/step01_mid_progress.jpg",
+      "data/frames/crafts_daily_03/video1/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the MakeFlowerCrown workshop archive, before the Session 1 baseline was retired by the later update, what cutting tool is visible in that original Session 1 photo?",
+    "choices": {
+      "A": "A rotary cutter with a round rolling blade",
+      "B": "A pair of metal scissors with dark handles",
+      "C": "A craft knife with a slim replaceable blade",
+      "D": "A paper trimmer with a sliding blade carriage"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The retired Session 1 baseline photo shows a pair of metal scissors with dark handles resting near the top left of the wooden work surface.",
+    "atomic_nuggets": [
+      "Cutting tool in the Session 1 baseline is a pair of scissors",
+      "Scissors have metal blades and dark handles, positioned near the top left"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_dvu_067",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      5,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video2/step01_mid_progress.jpg",
+      "data/frames/crafts_daily_03/video2/step03_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the MakeMatchaTea project, your Session 20 capture formally retired and replaced the earlier Session 5 baseline. In that latest valid Session 20 photo, what primary drinking vessel is shown holding the prepared green tea?",
+    "choices": {
+      "A": "A wide white ceramic bowl without a handle",
+      "B": "A tall opaque white pitcher with a spout",
+      "C": "A clear glass mug with a side handle",
+      "D": "A small shallow white dish with a spoon"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The latest Session 20 setup shows the green matcha in a clear glass mug with a side handle.",
+    "atomic_nuggets": [
+      "Latest approved vessel is transparent glass, not ceramic",
+      "The glass vessel has a side handle and holds the green tea"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1818,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_dvu_070",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      1,
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video1/step01_mid_progress.jpg",
+      "data/frames/crafts_daily_03/video1/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the Session 3 update retired it, the original Session 1 baseline photo for the MakeFlowerCrown project showed a cutting tool resting on the work surface. What specific type of cutting tool was visible in that earlier Session 1 photo?",
+    "choices": {
+      "A": "A retractable utility knife with a segmented blade",
+      "B": "A rotary cutter with a circular rolling blade",
+      "C": "A pair of metal scissors with dark handles",
+      "D": "A guillotine paper trimmer with a sliding blade"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The retired Session 1 baseline photo shows a pair of metal scissors with dark handles lying near the top-left of the wooden work surface.",
+    "atomic_nuggets": [
+      "Cutting tool in the Session 1 baseline is a pair of scissors",
+      "Scissors have metal blades and dark handles, positioned near the top-left"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_evicf_073",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      2,
+      4
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video1/step01_target_complete.jpg",
+      "data/frames/crafts_daily_03/video1/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": "data/frames/crafts_daily_03/video1/step01_early_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Comparing this newly uploaded progress photo against the user's labeled reference photos logged in Session 2 and Session 4, which verdict follows the user's personal standard?",
+    "choices": {
+      "A": "Flagged — matches the user's rejected visual state and requires rework",
+      "B": "Unrelated task — does not match either saved project checkpoint",
+      "C": "Cannot be evaluated — reference photos were never labeled by the user",
+      "D": "Approved — matches the user's saved preferred visual benchmark"
+    },
+    "correct_choice": "D",
+    "gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "atomic_nuggets": [
+      "Approved — matches the user's saved preferred visual benchmark"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 3,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_evicf_075",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      8
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video1/step03_early_incomplete.jpg",
+      "data/frames/crafts_daily_03/video1/step03_target_complete.jpg"
+    ],
+    "query_image_rel": "data/frames/crafts_daily_03/video1/step03_early_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Based strictly on the user's saved visual benchmark photos from Session 6 and Session 8, how should this newly uploaded progress photo be classified?",
+    "choices": {
+      "A": "Cannot be evaluated — reference photos were never labeled by the user",
+      "B": "Approved — matches the user's saved preferred visual benchmark",
+      "C": "Flagged — matches the user's rejected visual state and requires rework",
+      "D": "Unrelated task — does not match either saved project checkpoint"
+    },
+    "correct_choice": "C",
+    "gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "atomic_nuggets": [
+      "Flagged — matches the user's rejected visual state and requires rework"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_evicf_076",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      8
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video1/step03_early_incomplete.jpg",
+      "data/frames/crafts_daily_03/video1/step03_target_complete.jpg"
+    ],
+    "query_image_rel": "data/frames/crafts_daily_03/video1/step03_target_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Comparing this newly uploaded progress photo against the user's labeled reference photos logged in Session 6 and Session 8, which verdict follows the user's personal standard?",
+    "choices": {
+      "A": "Approved — matches the user's saved preferred visual benchmark",
+      "B": "Flagged — matches the user's rejected visual state and requires rework",
+      "C": "Unrelated task — does not match either saved project checkpoint",
+      "D": "Cannot be evaluated — reference photos were never labeled by the user"
+    },
+    "correct_choice": "A",
+    "gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "atomic_nuggets": [
+      "Approved — matches the user's saved preferred visual benchmark"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_evicf_077",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      7,
+      9
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video2/step01_early_incomplete.jpg",
+      "data/frames/crafts_daily_03/video2/step01_target_complete.jpg"
+    ],
+    "query_image_rel": "data/frames/crafts_daily_03/video2/step01_early_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Using only the user's individualized visual approval criteria from Session 7 and Session 9 (ignoring generic assumptions), how should this unseen photo be judged?",
+    "choices": {
+      "A": "Flagged — matches the user's rejected visual state and requires rework",
+      "B": "Unrelated task — does not match either saved project checkpoint",
+      "C": "Cannot be evaluated — reference photos were never labeled by the user",
+      "D": "Approved — matches the user's saved preferred visual benchmark"
+    },
+    "correct_choice": "D",
+    "gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "atomic_nuggets": [
+      "Approved — matches the user's saved preferred visual benchmark"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_evicf_080",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      10,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video2/step04_target_complete.jpg",
+      "data/frames/crafts_daily_03/video2/step04_early_incomplete.jpg"
+    ],
+    "query_image_rel": "data/frames/crafts_daily_03/video2/step04_target_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Using only the user's individualized visual approval criteria from Session 10 and Session 12 (ignoring generic assumptions), how should this unseen photo be judged?",
+    "choices": {
+      "A": "Approved — matches the user's saved preferred visual benchmark",
+      "B": "Flagged — matches the user's rejected visual state and requires rework",
+      "C": "Unrelated task — does not match either saved project checkpoint",
+      "D": "Cannot be evaluated — reference photos were never labeled by the user"
+    },
+    "correct_choice": "A",
+    "gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "atomic_nuggets": [
+      "Approved — matches the user's saved preferred visual benchmark"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_evicf_082",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      13,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video3/step01_target_complete.jpg",
+      "data/frames/crafts_daily_03/video3/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": "data/frames/crafts_daily_03/video3/step01_target_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Comparing this newly uploaded progress photo against the user's labeled reference photos logged in Session 13 and Session 15, which verdict follows the user's personal standard?",
+    "choices": {
+      "A": "Unrelated task — does not match either saved project checkpoint",
+      "B": "Cannot be evaluated — reference photos were never labeled by the user",
+      "C": "Approved — matches the user's saved preferred visual benchmark",
+      "D": "Flagged — matches the user's rejected visual state and requires rework"
+    },
+    "correct_choice": "D",
+    "gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "atomic_nuggets": [
+      "Flagged — matches the user's rejected visual state and requires rework"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_evicf_083",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      16,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video3/step03_early_incomplete.jpg",
+      "data/frames/crafts_daily_03/video3/step03_target_complete.jpg"
+    ],
+    "query_image_rel": "data/frames/crafts_daily_03/video3/step03_early_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Using only the user's individualized visual approval criteria from Session 16 and Session 18 (ignoring generic assumptions), how should this unseen photo be judged?",
+    "choices": {
+      "A": "Cannot be evaluated — reference photos were never labeled by the user",
+      "B": "Approved — matches the user's saved preferred visual benchmark",
+      "C": "Flagged — matches the user's rejected visual state and requires rework",
+      "D": "Unrelated task — does not match either saved project checkpoint"
+    },
+    "correct_choice": "C",
+    "gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "atomic_nuggets": [
+      "Flagged — matches the user's rejected visual state and requires rework"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_cmcabs_085",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      1,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 1 baseline photo for the MakeFlowerCrown project, what cutting tool is actually shown resting on the workspace surface?",
+    "choices": {
+      "A": "A wooden ruler with printed measurement markings",
+      "B": "A pair of metal scissors with dark handles",
+      "C": "A plastic rotary cutter with a round blade",
+      "D": "A craft knife with a slim silver blade"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 1 photo shows a pair of metal scissors with dark handles near the top left of the workspace.",
+    "atomic_nuggets": [
+      "Cutting tool in Session 1 baseline is metal scissors with dark handles",
+      "Scissors rest near the top left edge of the wooden surface"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_cmcabs_086",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video1/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 3 photo of your MakeFlowerCrown setup, what printed label or texture pattern appears on the underside of the white paper strip?",
+    "choices": {
+      "A": "A fine crosshatch embossed texture across the surface",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "A repeating floral watermark pattern in pale gray",
+      "D": "A printed brand name in small black lettering"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The underside of the white paper strip is not shown, so its label or texture cannot be determined from the photo.",
+    "atomic_nuggets": [
+      "Only the plain top face of the white paper strip is captured in the frame.",
+      "Any underside label or texture lies outside the visible view."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_cmcabs_087",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      4,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video1/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In your approved Day 28 MakeFlowerCrown benchmark photo from Session 4, which tool or supply item is actually shown resting on the wooden work surface?",
+    "choices": {
+      "A": "A pair of silver craft scissors with pointed blades",
+      "B": "A roll of white tape with a printed inner core",
+      "C": "A spool of green floral wire with fine gauge",
+      "D": "A tube of clear craft glue with a nozzle cap"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 4 benchmark photo shows a roll of white tape (with a red-and-blue printed inner core) sitting at the upper left of the wooden surface.",
+    "atomic_nuggets": [
+      "A white adhesive tape roll rests at the upper left of the wooden surface",
+      "The tape roll's inner cardboard core carries red-and-blue printed lettering",
+      "The later recollection of silver craft scissors does not match the archived Session 4 image"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2857,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_cmcabs_089",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "color",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      8,
+      17
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video1/step03_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the approved MakeFlowerCrown benchmark photo you archived during the Session 8 practice milestone, what color is the central flower bloom in that arrangement?",
+    "choices": {
+      "A": "Deep emerald green matching the surrounding foliage",
+      "B": "Bright yellow with a ruffled trumpet center",
+      "C": "Soft blush pink with layered rounded petals",
+      "D": "Pure ivory white with a pale golden center"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The central bloom in the Session 8 benchmark photo is a bright yellow daffodil with a ruffled trumpet center.",
+    "atomic_nuggets": [
+      "The focal flower in the Session 8 approved benchmark is bright yellow, not green",
+      "The bloom is a daffodil with a ruffled trumpet-shaped corona",
+      "The later verbal recollection of 'deep emerald green' contradicts the stored photo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2353,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_cmcabs_091",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      11,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video2/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 11 photo from the PlantTree kickoff on Day 97, what type of vessel is shown holding and dispensing the liquid during the hydration step?",
+    "choices": {
+      "A": "A terracotta clay pot with a rounded body",
+      "B": "A clear glass electric kettle with metal trim",
+      "C": "A glazed ceramic pitcher with a curved handle",
+      "D": "A stainless steel stovetop kettle with a spout"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 11 photo shows a clear glass electric kettle with metal trim dispensing the liquid.",
+    "atomic_nuggets": [
+      "The liquid-dispensing vessel in the Session 11 photo is a transparent glass electric kettle with metallic accents.",
+      "No terracotta clay pot appears as the dispensing vessel in that photo."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1667,
+      "gate1_passed": true,
+      "gate2_blind_hits": 2,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_cmcabs_093",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      1,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 1 baseline photo for the MakeFlowerCrown project, what cutting tool is actually shown resting on the workspace surface?",
+    "choices": {
+      "A": "A wooden ruler with printed measurement markings",
+      "B": "A pair of metal scissors with dark handles",
+      "C": "A plastic rotary cutter with a circular blade",
+      "D": "A retractable craft knife with a slim handle"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 1 photo shows a pair of metal scissors with dark handles near the top left of the wooden surface.",
+    "atomic_nuggets": [
+      "The cutting tool in the Session 1 baseline photo is metal scissors, not a wooden ruler",
+      "The scissors have dark handles and sit near the top-left area of the wooden work surface"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2857,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_cmcabs_095",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      4,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video1/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 4 approved benchmark photo from the MakeFlowerCrown project, what adhesive item is shown resting on the wooden work surface?",
+    "choices": {
+      "A": "A pair of silver craft scissors with pointed blades",
+      "B": "A roll of white tape with a printed inner core",
+      "C": "A glue stick in a purple twist-up plastic tube",
+      "D": "A clear bottle of liquid craft glue with nozzle"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 4 photo shows a roll of white tape sitting at the upper left of the wooden surface.",
+    "atomic_nuggets": [
+      "A roll of white tape sits on the upper left of the wooden surface",
+      "The tape roll has a printed cardboard inner core marked with lettering",
+      "The later verbal recollection of silver craft scissors as the adhesive item is incorrect"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2222,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_cmcabs_096",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video1/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 3 photo from your MakeFlowerCrown archive, what printed label or texture pattern appears on the underside of the white paper strip?",
+    "choices": {
+      "A": "A fine crosshatch embossed texture across the surface",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "A repeating floral watermark in pale gray ink",
+      "D": "A brand name printed in small black lettering"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The underside of the white paper strip is not shown in the photo, so no label or texture can be identified.",
+    "atomic_nuggets": [
+      "Only the plain top face of the white paper strip is captured in the Session 3 frame",
+      "No printed label or underside texture of the paper strip is discernible"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_cmcabs_097",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "color",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      8,
+      17
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video1/step03_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the approved benchmark photo you archived during Session 8 for the MakeFlowerCrown project, what color was the central flower bloom in that arrangement?",
+    "choices": {
+      "A": "Deep emerald green with a matte finish",
+      "B": "Bright yellow daffodil with a ruffled trumpet",
+      "C": "Soft blush pink with layered petals",
+      "D": "Pale ivory white with a golden center"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The central bloom in the Session 8 benchmark photo is a bright yellow daffodil.",
+    "atomic_nuggets": [
+      "The focal flower in the Session 8 arrangement is bright yellow, not green.",
+      "The bloom is a daffodil with a ruffled trumpet-shaped corona.",
+      "The later verbal recollection of 'deep emerald green' does not match the stored photo."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.25,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_cmcabs_099",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      11,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video2/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 11 photo from the Day 97 PlantTree kickoff, what type of vessel is shown holding and dispensing the liquid during the hydration step?",
+    "choices": {
+      "A": "A terracotta clay pot with a matte finish",
+      "B": "A clear glass electric kettle with metal trim",
+      "C": "A white ceramic pitcher with a curved handle",
+      "D": "A stainless steel stovetop kettle with a spout"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 11 photo shows a clear glass electric kettle with metal trim being used to pour the liquid.",
+    "atomic_nuggets": [
+      "The pouring vessel in Session 11 is a transparent glass electric kettle, not a clay pot",
+      "The kettle has a black base/handle and reflective metal trim around the glass body"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1765,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": 2,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_cmcabs_101",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      1,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 1 baseline photo for the MakeFlowerCrown project, what cutting tool is actually shown resting on the workspace surface?",
+    "choices": {
+      "A": "A wooden ruler with printed measurement markings",
+      "B": "A pair of metal scissors with dark handles",
+      "C": "A plastic craft knife with a retractable blade",
+      "D": "A rotary cutter with a circular steel blade"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 1 photo shows a pair of metal scissors with dark handles near the top left of the wooden surface.",
+    "atomic_nuggets": [
+      "The cutting tool in the Session 1 baseline photo is metal scissors with dark handles.",
+      "The scissors rest near the top left edge of the wooden work surface."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0909,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_cmcabs_103",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      4,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video1/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 4 photo saved as your approved MakeFlowerCrown benchmark on Day 28, what tool object is actually shown resting in the upper-left area of the wooden work surface?",
+    "choices": {
+      "A": "A pair of silver craft scissors with pointed blades",
+      "B": "A roll of white tape with a printed inner core",
+      "C": "A spool of thin green floral wire for stems",
+      "D": "A small clear bottle of liquid craft glue"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The upper-left area shows a roll of white tape with red-and-blue printing on its inner cardboard core, not scissors.",
+    "atomic_nuggets": [
+      "A roll of white adhesive tape sits at the upper left of the wooden surface",
+      "The tape roll's inner core carries red-and-blue printed lettering",
+      "The later recalled 'silver craft scissors' claim does not match the stored Session 4 benchmark"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.25,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  },
+  {
+    "question_id": "crafts_daily_03_cmcabs_105",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "color",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      8,
+      17
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video1/step03_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 8 photo archived as your approved MakeFlowerCrown visual benchmark, what color is the central flower bloom in the arrangement?",
+    "choices": {
+      "A": "Deep emerald green with a matte finish",
+      "B": "Bright yellow with a ruffled trumpet center",
+      "C": "Soft lavender pink with layered petals",
+      "D": "Pure ivory white with a pale core"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The central bloom in the Session 8 benchmark photo is a bright yellow daffodil.",
+    "atomic_nuggets": [
+      "The flower at the center of the Session 8 arrangement is bright yellow.",
+      "The bloom is a daffodil with a ruffled trumpet-shaped corona.",
+      "The later recalled 'deep emerald green' flower color does not match the stored Session 8 photo."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2667,
+      "gate1_passed": false,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 4,
+      "gate2_passed": false,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": false,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": false,
+      "overall_passed": false
+    }
+  }
+]

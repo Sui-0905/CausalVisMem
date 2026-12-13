@@ -1,0 +1,282 @@
+[
+  {
+    "frame_rel": "data/frames/repair_assembly_02/video1/step01_early_incomplete.jpg",
+    "step_idx": 1,
+    "step_label": "take out the laptop CD drive",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 17.15,
+    "blur_var": 445.5
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_02/video1/step01_mid_progress.jpg",
+    "step_idx": 1,
+    "step_label": "take out the laptop CD drive",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 21.0,
+    "blur_var": 458.9
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_02/video1/step01_target_complete.jpg",
+    "step_idx": 1,
+    "step_label": "take out the laptop CD drive",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 24.85,
+    "blur_var": 346.2
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_02/video1/step02_early_incomplete.jpg",
+    "step_idx": 2,
+    "step_label": "install the SSD onto the hard disk tray",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 49.25,
+    "blur_var": 453.5
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_02/video1/step02_mid_progress.jpg",
+    "step_idx": 2,
+    "step_label": "install the SSD onto the hard disk tray",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 54.5,
+    "blur_var": 434.8
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_02/video1/step02_target_complete.jpg",
+    "step_idx": 2,
+    "step_label": "install the SSD onto the hard disk tray",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 59.75,
+    "blur_var": 249.0
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_02/video1/step03_early_incomplete.jpg",
+    "step_idx": 3,
+    "step_label": "screw off the screws and sheetmetals and baffles on the both sides of the CD drive",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 78.8,
+    "blur_var": 349.9
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_02/video1/step03_mid_progress.jpg",
+    "step_idx": 3,
+    "step_label": "screw off the screws and sheetmetals and baffles on the both sides of the CD drive",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 90.0,
+    "blur_var": 234.6
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_02/video1/step03_target_complete.jpg",
+    "step_idx": 3,
+    "step_label": "screw off the screws and sheetmetals and baffles on the both sides of the CD drive",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 101.2,
+    "blur_var": 323.9
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_02/video1/step04_early_incomplete.jpg",
+    "step_idx": 4,
+    "step_label": "install the screws and sheetmetals and baffles onto the hard disk tray",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 113.6,
+    "blur_var": 145.2
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_02/video1/step04_mid_progress.jpg",
+    "step_idx": 4,
+    "step_label": "install the screws and sheetmetals and baffles onto the hard disk tray",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 129.0,
+    "blur_var": 262.8
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_02/video1/step04_target_complete.jpg",
+    "step_idx": 4,
+    "step_label": "install the screws and sheetmetals and baffles onto the hard disk tray",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 144.4,
+    "blur_var": 260.7
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_02/video1/step05_early_incomplete.jpg",
+    "step_idx": 5,
+    "step_label": "screw off the screws and sheetmetals and baffles on the both sides of the CD drive",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 152.35,
+    "blur_var": 200.0
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_02/video1/step05_mid_progress.jpg",
+    "step_idx": 5,
+    "step_label": "screw off the screws and sheetmetals and baffles on the both sides of the CD drive",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 155.5,
+    "blur_var": 401.2
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_02/video1/step05_target_complete.jpg",
+    "step_idx": 5,
+    "step_label": "screw off the screws and sheetmetals and baffles on the both sides of the CD drive",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 158.65,
+    "blur_var": 438.5
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_02/video1/step06_early_incomplete.jpg",
+    "step_idx": 6,
+    "step_label": "install the screws and sheetmetals and baffles onto the hard disk tray",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 162.05,
+    "blur_var": 264.5
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_02/video1/step06_mid_progress.jpg",
+    "step_idx": 6,
+    "step_label": "install the screws and sheetmetals and baffles onto the hard disk tray",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 164.5,
+    "blur_var": 269.3
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_02/video1/step06_target_complete.jpg",
+    "step_idx": 6,
+    "step_label": "install the screws and sheetmetals and baffles onto the hard disk tray",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 166.95,
+    "blur_var": 207.1
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_02/video1/step07_early_incomplete.jpg",
+    "step_idx": 7,
+    "step_label": "insert the hard disk tray into the position of the CD drive",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 168.9,
+    "blur_var": 218.3
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_02/video1/step07_mid_progress.jpg",
+    "step_idx": 7,
+    "step_label": "insert the hard disk tray into the position of the CD drive",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 171.0,
+    "blur_var": 185.6
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_02/video1/step07_target_complete.jpg",
+    "step_idx": 7,
+    "step_label": "insert the hard disk tray into the position of the CD drive",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 173.1,
+    "blur_var": 264.9
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_02\\video1\\step01_early_probe.jpg",
+    "step_idx": 1,
+    "step_label": "take out the laptop CD drive",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 18.14,
+    "blur_var": 451.7
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_02\\video1\\step01_target_probe.jpg",
+    "step_idx": 1,
+    "step_label": "take out the laptop CD drive",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 23.86,
+    "blur_var": 335.7
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_02\\video1\\step02_early_probe.jpg",
+    "step_idx": 2,
+    "step_label": "install the SSD onto the hard disk tray",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 50.6,
+    "blur_var": 443.0
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_02\\video1\\step02_target_probe.jpg",
+    "step_idx": 2,
+    "step_label": "install the SSD onto the hard disk tray",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 58.4,
+    "blur_var": 243.5
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_02\\video1\\step03_early_probe.jpg",
+    "step_idx": 3,
+    "step_label": "screw off the screws and sheetmetals and baffles on the both sides of the CD drive",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 81.68,
+    "blur_var": 409.8
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_02\\video1\\step03_target_probe.jpg",
+    "step_idx": 3,
+    "step_label": "screw off the screws and sheetmetals and baffles on the both sides of the CD drive",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 98.32,
+    "blur_var": 321.1
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_02\\video1\\step04_early_probe.jpg",
+    "step_idx": 4,
+    "step_label": "install the screws and sheetmetals and baffles onto the hard disk tray",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 117.56,
+    "blur_var": 198.8
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_02\\video1\\step04_target_probe.jpg",
+    "step_idx": 4,
+    "step_label": "install the screws and sheetmetals and baffles onto the hard disk tray",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 140.44,
+    "blur_var": 293.4
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_02\\video1\\step05_early_probe.jpg",
+    "step_idx": 5,
+    "step_label": "screw off the screws and sheetmetals and baffles on the both sides of the CD drive",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 153.16,
+    "blur_var": 193.4
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_02\\video1\\step05_target_probe.jpg",
+    "step_idx": 5,
+    "step_label": "screw off the screws and sheetmetals and baffles on the both sides of the CD drive",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 157.84,
+    "blur_var": 426.6
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_02\\video1\\step06_early_probe.jpg",
+    "step_idx": 6,
+    "step_label": "install the screws and sheetmetals and baffles onto the hard disk tray",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 162.68,
+    "blur_var": 266.9
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_02\\video1\\step06_target_probe.jpg",
+    "step_idx": 6,
+    "step_label": "install the screws and sheetmetals and baffles onto the hard disk tray",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 166.32,
+    "blur_var": 204.8
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_02\\video1\\step07_early_probe.jpg",
+    "step_idx": 7,
+    "step_label": "insert the hard disk tray into the position of the CD drive",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 169.44,
+    "blur_var": 203.9
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_02\\video1\\step07_target_probe.jpg",
+    "step_idx": 7,
+    "step_label": "insert the hard disk tray into the position of the CD drive",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 172.56,
+    "blur_var": 267.1
+  }
+]

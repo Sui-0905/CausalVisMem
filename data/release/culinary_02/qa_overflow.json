@@ -1,0 +1,90 @@
+[
+  {
+    "question_id": "culinary_02_ver_021",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      17
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video2/step03_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 17 photo captured on Day 150 for recipe_114, what specific handheld kitchen tool is being held directly above the pot of cooked potatoes?",
+    "choices": {
+      "A": "A perforated stainless steel skimmer with a long handle",
+      "B": "A fine metal wire-mesh strainer with a rimmed frame",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "A slotted white nylon turner with a broad flat head"
+    },
+    "correct_choice": "B",
+    "gold_answer": "A round fine metal wire-mesh strainer with a solid metal rim is being held by hand above the pot.",
+    "atomic_nuggets": [
+      "The handheld tool is a fine woven metal wire-mesh strainer",
+      "It has a solid circular metal rim and is gripped by hand over the pot"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3077,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "culinary_02_ver_001",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "tool_object",
+    "difficulty": "easy",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      1
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_02/video1/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 1 baseline photo for recipe_104, what primary cooking vessel holds the seafood and heated fat?",
+    "choices": {
+      "A": "A dark shallow pan with a broad flat base",
+      "B": "A deep silver stockpot with tall straight sides",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "A bright copper saucepan with a long handle"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The seafood sits in a dark-colored shallow pan with a broad flat cooking surface.",
+    "atomic_nuggets": [
+      "Cooking vessel is dark in color",
+      "Vessel is shallow with a broad flat base"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1667,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  }
+]

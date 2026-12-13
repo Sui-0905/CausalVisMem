@@ -1,0 +1,273 @@
+[
+  {
+    "question_id": "crafts_daily_01_cmcabs_079",
+    "scenario_id": "crafts_daily_01",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      1,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_01/video1/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 1 baseline photo from your balcony garden sow phase, what specific hand tool is shown being held?",
+    "choices": {
+      "A": "A wooden ruler with measurement markings along its edge",
+      "B": "A long handled garden fork with metal tines",
+      "C": "A short handled hand trowel with a pointed blade",
+      "D": "A narrow bladed weeding hoe with a wooden shaft"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 1 photo shows a long handled garden fork with metal tines being held.",
+    "atomic_nuggets": [
+      "Tool in Session 1 photo is a long handled garden fork",
+      "Fork has metal tines and a long handle, not a wooden ruler"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_01_cmcabs_083",
+    "scenario_id": "crafts_daily_01",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      8,
+      17
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_01/video1/step03_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 8 photo saved as your approved visual benchmark for the Sow project, what specific tool is shown being used on the medium?",
+    "choices": {
+      "A": "A bamboo whisk with fine flexible tines",
+      "B": "A flat wooden paddle with a short grip",
+      "C": "A cylindrical drum roller with a long handle",
+      "D": "A metal hand rake with several curved prongs"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The Session 8 benchmark photo shows a cylindrical drum roller tool with a long handle being worked across the medium.",
+    "atomic_nuggets": [
+      "The tool in the Session 8 photo is a cylindrical drum roller with a long handle",
+      "The later verbal claim of a bamboo whisk does not match the stored Session 8 image"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1667,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_01_cmcabs_087",
+    "scenario_id": "crafts_daily_01",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      1,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_01/video1/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 1 baseline photo from your balcony garden sow phase, what specific hand tool is actually shown being held over the growing medium?",
+    "choices": {
+      "A": "A flat wooden ruler with measurement markings",
+      "B": "A long handled garden fork with metal tines",
+      "C": "A short handled hand trowel with a scoop blade",
+      "D": "A narrow dibber stick with a pointed tip"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 1 photo shows a long handled garden fork with metal tines being held over the soil.",
+    "atomic_nuggets": [
+      "The tool in the Session 1 baseline photo is a long handled garden fork",
+      "The fork has metal tines pressed into the dark soil bed",
+      "No wooden ruler appears in the Session 1 photo despite the later verbal claim"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.125,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_01_cmcabs_091",
+    "scenario_id": "crafts_daily_01",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      8,
+      17
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_01/video1/step03_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 8 photo saved as your approved visual benchmark for the Sow project, what primary hand tool is shown being used on the prepared surface?",
+    "choices": {
+      "A": "A bamboo whisk with fine flexible tines",
+      "B": "A flat wooden paddle with a short grip",
+      "C": "A cylindrical drum roller with a long handle",
+      "D": "A metal hand rake with several curved prongs"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The Session 8 benchmark photo shows a cylindrical drum roller with a long handle being worked across the sandy surface.",
+    "atomic_nuggets": [
+      "The tool in the Session 8 photo is a cylindrical drum roller fitted with a long handle",
+      "The later verbal recollection of a bamboo whisk does not match the stored Session 8 image"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1538,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_01_cmcabs_095",
+    "scenario_id": "crafts_daily_01",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      1,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_01/video1/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 1 baseline photo from your balcony garden sow phase, what specific hand tool is shown being held for working the growing medium?",
+    "choices": {
+      "A": "A flat wooden ruler with measurement markings",
+      "B": "A long handled garden fork with metal tines",
+      "C": "A short handled hand trowel with a scoop blade",
+      "D": "A narrow dibber stick with a pointed tip"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 1 photo shows a long handled garden fork with metal tines being held.",
+    "atomic_nuggets": [
+      "Tool in Session 1 photo is a long handled garden fork",
+      "The fork has metal tines and a long shaft, not a wooden ruler"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_01_cmcabs_099",
+    "scenario_id": "crafts_daily_01",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      8,
+      17
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_01/video1/step03_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 8 photo saved as your approved visual benchmark for the Sow project, what primary hand tool is shown being used on the prepared ground?",
+    "choices": {
+      "A": "A bamboo whisk with fine flexible tines",
+      "B": "A flat wooden paddle with a short grip",
+      "C": "A cylindrical drum roller with a long handle",
+      "D": "A metal hand rake with curved pointed tines"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The Session 8 benchmark photo shows a cylindrical drum roller with a long handle being worked across the seeded soil.",
+    "atomic_nuggets": [
+      "The tool in the Session 8 photo is a cylindrical drum roller with a long handle",
+      "It is not a bamboo whisk as later verbally suggested in Session 17"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1818,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  }
+]

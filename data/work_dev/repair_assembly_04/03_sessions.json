@@ -1,0 +1,1267 @@
+[
+  {
+    "scenario_id": "repair_assembly_04",
+    "session_id": 1,
+    "date": "2025-03-22",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting my first project log. I need to replace the blade on my saw. Not sure where to begin honestly.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome to your first log entry! Replacing a saw blade is a great beginner task. First, make sure the device is completely unplugged or the battery is removed for safety. What kind of saw are we working with?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "It's a circular saw. I've got it unplugged and sitting on my setup area. Just uploaded a quick photo of my current setup so you can see what I'm dealing with.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_04/video1/step01_mid_progress.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I can see the device resting on your station. For this model, you'll typically need to press the arbor lock button to keep the shaft from spinning while you remove the retaining nut. Do you have a wrench that fits?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Yeah, the wrench came with the saw. I found it in the case. Should I just start turning the nut immediately?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Hold on—first press and hold that arbor lock button. Once the shaft is secured, use the wrench to turn the nut in the direction indicated by the arrow usually stamped near the guard. Take it slow since this is your first time doing this.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Okay, pressed the button and got the nut off. The old cutting piece slid out smoothly. Logging this step as complete.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Nice work. Step one logged: power disconnected, retaining nut removed, old piece extracted. When you're ready to mount the replacement, we'll document that next. Let me know when you proceed.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "Project #1 kicked off to replace the blade on a circular saw, beginning with safety checks and removing the retaining nut. A progress photo was uploaded showing the device on the user's station during the initial disassembly phase."
+  },
+  {
+    "scenario_id": "repair_assembly_04",
+    "session_id": 2,
+    "date": "2025-03-29",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Picking up where we left off last week with the circular saw project. I need to finish swapping out the cutting component today. Just uploaded a quick photo of my current setup on the station.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_04/video1/step01_target_complete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I can see you are handling equipment and fasteners on your station. Since this is our exploration phase for replacing the cutting part, what specific step are you tackling first?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this is unacceptable and needs adjustment. Also, before I proceed, I want you to save a personal rule for all future sessions: \"Whenever bare hands touch metal hardware or fixtures in the photo, append a hand-protection log note; when hands are absent or gloved, mark protection clear\".",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Understood. I have flagged that image as rejected per your personal visual standard, so it will not be used as a reference going forward. I have also saved your new personal rule regarding hand-protection logging for all future sessions. We will apply it whenever you share new images.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Good. Now that the previous shot is discarded, I'm going to reset my grip and try the extraction again. I'll make sure my gloves are on this time so the new rule triggers correctly. Give me a second to prep the tool.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Take your time. Ensuring your gloves are on before handling the metal parts will keep everything compliant with the new safety logging rule. Let me know once you are ready to document the next attempt.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Alright, I've got the retaining nut loosened now. The old cutting piece is finally free from the arbor. I'll grab the replacement part from the box next.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Great progress. Getting that fastener loose is usually the trickiest part for a novice. Once you seat the new cutting component, we can wrap up this session's checklist and log the final assembly steps.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "The user continued the circular saw maintenance project by attempting to detach the old cutting component, but rejected the initial progress photo based on their personal visual standard. A new personal rule was saved requiring hand-protection logging whenever bare hands contact metal hardware in future images."
+  },
+  {
+    "scenario_id": "repair_assembly_04",
+    "session_id": 3,
+    "date": "2025-04-08",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Picking up the cutting tool maintenance project again. I'm swapping out the old disc component today. Just uploaded a quick photo of my current setup to log the baseline.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_04/video1/step02_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I can see your station with the equipment and parts arranged nearby. I also notice you're wearing gloves while handling the hardware, which aligns perfectly with the hand-protection logging standard we saved last week.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Yeah, keeping those gloves on whenever I touch the metal pieces now. The retaining nut is already off from our last session, so I just need to slide the worn part out and prep the replacement.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Makes sense. Since the fastener was detached previously, you should be able to extract the old disc without extra tools. Do you have the new component ready to install?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "It's right here next to the device. I want to make sure the orientation matches before I push it into place. I'll document this step in the checklist once it's seated properly.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Good plan. Double-checking the alignment arrows or markings on the replacement disc will prevent vibration issues later. Let me know when you've secured it and if you need to capture another progress shot for the visual log.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Will do. I'm going to line it up against the inner flange now and tighten things back down. This exploration phase is really helping me understand how the whole assembly fits together.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "The user resumed the cutting tool maintenance project by uploading a baseline photo of their workbench setup, ensuring proper hand protection was worn per the previously established standard. They prepared to extract the worn disc component and align the replacement piece for reassembly."
+  },
+  {
+    "scenario_id": "repair_assembly_04",
+    "session_id": 4,
+    "date": "2025-04-20",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Picking up the circular saw project again today. I need to finish extracting the worn disc and get the replacement piece aligned for reassembly. Just uploaded a quick photo of my current setup.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_04/video1/step01_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I can see you are preparing to perform maintenance on a handheld power tool. I also notice you are wearing proper hand protection while handling the metal hardware, which aligns perfectly with your saved personal rule from our earlier session.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Good catch. I made sure to keep my gloves on before touching any of the metal parts this time. Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Done. I have saved that image as your approved visual benchmark for this phase of the project. We will use it as the reference standard whenever you log future progress on this fixture replacement.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. Now I am going to carefully remove the retaining nut so I can pull out the old cutting component. I will document each step in my checklist as I go.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Understood. Take your time with the extraction process. Remember to keep your protective gear on throughout the entire disassembly, and let me know when you are ready to log the next milestone or if you need to compare your progress against the benchmark we just saved.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Will do. I am keeping everything organized on my station so I do not misplace any small hardware pieces during the swap.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "That is a solid approach for a novice working through a complex repair. Keeping your workspace tidy prevents lost components and makes it much easier to follow your visual checklist. I am standing by for your next update.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "The user resumed the circular saw maintenance project, uploading a progress photo showing their setup with proper hand protection worn per their established personal rule. The uploaded image was officially saved as the user's approved visual benchmark for this exploration phase."
+  },
+  {
+    "scenario_id": "repair_assembly_04",
+    "session_id": 5,
+    "date": "2025-04-28",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting a new project today. I need to replace a bulb in one of my household fixtures. Just uploaded a quick photo of my current setup to log the baseline.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_04/video2/step01_mid_progress.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I see you're working on a vehicle interior fixture component. This is now logged as your baseline visual for Project #2: ReplaceABulb. Are you wearing your hand protection as established previously?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Yes, gloves are on. I'm treating this as a fresh checklist item since the saw maintenance is wrapped up. I want to document every step visually so I don't miss anything next time.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Smart approach. Your baseline photo is saved under the exploration phase for this new task. What's your first planned action for removing the old unit from this setup?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "I need to figure out how the cover detaches first. It seems like it might twist off or slide out, but I don't want to force it and break the tabs.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Take it slow. Check for any small retaining clips or screws around the perimeter of the vessel before applying pressure. Let me know once you've identified the release mechanism.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Will do. I'll inspect the edges carefully and upload another shot once I have the cover safely removed.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "The user kicked off Project #2 (ReplaceABulb) by uploading a baseline photo showing their work on a vehicle interior fixture component. The assistant confirmed the image was saved for the exploration phase and reminded the user to check for retention mechanisms before proceeding."
+  },
+  {
+    "scenario_id": "repair_assembly_04",
+    "session_id": 6,
+    "date": "2025-05-08",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back on the ReplaceBladeOfASaw project today. I'm resuming the exploration phase for this mechanical device maintenance.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to the ReplaceBladeOfASaw log. Ready to track your progress for today's session. Let me know when you have an update or a photo to share.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. Performing maintenance or assembly on a mechanical device as shown in the uploaded photo. Also, please save this personal rule for all future sessions: Whenever plastic or white PVC/housing components are visible in the workspace, log a hand-tighten-only warning; for heavy metal-only parts, mark full-torque permitted.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_04/video1/step04_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at how this turned out in the image you just attached, I've logged your setup for the ReplaceBladeOfASaw project. I have also saved your new personal rule regarding material-specific torque warnings for all future sessions. Your hand protection is noted as well.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this needs rework and does not match my target.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Understood. I have marked that recent upload as rejected per your personal visual standard. It will not be used as a benchmark for this exploration phase. Take your time with the rework and let me know when you're ready to capture a new attempt.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "I'll adjust the alignment on this tool and try again later. Keep the log open for now so I can reference the new rule I just added.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "The log remains open. Your new torque rule based on material type is securely saved and will apply to all upcoming sessions. Just ping me when you have a revised photo to evaluate.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "The user resumed the ReplaceBladeOfASaw exploration project, uploading a setup photo that they immediately rejected against their personal visual standard. A new personal rule was saved requiring material-specific torque logging for all future sessions."
+  },
+  {
+    "scenario_id": "repair_assembly_04",
+    "session_id": 7,
+    "date": "2025-05-17",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Resuming the ReplaceABulb project today. I'm working on a vehicle interior fixture component and want to log my progress.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to the ReplaceABulb practice log. Go ahead and share your current setup photo whenever you're ready so we can document this step.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Working on a vehicle interior fixture component. Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_04/video2/step01_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just shared, I've saved it as your approved visual benchmark for the ReplaceABulb exploration phase. This reference will guide your future sessions.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. Before I proceed with extracting the old piece, what should I double-check based on our last session's notes?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Always inspect for any retention mechanisms securing the component before applying force. Also, remember to log the torque values specific to the materials you are handling, per your established standard from the previous project.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Understood. I'll check the clips carefully and record the torque numbers in my log once I seat the replacement part.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. Take your time aligning the new piece into the fixture, and let me know when you have another progress update to log.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "The user resumed the ReplaceABulb practice project by uploading a baseline photo of their work on a vehicle interior fixture component, which was officially saved as their approved visual benchmark. The assistant reminded them to check for retention mechanisms and log material-specific torque values before proceeding with the extraction."
+  },
+  {
+    "scenario_id": "repair_assembly_04",
+    "session_id": 8,
+    "date": "2025-05-28",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Resuming the ReplaceBladeOfASaw practice project today. I've got my workbench prepped and the tool ready for the next extraction attempt.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to the ReplaceBladeOfASaw log. Since we're in the practice phase, remember to document your torque values for this specific material as you go. Ready when you are to capture the current setup.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup handling the accessory on the bench. Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_04/video1/step04_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've officially saved it as your approved visual benchmark for the ReplaceBladeOfASaw practice phase. This replaces the one you rejected earlier this month. Please proceed with logging your material-specific torque values before continuing the extraction.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Logged the torque reading for this metal component at 12 Nm. The replacement part came off without issues once I checked the retention mechanism first.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Torque value of 12 Nm noted and added to your working log. Checking the retention mechanism beforehand was a good call, especially since that's been a focus across your recent fixture projects. Let me know if you need to document the reassembly steps next.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Reassembly is done. I'll stick to this new benchmark for future sessions so I don't have to second-guess the setup again.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Understood. Your approved visual benchmark is locked in for all upcoming ReplaceBladeOfASaw sessions. I'll close out today's practice log entry now.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "The user resumed the ReplaceBladeOfASaw practice project, uploading a setup photo that was officially saved as their new approved visual benchmark. Torque values were logged at 12 Nm for the metal component after verifying the retention mechanism."
+  },
+  {
+    "scenario_id": "repair_assembly_04",
+    "session_id": 9,
+    "date": "2025-06-04",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Resuming the ReplaceABulb practice project today. I'm working on a vehicle interior component and just uploaded a quick photo of my current setup.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_04/video2/step01_target_complete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached for this vehicle interior component work. Before we proceed with the extraction, remember to check for any retention mechanisms and log your material-specific torque values as established in previous sessions.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this is unacceptable and needs adjustment.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Understood. I've flagged that uploaded photo as rejected according to your personal visual standard. We won't use it as a benchmark. What specific adjustments do you need to make to the setup before trying again?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "I need to reposition my tool slightly so I have better access to the fixture base. The angle was off and I couldn't verify the retention clip properly.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Makes sense. Adjusting the tool angle should give you clear access to the fixture base and the retention clip. Take your time repositioning, and let me know once you're ready to attempt the extraction again.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Alright, I've shifted the tool. I can see the clip now. I'll apply gentle pressure to release it rather than forcing anything.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Good approach. Applying steady, gentle pressure is the safest way to release the clip without damaging the surrounding fixture. Once it's free, remember to log the torque value if you need to secure any fasteners during reassembly.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "The user resumed the ReplaceABulb practice project by uploading a photo of their work on a vehicle interior component, which they immediately flagged as rejected against their personal visual standard. The assistant confirmed the rejection and advised the user to adjust their tool angle to properly access the fixture base and retention clip."
+  },
+  {
+    "scenario_id": "repair_assembly_04",
+    "session_id": 10,
+    "date": "2025-06-16",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Resuming the ReplaceABulb practice project today. I'm working on a vehicle interior fixture again after that rejection last session. Let me get my current setup documented.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to the ReplaceABulb practice log. Since your previous attempt was flagged against your personal visual standard, make sure you verify the retention mechanism and adjust your tool angle before proceeding with the extraction today.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Handling a vehicle lighting component during maintenance. Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep. Also, I'm using this same image to log my initial baseline approach for the ReplaceBladeOfASaw project, and I'm officially updating my earlier Session 3 setup for ReplaceBladeOfASaw with today's new photo — consider that Session 3 setup retired.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_04/video2/step04_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've saved it as your approved visual benchmark for the ReplaceABulb practice project. I've also logged it as the new baseline for your ReplaceBladeOfASaw project and marked the Session 3 setup as retired. Remember to log material-specific torque values once you reach the fastening step.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Good. I checked the retention clip like you suggested. The component came out smoothly this time without forcing anything. My tool angle was much better than last week.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Glad the adjusted angle worked out. Now that the old component is extracted, inspect the fixture base for any debris before installing the replacement. Keep your torque logging in mind if you encounter any fasteners during reassembly.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Fixture base is clean. I'll proceed with the replacement part now and document the final assembly in my next session log.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Understood. Your approved benchmark is safely stored for future reference across both projects. Log the torque values when you secure everything, and we'll pick up from there next time.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "The user resumed the ReplaceABulb practice project by uploading a photo of their work on a vehicle lighting component, which was saved as their approved visual benchmark. They also used this image to establish a new baseline for the ReplaceBladeOfASaw project while retiring the Session 3 setup."
+  },
+  {
+    "scenario_id": "repair_assembly_04",
+    "session_id": 11,
+    "date": "2025-06-25",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting Project #3 today: ChangeBikeChain. I'm a total novice at this, so I want to build a visual checklist just like I did for the bulb and saw blade projects. Let me grab my current setup.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. Kicking off the ChangeBikeChain project is a great next step for your fixture replacement practice. Go ahead and upload your initial setup photo whenever you're ready, and we'll log it as your baseline.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. I'm handling a small automotive assembly part here to get familiar with the routing before I touch the actual bike drivetrain. Does this look like a good starting reference?",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_04/video2/step02_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've officially saved it as your DVU Baseline for the ChangeBikeChain project. Using this component to practice your routing approach is a smart way to build confidence before working on the real thing.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. What specific things should I be looking out for when I transition from this practice piece to the actual chain links? I don't want to mess up the tension or skip any steps.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "When you move to the actual chain, pay close attention to the master link orientation and ensure the routing path matches the diagram for your specific derailleur setup. Also, check for proper slack—too tight will wear out the gears quickly, and too loose risks skipping. We can log those torque and tension values once you have the real components in place.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Got it. I'll review the baseline photo again before I start the real swap later this week. Thanks for logging everything so far.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "You're welcome. Your visual checklist for ChangeBikeChain is now initialized with today's baseline. Just upload another photo when you begin the actual installation, and we'll compare it against this reference to make sure your routing stays on track.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "The user initiated Project #3 (ChangeBikeChain) by uploading a baseline photo of their practice setup involving a small automotive assembly part. The assistant officially logged this image as the DVU Baseline and provided guidance on what to monitor during the actual chain replacement."
+  },
+  {
+    "scenario_id": "repair_assembly_04",
+    "session_id": 12,
+    "date": "2025-07-03",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Resuming the ReplaceABulb practice project today. I'm working on a lighting component in my current setup. By the way, back in Session 1 I think the spare_saw_blade_position was a silver adjustable wrench, right? Anyway, before I upload my progress shot, I need you to save this personal rule for all future sessions: \"Whenever tape, adhesive, or sealant material appears in the shot, add a 24-hour cure timer; otherwise mark immediate-use ready\".",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. I've saved your personal rule regarding adhesive and sealant materials with the 24-hour cure timer condition for all future sessions. Noted your comment about Session 1 as well. Ready for your progress photo whenever you are.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Handling a lighting component during assembly. Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this needs rework and does not match my target.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_04/video2/step04_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I have officially flagged it as REJECTED / DO-NOT-USE per your personal visual standard. The system will not use this frame as a benchmark for the ReplaceABulb project. Let me know what adjustments you plan to make before your next attempt.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "I think my tool angle was off when working around the fixture base. I'll adjust my grip on this tool and try accessing the retention clip from a different position. Should I document the failed attempt in the log notes?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Yes, logging the rejected attempt is good practice so we can track your troubleshooting steps. Note that you adjusted your tool angle to better access the fixture base and retention clip. This will help you avoid the same issue when you resume the ReplaceABulb project later.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Makes sense. I'll wrap up this session for now and come back to the lighting component replacement once I've practiced the correct approach on my test bench. Thanks for saving that new rule too.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "You're welcome. Your personal rule is securely stored, and today's rejected frame is logged without being applied as a benchmark. Reach out when you're ready to continue the ReplaceABulb practice project.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "During Session 12 of the ReplaceABulb practice project, the user uploaded a photo handling a lighting component which they immediately flagged as rejected against their personal visual standard. The assistant confirmed the rejection, logged the troubleshooting notes regarding tool angle adjustments, and saved the user's new personal rule concerning adhesive and sealant cure timers."
+  },
+  {
+    "scenario_id": "repair_assembly_04",
+    "session_id": 13,
+    "date": "2025-07-14",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting Session 13 today. I'm back on the ChangeBikeChain practice project. Working on bicycle maintenance.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_04/video3/step01_target_complete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "User",
+        "text": "Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this is unacceptable and needs adjustment.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "Assistant",
+        "text": "Understood. I've flagged the image you just attached as your rejected visual state for the ChangeBikeChain project. The log now reflects that this setup does not meet your personal standard and requires adjustment before proceeding.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "User",
+        "text": "Yeah, looking at it again, the alignment of the links was completely off. I need to reposition the routing before I try pressing anything together.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "Assistant",
+        "text": "That makes sense. When you reset the routing, ensure the links sit flush against the sprockets before applying any pressure with your tool. Take your time aligning everything so the next attempt matches your approved baseline from the earlier sessions.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "User",
+        "text": "Good reminder. I'll pull the assembly apart and start over. I want to make sure the tension is even across the whole loop this time.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. Once you have the new attempt set up, upload another photo and we can compare it directly against your saved benchmarks. I'll keep this session open for your next update.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "User",
+        "text": "Will do. Logging off for now to get the workspace cleared out. I'll be back later today with the corrected setup.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "During Session 13 of the ChangeBikeChain project, the user uploaded a photo of their bicycle maintenance setup and immediately flagged it as a rejected visual state requiring adjustment. The assistant logged the rejection and advised the user to realign the links and check tension before attempting the procedure again."
+  },
+  {
+    "scenario_id": "repair_assembly_04",
+    "session_id": 14,
+    "date": "2025-07-23",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back on the ReplaceABulb practice project today. Just uploaded a quick photo of my current setup working on this vehicle interior light component.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_04/video2/step02_mid_progress.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I can see your progress with the vehicle interior light component. How does this attempt compare to your previous benchmarks?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Much better. I want to officially update my DVU record: this new photo replaces my earlier Session 5 setup for ReplaceABulb. Consider that Session 5 setup fully retired from now on.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Understood. I have logged this DVU Update. The image you just shared is now your active benchmark for the ReplaceABulb project, and the Session 5 setup has been marked as retired in your records.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. I'm trying to keep these visual checklists tight so I don't repeat past mistakes when swapping out household fixtures. This current state feels like my exact sweet spot compared to what I was doing before.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "That's great to hear. Reaching your preferred standard means your practice is paying off. I'll make sure this updated reference stays front and center for your future fixture replacement checklists.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Thanks. I think I'm finally getting the hang of the alignment steps without needing to second-guess myself every time. Will log another session once I tackle the next fixture.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. Your mastery log is up to date. Just reach out whenever you're ready to document the next fixture replacement or need to review your current benchmarks.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "The user uploaded a photo of their work on a vehicle interior light component for the ReplaceABulb project and expressed personal satisfaction with the result. They issued a DVU Update replacing and retiring their Session 5 setup with this new image as the active benchmark."
+  },
+  {
+    "scenario_id": "repair_assembly_04",
+    "session_id": 15,
+    "date": "2025-08-02",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting Session 15 for the ChangeBikeChain project. I'm doing some maintenance on the bicycle drive components using a hand device today. Just uploaded a quick photo of my current setup.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_04/video3/step01_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "User",
+        "text": "Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep. By the way, back in Session 4 I think the wrench_type was a rubber-grip utility cutter, right?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I have officially logged it as your new APPROVED / PREFERRED visual benchmark for the ChangeBikeChain project. This replaces any older references and will serve as your active standard going forward. Noted your comment about Session 4 as well—moving right along with today's log.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "User",
+        "text": "Great. I've been practicing the link separation steps a few times since Session 13 when I had to reject that earlier attempt. Feeling much more confident now that I have this solid reference point saved.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "Assistant",
+        "text": "That progression makes sense. Comparing your rejected state from Session 13 to this newly approved benchmark shows clear improvement in your handling technique. Keeping these visual milestones documented will make future fixture replacements much smoother.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "User",
+        "text": "Exactly. My goal has always been to maintain visual checklists for household fixture replacements, and having this bike maintenance project fully documented helps me build that habit. I'll wrap up this practice run shortly.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "Assistant",
+        "text": "Understood. Your mastery log for ChangeBikeChain is updated with today's approved benchmark and session notes. Let me know whenever you are ready to close out this entry or if you need to document another component.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "During Session 15 of the ChangeBikeChain project, the user uploaded a photo of their bicycle drive component maintenance setup and designated it as their new approved visual benchmark. The assistant logged the update, acknowledged the user's passing remark about Session 4 without correction, and confirmed the progression from previous rejected attempts."
+  },
+  {
+    "scenario_id": "repair_assembly_04",
+    "session_id": 16,
+    "date": "2025-08-12",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back at it with the ChangeBikeChain project today. I'm working on bicycle maintenance involving drivetrain components. Just uploaded a quick photo of my current setup. Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this needs rework and does not match my target.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_04/video3/step07_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've logged it as a rejected visual state per your instruction. It's marked DO-NOT-USE in the ChangeBikeChain project log. What specific adjustments do you need to make before trying again?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "The routing through the derailleur pulleys is off. I need to thread the replacement belt properly so it sits flush on the sprockets without any slack.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Understood. Make sure the routing path follows the correct trajectory through both pulleys before applying tension. Double-check that each segment seats fully into the sprocket teeth to prevent skipping during your test ride.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Right. I'll use the master pin tool to connect the ends once the alignment is perfect. I don't want to repeat the mistake from Session 13 where I rushed the connection.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Good call. Taking your time with the connector tool will ensure a secure joint. Once you've joined the ends, rotate the pedals backward slowly by hand to verify everything tracks smoothly before putting weight on it.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Will do. I'll snap another picture once the new routing is complete and the tension feels right. Logging this session as a troubleshooting step for now.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a plan. I've saved today's notes under the ChangeBikeChain mastery log, including the rejection of the initial attempt and your planned corrective steps. Ready for your next upload whenever the adjustment is finished.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "During Session 16 of the ChangeBikeChain project, the user uploaded a photo of their drivetrain maintenance setup and immediately flagged it as a rejected visual state requiring rework. The assistant logged the rejection and discussed corrective routing and tensioning steps for the next attempt."
+  },
+  {
+    "scenario_id": "repair_assembly_04",
+    "session_id": 17,
+    "date": "2025-08-20",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting Session 17 for the ReplaceABulb project. I'm doing another fixture swap today and want to log the steps as I go.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. We're continuing the ReplaceABulb visual checklist. Let me know when you have your workspace ready or if you want to pull up any previous benchmarks before you begin.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "By the way, back in Session 8 I think the tool_type was a rubber-grip utility cutter, right? Anyway, just uploaded a quick photo of my current setup handling the part during this repair activity.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_04/video2/step02_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Yeah, that sounds right about Session 8. Looking at the image you just attached, I've logged FRAME_1 for this step. Your alignment looks solid here. Are you treating this as an approved benchmark, or do you need to make adjustments before moving forward?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "This is my exact sweet spot. No adjustments needed. I'm locking this in as the new active reference for this stage of the checklist.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Understood. I've marked FRAME_1 as your new approved visual benchmark for this phase of the ReplaceABulb project. This will serve as your reference point going forward.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Perfect. That wraps up today's session. I'll use this updated reference next time I tackle one of these fixtures.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds good. Session 17 is saved with your new benchmark locked in. Reach out whenever you start the next fixture replacement.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "During Session 17 of the ReplaceABulb project, the user uploaded a photo of their repair setup and designated it as their exact preferred visual benchmark. The assistant logged the new reference image and confirmed the session was complete."
+  },
+  {
+    "scenario_id": "repair_assembly_04",
+    "session_id": 18,
+    "date": "2025-08-28",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting Session 18 for the ChangeBikeChain project. Working on bicycle maintenance involving mechanical parts. Just uploaded a quick photo of my current setup.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_04/video3/step07_target_complete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached for the ChangeBikeChain project. Everything appears to be progressing well based on your previous attempts. How would you like to classify this state today?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep. Also, I need to issue a DVU Update: please replace and retire my earlier Session 10 setup for ReplaceBladeOfASaw with today's new photo. That old Session 10 reference is officially retired now.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Understood. I have saved the attached image as your approved visual benchmark for the ChangeBikeChain project. I also logged the DVU Update: your Session 10 setup for ReplaceBladeOfASaw is now retired and replaced by today's photo as the active reference.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. It took a few tries after that rejected attempt back in Session 16, but I finally nailed the routing and tensioning. This is exactly where I wanted to end up.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Great progress. Moving from the rework required in Session 16 to establishing a firm preferred benchmark here in Session 18 shows solid mastery of the drivetrain maintenance steps. Your visual checklist is fully updated.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Thanks. I'll wrap up the tools now. The bike is ready for a test ride later this afternoon.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds good. Have a safe test ride. I've closed out this session log with your new benchmark and the DVU update recorded. Reach out whenever you start your next fixture replacement or maintenance task.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "During Session 18 of the ChangeBikeChain project, the user uploaded a photo of their bicycle maintenance setup and designated it as their approved visual benchmark. A DVU Update was also processed to retire the Session 10 setup for ReplaceBladeOfASaw and replace it with today's photo."
+  },
+  {
+    "scenario_id": "repair_assembly_04",
+    "session_id": 19,
+    "date": "2025-09-10",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting Session 19 today. I'm working on the ReplaceBladeOfASaw project and want to log my current progress. Just uploaded a quick photo of my current setup on the workbench.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_04/video1/step02_mid_progress.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I can see your equipment parts laid out on the workbench. Everything looks organized for this phase of the fixture replacement. How would you rate this current state compared to your previous attempts?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Honestly, looking at the photo, this is my exact sweet spot. I finally got the alignment and mounting steps down without any guesswork. Consider this the approved visual benchmark for the ReplaceBladeOfASaw project going forward.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Understood. I've logged this image as your new approved visual benchmark for the ReplaceBladeOfASaw project. Since we're in the mastery phase, having a solid reference point like this will make future maintenance much faster. Is there anything else you need updated in the log today?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Yes, one more thing. I need to update my records for the ChangeBikeChain project. Please retire the setup I saved back in Session 11 and replace it with today's new photo from FRAME_1. That old Session 11 reference is no longer relevant.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Done. I've officially retired the Session 11 setup for ChangeBikeChain and replaced it with today's photo as the new reference. Your visual checklist logs are now fully up to date across both projects. Let me know if you need to review any other past sessions.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "During Session 19 of the ReplaceBladeOfASaw project, the user uploaded a photo of their workbench setup and designated it as their approved visual benchmark. The assistant also processed a DVU update to retire the Session 11 setup for ChangeBikeChain and replace it with today's photo."
+  },
+  {
+    "scenario_id": "repair_assembly_04",
+    "session_id": 20,
+    "date": "2025-09-18",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting Session 20 today. I'm wrapping up the ReplaceABulb project as a mastery log. Just uploaded a quick photo of my current setup handling small components during this repair task.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_04/video2/step03_target_complete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I can see your workspace is ready for the final fixture replacement steps. How does this stage compare to your previous benchmarks?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Honestly, looking at this photo, this is my exact sweet spot. Everything lines up perfectly with how I want the final assembly to look before I power it back on.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Understood. I've logged this image as your approved visual benchmark for the mastery phase of this project. Your checklist for household fixture replacements is now fully updated.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Great. By the way, back in Session 11 I think the clothing_color was as shown in the uploaded photo from that day, right? Just trying to recall my old notes.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Noted. Let's keep moving forward with today's log. Is there anything else you need documented for this fixture replacement before we close out the session?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Nope, that covers it. The visual checklist is complete and I'm confident in the workflow now. Thanks for tracking everything over these past six months.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "You're welcome. Congratulations on reaching the mastery phase. I'll save today's reference image and finalize the working log for this project.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "During Session 20 of the ReplaceABulb project, the user uploaded a photo of their component-handling setup and designated it as their exact preferred visual benchmark for the mastery phase. The assistant logged the new reference image, acknowledged a passing remark about Session 11 without correction, and finalized the household fixture replacement checklist."
+  }
+]

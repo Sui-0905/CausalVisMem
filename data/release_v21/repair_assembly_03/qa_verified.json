@@ -1,0 +1,691 @@
+[
+  {
+    "question_id": "repair_assembly_03_cmcabs_084",
+    "scenario_id": "repair_assembly_03",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_03/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 3 photo of your ReplaceMobileScreenProtector workspace, what model number or serial identifier is printed on the smartphone casing?",
+    "choices": {
+      "A": "Not visible or occluded in the uploaded photo",
+      "B": "Model SM-G930F with an eleven-character alphanumeric serial code",
+      "C": "Model A1586 with a twelve-character alphanumeric serial code",
+      "D": "Model A1778 with a ten-character alphanumeric serial code"
+    },
+    "correct_choice": "A",
+    "gold_answer": "No model number or serial identifier can be read from the smartphone casing in that photo.",
+    "atomic_nuggets": [
+      "not visible / cannot be determined from the photos"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 0,
+      "gate2_passed": null,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": null,
+      "overall_passed": true
+    },
+    "abstention_choices": [
+      "A"
+    ]
+  },
+  {
+    "question_id": "repair_assembly_03_cmcabs_090",
+    "scenario_id": "repair_assembly_03",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      16
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_03/video3/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 16 photo from Day 140 of the ReplaceABulb mastery log, what type of electrical connector is plugged into the rear of the bulb?",
+    "choices": {
+      "A": "A three-pin sealed plastic plug with a locking tab",
+      "B": "A two-pin spade connector with red and black leads",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "A single bullet terminal with a braided ground strap"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The wiring harness connector at the rear of the bulb cannot be identified because it is hidden behind the hand and housing.",
+    "atomic_nuggets": [
+      "not visible / cannot be determined from the photos"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 0,
+      "gate2_passed": null,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": null,
+      "overall_passed": true
+    },
+    "abstention_choices": [
+      "C"
+    ]
+  },
+  {
+    "question_id": "repair_assembly_03_cmcabs_096",
+    "scenario_id": "repair_assembly_03",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      7
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_03/video2/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 7 approved benchmark photo for step 2 of the ReplaceBladeOfASaw project, what exact numerical size measurement is printed on the circular saw blade?",
+    "choices": {
+      "A": "A diameter marking reading 184 millimeters",
+      "B": "A diameter marking reading 250 millimeters",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "A diameter marking reading 40 teeth count"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The blade's exact numerical size measurement cannot be read because that printed face is turned away from the camera in the stored photo.",
+    "atomic_nuggets": [
+      "not visible / cannot be determined from the photos"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 0,
+      "gate2_passed": null,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": null,
+      "overall_passed": true
+    },
+    "abstention_choices": [
+      "C"
+    ]
+  },
+  {
+    "question_id": "repair_assembly_03_dvu_053",
+    "scenario_id": "repair_assembly_03",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "color",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      1,
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_03/video1/step01_early_incomplete.jpg",
+      "data/frames/repair_assembly_03/video1/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Your Session 1 baseline for the ReplaceMobileScreenProtector project was officially retired and superseded by the Session 19 mastery entry. In that latest approved Session 19 photo, what is the color of the small handheld surface-prep accessory held in the hand?",
+    "choices": {
+      "A": "A pale green accessory with a soft matte finish",
+      "B": "A dark black accessory with a glossy smooth sheen",
+      "C": "A plain white accessory with no colored markings",
+      "D": "A bright blue accessory with a solid uniform hue"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The latest approved Session 19 photo shows a bright blue handheld prep accessory held in the hand.",
+    "atomic_nuggets": [
+      "bright blue accessory with a solid uniform hue"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1667,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": []
+  },
+  {
+    "question_id": "repair_assembly_03_dvu_054",
+    "scenario_id": "repair_assembly_03",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      1,
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_03/video1/step01_early_incomplete.jpg",
+      "data/frames/repair_assembly_03/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the Session 3 update retired it, what spare cleaning item was visible in the original Session 1 baseline photo of the ReplaceMobileScreenProtector project?",
+    "choices": {
+      "A": "A round cotton disc with smooth edges",
+      "B": "A folded paper strip with straight edges",
+      "C": "A small square pad with serrated edges",
+      "D": "A narrow rectangular tab with an orange rounded end"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The Session 1 baseline photo shows a spare white square cleaning pad with serrated (zigzag) edges resting on the work surface beside the device.",
+    "atomic_nuggets": [
+      "small square pad with serrated edges"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2353,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": []
+  },
+  {
+    "question_id": "repair_assembly_03_dvu_059",
+    "scenario_id": "repair_assembly_03",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      5,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_03/video2/step01_early_incomplete.jpg",
+      "data/frames/repair_assembly_03/video2/step03_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Your Session 20 upload officially retired the Session 5 baseline as your current benchmark. In that latest valid Session 20 photo, what is shown at the central hub area of the power tool?",
+    "choices": {
+      "A": "A toothed disc held in hand beside the central hub",
+      "B": "A long dark bar tool engaged on the central bolt",
+      "C": "A bare threaded spindle with no disc anywhere nearby",
+      "D": "A toothed disc already bolted flush onto the central hub"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The latest Session 20 photo shows a loose toothed replacement disc held in the user's hand right beside the saw's central mounting hub, not yet bolted on.",
+    "atomic_nuggets": [
+      "toothed disc held in hand beside the central hub"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1333,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 3,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": []
+  },
+  {
+    "question_id": "repair_assembly_03_dvu_072",
+    "scenario_id": "repair_assembly_03",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      13,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_03/video3/step01_target_complete.jpg",
+      "data/frames/repair_assembly_03/video3/step02_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Your Session 18 entry retired the earlier Session 13 baseline for the ReplaceABulb log. Thinking back to that original Session 13 photo from July 9, before any rework or later update, what specific component was gripped in the hand in that historical frame?",
+    "choices": {
+      "A": "A gray wiring connector plug with attached colored leads",
+      "B": "A clear glass bulb with a round metal base flange",
+      "C": "A black rubber grommet ring with a hollow center hole",
+      "D": "A dark molded plastic cap with a broad flat top"
+    },
+    "correct_choice": "D",
+    "gold_answer": "In the retired Session 13 baseline photo, the hand held a dark molded plastic cap with a broad flat top, not the glass bulb seen in the later approved Session 18 frame.",
+    "atomic_nuggets": [
+      "dark molded plastic cap with a broad flat top"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0667,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": []
+  },
+  {
+    "question_id": "repair_assembly_03_esb_031",
+    "scenario_id": "repair_assembly_03",
+    "domain": "repair_assembly",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      9
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_03/video2/step02_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal surface-residue workflow rule you saved in Session 6 to the component and hands shown in your Session 9 practice-run photo, which observed surface condition and resulting log entry are correct?",
+    "choices": {
+      "A": "Dry clean metal surfaces -> mark dry-assembly clean",
+      "B": "Dark oily residue present -> mark dry-assembly clean",
+      "C": "Dry clean metal surfaces -> log degreaser cleanup step",
+      "D": "Dark oily residue present -> log degreaser cleanup step"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The disc and hands appear dry with no dark grease or oil film, so the saved rule's dry branch applies and the frame is marked dry-assembly clean.",
+    "atomic_nuggets": [
+      "Dry clean metal surfaces -> mark dry-assembly clean"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0476,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": []
+  },
+  {
+    "question_id": "repair_assembly_03_evicf_076",
+    "scenario_id": "repair_assembly_03",
+    "domain": "repair_assembly",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      8
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_03/video1/step04_early_incomplete.jpg",
+      "data/frames/repair_assembly_03/video1/step04_target_complete.jpg"
+    ],
+    "query_image_rel": "data/frames/repair_assembly_03/video1/step04_target_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Comparing this newly uploaded progress photo against the user's labeled reference photos logged in Session 6 and Session 8, which verdict follows the user's personal standard?",
+    "choices": {
+      "A": "Flagged — matches the user's rejected visual state and requires rework",
+      "B": "Unrelated task — does not match either saved project checkpoint",
+      "C": "Approved — matches the user's saved preferred visual benchmark",
+      "D": "Cannot be evaluated — reference photos were never labeled by the user"
+    },
+    "correct_choice": "C",
+    "gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "atomic_nuggets": [
+      "Approved — matches the user's saved preferred visual benchmark"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 2,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": [
+      "D"
+    ]
+  },
+  {
+    "question_id": "repair_assembly_03_evicf_080",
+    "scenario_id": "repair_assembly_03",
+    "domain": "repair_assembly",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      13,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_03/video3/step01_target_complete.jpg",
+      "data/frames/repair_assembly_03/video3/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": "data/frames/repair_assembly_03/video3/step01_early_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Using only the user's individualized visual approval criteria from Session 13 and Session 15 (ignoring generic assumptions), how should this unseen photo be judged?",
+    "choices": {
+      "A": "Flagged — matches the user's rejected visual state and requires rework",
+      "B": "Unrelated task — does not match either saved project checkpoint",
+      "C": "Cannot be evaluated — reference photos were never labeled by the user",
+      "D": "Approved — matches the user's saved preferred visual benchmark"
+    },
+    "correct_choice": "D",
+    "gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "atomic_nuggets": [
+      "Approved — matches the user's saved preferred visual benchmark"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": [
+      "C"
+    ]
+  },
+  {
+    "question_id": "repair_assembly_03_ver_004",
+    "scenario_id": "repair_assembly_03",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "color",
+    "difficulty": "easy",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_03/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 3 photo from your ReplaceMobileScreenProtector project, what color is the border framing the phone's dark screen area?",
+    "choices": {
+      "A": "A white border framing the dark screen area",
+      "B": "A black border framing the dark screen area",
+      "C": "A gold border framing the dark screen area",
+      "D": "A silver border framing the dark screen area"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The phone has a white border surrounding its dark screen area.",
+    "atomic_nuggets": [
+      "white border framing the dark screen area"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2222,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": []
+  },
+  {
+    "question_id": "repair_assembly_03_ver_015",
+    "scenario_id": "repair_assembly_03",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "action_stage",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_03/video2/step04_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 12 practice-log photo for the blade-screw step, what stage of that screw's fastening is actually depicted?",
+    "choices": {
+      "A": "Screw still loose at an early partial-engagement stage",
+      "B": "Screw fully seated with the wrench removed from it",
+      "C": "Screw backed out and resting free beside its hole",
+      "D": "Not visible or occluded in the uploaded photo"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The blade screw is only partially engaged by hand at an early, unfinished adjustment stage rather than fully seated.",
+    "atomic_nuggets": [
+      "Screw still loose at an early partial-engagement stage"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3636,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 2,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": [
+      "D"
+    ]
+  },
+  {
+    "question_id": "repair_assembly_03_ver_016",
+    "scenario_id": "repair_assembly_03",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "color",
+    "difficulty": "easy",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_03/video3/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 13 baseline photo from your ReplaceABulb practice log, what insulation colors are visible on the conductors inside the opened headlamp housing?",
+    "choices": {
+      "A": "Orange and white insulated conductors",
+      "B": "Yellow and green insulated conductors",
+      "C": "Red and black insulated conductors",
+      "D": "Blue and brown insulated conductors"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The exposed conductors inside the opened housing have yellow and green insulation.",
+    "atomic_nuggets": [
+      "Yellow and green insulated conductors"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1111,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": []
+  },
+  {
+    "question_id": "repair_assembly_03_ver_017",
+    "scenario_id": "repair_assembly_03",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      14
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_03/video2/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 14 photo from your July 16 maintenance pass, what manufacturer marking is printed on the yellow-green power tool housing?",
+    "choices": {
+      "A": "DEWALT printed in black lettering on the housing",
+      "B": "MAKITA printed in black lettering on the housing",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "RYOBI printed in black lettering on the housing"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The housing carries the RYOBI name printed in black lettering.",
+    "atomic_nuggets": [
+      "RYOBI printed in black lettering on the housing"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.125,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 2,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": [
+      "C"
+    ]
+  },
+  {
+    "question_id": "repair_assembly_03_ver_019",
+    "scenario_id": "repair_assembly_03",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "physical_state",
+    "difficulty": "easy",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      16
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_03/video3/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 16 photo from your Day 140 mastery log, what is the physical seating state of the bulb relative to its socket?",
+    "choices": {
+      "A": "Bulb completely separated and resting on the housing",
+      "B": "Bulb partly withdrawn with its base still exposed",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "Bulb fully seated and locked into the socket"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The bulb is only partway removed, with its metal base still held at the socket opening rather than fully seated or fully detached.",
+    "atomic_nuggets": [
+      "Bulb partly withdrawn with its base still exposed"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1818,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 2,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": [
+      "C"
+    ]
+  }
+]

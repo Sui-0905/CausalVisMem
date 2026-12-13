@@ -1,0 +1,23 @@
+# Secrets, local API configs & coordinator-only blind validation keys
+configs/providers.yaml
+.env
+*.key
+results/human_validation_v21/coordinator_key_*.json
+
+# Caches, heavy archives & logs
+data/cache/
+data/work/
+data/videos/
+dist/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# LaTeX build artifacts
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.log
+paper/*.out
+paper/*.fls
+paper/*.fdb_latexmk

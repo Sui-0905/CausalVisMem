@@ -1,0 +1,162 @@
+[
+  {
+    "frame_rel": "data/frames/repair_assembly_01/video1/step01_early_incomplete.jpg",
+    "step_idx": 1,
+    "step_label": "install the wheels for the base",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 67.95,
+    "blur_var": 355.7
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_01/video1/step01_mid_progress.jpg",
+    "step_idx": 1,
+    "step_label": "install the wheels for the base",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 86.5,
+    "blur_var": 353.3
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_01/video1/step01_target_complete.jpg",
+    "step_idx": 1,
+    "step_label": "install the wheels for the base",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 105.05,
+    "blur_var": 44.2
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_01/video1/step02_early_incomplete.jpg",
+    "step_idx": 2,
+    "step_label": "assemble the cushion and the backrest",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 130.22,
+    "blur_var": 485.2
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_01/video1/step02_mid_progress.jpg",
+    "step_idx": 2,
+    "step_label": "assemble the cushion and the backrest",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 151.75,
+    "blur_var": 457.2
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_01/video1/step02_target_complete.jpg",
+    "step_idx": 2,
+    "step_label": "assemble the cushion and the backrest",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 173.28,
+    "blur_var": 794.1
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_01/video1/step03_early_incomplete.jpg",
+    "step_idx": 3,
+    "step_label": "assemble the cushion and the backrest",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 191.47,
+    "blur_var": 780.1
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_01/video1/step03_mid_progress.jpg",
+    "step_idx": 3,
+    "step_label": "assemble the cushion and the backrest",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 204.25,
+    "blur_var": 966.1
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_01/video1/step03_target_complete.jpg",
+    "step_idx": 3,
+    "step_label": "assemble the cushion and the backrest",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 217.03,
+    "blur_var": 942.9
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_01/video1/step04_early_incomplete.jpg",
+    "step_idx": 4,
+    "step_label": "connect the chair and the base",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 227.72,
+    "blur_var": 838.5
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_01/video1/step04_mid_progress.jpg",
+    "step_idx": 4,
+    "step_label": "connect the chair and the base",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 228.25,
+    "blur_var": 880.0
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_01/video1/step04_target_complete.jpg",
+    "step_idx": 4,
+    "step_label": "connect the chair and the base",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 228.78,
+    "blur_var": 822.6
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_01\\video1\\step01_early_probe.jpg",
+    "step_idx": 1,
+    "step_label": "install the wheels for the base",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 72.72,
+    "blur_var": 347.7
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_01\\video1\\step01_target_probe.jpg",
+    "step_idx": 1,
+    "step_label": "install the wheels for the base",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 100.28,
+    "blur_var": 306.2
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_01\\video1\\step02_early_probe.jpg",
+    "step_idx": 2,
+    "step_label": "assemble the cushion and the backrest",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 135.76,
+    "blur_var": 470.1
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_01\\video1\\step02_target_probe.jpg",
+    "step_idx": 2,
+    "step_label": "assemble the cushion and the backrest",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 167.74,
+    "blur_var": 798.4
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_01\\video1\\step03_early_probe.jpg",
+    "step_idx": 3,
+    "step_label": "assemble the cushion and the backrest",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 194.76,
+    "blur_var": 801.3
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_01\\video1\\step03_target_probe.jpg",
+    "step_idx": 3,
+    "step_label": "assemble the cushion and the backrest",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 213.74,
+    "blur_var": 970.0
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_01\\video1\\step04_early_probe.jpg",
+    "step_idx": 4,
+    "step_label": "connect the chair and the base",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 227.86,
+    "blur_var": 862.3
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_01\\video1\\step04_target_probe.jpg",
+    "step_idx": 4,
+    "step_label": "connect the chair and the base",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 228.64,
+    "blur_var": 803.5
+  }
+]

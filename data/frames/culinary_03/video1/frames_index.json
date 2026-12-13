@@ -1,0 +1,322 @@
+[
+  {
+    "frame_rel": "data/frames/culinary_03/video1/step01_early_incomplete.jpg",
+    "step_idx": 1,
+    "step_label": "combine salt butter milk and hot sauce in a bowl",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 17.5,
+    "blur_var": 142.6
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video1/step01_mid_progress.jpg",
+    "step_idx": 1,
+    "step_label": "combine salt butter milk and hot sauce in a bowl",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 21.0,
+    "blur_var": 42.8
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video1/step01_target_complete.jpg",
+    "step_idx": 1,
+    "step_label": "combine salt butter milk and hot sauce in a bowl",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 24.5,
+    "blur_var": 47.4
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video1/step02_early_incomplete.jpg",
+    "step_idx": 2,
+    "step_label": "place chicken in a small bowl and pour brine over chicken and freeze it for 1 hour",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 33.45,
+    "blur_var": 46.5
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video1/step02_mid_progress.jpg",
+    "step_idx": 2,
+    "step_label": "place chicken in a small bowl and pour brine over chicken and freeze it for 1 hour",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 34.5,
+    "blur_var": 10.2
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video1/step02_target_complete.jpg",
+    "step_idx": 2,
+    "step_label": "place chicken in a small bowl and pour brine over chicken and freeze it for 1 hour",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 35.55,
+    "blur_var": 7.4
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video1/step03_early_incomplete.jpg",
+    "step_idx": 3,
+    "step_label": "pour off the brine and rinse chicken off thoroughly and shake off excess water",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 47.05,
+    "blur_var": 78.0
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video1/step03_mid_progress.jpg",
+    "step_idx": 3,
+    "step_label": "pour off the brine and rinse chicken off thoroughly and shake off excess water",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 49.5,
+    "blur_var": 58.2
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video1/step03_target_complete.jpg",
+    "step_idx": 3,
+    "step_label": "pour off the brine and rinse chicken off thoroughly and shake off excess water",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 51.95,
+    "blur_var": 54.6
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video1/step04_early_incomplete.jpg",
+    "step_idx": 4,
+    "step_label": "place chicken on a plate or tray and season generously with mixed spices",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 64.35,
+    "blur_var": 78.9
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video1/step04_mid_progress.jpg",
+    "step_idx": 4,
+    "step_label": "place chicken on a plate or tray and season generously with mixed spices",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 74.5,
+    "blur_var": 816.5
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video1/step04_target_complete.jpg",
+    "step_idx": 4,
+    "step_label": "place chicken on a plate or tray and season generously with mixed spices",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 84.65,
+    "blur_var": 197.5
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video1/step05_early_incomplete.jpg",
+    "step_idx": 5,
+    "step_label": "season the flour with salt pepper and celery salt",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 94.5,
+    "blur_var": 100.0
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video1/step05_mid_progress.jpg",
+    "step_idx": 5,
+    "step_label": "season the flour with salt pepper and celery salt",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 98.0,
+    "blur_var": 89.6
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video1/step05_target_complete.jpg",
+    "step_idx": 5,
+    "step_label": "season the flour with salt pepper and celery salt",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 101.5,
+    "blur_var": 218.5
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video1/step06_early_incomplete.jpg",
+    "step_idx": 6,
+    "step_label": "coat the chicken pieces in the flour",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 111.15,
+    "blur_var": 104.6
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video1/step06_mid_progress.jpg",
+    "step_idx": 6,
+    "step_label": "coat the chicken pieces in the flour",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 118.5,
+    "blur_var": 97.8
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video1/step06_target_complete.jpg",
+    "step_idx": 6,
+    "step_label": "coat the chicken pieces in the flour",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 125.85,
+    "blur_var": 144.5
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video1/step07_early_incomplete.jpg",
+    "step_idx": 7,
+    "step_label": "place chicken in hot oil and fry until golden brown",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 159.5,
+    "blur_var": 1596.7
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video1/step07_mid_progress.jpg",
+    "step_idx": 7,
+    "step_label": "place chicken in hot oil and fry until golden brown",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 163.0,
+    "blur_var": 906.1
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video1/step07_target_complete.jpg",
+    "step_idx": 7,
+    "step_label": "place chicken in hot oil and fry until golden brown",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 166.5,
+    "blur_var": 970.2
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video1/step08_early_incomplete.jpg",
+    "step_idx": 8,
+    "step_label": "fry dark meats together and white meats together",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 174.05,
+    "blur_var": 1147.6
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video1/step08_mid_progress.jpg",
+    "step_idx": 8,
+    "step_label": "fry dark meats together and white meats together",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 176.5,
+    "blur_var": 1718.1
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video1/step08_target_complete.jpg",
+    "step_idx": 8,
+    "step_label": "fry dark meats together and white meats together",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 178.95,
+    "blur_var": 1744.1
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_03\\video1\\step01_early_probe.jpg",
+    "step_idx": 1,
+    "step_label": "combine salt butter milk and hot sauce in a bowl",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 18.4,
+    "blur_var": 39.4
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_03\\video1\\step01_target_probe.jpg",
+    "step_idx": 1,
+    "step_label": "combine salt butter milk and hot sauce in a bowl",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 23.6,
+    "blur_var": 45.1
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_03\\video1\\step02_early_probe.jpg",
+    "step_idx": 2,
+    "step_label": "place chicken in a small bowl and pour brine over chicken and freeze it for 1 hour",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 33.72,
+    "blur_var": 44.5
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_03\\video1\\step02_target_probe.jpg",
+    "step_idx": 2,
+    "step_label": "place chicken in a small bowl and pour brine over chicken and freeze it for 1 hour",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 35.28,
+    "blur_var": 6.7
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_03\\video1\\step03_early_probe.jpg",
+    "step_idx": 3,
+    "step_label": "pour off the brine and rinse chicken off thoroughly and shake off excess water",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 47.68,
+    "blur_var": 66.8
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_03\\video1\\step03_target_probe.jpg",
+    "step_idx": 3,
+    "step_label": "pour off the brine and rinse chicken off thoroughly and shake off excess water",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 51.32,
+    "blur_var": 65.2
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_03\\video1\\step04_early_probe.jpg",
+    "step_idx": 4,
+    "step_label": "place chicken on a plate or tray and season generously with mixed spices",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 66.96,
+    "blur_var": 131.4
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_03\\video1\\step04_target_probe.jpg",
+    "step_idx": 4,
+    "step_label": "place chicken on a plate or tray and season generously with mixed spices",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 82.04,
+    "blur_var": 50.1
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_03\\video1\\step05_early_probe.jpg",
+    "step_idx": 5,
+    "step_label": "season the flour with salt pepper and celery salt",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 95.4,
+    "blur_var": 74.0
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_03\\video1\\step05_target_probe.jpg",
+    "step_idx": 5,
+    "step_label": "season the flour with salt pepper and celery salt",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 100.6,
+    "blur_var": 101.1
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_03\\video1\\step06_early_probe.jpg",
+    "step_idx": 6,
+    "step_label": "coat the chicken pieces in the flour",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 113.04,
+    "blur_var": 143.7
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_03\\video1\\step06_target_probe.jpg",
+    "step_idx": 6,
+    "step_label": "coat the chicken pieces in the flour",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 123.96,
+    "blur_var": 1077.4
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_03\\video1\\step07_early_probe.jpg",
+    "step_idx": 7,
+    "step_label": "place chicken in hot oil and fry until golden brown",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 160.4,
+    "blur_var": 1596.8
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_03\\video1\\step07_target_probe.jpg",
+    "step_idx": 7,
+    "step_label": "place chicken in hot oil and fry until golden brown",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 165.6,
+    "blur_var": 821.9
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_03\\video1\\step08_early_probe.jpg",
+    "step_idx": 8,
+    "step_label": "fry dark meats together and white meats together",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 174.68,
+    "blur_var": 1131.5
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_03\\video1\\step08_target_probe.jpg",
+    "step_idx": 8,
+    "step_label": "fry dark meats together and white meats together",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 178.32,
+    "blur_var": 1775.1
+  }
+]

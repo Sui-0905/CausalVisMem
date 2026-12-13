@@ -1,0 +1,181 @@
+[
+  {
+    "question_id": "culinary_01_cmcabs_106",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video1/step03_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 3 photo of your updated recipe_101 setup, what brand name or product text is printed on the label of the dark glass bottle standing on the counter?",
+    "choices": {
+      "A": "California Olive Ranch extra virgin olive oil",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "Colavita aged balsamic vinegar of Modena",
+      "D": "Napa Valley Naturals red wine vinegar"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The bottle's front label text cannot be read in the stored photo, so no brand name is identifiable.",
+    "atomic_nuggets": [
+      "The dark glass bottle's label faces away from the camera and shows no legible brand text.",
+      "Only a plain pale label edge is discernible on the bottle in the Session 3 frame."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "culinary_01_cmcabs_107",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      11,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video2/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 11 progress photo saved as your approved benchmark for recipe_122, what type of container is actually shown holding the dressing?",
+    "choices": {
+      "A": "A copper saucepan with a brass handle",
+      "B": "A stainless steel mixing bowl with rolled rim",
+      "C": "A clear glass measuring jug with spout",
+      "D": "A white ceramic mortar with glazed interior"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 11 photo shows a stainless steel mixing bowl containing oil and a garlic clove.",
+    "atomic_nuggets": [
+      "Container in Session 11 photo is a reflective stainless steel mixing bowl",
+      "No copper saucepan or brass handle appears in that photo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.25,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 2,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "culinary_01_cmcabs_101",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      1,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 1 baseline photo for recipe_101, what tool is shown resting on the counter beside the clear glass bowl?",
+    "choices": {
+      "A": "A blue silicone spatula lying beside the bowl",
+      "B": "A metal chef's knife lying beside the bowl",
+      "C": "A wooden cooking spoon lying beside the bowl",
+      "D": "A pair of steel tongs lying beside the bowl"
+    },
+    "correct_choice": "B",
+    "gold_answer": "A metal chef's knife with a dark handle lies on the counter next to the clear glass bowl.",
+    "atomic_nuggets": [
+      "The tool beside the glass bowl in Session 1 is a metal-bladed chef's knife with a dark handle",
+      "No blue silicone spatula appears in the Session 1 photo despite the later verbal claim"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2857,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "culinary_01_cmcabs_091",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      11,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video2/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 11 progress photo saved as your approved benchmark for recipe_122, what type of container actually holds the dressing mixture?",
+    "choices": {
+      "A": "A copper saucepan with a brass handle",
+      "B": "A stainless steel mixing bowl with rolled rim",
+      "C": "A clear glass measuring jug with spout",
+      "D": "A white ceramic batter bowl with handle"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 11 photo shows a stainless steel mixing bowl holding the oil-based dressing.",
+    "atomic_nuggets": [
+      "The recipe_122 benchmark vessel is a reflective stainless steel mixing bowl",
+      "No copper saucepan or brass handle appears in the Session 11 photo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.25,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 3,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  }
+]

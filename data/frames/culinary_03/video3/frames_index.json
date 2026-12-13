@@ -1,0 +1,322 @@
+[
+  {
+    "frame_rel": "data/frames/culinary_03/video3/step01_early_incomplete.jpg",
+    "step_idx": 1,
+    "step_label": "mix bread crumbs and parmesan cheese",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 22.65,
+    "blur_var": 452.7
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video3/step01_mid_progress.jpg",
+    "step_idx": 1,
+    "step_label": "mix bread crumbs and parmesan cheese",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 26.5,
+    "blur_var": 402.6
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video3/step01_target_complete.jpg",
+    "step_idx": 1,
+    "step_label": "mix bread crumbs and parmesan cheese",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 30.35,
+    "blur_var": 471.0
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video3/step02_early_incomplete.jpg",
+    "step_idx": 2,
+    "step_label": "pound the chicken",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 37.2,
+    "blur_var": 313.8
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video3/step02_mid_progress.jpg",
+    "step_idx": 2,
+    "step_label": "pound the chicken",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 40.0,
+    "blur_var": 118.1
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video3/step02_target_complete.jpg",
+    "step_idx": 2,
+    "step_label": "pound the chicken",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 42.8,
+    "blur_var": 157.4
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video3/step03_early_incomplete.jpg",
+    "step_idx": 3,
+    "step_label": "rub salt and pepper onto the chicken",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 45.65,
+    "blur_var": 253.4
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video3/step03_mid_progress.jpg",
+    "step_idx": 3,
+    "step_label": "rub salt and pepper onto the chicken",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 49.5,
+    "blur_var": 336.6
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video3/step03_target_complete.jpg",
+    "step_idx": 3,
+    "step_label": "rub salt and pepper onto the chicken",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 53.35,
+    "blur_var": 275.2
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video3/step04_early_incomplete.jpg",
+    "step_idx": 4,
+    "step_label": "rub flour onto the chicken  dip it in egg and coat with breadcrumbs",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 58.45,
+    "blur_var": 311.7
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video3/step04_mid_progress.jpg",
+    "step_idx": 4,
+    "step_label": "rub flour onto the chicken  dip it in egg and coat with breadcrumbs",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 66.5,
+    "blur_var": 420.5
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video3/step04_target_complete.jpg",
+    "step_idx": 4,
+    "step_label": "rub flour onto the chicken  dip it in egg and coat with breadcrumbs",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 74.55,
+    "blur_var": 181.6
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video3/step05_early_incomplete.jpg",
+    "step_idx": 5,
+    "step_label": "fry the chicken in a pan",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 80.7,
+    "blur_var": 552.2
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video3/step05_mid_progress.jpg",
+    "step_idx": 5,
+    "step_label": "fry the chicken in a pan",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 87.0,
+    "blur_var": 468.7
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video3/step05_target_complete.jpg",
+    "step_idx": 5,
+    "step_label": "fry the chicken in a pan",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 93.3,
+    "blur_var": 717.7
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video3/step06_early_incomplete.jpg",
+    "step_idx": 6,
+    "step_label": "spread sauce over the chicken",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 96.9,
+    "blur_var": 377.0
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video3/step06_mid_progress.jpg",
+    "step_idx": 6,
+    "step_label": "spread sauce over the chicken",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 99.0,
+    "blur_var": 382.5
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video3/step06_target_complete.jpg",
+    "step_idx": 6,
+    "step_label": "spread sauce over the chicken",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 101.1,
+    "blur_var": 432.5
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video3/step07_early_incomplete.jpg",
+    "step_idx": 7,
+    "step_label": "top the chicken with mozzarella cheese",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 102.75,
+    "blur_var": 750.2
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video3/step07_mid_progress.jpg",
+    "step_idx": 7,
+    "step_label": "top the chicken with mozzarella cheese",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 104.5,
+    "blur_var": 759.6
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video3/step07_target_complete.jpg",
+    "step_idx": 7,
+    "step_label": "top the chicken with mozzarella cheese",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 106.25,
+    "blur_var": 1423.2
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video3/step08_early_incomplete.jpg",
+    "step_idx": 8,
+    "step_label": "bake the chicken in the oven",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 111.75,
+    "blur_var": 851.4
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video3/step08_mid_progress.jpg",
+    "step_idx": 8,
+    "step_label": "bake the chicken in the oven",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 113.5,
+    "blur_var": 365.2
+  },
+  {
+    "frame_rel": "data/frames/culinary_03/video3/step08_target_complete.jpg",
+    "step_idx": 8,
+    "step_label": "bake the chicken in the oven",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 115.25,
+    "blur_var": 338.2
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_03\\video3\\step01_early_probe.jpg",
+    "step_idx": 1,
+    "step_label": "mix bread crumbs and parmesan cheese",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 23.64,
+    "blur_var": 368.5
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_03\\video3\\step01_target_probe.jpg",
+    "step_idx": 1,
+    "step_label": "mix bread crumbs and parmesan cheese",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 29.36,
+    "blur_var": 478.6
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_03\\video3\\step02_early_probe.jpg",
+    "step_idx": 2,
+    "step_label": "pound the chicken",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 37.92,
+    "blur_var": 135.1
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_03\\video3\\step02_target_probe.jpg",
+    "step_idx": 2,
+    "step_label": "pound the chicken",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 42.08,
+    "blur_var": 122.2
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_03\\video3\\step03_early_probe.jpg",
+    "step_idx": 3,
+    "step_label": "rub salt and pepper onto the chicken",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 46.64,
+    "blur_var": 272.7
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_03\\video3\\step03_target_probe.jpg",
+    "step_idx": 3,
+    "step_label": "rub salt and pepper onto the chicken",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 52.36,
+    "blur_var": 277.8
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_03\\video3\\step04_early_probe.jpg",
+    "step_idx": 4,
+    "step_label": "rub flour onto the chicken  dip it in egg and coat with breadcrumbs",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 60.52,
+    "blur_var": 351.1
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_03\\video3\\step04_target_probe.jpg",
+    "step_idx": 4,
+    "step_label": "rub flour onto the chicken  dip it in egg and coat with breadcrumbs",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 72.48,
+    "blur_var": 148.4
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_03\\video3\\step05_early_probe.jpg",
+    "step_idx": 5,
+    "step_label": "fry the chicken in a pan",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 82.32,
+    "blur_var": 520.1
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_03\\video3\\step05_target_probe.jpg",
+    "step_idx": 5,
+    "step_label": "fry the chicken in a pan",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 91.68,
+    "blur_var": 573.6
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_03\\video3\\step06_early_probe.jpg",
+    "step_idx": 6,
+    "step_label": "spread sauce over the chicken",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 97.44,
+    "blur_var": 378.4
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_03\\video3\\step06_target_probe.jpg",
+    "step_idx": 6,
+    "step_label": "spread sauce over the chicken",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 100.56,
+    "blur_var": 347.5
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_03\\video3\\step07_early_probe.jpg",
+    "step_idx": 7,
+    "step_label": "top the chicken with mozzarella cheese",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 103.2,
+    "blur_var": 752.1
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_03\\video3\\step07_target_probe.jpg",
+    "step_idx": 7,
+    "step_label": "top the chicken with mozzarella cheese",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 105.8,
+    "blur_var": 973.0
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_03\\video3\\step08_early_probe.jpg",
+    "step_idx": 8,
+    "step_label": "bake the chicken in the oven",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 112.2,
+    "blur_var": 699.5
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_03\\video3\\step08_target_probe.jpg",
+    "step_idx": 8,
+    "step_label": "bake the chicken in the oven",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 114.8,
+    "blur_var": 339.1
+  }
+]

@@ -1,0 +1,174 @@
+\documentclass[sigconf,natbib=true,review]{acmart}
+
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{microtype}
+\usepackage{balance}
+\usepackage{enumitem}
+
+\emergencystretch=3em
+\setlength{\textfloatsep}{5pt plus 2pt minus 2pt}
+\setlength{\dbltextfloatsep}{5pt plus 2pt minus 2pt}
+\setlength{\floatsep}{4pt plus 2pt minus 1pt}
+\setlength{\dblfloatsep}{4pt plus 2pt minus 1pt}
+\setlength{\abovecaptionskip}{3pt}
+\setlength{\belowcaptionskip}{1pt}
+
+\AtBeginDocument{%
+  \providecommand\BibTeX{{Bib\TeX}}}
+
+\setcopyright{acmcopyright}
+\copyrightyear{2027}
+\acmYear{2027}
+\acmDOI{10.1145/nnnnnnn.nnnnnnn}
+\acmConference[SIGIR '27]{Proceedings of the 50th International ACM SIGIR Conference on Research and Development in Information Retrieval}{July 2027}{San Jose, CA, USA}
+\acmBooktitle{Proceedings of the 50th International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR '27), July 2027, San Jose, CA, USA}
+\acmISBN{978-x-xxxx-xxxx-x/YYYY/MM}
+
+\begin{document}
+
+\title[CausalVisMem v2.1]{CausalVisMem: A Visual-State-First Test Collection, Paired Counterfactual Harness, and Reference Agent for Multimodal Agent Memory}
+
+\author{Haolin Sui}
+\affiliation{%
+  \institution{Beijing University of Posts and Telecommunications}
+  \city{Beijing}
+  \country{China}}
+\email{haolinsui@bupt.edu.cn}
+
+\begin{abstract}
+Long-horizon multimodal personal agents must store, retrieve, update, and reason over visual states observed across multi-session interactions. While recent multimodal memory benchmarks highlight visual fidelity and delivery bottlenecks, evaluating \emph{paired counterfactual sensitivity}---whether an agent flips its decision when a historical image or preference verdict changes---remains underexplored. We present \textsc{CausalVisMem v2.1}, an open, version-locked test collection, diagnostic harness, and zero-write-cost reference agent constructed via a \emph{Visual-State-First} (VSF) pipeline over 36 disjoint real instructional videos (YouCook2 and COIN; 27 Test, 9 Dev) across three domains (\emph{culinary}, \emph{repair \& assembly}, \emph{crafts \& daily tasks}). Following multi-round item-by-item forensic deduplication, Session-11 stream repair, and per-task balanced option shuffling (max single-letter baseline 25.2\%; cyclic baseline 28.9\%), Frozen Test comprises \textbf{159 unique queries} (128 answerable, 31 visual abstention) across 180 sessions and \textbf{44 paired counterfactuals} (14 same-video \texttt{image\_swap} + 30 polarity-resolved \texttt{feedback\_flip}, balanced 15 Approved / 15 Flagged across unique unseen frames), alongside a disjoint Dev split and tamper-locked two-stage bilingual validation workbenches (144/159 coverage, zero canonical ID overlap). Evaluating \textbf{seven MLLMs across four families} (five proprietary cloud backbones on filtered archived \texttt{v2.0} records, plus open-weight \texttt{Qwen3-VL-8B-Instruct} and \texttt{InternVL3-8B} under unified \texttt{v2.1} prompts) alongside a \textbf{cross-protocol \texttt{v2.1} bridge} on \texttt{gpt-4.1-mini} and \texttt{gemini-3.5-flash-lite} yields four findings: (i) removing visual history drops accuracy by \textbf{38.4--55.3pp} across cloud models ($p \le 3.2\times 10^{-15}$) and 14.5--34.0pp on 8B VLMs; (ii) detached text-summary baselines lose 13.6--34.1pp from \textsc{Orig}$_{CF}$ to paired counterfactual consistency (\textsc{CVC}), while open-weight 8B VLMs exhibit severe asymmetric \texttt{Rej}$\to$\texttt{App} rigidity (\texttt{InternVL3-8B}: 60\% \texttt{App}$\to$\texttt{Rej} vs.\ 0\% \texttt{Rej}$\to$\texttt{App}); (iii) stripping explicit \texttt{Session k} cues collapses lexical BM25 (\textsc{MRR} $1.000 \to 0.563$) and text-only dense retrieval (\textsc{EvHit@4} $98.1\% \to 51.6\%$; 3.3\% on \textsc{EVI-CF}), whereas multimodal \texttt{BGE-M3 + SigLIP2} lifts \textsc{EVI-CF EvHit@4} to \textbf{80.0\%} (+76.7pp); and (iv) our zero-write-cost agent \textsc{VisStateMem v3} reduces read tokens by \textbf{79.0--80.4\%} and images by 81.1\% relative to 20-image \textsc{FullContext}, achieving \textbf{89.9\%} overall accuracy on unified \texttt{v2.1} \texttt{gpt-4.1-mini} (+5.7pp over \textsc{FullContext}; \textbf{91.2\%} matching \textsc{FullContext} at 80.4\% token savings on \texttt{gemini-3.5-flash-lite}), \textbf{87.4\%} on \texttt{Qwen3-VL-8B}, and \textbf{71.7\%} on \texttt{InternVL3-8B}, while improving clean-nugget open-ended free recall on \texttt{gpt-4.1-mini} across both semantic (\textbf{80.5\%} vs.\ 70.4\%, $p{=}0.0139$) and strict (\textbf{58.5\%} vs.\ 47.8\%, $p{=}0.0241$) judges. All code (MIT), curated annotations (CC BY-NC 4.0), datasheet, SHA-256 locks, and validation workbenches are packaged for release at \url{https://github.com/bupt-causalvismem/CausalVisMem}.
+\end{abstract}
+
+\begin{CCSXML}
+<ccs2012>
+ <concept>
+  <concept_id>10002951.10003317.10003359.10003360</concept_id>
+  <concept_desc>Information systems~Test collections</concept_desc>
+  <concept_significance>500</concept_significance>
+ </concept>
+ <concept>
+  <concept_id>10002951.10003317.10003371.10003386</concept_id>
+  <concept_desc>Information systems~Multimedia and multimodal retrieval</concept_desc>
+  <concept_significance>500</concept_significance>
+ </concept>
+</ccs2012>
+\end{CCSXML}
+
+\ccsdesc[500]{Information systems~Test collections}
+\ccsdesc[500]{Information systems~Multimedia and multimodal retrieval}
+
+\keywords{multimodal agent memory, test collection, paired counterfactual evaluation, visual information retrieval, diagnostic harness}
+
+\maketitle
+
+\section{Introduction}
+Multimodal assistants increasingly span multi-week physical workflows---guiding cooking, tracking mechanical disassembly, and auditing craft progress through intermittent photos. Supporting such interactions demands \emph{long-horizon multimodal agent memory}: indexing raw visual states alongside evolving rules, retrieving relevant episodes without lexical hints, resolving temporal state updates, and generalizing stored visual feedback to unseen frames.
+
+Text-centric memory suites such as LoCoMo~\cite{maharana2024locomo}, LongMemEval~\cite{wu2025longmemeval}, and MemoryAgentBench~\cite{hu2025memoryagentbench} flatten histories into transcripts, whereas passive video QA benchmarks~\cite{wu2025visualhaystack,mangalam2023egoschema,fu2025videomme} lack multi-session user updates. Concurrent multimodal memory benchmarks---\textsc{MemEye}~\cite{guo2026memeye}, \textsc{MemLens}~\cite{ren2026memlens}, and \textsc{DeliverMem}~\cite{jiang2026delivermem}---show that write-time caption compression erases fine visual attributes and that raw-pixel delivery outperforms lossy summaries. \textsc{CausalVisMem v2.1} advances this line along four complementary axes:
+\begin{enumerate}[leftmargin=*,topsep=2pt,itemsep=1pt]
+  \item \textbf{Dual-Mode Paired Counterfactuals:} Each test pair links an original multi-session query with either a same-video frame replacement (\texttt{image\_swap}, dialogue fixed) or a preference polarity flip (\texttt{feedback\_flip}, unseen query image fixed), measuring \emph{Counterfactual Visual Consistency} (\textsc{CVC}) and \emph{Memory-Prior Flip Rate} (\textsc{MPFR}) alongside asymmetric flip directionality (\texttt{App}$\to$\texttt{Rej} vs.\ \texttt{Rej}$\to$\texttt{App}).
+  \item \textbf{Multi-Dimensional Diagnostic \& IR Suite:} Grounded in episodic--semantic binding~\cite{tulving1972episodic}, proactive/retroactive interference~\cite{underwood1957interference}, verbal misinformation~\cite{loftus1974reconstruction}, and recognition--recall dissociation~\cite{wechsler2009wms,delis2000cvlt}, we jointly evaluate five cognitive tasks, five ablation arms, integer-binned ECE calibration, clean-nugget free recall (\textsc{RRG}), and a \emph{No-Session-Hint} lexical/multimodal IR ranking stress test (\textsc{Hit@1}, \textsc{EvHit@4}, \textsc{MRR}, \textsc{nDCG@4}).
+  \item \textbf{Unified-Protocol Cross-Model Calibration:} Beyond seven backbones across four model families, we execute clean unified-\texttt{v2.1} calibration bridges on both \texttt{gpt-4.1-mini} and \texttt{gemini-3.5-flash-lite} (including 3-module ablations, plus dual-judge clean-nugget \textsc{RRG} on \texttt{gpt-4.1-mini}), isolating prompt/option effects directly from \texttt{v2.0} archives.
+  \item \textbf{Forensic Governance \& Tamper-Locked Human Validation:} We ship SHA-256 locks (\texttt{preregistration\_v21.json}), a 20-check automated preflight suite, Datasheet~\cite{gebru2021datasheets} and Reproducibility specs, and opaque-ID two-stage bilingual validation workbenches.
+\end{enumerate}
+
+\section{Related Work}
+\textbf{Textual Memory \& Video QA.} LoCoMo~\cite{maharana2024locomo}, LongMemEval~\cite{wu2025longmemeval}, and MemoryAgentBench~\cite{hu2025memoryagentbench} stress long-term textual recall and belief revision, while Visual Haystacks~\cite{wu2025visualhaystack}, EgoSchema~\cite{mangalam2023egoschema}, and Video-MME~\cite{fu2025videomme} evaluate passive frame perception without longitudinal user preference trajectories.
+
+\noindent\textbf{Multimodal Agent Memory \& Retrieval.} Agent frameworks such as MemGPT~\cite{packer2023memgpt}, Mem0~\cite{chhikara2025mem0}, A-MEM~\cite{xu2025amem}, and Zep~\cite{rasmussen2025zep} rely heavily on textual fact extraction. \textsc{MemLens}~\cite{ren2026memlens}, \textsc{MemEye}~\cite{guo2026memeye}, and \textsc{DeliverMem}~\cite{jiang2026delivermem} establish visual fidelity loss and post-retrieval delivery bottlenecks. \textsc{CausalVisMem} contributes dual-mode paired counterfactuals over unseen images, task-stratified \textsc{No-Hint} IR ranking over hybrid BM25~\cite{robertson2009bm25} vs.\ multimodal \texttt{BGE-M3}~\cite{chen2024bgem3} + \texttt{SigLIP2}~\cite{tschannen2025siglip2} indexing, open-weight VLM failure characterization (\texttt{Qwen3-VL}~\cite{bai2025qwen3vl}, \texttt{InternVL3}~\cite{zhu2025internvl3}), and clean-nugget~\cite{kahan2024nuggets} free-recall evaluation.
+
+\section{The CausalVisMem v2.1 Resource}
+\subsection{Visual-State-First (VSF) Construction}
+Inspired by balanced VQA design~\cite{goyal2017making}, our VSF pipeline reverses dialogue-first authoring across 36 disjoint YouCook2~\cite{zhou2018youcook2} and COIN~\cite{tang2019coin} videos (27 Test in 9 scenarios, 9 Dev in 3 scenarios; zero shared upstream \texttt{video\_id}s or frame MD5/SHA-256 hashes):
+\begin{enumerate}[leftmargin=*,topsep=2pt,itemsep=1pt]
+  \item \textbf{Visual Partitioning:} Each real step-boundary keyframe is partitioned into \emph{public context} (allowed in text), \emph{hidden visual facts} (with explicit \texttt{forbidden\_terms}), and an \emph{absent/occluded aspect} for honest abstention.
+  \item \textbf{20-Session Lifecycle Rendering:} Chronological streams (Early S1--S6, Mid S7--S13, Late S14--S20) embed state updates, two-branch personal rules, contrasting visual anchors (\texttt{APPROVED} vs.\ \texttt{REJECTED}), and post-event misinformation under negative lexical constraints.
+  \item \textbf{Four-Gate Screening \& Honest Metadata:} Answerable items ($n{=}128$) pass Gate~1 (lexical/stem leak check), Gate~2 (4-rotation text-blind screen), Gate~3 (oracle solvability + caption screening, flagging \textbf{62.5\% [80/128]} caption-resistant under the brief captioner), and Gate~4 (4-rotation blind prior). Visual abstention items ($n{=}31$) execute Gate~1 and the Gate~3 visual-absence oracle, serializing skipped text/caption/prior gates honestly (\texttt{rotations=0}, \texttt{passed=null}, \texttt{bypass=false}).
+\end{enumerate}
+
+\subsection{Forensic Curation (\texttt{v2.0}$\to$\texttt{v2.1}) \& Validation}
+Multi-round code, text, and native-resolution visual audits over the 355-QA / 89-CF \texttt{v2.0} archive removed 105 same-frame duplicate paraphrases, 7 early visual/rule flaws, 19 Session-11 project mismatches (repairing all nine \texttt{sessions.json} S11 \texttt{video2}$\to$\texttt{video3} frames), 46 cross-task/same-video knowledge repeats, 13 Round-1 audit QAs (+3 mirror/broken CFs), and 6 Round-2 cross-question/ESB QAs (+6 visual-mismatch/reverse CFs), plus sanitized 36 \texttt{snake\_case} tokens and 28 literal \texttt{FRAME\_1} tags. \textsc{CausalVisMem v2.1} retains \textbf{159 unique Test QA} (\textsc{VER} 64, \textsc{ESB} 9, \textsc{DVU} 22, \textsc{EVI-CF} 30 [exact 15 Approved / 15 Flagged across unique frames and session pairs], \textsc{CMC-ABS} 34 [31 abstention + 3 verified Loftus]) and \textbf{44 unique CFs} (14 \texttt{image\_swap} with distinct pairs/transitions/endpoints and verbose length balancing [longest-choice 6/14 = 42.9\%]; 30 sentence-resolved \texttt{feedback\_flip} preserving rules, DVU retirements, and non-polarity turns across 600 resolved sessions). Options are independently balanced per task (\texttt{A=40,B=40,C=40,D=39}; max letter 25.2\%; cyclic baseline 28.9\%).
+
+To eliminate ID and sequence shortcuts in human annotation, two-stage bilingual (ZH/EN) workbenches assign opaque IDs (\texttt{QA-001}--\texttt{QA-100} Non-CF + \texttt{CF-001}--\texttt{CF-044} CF; \textbf{144/159 = 90.6\%} coverage, zero canonical ID overlap), apply CSPRNG option permutations, mask image filenames into \texttt{IMG-01} slots, isolate keys in coordinator-held JSONs bound by \texttt{assignment\_sha256}, lock Stage-1 answers before gold reveal, and enforce fail-closed Stage-1 cross-checks and distinct-pool IAA~\cite{cohen1960kappa}.
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=0.90\textwidth]{../results/paper_assets_v21/fig1_multimodel_disentanglement.pdf}
+  \caption{Five-arm diagnostic disentanglement and paired \textsc{CVC} across seven evaluated MLLMs on \textsc{CausalVisMem v2.1} ($n{=}159$; \texttt{gemini-3.1} $n{=}144$).}
+  \Description{Grouped bar chart comparing Memory-Blind, Text-Blind, Caption-Only, FullContext, VisStateMem v3 accuracy and paired CVC across seven proprietary and open-weight MLLMs.}
+  \label{fig:fig1}
+\end{figure*}
+
+\section{Diagnostic Harness \& VisStateMem v3}
+\textbf{Six-Dimension Harness.} Every agent is evaluated on: (1) five diagnostic arms (\texttt{memory\_blind}, \texttt{text\_blind}, \texttt{caption\_only}, \texttt{full}, \texttt{oracle}) plus Answerable-Only accuracy and semantic False Abstention Rate (\textsc{FAR}); (2) paired \textsc{CVC}, \textsc{Orig}$_{CF}$, \textsc{Swap-CVC}, \textsc{MPFR}, Visual Stubbornness Rate (\textsc{VSR}), and directional flip asymmetry; (3) Open-Ended Free Recall (\textsc{RRG}) graded under one shared prompt rubric by primary semantic judge \textbf{J2} (\texttt{deepseek-chat}) and stricter judge \textbf{J1} (\texttt{gpt-4.1-mini}); (4) 5-bin left-closed integer metamemory \textsc{ECE}~\cite{guo2017calibration} ($\min(4,\lfloor 5c\rfloor)$); (5) rule-based error attribution; and (6) lexical BM25~\cite{robertson2009bm25} vs.\ dense neural retrieval under Standard and \texttt{No-Session-Hint} queries.
+
+\noindent\textbf{Reference Agent (\textsc{VisStateMem v3}).} Operating at zero write-time LLM cost, \textsc{VisStateMem v3} integrates three ablatable modules: (i) \textbf{Native Visual-State Units (\textbf{U})} interleaving up to 4 raw frames inline inside their session turns; (ii) \textbf{Intent-Gated Bi-Temporal Tracking (\textbf{B})} linking \texttt{[ACTIVE]} vs.\ \texttt{[SUPERSEDED by S\_k]} sessions and saved rules when query cues indicate updates or policies; and (iii) \textbf{Contrastive EVI Delivery (\textbf{E})} pairing historical \texttt{APPROVED} and \texttt{REJECTED} visual anchors beside unseen query frames.
+
+\section{Experimental Results}
+\subsection{Protocol \& Cross-Protocol Transparency}
+We evaluate \textbf{seven MLLMs across four families}: five cloud models (\texttt{gpt-4.1-mini}, \texttt{gpt-5.4-mini}, \texttt{gpt-5.4}, \texttt{gemini-3.1-flash-lite} [8 scenarios, $n{=}144$], \texttt{gemini-3.5-\allowbreak flash-\allowbreak lite} [$n{=}159$]) and two open-weight 8B VLMs on RTX~4090~D (\texttt{Qwen3-VL-8B-Instruct}~\cite{bai2025qwen3vl} with multimodal \texttt{BGE-M3} + \texttt{SigLIP2}~\cite{chen2024bgem3,tschannen2025siglip2} and Fair LLM-Mem0; \texttt{InternVL3-8B}~\cite{zhu2025internvl3}). Four transparency commitments govern our reporting: (a) Table~\ref{tab:main_results} aggregates frozen \texttt{v2.0} cloud records (25,992 raw rows) and fresh \texttt{v2.1} GPU runs (6,530 rows) under \texttt{159/44} IDs, while Table~\ref{tab:v21_bridge} reports \textbf{clean unified-\texttt{v2.1} bridge runs} on \texttt{gpt-4.1-mini} and \texttt{gemini-3.5-flash-lite} (using \texttt{CANONICAL\_\allowbreak READER\_\allowbreak SYSTEM\_\allowbreak PROMPT}, repaired S11, balanced A--D options, and \texttt{v2.1} nuggets); (b) \texttt{Confidence:1}$\to 0.20$ ECE uses 100\% exact SHA-256 SQLite recovery across core cloud arms (6,285/6,285 hits, 208 corrected records, 8,511-row verifiable ledger) and unambiguous isolated external-cache matching (1,448+509 hits); (c) both item-level exact McNemar $p$-values~\cite{mcnemar1947note} and scenario-cluster sign-flip permutation $p$-values ($2^9{=}512$) are reported; and (d) unmodified \texttt{mem0ai}~\cite{chhikara2025mem0} under local \texttt{Qwen3-VL-8B} silently yielded empty stores (0 retrieved sessions) on 7/9 scenarios despite ingesting $\sim$7.85K write tokens/scenario (38.5\% empty vs.\ 48.6\% / 1/14 CVC on populated \texttt{culinary\_01--02}), so Table~\ref{tab:main_results} omits this broken SDK run in favor of healthy 9/9-populated \textsc{Mem0-Text/Pixels (LLM)}.
+
+\input{../results/paper_assets_v21/table1_main_results.tex}
+
+\subsection{Main Causal, Calibration \& Flip Findings}
+Table~\ref{tab:main_results} and Figures~\ref{fig:fig1}--\ref{fig:fig3} summarize all seven backbones, with paired cross-protocol \texttt{v2.1} verification in Table~\ref{tab:v21_bridge}:
+
+\noindent\textbf{Visual, Pixel \& Delivery Bottlenecks.} Removing visual history (\textsc{FullContext} vs.\ \texttt{text\_blind}) collapses accuracy by \textbf{38.4--55.3pp} across cloud models ($p \le 3.2\times 10^{-15}$; 9/9 scenarios $p{=}0.00391$) and 14.5--34.0pp on 8B VLMs. Brief captions (\texttt{caption\_only}) still lose 14.5--23.3pp across the six non-saturated models ($p \le 1.8\times 10^{-4}$; 20-image saturated \texttt{InternVL3-8B} differs by 1.9pp, $p{=}0.72$), and under identical retrieval swapping captions for pixels (\textsc{RawPixel} vs.\ \textsc{CaptionRAG}) adds \textbf{+13.2--23.9pp} across archived OpenAI and open-weight models ($p \le 0.0031$) and \textbf{+22.0pp} on unified-\texttt{v2.1} \texttt{gemini-3.5-flash-lite} (69.2\%$\to$91.2\%, Table~\ref{tab:v21_bridge}). On answerable items ($n{=}128$), cloud \texttt{memory\_blind} drops to 6.0--16.4\% with \textbf{46.1--62.1\% FAR} (vs.\ 0.0--0.8\% for \textsc{VisStateMem}).
+
+\noindent\textbf{Metamemory Calibration (ECE).} Fixing \texttt{Confidence:1}$\to 0.20$ exposes sharp calibration contrasts when memory is ablated: \texttt{gpt-5.4} reaches ECE \textbf{0.278} (corrected from buggy 0.693) and \texttt{gpt-5.4-mini} improves to 0.303, whereas \texttt{gpt-4.1-mini} (0.638), Gemini Flash-Lite (0.680--0.735), and open 8B VLMs (0.664--0.668) remain severely overconfident without memory.
+
+\noindent\textbf{Token Efficiency, Context Saturation \& Unified-\texttt{v2.1} Gains.} Across all models, \textsc{VisStateMem v3} reduces read tokens by \textbf{79.0--80.4\%} and images by 81.1\% ($20.19\to 3.81$). Under archived Table~\ref{tab:main_results}, it beats \textsc{FullContext} significantly on \texttt{gpt-5.4-mini} (+9.4pp, $p{=}0.0026$, 7/9 $p{=}0.0156$, tying \textsc{Oracle} 88.7\%), \texttt{Qwen3-VL-8B} (+9.4pp, $p{=}0.0026$, 8/9 $p{=}0.0195$), and \texttt{InternVL3-8B} (+20.1pp, 51.6\%$\to$71.7\%, $p \le 9.5\times 10^{-7}$, 9/9 $p{=}0.00391$), while improving paired \textsc{CVC} on \texttt{gpt-4.1-mini} (86.4\% vs.\ 61.4\%, $p{=}0.0074$) and \texttt{Qwen3-VL-8B} (70.5\% vs.\ 52.3\%, $p{=}0.0215$). Crucially, evaluating \texttt{gpt-4.1-mini} under \textbf{unified \texttt{v2.1} canonical prompts and balanced options} (Table~\ref{tab:v21_bridge}) lifts \textsc{VisStateMem v3} from 85.5\% to \textbf{89.9\%} overall ($\ge$88.2\% on every task: \textsc{VER} 90.6\%, \textsc{ESB} 88.9\%, \textsc{DVU} 90.9\%, \textsc{EVI} 90.0\%, \textsc{CMC} 88.2\%), outperforming \textsc{FullContext} (84.3\%, +5.7pp; \textsc{CVC} 77.3\% vs.\ 59.1\%; \textsc{MPFR} 86.7\% vs.\ 56.7\%), \textsc{RawPixel} (86.2\%), and \textsc{Oracle} (86.2\%) with lowest non-ablated core ECE (\textbf{0.099}; 0.78\% FAR). On unified-\texttt{v2.1} \texttt{gemini-3.5-flash-lite} (\$0.00/M; Table~\ref{tab:v21_bridge}), removing visual history drops \textsc{FullContext} by 50.3pp (\texttt{text\_blind} 40.9\%, $p \le 1.2\times 10^{-18}$), while \textsc{VisStateMem v3} matches 20-image \textsc{FullContext} overall (91.2\%, lower non-ablated core ECE 0.082 vs.\ 0.088) at \textbf{80.4\% token savings} (5.9K vs.\ 30.0K).
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{../results/paper_assets_v21/fig2_correlational_vs_counterfactual.pdf}
+  \caption{Overall MCQ, \textsc{Orig}$_{CF}$, paired \textsc{CVC}, and \textsc{MPFR} on \texttt{gpt-4.1-mini} (\texttt{v2.1} archive, $n{=}159$, 44 CFs).}
+  \Description{Bar chart comparing correlational MCQ accuracy against Orig_CF, CVC, and EVI-CF MPFR across seven architectures on gpt-4.1-mini.}
+  \label{fig:fig2}
+\end{figure}
+
+\noindent\textbf{Bidirectional Flip Asymmetry (\texttt{App}$\to$\texttt{Rej} vs.\ \texttt{Rej}$\to$\texttt{App}).} Disaggregating \texttt{feedback\_flip} into its two balanced 15-pair directions (Figure~\ref{fig:fig7}b) reveals striking conservatism in open-weight VLMs: whereas \texttt{gpt-5.4} + \textsc{VisStateMem} achieves \textbf{100\% (15/15)} in both directions, \texttt{Qwen3-VL-8B} under \textsc{RawPixel} attains 86.7\% (13/15) on \texttt{App}$\to$\texttt{Rej} vs.\ 46.7\% (7/15) on \texttt{Rej}$\to$\texttt{App} (lifted to 66.7\% by \textsc{VisStateMem}), and \texttt{InternVL3-8B} suffers complete \texttt{Rej}$\to$\texttt{App} collapse (\textbf{60.0\% [9/15] vs.\ 0.0\% [0/15]}, predicting rejection persistently on 10/15 pairs).
+
+\subsection{Ablations, Multimodal IR \& Clean Free Recall}
+\input{../results/paper_assets_v21/table5_v21_bridge.tex}
+\input{../results/paper_assets_v21/table2_ablation.tex}
+\noindent\textbf{Controlled 3-Module Ablations.} Across both archived Table~\ref{tab:ablation} and unified-\texttt{v2.1} \texttt{gpt-4.1-mini} (Table~\ref{tab:v21_bridge}), removing Native Visual Units (\texttt{w/o U}) triggers severe collapse (-14.5 to -25.2pp; -22.0pp on \texttt{gpt-4.1-mini v2.1}, $p \le 4.4\times 10^{-4}$); removing Contrastive EVI (\texttt{w/o E}) degrades \textsc{EVI-CF} on OpenAI models (-6.7pp on \texttt{gpt-4.1-mini v2.1}, \textsc{MPFR} -6.7pp; -10.0pp on \texttt{gpt-5.4-mini}, \textsc{MPFR} unchanged 70.0\%) while rising +3.3pp on \texttt{gemini-3.5-flash-lite} (86.7\% vs.\ 83.3\%, \textsc{MPFR} unchanged 80.0\%). Honestly, disabling Bi-Temporal Tracking (\texttt{w/o B}) exposes a backbone trade-off: it protects \textsc{DVU} on \texttt{gpt-5.4-mini} (-9.1pp when removed), yet yields slightly higher overall/\textsc{CVC} on unified \texttt{gpt-4.1-mini} (90.6\% / 81.8\% CVC) and +0.6pp overall on \texttt{gemini-3.5-flash-lite} (91.8\% vs.\ 91.2\%, alongside -15.1pp under \texttt{w/o U}, $p \le 1.2\times 10^{-4}$), confirming heuristic update tags can compete with intrinsic MLLM context reasoning when retrieval already includes target sessions.
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=0.88\textwidth]{../results/paper_assets_v21/fig3_pareto_and_ablation.pdf}
+  \caption{(a) Paired \textsc{CVC} vs.\ input token efficiency; (b) 3-module ablation of \textsc{VisStateMem v3} (\texttt{gpt-4.1-mini}, \texttt{v2.1}).}
+  \Description{Two-panel figure plotting CVC against input tokens and VisStateMem 3-module ablation accuracy, CVC, and MPFR.}
+  \label{fig:fig3}
+\end{figure*}
+
+\input{../results/paper_assets_v21/table4_dense_nohint.tex}
+\noindent\textbf{Lexical vs.\ Multimodal \texttt{No-Hint} IR Ranking.} Pure-CPU rank-preserving analysis establishes that under Standard queries with explicit \texttt{Session k} cues, BM25 achieves \textbf{100.0\% Hit@1, 1.000 MRR, 0.992 nDCG@4, and 98.1\% EvHit@4} ($n{=}159$). Stripping session cues (\texttt{No-Session-Hint}) collapses BM25 to \textbf{40.3\% Hit@1, 0.563 MRR, 0.520 nDCG@4, and 54.1\% EvHit@4} (6.7\% [2/30] on \textsc{EVI-CF}; 27.3\% [6/22] on \textsc{DVU}), and drops text-only \texttt{text-embedding-3-small} (\texttt{gpt-4.1-mini}) to \textbf{51.6\% EvHit@4} and just \textbf{3.3\% (1/30) on \textsc{EVI-CF}} (Table~\ref{tab:dense_nohint}, Figure~\ref{fig:fig7}a). Indexing images directly with \texttt{BGE-M3 + SigLIP2} on \texttt{Qwen3-VL-8B} lifts \texttt{No-Hint} \textsc{EVI-CF EvHit@4} to \textbf{80.0\% (+76.7pp)}, yielding an architectural trade-off: \textsc{Dense-RawPixel} maximizes visual \textsc{EVI-CF} recall (80\% vs.\ 60\%), whereas \textsc{Dense-VSM} leads \textsc{DVU} recall (68\% vs.\ 50\%) and counterfactual robustness (63.6\% \textsc{CVC}, 73.3\% \textsc{MPFR}).
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=0.88\textwidth]{../results/paper_assets_v21/fig7_ir_and_flip_asymmetry.pdf}
+  \caption{(a) Task-stratified \texttt{No-Session-Hint} \textsc{EvHit@4} (BM25, text-dense \texttt{oai-small}, multimodal \texttt{BGE-M3+SigLIP2}); (b) Bidirectional \texttt{feedback\_flip} asymmetry.}
+  \Description{Two-panel figure comparing task-level No-Hint EvHit@4 retrieval recall and directional Approved-to-Rejected versus Rejected-to-Approved flip rates.}
+  \label{fig:fig7}
+\end{figure*}
+
+\input{../results/paper_assets_v21/table3_open_rrg.tex}
+\noindent\textbf{Open-Ended Free Recall \& Clean-\texttt{v2.1} RRG.} On filtered \texttt{v2.0} dual-judge transcripts (Table~\ref{tab:open_rrg}), free recall lags MCQ by 11.9--24.5pp under \textbf{J2} ($\kappa{=}0.39{-}0.51$), with \textsc{VisStateMem} cutting \textsc{FullContext} error on \texttt{gpt-4.1-mini} significantly (\textbf{73.6\% vs.\ 61.6\%}, $p{=}0.0043$; RRG$_2$ 11.9\% vs.\ 24.5\%, $p{=}0.0036$). Evaluating cleanly under sanitized \texttt{v2.1} nuggets and unified prompts (Table~\ref{tab:v21_bridge}) raises inter-judge agreement ($\kappa{=}0.46{-}0.61$) and confirms statistically significant \textsc{VisStateMem} free-recall gains over \textsc{FullContext} on \textbf{both} judges simultaneously (\textbf{J2: 80.5\% vs.\ 70.4\%}, +10.1pp, $p{=}0.0139$, matching \textsc{Oracle} 81.1\%; \textbf{J1: 58.5\% vs.\ 47.8\%}, +10.7pp, $p{=}0.0241$; \textsc{EVI J2} 86.7\% vs.\ 60.0\%).
+
+\section{Limitations, Ethics \& Availability}
+We disclose six limitations: (1) \textbf{Archived \texttt{v2.0} vs.\ Unified \texttt{v2.1} Cloud Runs:} Table~\ref{tab:main_results} filters archived \texttt{v2.0} cloud records, though Table~\ref{tab:v21_bridge} validates our unified \texttt{v2.1} conclusions directly on \texttt{gpt-4.1-mini} and \texttt{gemini-3.5-flash-lite}; (2) \textbf{Caption-Only \& \texttt{text\_blind}:} \texttt{caption\_only} uses 1--2 sentence captions rather than equal-token descriptions, and \texttt{text\_blind} omits the EVI query photo; (3) \textbf{Small Loftus Stratum \& Perceptual Pixel Control:} after pruning contradictory items, only 3 Loftus items remain (missed 3/3 by tested retrievers); furthermore, an elementary 64$\times$64 pixel-L1 nearest-reference check over labeled upload turns recovers 28/30 (93.3\%) original EVI verdicts across both all-session and \texttt{ev\_sessions}-scoped pools (missing \texttt{culinary\_02\_evicf\_080} and \texttt{repair\_assembly\_01\_evicf\_075}), 30/30 (100.0\%) flipped verdicts unrestricted (28/30 \texttt{ev\_sessions}-scoped), and 28/30 (93.3\%) MPFR, separating same-step frame matching from cross-viewpoint generalization; (4) \textbf{Heuristic Tagger Trade-Offs:} regex rule/update tags occasionally add bias relative to \texttt{w/o B} on strong MLLMs; (5) \textbf{Synthetic Renderings:} logs are controlled VSF renders over real videos; and (6) \textbf{Human Validation Execution:} tamper-locked blind packs (\texttt{144/159} coverage) are verified and shipped for dual-annotator collection prior to camera-ready. Code is MIT-licensed; derived data uses CC BY-NC 4.0 under upstream YouCook2/COIN terms.
+
+\section{Conclusion}
+\textsc{CausalVisMem v2.1} pairs a leak-screened visual-state test collection (159 QA, 44 dual-mode counterfactuals), six-dimension causal/IR/free-recall diagnostics, two-stage blind validation tooling, and zero-write-cost \textsc{VisStateMem v3}. Experiments across seven MLLMs and clean unified-\texttt{v2.1} calibration bridges expose text-compression failure, \texttt{Rej}$\to$\texttt{App} open-weight rigidity, multimodal \texttt{BGE-M3 + SigLIP2} retrieval necessity, and 79--80\% token-saving pixel-grounded gains.
+
+\clearpage
+\bibliographystyle{ACM-Reference-Format}
+\balance
+\bibliography{references}
+
+\end{document}

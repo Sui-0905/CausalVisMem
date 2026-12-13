@@ -1,0 +1,254 @@
+{
+  "scenario_id": "culinary_04",
+  "domain": "culinary",
+  "videos": [
+    {
+      "video_slot": "video1",
+      "dataset": "youcook2",
+      "video_id": "EedEYHqLfP8",
+      "domain": "culinary",
+      "task_class": "recipe_106",
+      "duration_sec": 346.2,
+      "local_video_rel": "../multimodal_memory_eval/data/videos/sample06/video1.mp4",
+      "local_exists": true,
+      "steps": [
+        {
+          "step_idx": 1,
+          "label": "boil a large pot of water and cook macaroni in the water",
+          "start_sec": 88.0,
+          "end_sec": 112.0,
+          "keyframe_rels": [
+            "data/frames/culinary_04/video1/step01_early_incomplete.jpg",
+            "data/frames/culinary_04/video1/step01_mid_progress.jpg",
+            "data/frames/culinary_04/video1/step01_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 2,
+          "label": "pour macaroni on the baking dish and add butter and salt to macaroni",
+          "start_sec": 112.0,
+          "end_sec": 127.0,
+          "keyframe_rels": [
+            "data/frames/culinary_04/video1/step02_early_incomplete.jpg",
+            "data/frames/culinary_04/video1/step02_mid_progress.jpg",
+            "data/frames/culinary_04/video1/step02_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 3,
+          "label": "add evaporated milk water and cheese",
+          "start_sec": 144.0,
+          "end_sec": 167.0,
+          "keyframe_rels": [
+            "data/frames/culinary_04/video1/step03_early_incomplete.jpg",
+            "data/frames/culinary_04/video1/step03_mid_progress.jpg",
+            "data/frames/culinary_04/video1/step03_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 4,
+          "label": "add shredded cheese",
+          "start_sec": 167.0,
+          "end_sec": 177.0,
+          "keyframe_rels": [
+            "data/frames/culinary_04/video1/step04_early_incomplete.jpg",
+            "data/frames/culinary_04/video1/step04_mid_progress.jpg",
+            "data/frames/culinary_04/video1/step04_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 5,
+          "label": "mix in an egg sauce and beer",
+          "start_sec": 184.0,
+          "end_sec": 216.0,
+          "keyframe_rels": [
+            "data/frames/culinary_04/video1/step05_early_incomplete.jpg",
+            "data/frames/culinary_04/video1/step05_mid_progress.jpg",
+            "data/frames/culinary_04/video1/step05_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 6,
+          "label": "cover the top of macaroni with cheese",
+          "start_sec": 221.0,
+          "end_sec": 229.0,
+          "keyframe_rels": [
+            "data/frames/culinary_04/video1/step06_early_incomplete.jpg",
+            "data/frames/culinary_04/video1/step06_mid_progress.jpg",
+            "data/frames/culinary_04/video1/step06_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 7,
+          "label": "bake the dish in the oven",
+          "start_sec": 234.0,
+          "end_sec": 260.0,
+          "keyframe_rels": [
+            "data/frames/culinary_04/video1/step07_early_incomplete.jpg",
+            "data/frames/culinary_04/video1/step07_mid_progress.jpg",
+            "data/frames/culinary_04/video1/step07_target_complete.jpg"
+          ]
+        }
+      ],
+      "backup_video_ids": []
+    },
+    {
+      "video_slot": "video2",
+      "dataset": "youcook2",
+      "video_id": "HeG0xZ-U_4w",
+      "domain": "culinary",
+      "task_class": "recipe_116",
+      "duration_sec": 172.1,
+      "local_video_rel": "../multimodal_memory_eval/data/videos/sample06/video2.mp4",
+      "local_exists": true,
+      "steps": [
+        {
+          "step_idx": 1,
+          "label": "add salt to a pot of boiling water and add penne pasta",
+          "start_sec": 6.0,
+          "end_sec": 15.0,
+          "keyframe_rels": [
+            "data/frames/culinary_04/video2/step01_early_incomplete.jpg",
+            "data/frames/culinary_04/video2/step01_mid_progress.jpg",
+            "data/frames/culinary_04/video2/step01_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 2,
+          "label": "add oil chopped onion bell pepper mushrooms and garlic to a pan",
+          "start_sec": 18.0,
+          "end_sec": 50.0,
+          "keyframe_rels": [
+            "data/frames/culinary_04/video2/step02_early_incomplete.jpg",
+            "data/frames/culinary_04/video2/step02_mid_progress.jpg",
+            "data/frames/culinary_04/video2/step02_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 3,
+          "label": "add tomato puree to the pan",
+          "start_sec": 55.0,
+          "end_sec": 60.0,
+          "keyframe_rels": [
+            "data/frames/culinary_04/video2/step03_early_incomplete.jpg",
+            "data/frames/culinary_04/video2/step03_mid_progress.jpg",
+            "data/frames/culinary_04/video2/step03_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 4,
+          "label": "add oregano basil thyme rosemary salt and pepper to the pan and stir",
+          "start_sec": 66.0,
+          "end_sec": 78.0,
+          "keyframe_rels": [
+            "data/frames/culinary_04/video2/step04_early_incomplete.jpg",
+            "data/frames/culinary_04/video2/step04_mid_progress.jpg",
+            "data/frames/culinary_04/video2/step04_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 5,
+          "label": "mix the pasta and sauce in a pot and add to a tray",
+          "start_sec": 79.0,
+          "end_sec": 93.0,
+          "keyframe_rels": [
+            "data/frames/culinary_04/video2/step05_early_incomplete.jpg",
+            "data/frames/culinary_04/video2/step05_mid_progress.jpg",
+            "data/frames/culinary_04/video2/step05_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 6,
+          "label": "top the pasta with mozzarella cheese and pepperoni",
+          "start_sec": 94.0,
+          "end_sec": 110.0,
+          "keyframe_rels": [
+            "data/frames/culinary_04/video2/step06_early_incomplete.jpg",
+            "data/frames/culinary_04/video2/step06_mid_progress.jpg",
+            "data/frames/culinary_04/video2/step06_target_complete.jpg"
+          ]
+        }
+      ],
+      "backup_video_ids": []
+    },
+    {
+      "video_slot": "video3",
+      "dataset": "youcook2",
+      "video_id": "7nH0Y3agsas",
+      "domain": "culinary",
+      "task_class": "recipe_202",
+      "duration_sec": 218.29,
+      "local_video_rel": "../multimodal_memory_eval/data/videos/sample06/video3.mp4",
+      "local_exists": true,
+      "steps": [
+        {
+          "step_idx": 1,
+          "label": "fry oil onions herbs and vegetables in a pan",
+          "start_sec": 47.0,
+          "end_sec": 80.0,
+          "keyframe_rels": [
+            "data/frames/culinary_04/video3/step01_early_incomplete.jpg",
+            "data/frames/culinary_04/video3/step01_mid_progress.jpg",
+            "data/frames/culinary_04/video3/step01_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 2,
+          "label": "pour water into the pan",
+          "start_sec": 81.0,
+          "end_sec": 89.0,
+          "keyframe_rels": [
+            "data/frames/culinary_04/video3/step02_early_incomplete.jpg",
+            "data/frames/culinary_04/video3/step02_mid_progress.jpg",
+            "data/frames/culinary_04/video3/step02_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 3,
+          "label": "mix everything and let it cook",
+          "start_sec": 90.0,
+          "end_sec": 97.0,
+          "keyframe_rels": [
+            "data/frames/culinary_04/video3/step03_early_incomplete.jpg",
+            "data/frames/culinary_04/video3/step03_mid_progress.jpg",
+            "data/frames/culinary_04/video3/step03_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 4,
+          "label": "add potatoes cabbage and pasta to the pan and stir",
+          "start_sec": 98.0,
+          "end_sec": 126.0,
+          "keyframe_rels": [
+            "data/frames/culinary_04/video3/step04_early_incomplete.jpg",
+            "data/frames/culinary_04/video3/step04_mid_progress.jpg",
+            "data/frames/culinary_04/video3/step04_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 5,
+          "label": "add flour mixture tomatoes herbs and seasoning to the pan and stir",
+          "start_sec": 129.0,
+          "end_sec": 173.0,
+          "keyframe_rels": [
+            "data/frames/culinary_04/video3/step05_early_incomplete.jpg",
+            "data/frames/culinary_04/video3/step05_mid_progress.jpg",
+            "data/frames/culinary_04/video3/step05_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 6,
+          "label": "garnish with parsley",
+          "start_sec": 182.0,
+          "end_sec": 187.0,
+          "keyframe_rels": [
+            "data/frames/culinary_04/video3/step06_early_incomplete.jpg",
+            "data/frames/culinary_04/video3/step06_mid_progress.jpg",
+            "data/frames/culinary_04/video3/step06_target_complete.jpg"
+          ]
+        }
+      ],
+      "backup_video_ids": []
+    }
+  ]
+}

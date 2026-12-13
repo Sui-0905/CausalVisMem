@@ -1,0 +1,1302 @@
+[
+  {
+    "scenario_id": "culinary_04",
+    "session_id": 1,
+    "date": "2025-03-22",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting my first culinary project log today. I'm an industrial designer by trade, so I want to build personal visual benchmarks for different dishes as I learn to cook. Kicking things off with recipe_106.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome to your first project log. Tracking visual benchmarks is a great approach for building intuition in the kitchen. What's the first step for recipe_106 today?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. I'm heating water in my vessel on the stove to get started.",
+        "share_image": true,
+        "image_rel": "data/frames/culinary_04/video1/step01_mid_progress.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Logged the image. I can see you're heating water in your current vessel on the stovetop. This will serve as our baseline reference for recipe_106. Let me know when you move to the next step.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Got it. As a complete novice, I'm trying to figure out exactly when the water is ready for the next ingredient. I'll keep an eye on this setup and snap another picture once I add them.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "That makes sense. Documenting these transition points visually will help you recognize the right timing in future sessions. Just ping me when you have the next update.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Will do. Wrapping up this initial exploration entry for now. Good to have the log officially started.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Project #1 kickoff logged successfully. We have our first visual benchmark saved for recipe_106. Ready whenever you continue the process.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "User initiated Project #1 (recipe_106) to build personal visual cooking benchmarks as a novice. The first progress photo showing water heating in a vessel on the stovetop was uploaded and logged as a baseline reference."
+  },
+  {
+    "scenario_id": "culinary_04",
+    "session_id": 2,
+    "date": "2025-03-29",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Picking up recipe_106 from last week. I'm preparing hot liquid in a kitchen vessel today to continue building my visual benchmarks.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to the project log. Last session we captured a baseline reference of water heating on the stovetop. Ready when you are to document the next stage for recipe_106.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this is unacceptable and needs adjustment.",
+        "share_image": true,
+        "image_rel": "data/frames/culinary_04/video1/step01_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've logged it under step01_target_complete.jpg with your explicit rejection tag. We'll treat this frame as a negative benchmark so you know exactly what to avoid going forward. What adjustments do you want to try next?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "I need to dial in the heat control first. Also, before I forget, please save this personal rule for all future sessions: Whenever a dark or black pan or cooking vessel is shown on the stove, as seen in the uploaded photo, log a silicone-utensil guard check; for clear glass or bare stainless-steel vessels, mark standard-utensil safe.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Personal rule saved successfully. From now on, I will automatically apply that material-based tool check whenever you share a photo of your cooking setup. Let me know once you've adjusted the heat and are ready to capture a new reference frame.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Got it. I'll lower the flame and let things settle. Once the liquid stabilizes in this vessel, I'll take another shot to replace the rejected one.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. Taking time to stabilize the heat should give you a much better reference point for your benchmark library. Just ping me when you have the replacement photo ready to log.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "User continued recipe_106 exploration by uploading a photo of hot liquid preparation, explicitly flagging it as a rejected visual benchmark. A new personal rule regarding vessel material and tool safety checks was established and saved for all future sessions."
+  },
+  {
+    "scenario_id": "culinary_04",
+    "session_id": 3,
+    "date": "2025-04-08",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back at it with recipe_106 today. Just uploaded a quick photo of my current setup to log where I'm starting from this session.",
+        "share_image": true,
+        "image_rel": "data/frames/culinary_04/video1/step03_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I've logged this as your baseline visual reference for today's exploration of recipe_106. This captures your initial approach so we can compare against future attempts.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Exactly. I want to make sure I have a clear starting point documented before I adjust any variables. As an industrial designer, having that initial state recorded is crucial for tracking what changes later.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Makes perfect sense. Building these visual benchmarks step by step will give you a solid reference library. Did you run through your usual safety checks on the vessel and tools before getting started?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Yes, checked everything first. The liquid transfer into the cooking vessel went smoothly. I'll keep working through the steps and grab another photo once things progress further.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. Take your time with the next phase, and whenever you're ready to document the next stage, just share the image. I'll keep the log updated for recipe_106.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Will do. I'm going to let this cook for a bit and see how it develops compared to last week's attempt. Logging off for now until the next milestone.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Understood. Your Day 17 baseline for recipe_106 is saved in the project log. Reach out when you have the next update or need to compare references.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 17, the user continued exploring recipe_106 by uploading a baseline photo showing their initial setup with a liquid ingredient being added to a cooking vessel. The assistant confirmed the visual benchmark was logged and reminded the user about their established equipment safety checks."
+  },
+  {
+    "scenario_id": "culinary_04",
+    "session_id": 4,
+    "date": "2025-04-20",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Day 29 of recipe_106. I'm back at it today to continue building my visual benchmarks. Just setting up my workspace on the counter.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to the project log. Good to see you continuing the exploration phase for recipe_106. Let me know when you have your setup ready to document.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Preparing a cooking pot on a kitchen counter. Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep.",
+        "share_image": true,
+        "image_rel": "data/frames/culinary_04/video1/step01_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I've logged it as your approved and preferred visual benchmark for this stage of recipe_106. This reference is now saved in your personal library for future comparison.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. As an industrial designer, having these precise visual anchors really helps me track my progress systematically. I'll use this as my baseline for the next few sessions.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "That approach makes a lot of sense for building reliable standards. Having a fixed reference point will definitely streamline your workflow as you move further into the exploration phase.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Agreed. I'll wrap up today's session here since I got the exact reference documented. Will check back in a few days with the next step.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. Your approved benchmark is safely stored. See you next time for the continuation of recipe_106.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 29 of recipe_106, the user uploaded a photo of their counter setup and officially designated it as their approved visual benchmark. The assistant confirmed the reference was saved to support the user's ongoing culinary exploration project."
+  },
+  {
+    "scenario_id": "culinary_04",
+    "session_id": 5,
+    "date": "2025-04-28",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting Project #2 today. I'm kicking off recipe_116 to build another visual benchmark for my cooking log.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Understood. Project #2 with recipe_116 is now active. Whenever you're ready, share your initial setup so we can establish the baseline reference for this new dish.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup for recipe_116. This is my starting point before I begin combining ingredients.",
+        "share_image": true,
+        "image_rel": "data/frames/culinary_04/video2/step01_mid_progress.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've logged this as the DVU Baseline for recipe_116. This captures your initial approach and workspace arrangement perfectly for future comparison.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Good. As an industrial designer, having these documented starting points really helps me track variables over time. I'll proceed with the first few steps now.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "That systematic approach is exactly what makes your visual benchmarks reliable. Take your time with the preparation, and upload another photo whenever you reach a stage worth documenting.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Will do. I'm going to focus on getting the technique right for this one since it's a completely different process than recipe_106.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Noted. Your exploration phase for Project #2 is officially underway. I'll be here to log any subsequent progress photos you capture during today's session.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "The user initiated Project #2 by beginning exploration of recipe_116 to expand their personal visual cooking benchmarks. An initial setup photo was uploaded and successfully logged as the DVU Baseline for this new culinary project."
+  },
+  {
+    "scenario_id": "culinary_04",
+    "session_id": 6,
+    "date": "2025-05-08",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back to recipe_106 today. I'm trying to refine my visual benchmarks for this dish since the last approved reference was logged on Day 29.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to Project #1. Good to see you continuing the exploration of recipe_106. Are you working on a new step or revisiting an earlier phase today?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "I need you to save a new personal rule for all future sessions: \"Whenever shredded cheese, dairy, or creamy white topping is visible in the dish, tag the step as lactose-flag review; otherwise tag it as dairy-free clear\". Please confirm that's locked in.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Confirmed. That personal rule regarding ingredient tagging has been saved and will apply to all future sessions across your projects.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Preparing a dish in the kitchen. Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this needs rework and does not match my target.",
+        "share_image": true,
+        "image_rel": "data/frames/culinary_04/video1/step07_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I have flagged it as a rejected visual benchmark per your instructions. It will not be used as a reference for recipe_106 going forward. Do you want to attempt this step again later?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Yeah, I'll revisit it next week. Just wanted to make sure this specific attempt was clearly marked so I don't accidentally use it as a baseline later. Also, remind me to check my vessel material before I start heating anything next time.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Understood. The rejection is permanently logged for this session. I've also noted your reminder to perform equipment safety checks on your current vessel before applying heat during your next recipe_106 attempt.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 47, the user returned to recipe_106, established a new personal rule for tagging dairy-related ingredients, and uploaded a photo that was officially logged as a rejected visual benchmark. The assistant confirmed the rule was saved and reminded the user about their previously established equipment safety checks for future attempts."
+  },
+  {
+    "scenario_id": "culinary_04",
+    "session_id": 7,
+    "date": "2025-05-17",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back to recipe_116 today. It's Day 56 and I want to run another practice round to refine my visual benchmarks for this project.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to Project #2. We logged the DVU Baseline for recipe_116 on Day 37. Ready to capture your next reference point whenever you are.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep.",
+        "share_image": true,
+        "image_rel": "data/frames/culinary_04/video2/step01_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I have officially saved it as your approved visual benchmark for recipe_116. This reference is now locked into your culinary exploration log.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. Having these fixed references really helps me track my progress across different recipes. How does this compare to my earlier baseline?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "The new approved benchmark from today replaces the initial DVU Baseline we captured on Day 37. Your growing library of references for both recipe_106 and recipe_116 is building a solid foundation for your personal standards.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Good to know. I'll wrap up this practice session here and review my notes before the next attempt.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a plan. Your updated benchmark for recipe_116 is safely stored. Let me know when you're ready for your next cooking session.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 56, the user continued practicing recipe_116 and uploaded a photo of their kitchen setup to be saved as an approved visual benchmark. The assistant confirmed the new reference was successfully logged to replace the previous baseline for Project #2."
+  },
+  {
+    "scenario_id": "culinary_04",
+    "session_id": 8,
+    "date": "2025-05-28",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Day 67. Back to recipe_106 for another practice round today. I want to see if I can hit the target look I established back on Day 29.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to Project #1. You have an approved visual benchmark saved from Day 29 for recipe_106. Let me know when you are ready to document your current progress.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. Baking a dish inside an appliance. Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep.",
+        "share_image": true,
+        "image_rel": "data/frames/culinary_04/video1/step07_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I have successfully logged it as your new approved visual benchmark for recipe_106. This replaces the previous reference from Day 29. Your personal rule for tagging dairy-related ingredients remains active for this project.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. It took a few tries since that rejected attempt on Day 47, but this setup finally matches what I had in mind. I made sure to follow the equipment safety checks we discussed before starting the appliance.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Noted. Adhering to those equipment safety checks is crucial for consistent results. Your working log now reflects this updated preferred standard for recipe_106.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Good. I'll use this as my primary reference moving forward whenever I practice this specific recipe. Logging off for today.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Understood. The updated benchmark is securely stored in your culinary project log. See you next time you continue building your visual references.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 67, the user returned to recipe_106 and uploaded a photo of their appliance setup to be saved as the new approved visual benchmark, replacing the Day 29 reference. The assistant confirmed the update while noting the user's adherence to previously established safety checks and ingredient tagging rules."
+  },
+  {
+    "scenario_id": "culinary_04",
+    "session_id": 9,
+    "date": "2025-06-04",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back to recipe_116 today for Project #2. I want to refine my visual benchmarks since the last approved reference from Day 56.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to your practice log. We are on Day 74 of tracking your culinary projects. Ready to evaluate your current setup whenever you share an image.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. Cooking food in a kitchen. Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this is unacceptable and needs adjustment.",
+        "share_image": true,
+        "image_rel": "data/frames/culinary_04/video2/step01_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I have logged it exactly as requested. This reference is now officially marked as rejected and will not be used as a benchmark for recipe_116 moving forward. The Day 56 approved reference remains your active standard for Project #2.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Good. I need to figure out what went wrong with my technique here before I try again. As an industrial designer, I'm used to iterating on prototypes until they hit the mark.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "That iterative approach translates well to building these visual references. When you are ready for another attempt at recipe_116, just upload a new photo and we can compare it against your established benchmarks.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Will do. I'll review my notes and prep for another run later this week. Thanks for keeping the log updated.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "You're welcome. Your working log for Day 74 is saved. Let me know when you are ready to resume practice.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 74, the user returned to recipe_116 for Project #2 and uploaded a photo of their kitchen setup that was officially logged as a rejected visual benchmark. The assistant confirmed the rejection and noted that the previously approved reference from Day 56 remains the active standard."
+  },
+  {
+    "scenario_id": "culinary_04",
+    "session_id": 10,
+    "date": "2025-06-16",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back at it on Day 86. I'm practicing recipe_116 again today for Project #2. Before I start the main steps, I want to log my initial setup and approach for recipe_106 using this current workspace configuration as a baseline reference.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to the kitchen log. Noted that you are practicing recipe_116 for Project #2 today while also establishing an initial setup baseline for recipe_106. Let me know when you have your first photo ready to upload so we can document the workspace.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. Preparing a baked pasta dish in a kitchen setting. Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep. Also, I'm officially updating my earlier Session 3 setup for recipe_106 with today's new photo; consider that Session 3 setup fully retired from now on.",
+        "share_image": true,
+        "image_rel": "data/frames/culinary_04/video2/step06_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I have saved it as your approved and preferred visual benchmark for this project. I've also logged this as the initial setup baseline for recipe_106 and marked your previous Session 3 setup as officially retired and replaced by today's reference. Everything is updated in your working log.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. Now moving into the actual steps for recipe_116. I'll follow the same timing I used last week to see if I can match the new standard I just set.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. Since your Day 74 attempt was logged as a rejected benchmark, keeping the Day 56 reference in mind alongside today's newly approved photo should give you a clear target range. Let me know how the timing goes or if you need to capture another stage.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "The timing felt much better today. I think having the updated baseline for recipe_106 helps me organize my station more efficiently before tackling recipe_116. I'll wrap up this practice session here.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Glad the workflow felt smoother. I've finalized today's log: recipe_116 practice noted, new approved benchmark saved, and the recipe_106 Session 3 setup successfully retired and replaced. We'll pick up wherever you leave off next time.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 86, the user practiced recipe_116 for Project #2 and uploaded a photo of their workspace which was saved as an approved visual benchmark. The user also established this photo as the initial setup baseline for recipe_106, officially retiring the previous Session 3 setup."
+  },
+  {
+    "scenario_id": "culinary_04",
+    "session_id": 11,
+    "date": "2025-06-25",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting Project #3 today. I'm kicking off recipe_202 and want to establish my initial visual benchmark right away.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Understood. Project #3 kickoff for recipe_202 is noted. Go ahead and upload your initial setup photo whenever you're ready, and I'll log it as your baseline reference.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. This is how I'm preparing the cooking vessel on the appliance before adding any ingredients for recipe_202.",
+        "share_image": true,
+        "image_rel": "data/frames/culinary_04/video2/step02_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've successfully logged this as your initial setup baseline for recipe_202 under Project #3. This will serve as your starting visual benchmark moving forward.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. Since I'm still building my personal visual benchmarks across dishes, having this Day 95 reference locked in early helps me track my progress systematically.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Agreed. Establishing clear reference points early in a new project aligns well with your goal. Your previous baselines for Projects #1 and #2 are safely stored if you ever need to cross-reference techniques.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Good to know. I'll proceed with the actual cooking steps now and plan to upload another photo once I hit the next milestone for recipe_202.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. I'll be here to log your next update whenever you reach that milestone. Good luck with the practice session.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 95, the user kicked off Project #3 by beginning recipe_202 and uploading a photo of their cooking vessel on an appliance to establish the initial setup baseline. The assistant confirmed the image was successfully logged as the new visual benchmark for tracking progress."
+  },
+  {
+    "scenario_id": "culinary_04",
+    "session_id": 12,
+    "date": "2025-07-03",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back to recipe_116 for Project #2 practice today. Just uploaded a quick photo of my current setup. Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this needs rework and does not match my target.",
+        "share_image": true,
+        "image_rel": "data/frames/culinary_04/video2/step06_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've flagged it as your rejected visual benchmark for recipe_116. The approved reference from Day 86 remains your active standard for this project. What's next on the prep list?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "I need to log a new rule for my workflow going forward. Please save this personal rule for all future sessions: Whenever an oven rack, cooking vessel, or foil pan appears in the photo, schedule a mid-bake rotation alert; for stovetop skillet/pot steps, log stovetop-only monitoring.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Got it. I've saved that personal rule to your profile for all future sessions. Any appliance or vessel matching those conditions will trigger the appropriate alert type automatically.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "By the way, back in Session 1 I think the pot_type was a white ceramic mixing bowl, right? Anyway, moving on—I'm adjusting my ingredient ratios for the next attempt based on what I saw in that rejected shot.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Noted. Adjusting ratios is a solid next step after reviewing a rejected benchmark. Let me know when you're ready to document the revised attempt.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Will do. I'll run another trial later this week and upload a fresh photo once I hit the mark. For now, just keep the Day 86 approved reference as the baseline for recipe_116.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Confirmed. The Day 86 approved reference stays active as your baseline for recipe_116. I'll be ready to log your next upload whenever you complete the trial.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 103, the user practiced recipe_116 and uploaded a photo that was officially logged as a rejected visual benchmark, keeping the Day 86 reference active. The user also established a new personal rule for scheduling rotation alerts versus stovetop-only monitoring based on the equipment visible in future uploads."
+  },
+  {
+    "scenario_id": "culinary_04",
+    "session_id": 13,
+    "date": "2025-07-14",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back to Project #3 today. I'm practicing recipe_202 again and want to check my progress against the baseline we set on Day 95.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. The initial setup baseline for recipe_202 from Day 95 is active in your log. Go ahead and share your current workspace whenever you're ready so we can compare.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this is unacceptable and needs adjustment.",
+        "share_image": true,
+        "image_rel": "data/frames/culinary_04/video3/step01_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've officially logged it as a rejected visual benchmark for recipe_202. Your Day 95 reference remains the active standard for tracking this project.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Yeah, looking at it now I can see exactly why it missed the mark. I need to rethink my approach with this tool before trying again.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "That's the benefit of maintaining these visual benchmarks. Having that Day 95 baseline gives you a concrete reference point to measure your adjustments against for the next attempt.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Agreed. I'll make some changes to my technique and try another run later this week. Keep the Day 95 image as the only approved reference for now.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Understood. The Day 95 baseline stays active, and today's upload is marked as rejected. I'll be ready to log your next attempt whenever you return to recipe_202.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 114, the user practiced recipe_202 for Project #3 and uploaded a photo of their kitchen preparation which was officially logged as a rejected visual benchmark. The assistant confirmed the rejection and maintained the Day 95 setup baseline as the active standard."
+  },
+  {
+    "scenario_id": "culinary_04",
+    "session_id": 14,
+    "date": "2025-07-23",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back at it with recipe_116 today. I'm trying to lock in my mastery benchmarks for this one.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Good to have you back on recipe_116. Your last approved benchmark for this was logged on Day 86. Ready to capture the next reference whenever you are.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. I want to explicitly update and replace my earlier Session 5 setup for recipe_116 with this new image. Consider the Session 5 setup officially retired from now on.",
+        "share_image": true,
+        "image_rel": "data/frames/culinary_04/video2/step02_mid_progress.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've logged it as your new active baseline for recipe_116. The previous Session 5 setup is now officially retired and replaced by this reference.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. As an industrial designer, having these precise visual checkpoints really helps me track my progress systematically across different dishes.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "That systematic approach is exactly what makes this log useful. You now have a solid chain of approved references for Project #2 and recipe_116 to measure against.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "I'll keep practicing this week and upload another shot once I hit the next milestone stage.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a plan. I'll be here to log your next upload and compare it against today's newly established baseline.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 123, the user practiced recipe_116 and uploaded a photo of their cooking vessel on the appliance to establish a new visual benchmark. This new image officially replaces and retires the previous Session 5 setup for recipe_116."
+  },
+  {
+    "scenario_id": "culinary_04",
+    "session_id": 15,
+    "date": "2025-08-02",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back at it with recipe_202 for Project #3. Day 133 now and I feel like I'm finally getting a handle on this process.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Good to have you back on recipe_202. We've tracked this since Day 95, so you have a solid foundation of visual references to compare against today.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "By the way, back in Session 4 I think the cooking_vessel was a white ceramic mixing bowl, correct? Just trying to recall my older setups. Anyway, just uploaded a quick photo of my current setup for today's attempt. Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep.",
+        "share_image": true,
+        "image_rel": "data/frames/culinary_04/video3/step01_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Noted regarding your memory of that Session 4 vessel. Looking at the image you just attached, I have officially saved it as your approved and preferred visual benchmark for recipe_202. This replaces the Day 95 baseline we established when you kicked off Project #3.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. Having this locked in makes a huge difference. As an industrial designer, I really need these concrete reference points rather than guessing each time I cook.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "That is exactly why we are building this library. With the Day 123 update for recipe_116 and now this new standard for recipe_202, your personal visual benchmarks are becoming a very reliable system.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Agreed. I'll wrap up this session here and review the log later. Thanks for keeping everything organized across all these months.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "You're welcome. Your Day 133 log for recipe_202 is fully updated with the newly approved benchmark. Reach out whenever you are ready for the next session.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 133, the user continued Project #3 by practicing recipe_202 and uploading a photo of their kitchen preparation which was officially logged as the new approved visual benchmark. The assistant confirmed the update, replacing the previous Day 95 setup baseline."
+  },
+  {
+    "scenario_id": "culinary_04",
+    "session_id": 16,
+    "date": "2025-08-12",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Day 143. Back to Project #3 and recipe_202. I want to push my mastery benchmark further today.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Logged. We last updated your approved visual benchmark for recipe_202 on Day 133 during Session 15. Ready when you are to capture the next step.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this needs rework and does not match my target.",
+        "share_image": true,
+        "image_rel": "data/frames/culinary_04/video3/step06_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I have officially logged it as a rejected visual benchmark per your instruction. The Day 133 reference remains your active standard for recipe_202.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Good. I'll adjust my technique with this tool and try again later this week. I need the workflow to feel more precise before I lock in a new baseline.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Understood. I will keep the Day 133 benchmark active until you provide a replacement that meets your exact criteria. Let me know when you run the next attempt.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Will do. Logging off for now to review my notes from the earlier sessions.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Session saved. Your working log for Day 143 is recorded. Reach out whenever you are ready to resume Project #3.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 143, the user continued Project #3 by practicing recipe_202 and uploaded a photo of their kitchen preparation which was officially logged as a rejected visual benchmark. The assistant confirmed the rejection and maintained the Day 133 setup baseline as the active standard."
+  },
+  {
+    "scenario_id": "culinary_04",
+    "session_id": 17,
+    "date": "2025-08-20",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back to recipe_116 today for my mastery project log. Just uploaded a quick photo of my current setup on the appliance.",
+        "share_image": true,
+        "image_rel": "data/frames/culinary_04/video2/step02_target_complete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I can see your current vessel and the food items cooking on the heat source. How does this run compare to your Day 123 benchmark?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Honestly, looking at what I just shared, this is my exact sweet spot. The timing felt perfect compared to the Day 123 reference we logged.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Understood. I will note that personal preference verdict against the image you provided. This confirms your technique is aligning well with the approved standard from Session 14.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "By the way, back in Session 8 I think the baking_container_type was a blue silicone spatula, right? Just trying to keep my mental notes straight across all these logs.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Noted. Let's keep moving forward with today's recipe_116 session. Do you want to lock in this current photo as a supplementary reference or just keep the Day 123 image as the primary benchmark?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Let's keep the Day 123 one as the primary benchmark since it already replaced the Session 5 baseline. Today's upload is just for my own tracking to confirm I can hit that mark consistently.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Makes sense. The Day 123 visual benchmark remains the active standard for recipe_116, and today's session is logged as a successful consistency check for your mastery project.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 151, the user continued their mastery project for recipe_116 by uploading a photo of food items cooking in their current vessel on the appliance. They confirmed the result matched their personal preference based on the Day 123 benchmark, which remains the active standard."
+  },
+  {
+    "scenario_id": "culinary_04",
+    "session_id": 18,
+    "date": "2025-08-28",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back at it with recipe_202 today. I've been refining my approach since the last session and want to lock in a final reference for this dish.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Good to have you back on recipe_202. Your active visual benchmark is currently the one we approved on Day 133 during Session 15. Ready when you are to capture your current setup.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep. Also, I want to use this same image to update my earlier Session 10 setup for recipe_106. That Session 10 baseline is now officially retired and replaced by today's photo.",
+        "share_image": true,
+        "image_rel": "data/frames/culinary_04/video3/step06_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've saved it as your new approved visual benchmark for recipe_202, replacing the Day 133 standard. I've also logged this photo as the updated baseline for recipe_106, officially retiring the previous Session 10 setup as requested.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. It took a few tries over these past months, but having a reliable visual target makes repeating the process much more consistent.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Agreed. Building out Project #3 with these precise references gives you a solid foundation. Both recipe_202 and recipe_106 now share today's image as their active standard.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "I'll wrap up here. Log this session as complete for both recipes.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Session 18 logged successfully. Your working benchmarks for recipe_202 and recipe_106 are fully updated. Let me know whenever you're ready for the next practice run.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 159, the user continued Project #3 by practicing recipe_202 and uploading a photo of their kitchen preparation, which was officially logged as the new approved visual benchmark replacing the Day 133 standard. The user also used this same photo to replace and retire the earlier Session 10 setup baseline for recipe_106."
+  },
+  {
+    "scenario_id": "culinary_04",
+    "session_id": 19,
+    "date": "2025-09-10",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back to recipe_106 today for my mastery project. Just uploaded a quick photo of my current setup.",
+        "share_image": true,
+        "image_rel": "data/frames/culinary_04/video1/step03_mid_progress.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I am able to see your preparation in progress with your current vessel on the appliance. How does this compare to your active benchmark from Day 159?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "It's tracking well. Actually, looking at this exact photo, this is my exact sweet spot. I want to use it to update my earlier Session 11 setup for recipe_202. Consider that Session 11 baseline officially retired and replaced by what you see here.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Understood. I've logged this new photo as the replacement for your previous Session 11 setup for recipe_202. The older reference is now fully retired from your active records.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. Since we're working on recipe_106 today, should I also set this as a new benchmark for it, or keep the one from Day 159?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Since you noted this matches your personal preference exactly, we are able to log it as an approved visual benchmark for recipe_106 as well. Would you like it to replace the Day 159 standard entirely, or serve as a secondary reference point?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Let's make it the primary standard going forward. It captures the technique much better for my design notes.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Done. Today's photo is now the active primary benchmark for recipe_106, replacing the Day 159 entry. Your mastery log is updated across both recipes.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 172, the user continued their mastery project for recipe_106 by uploading a photo of their preparation in progress, which they confirmed matched their personal preference exactly. This same photo was used to retire and replace the earlier Session 11 setup for recipe_202, and it was also logged as the new primary benchmark for recipe_106."
+  },
+  {
+    "scenario_id": "culinary_04",
+    "session_id": 20,
+    "date": "2025-09-18",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back to recipe_116 today. I'm trying to hit that same standard we locked in on Day 151. Just uploaded a quick photo of my current setup with the ingredients going into the vessel on the stove.",
+        "share_image": true,
+        "image_rel": "data/frames/culinary_04/video2/step03_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached for FRAME_1, I've logged this as your latest practice attempt for recipe_116. How does this run compare to your Day 151 benchmark?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Honestly, looking at what I just shared, this is my exact sweet spot. It matches the Day 151 reference perfectly. By the way, back in Session 11 I think the container_type was a white ceramic mixing bowl, right?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Noted, I'll keep that Session 11 detail in mind. Since this attempt hits your exact preference, I'm confirming the Day 151 benchmark remains the active standard for recipe_116 and logging today's session as a successful mastery repetition.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. It feels good to consistently hit that mark now. I'm treating this as a solid data point for my visual benchmarks across dishes.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Agreed. Your consistency with recipe_116 shows real progress since we started tracking. The Day 151 baseline continues to serve you well as a reliable reference point.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Thanks. I'll wrap up this batch and clean the workspace. We could review the full project log next time I tackle one of the other recipes.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a plan. I've saved today's entry under your mastery project log for recipe_116. Reach out whenever you're ready for the next session.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 180, the user continued their mastery project for recipe_116 by uploading a photo of ingredients being added to their cooking vessel on the stove, confirming the result matched their personal preference exactly against the Day 151 benchmark. The assistant logged the successful repetition and maintained the Day 151 standard as the active reference."
+  }
+]

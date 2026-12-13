@@ -1,0 +1,162 @@
+[
+  {
+    "frame_rel": "data/frames/culinary_02/video1/step01_early_incomplete.jpg",
+    "step_idx": 1,
+    "step_label": "add the lobster to a pan",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 22.8,
+    "blur_var": 289.0
+  },
+  {
+    "frame_rel": "data/frames/culinary_02/video1/step01_mid_progress.jpg",
+    "step_idx": 1,
+    "step_label": "add the lobster to a pan",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 27.0,
+    "blur_var": 165.1
+  },
+  {
+    "frame_rel": "data/frames/culinary_02/video1/step01_target_complete.jpg",
+    "step_idx": 1,
+    "step_label": "add the lobster to a pan",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 31.2,
+    "blur_var": 430.3
+  },
+  {
+    "frame_rel": "data/frames/culinary_02/video1/step02_early_incomplete.jpg",
+    "step_idx": 2,
+    "step_label": "pour eggs on the lobster",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 59.35,
+    "blur_var": 54.0
+  },
+  {
+    "frame_rel": "data/frames/culinary_02/video1/step02_mid_progress.jpg",
+    "step_idx": 2,
+    "step_label": "pour eggs on the lobster",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 62.5,
+    "blur_var": 102.8
+  },
+  {
+    "frame_rel": "data/frames/culinary_02/video1/step02_target_complete.jpg",
+    "step_idx": 2,
+    "step_label": "pour eggs on the lobster",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 65.65,
+    "blur_var": 61.4
+  },
+  {
+    "frame_rel": "data/frames/culinary_02/video1/step03_early_incomplete.jpg",
+    "step_idx": 3,
+    "step_label": "move the eggs in the pan",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 84.55,
+    "blur_var": 29.6
+  },
+  {
+    "frame_rel": "data/frames/culinary_02/video1/step03_mid_progress.jpg",
+    "step_idx": 3,
+    "step_label": "move the eggs in the pan",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 111.5,
+    "blur_var": 16.1
+  },
+  {
+    "frame_rel": "data/frames/culinary_02/video1/step03_target_complete.jpg",
+    "step_idx": 3,
+    "step_label": "move the eggs in the pan",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 138.45,
+    "blur_var": 26.9
+  },
+  {
+    "frame_rel": "data/frames/culinary_02/video1/step04_early_incomplete.jpg",
+    "step_idx": 4,
+    "step_label": "place the scrambled eggs on a plate with toast",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 154.7,
+    "blur_var": 76.3
+  },
+  {
+    "frame_rel": "data/frames/culinary_02/video1/step04_mid_progress.jpg",
+    "step_idx": 4,
+    "step_label": "place the scrambled eggs on a plate with toast",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 161.0,
+    "blur_var": 78.1
+  },
+  {
+    "frame_rel": "data/frames/culinary_02/video1/step04_target_complete.jpg",
+    "step_idx": 4,
+    "step_label": "place the scrambled eggs on a plate with toast",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 167.3,
+    "blur_var": 87.7
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_02\\video1\\step01_early_probe.jpg",
+    "step_idx": 1,
+    "step_label": "add the lobster to a pan",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 23.88,
+    "blur_var": 297.1
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_02\\video1\\step01_target_probe.jpg",
+    "step_idx": 1,
+    "step_label": "add the lobster to a pan",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 30.12,
+    "blur_var": 433.5
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_02\\video1\\step02_early_probe.jpg",
+    "step_idx": 2,
+    "step_label": "pour eggs on the lobster",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 60.16,
+    "blur_var": 63.9
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_02\\video1\\step02_target_probe.jpg",
+    "step_idx": 2,
+    "step_label": "pour eggs on the lobster",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 64.84,
+    "blur_var": 40.4
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_02\\video1\\step03_early_probe.jpg",
+    "step_idx": 3,
+    "step_label": "move the eggs in the pan",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 91.48,
+    "blur_var": 38.4
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_02\\video1\\step03_target_probe.jpg",
+    "step_idx": 3,
+    "step_label": "move the eggs in the pan",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 131.52,
+    "blur_var": 18.4
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_02\\video1\\step04_early_probe.jpg",
+    "step_idx": 4,
+    "step_label": "place the scrambled eggs on a plate with toast",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 156.32,
+    "blur_var": 80.2
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_02\\video1\\step04_target_probe.jpg",
+    "step_idx": 4,
+    "step_label": "place the scrambled eggs on a plate with toast",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 165.68,
+    "blur_var": 87.7
+  }
+]

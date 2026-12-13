@@ -1,0 +1,58 @@
+{
+  "scenario_id": "repair_assembly_04",
+  "domain": "repair_assembly",
+  "total_candidates": 102,
+  "all_passed_count": 41,
+  "verified_count": 35,
+  "overflow_count": 6,
+  "rejected_count": 61,
+  "overall_pass_rate": 0.402,
+  "gate1_pass_rate": 0.8333,
+  "gate2_pass_rate": 0.5,
+  "gate3_caption_pass_rate": 0.4608,
+  "gate3_oracle_pass_rate": 0.8235,
+  "gate4_prior_pass_rate": 0.6078,
+  "caption_proof_pixel_share_in_verified": 0.7714,
+  "funnel": {
+    "raw_candidates": 102,
+    "after_gate1_lexical": 85,
+    "after_gate2_blind": 51,
+    "after_gate3_oracle": 50,
+    "after_gate4_prior": 41,
+    "final_balanced_verified": 35
+  },
+  "verified_counterfactuals": 9,
+  "verified_cf_by_type": {
+    "feedback_flip": 3,
+    "image_swap": 6
+  },
+  "by_task": {
+    "VER": {
+      "candidates": 24,
+      "passed_all_gates": 8,
+      "verified_selected": 8
+    },
+    "ESB": {
+      "candidates": 24,
+      "passed_all_gates": 5,
+      "verified_selected": 5
+    },
+    "DVU": {
+      "candidates": 24,
+      "passed_all_gates": 7,
+      "verified_selected": 7
+    },
+    "EVI-CF": {
+      "candidates": 6,
+      "passed_all_gates": 3,
+      "verified_selected": 3
+    },
+    "CMC-ABS": {
+      "candidates": 24,
+      "passed_all_gates": 18,
+      "verified_selected": 12
+    }
+  },
+  "stage05_rejected_clarity_frames": 2,
+  "total_cost_usd": 0.0
+}

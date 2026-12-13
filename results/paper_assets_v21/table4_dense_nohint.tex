@@ -1,0 +1,28 @@
+\begin{table}[t]
+\centering\scriptsize\setlength{\tabcolsep}{2.8pt}\renewcommand{\arraystretch}{0.84}
+\caption{Dense retrieval (\texttt{text-embedding-3-small} for cloud API runs; \texttt{BGE-M3 + SigLIP2} for open-weight GPU runs) \& \texttt{No-Hint} test (\textsc{v2.1}, $n{=}159$). Multimodal \texttt{BGE-M3+SigLIP2} lifts No-Hint \textbf{EvHit@4} $+22.6\,\text{pp}$ ($51.6\%\to 74.2\%$ RawPixel; $42.8\%\to 65.4\%$ VSM).}
+\label{tab:dense_nohint}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lccccccc}
+\toprule
+\textbf{Retriever + Memory Architecture} & \textbf{EvHit@4} & \textbf{Overall} & \textbf{VER} & \textbf{DVU} & \textbf{CVC} & \textbf{Swap} & \textbf{MPFR} \\
+\midrule
+\multicolumn{8}{l}{\textit{\textbf{Backbone: gpt-4.1-mini} ($n{=}159$, 44 CFs)}} \\
+  BM25 Hybrid + RawPixel (Standard) & 98.1 & 90.6 & 90.6 & 95.5 & 86.4 & 92.9 & 83.3 \\
+  BM25 Hybrid + VisStateMem v3 (Standard) & 98.1 & 85.5 & 90.6 & 86.4 & 86.4 & 85.7 & 86.7 \\
+  Dense Embed + RawPixel (Standard) & 98.1 & 92.5 & 90.6 & 100.0 & 86.4 & 100.0 & 80.0 \\
+  Dense Embed + VisStateMem v3 (Standard) & 98.1 & 89.3 & 92.2 & 95.5 & 93.2 & 92.9 & 93.3 \\
+  Dense Embed + RawPixel (No-Session-Hint) & 51.6 & 67.3 & 67.2 & 81.8 & 45.5 & 71.4 & 33.3 \\
+  Dense Embed + VisStateMem v3 (No-Session-Hint) & 42.8 & 62.3 & 68.8 & 81.8 & 22.7 & 64.3 & 3.3 \\
+\midrule
+\multicolumn{8}{l}{\textit{\textbf{Backbone: Qwen3-VL-8B-Instruct} ($n{=}159$, 44 CFs)}} \\
+  BM25 Hybrid + RawPixel (Standard) & 98.1 & 82.4 & 87.5 & 81.8 & 65.9 & 64.3 & 66.7 \\
+  BM25 Hybrid + VisStateMem v3 (Standard) & 98.1 & 87.4 & 87.5 & 86.4 & 70.5 & 57.1 & 76.7 \\
+  Dense Embed + RawPixel (Standard) & 98.1 & 83.6 & 87.5 & 86.4 & 63.6 & 71.4 & 60.0 \\
+  Dense Embed + VisStateMem v3 (Standard) & 98.1 & 84.9 & 87.5 & 86.4 & 75.0 & 78.6 & 73.3 \\
+  Dense Embed + RawPixel (No-Session-Hint) & 74.2 & 79.2 & 81.2 & 77.3 & 56.8 & 42.9 & 63.3 \\
+  Dense Embed + VisStateMem v3 (No-Session-Hint) & 65.4 & 76.7 & 70.3 & 72.7 & 63.6 & 42.9 & 73.3 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

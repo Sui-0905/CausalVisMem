@@ -1,0 +1,162 @@
+{
+  "timestamp_utc": "2026-11-30T01:38:14.912380+00:00",
+  "audited_n": 15,
+  "pass_count": 4,
+  "warn_count": 9,
+  "fail_count": 2,
+  "pass_rate": 0.2667,
+  "high_shortcut_risk_count": 2,
+  "cost_usd": 0.0,
+  "findings": [
+    {
+      "question_id": "crafts_daily_04_cmcabs_084",
+      "task_type": "CMC-ABS",
+      "subtask": "visual_unanswerable_abstention",
+      "verdict": "PASS",
+      "shortcut_risk": "low",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The evidence image shows only the green soil-filled tray on gravel with no watering or fertilizing implement, correctly supporting abstention option B; the dialogue contains no text leak about implements and the stem does not self-answer. The three distractor implements are plausible and symmetric enough that world-prior elimination is weak, and no counterfactual applies."
+    },
+    {
+      "question_id": "repair_assembly_04_cmcabs_088",
+      "task_type": "CMC-ABS",
+      "subtask": "visual_unanswerable_abstention",
+      "verdict": "WARN",
+      "shortcut_risk": "medium",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The abstention answer is visually correct (the housing label is too small/blurry to read), but the option set is asymmetric: three fabricated verbatim warning strings versus a single meta 'not visible' choice lets a solver pick C by generic caution without ever retrieving or inspecting the photo. Replace at least one distractor with plausible-but-wrong readable text or add a second non-answer-style option to force genuine visual verification."
+    },
+    {
+      "question_id": "crafts_daily_04_cmcabs_090",
+      "task_type": "CMC-ABS",
+      "subtask": "visual_unanswerable_abstention",
+      "verdict": "WARN",
+      "shortcut_risk": "medium",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The gold is visually correct (the frame shows only sky, trees and a person's upper body, no ground), but the stem presupposes a 'planting hole prepared in the ground' while three options give precise fabricated depths and only B is an abstention — a solver can pick B from that asymmetry plus the dialogue's vague 'current setup' without ever retrieving the photo. Tighten by making distractors plausible-but-wrong visible-ground descriptions or removing the presupposition so retrieval is genuinely required."
+    },
+    {
+      "question_id": "crafts_daily_04_dvu_053",
+      "task_type": "DVU",
+      "subtask": "proactive_interference_latest",
+      "verdict": "WARN",
+      "shortcut_risk": "medium",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The stem's 'flexible watering line resting on the soil' is a strong world-prior cue: garden hoses are canonically green rubber (black/tan-canvas/blue-plastic distractors are implausible), so option B is guessable without retrieving the Session 10 photo; additionally the MakeMatchaTea-to-PlantTree cross-project reassignment is semantically incoherent (a sapling planting hole cannot serve as a matcha-brewing baseline), though it does not break answer grounding."
+    },
+    {
+      "question_id": "repair_assembly_04_dvu_069",
+      "task_type": "DVU",
+      "subtask": "proactive_interference_latest",
+      "verdict": "FAIL",
+      "shortcut_risk": "high",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The Session 10 dialogue explicitly names the project 'ReplaceABulb' and repeatedly describes a 'vehicle lighting component', 'retention clip', and 'fixture base', so an agent can select option A (the only bulb/lighting choice) from text alone without ever retrieving the evidence photo. The stem's 'latest valid setup' framing plus the retirement note also self-answers which session to use, compounding the leak."
+    },
+    {
+      "question_id": "crafts_daily_04_dvu_057",
+      "task_type": "DVU",
+      "subtask": "proactive_interference_latest",
+      "verdict": "WARN",
+      "shortcut_risk": "medium",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The stem's phrase 'flexible watering line lying across the ground' semantically excludes the matcha photo and lets a solver pick Session 10 without retrieving it; combined with the world prior that garden hoses are typically green rubber (vs. black/tan-canvas/gray-coiled distractors), option B is guessable zero-shot. Visual grounding of the green hose in Evidence #2 is accurate and no counterfactual applies."
+    },
+    {
+      "question_id": "repair_assembly_04_esb_025",
+      "task_type": "ESB",
+      "subtask": "cross_session_rule_binding",
+      "verdict": "FAIL",
+      "shortcut_risk": "high",
+      "visual_grounding_valid": false,
+      "cf_flip_valid": true,
+      "critique": "The Session 3 dialogue explicitly states the user is wearing gloves and keeping them on while touching metal, which directly yields option D under the saved rule without any image retrieval; this also contradicts the claimed gold A (bare hands), making the ground truth visually/textually incoherent."
+    },
+    {
+      "question_id": "crafts_daily_04_esb_042",
+      "task_type": "ESB",
+      "subtask": "cross_session_rule_binding",
+      "verdict": "WARN",
+      "shortcut_risk": "medium",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The rule is fully stated in the Session 2 dialogue and the Session 9 context (PlantTree outdoor soil-digging log) strongly implies paper/dry-sheet work without vessels, letting a solver pick D via world-prior without retrieving the evidence photo; the image itself does correctly show only a paper sack, soil, and a metal-and-wood tool, so grounding holds but retrieval necessity is weak."
+    },
+    {
+      "question_id": "repair_assembly_04_esb_048",
+      "task_type": "ESB",
+      "subtask": "cross_session_rule_binding",
+      "verdict": "WARN",
+      "shortcut_risk": "medium",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The Session 13 dialogue explicitly names the project 'ChangeBikeChain' and discusses chain links, sprockets, and a pressing tool, letting a solver infer an all-metal setup (and thus option A) via world priors without ever retrieving the photo; the rule text also makes C internally contradictory, narrowing the field. Visual grounding is otherwise accurate (steel chain + metal chain-breaker tool, no plastic), but the material classification is weakly gated by the image."
+    },
+    {
+      "question_id": "repair_assembly_04_evicf_074",
+      "task_type": "EVI-CF",
+      "subtask": "experiential_threshold_transfer",
+      "verdict": "PASS",
+      "shortcut_risk": "low",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The unseen probe is visually identical to the Session 6 photo (explicitly REJECTED) and distinct from the Session 8 APPROVED benchmark, so D is correctly grounded and requires retrieving both evidence images; no text leak or option asymmetry lets a solver pick C vs D without them. The feedback_flip overrides cleanly reverse the S6/S8 labels on identical photos, deterministically flipping D->C."
+    },
+    {
+      "question_id": "repair_assembly_04_evicf_077",
+      "task_type": "EVI-CF",
+      "subtask": "experiential_threshold_transfer",
+      "verdict": "WARN",
+      "shortcut_risk": "medium",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The unseen probe is visually near-identical to the Session 10 approved frame (same tight close-up of hands mating white bulb base into black socket), so grounding and the D->A flip are coherent; however the dialogue's temporal narrative ('approved benchmark' then a later 'rejected/rework' attempt) lets a solver guess A or D by recency priors without retrieving images, and the cross-project baseline noise adds mild ambiguity."
+    },
+    {
+      "question_id": "crafts_daily_04_evicf_076",
+      "task_type": "EVI-CF",
+      "subtask": "experiential_threshold_transfer",
+      "verdict": "WARN",
+      "shortcut_risk": "medium",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The unseen probe is pixel-identical to the Session 18 approved photo, so grounding and the feedback-flip counterfactual are valid; however the dialogue's explicit 'prefer_late' narrative (Day 143 rejected as a failed attempt, Day 159 approved as the final target) lets a solver infer A from temporal progression priors without ever viewing the evidence images."
+    },
+    {
+      "question_id": "repair_assembly_04_ver_003",
+      "task_type": "VER",
+      "subtask": "detail_recall",
+      "verdict": "PASS",
+      "shortcut_risk": "low",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The dialogue never states the disc's resting position (only that it was freed from the arbor), so the location must be read from the retrieved photo; gold A matches Image #1 (blade flat on bench to the saw's right) and the swap correctly shifts to B (blade centered in front). Minor note: the REJECTED flag plus 'reset grip' chatter could weakly hint at a changed state, but it does not encode the spatial answer."
+    },
+    {
+      "question_id": "crafts_daily_04_ver_005",
+      "task_type": "VER",
+      "subtask": "detail_recall",
+      "verdict": "PASS",
+      "shortcut_risk": "low",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The dialogue only describes generic 'preparing ingredients in a beverage vessel' and never reveals the dry-powder stage, so the answer requires retrieving the evidence photo; options A/B/D are all plausible matcha stages with no asymmetry. Gold A matches Image #1 (green powder tipped into empty mug) and the image_swap counterfactual correctly flips to B (milk poured into green liquid), with no turn overrides needed."
+    },
+    {
+      "question_id": "repair_assembly_04_ver_017",
+      "task_type": "VER",
+      "subtask": "detail_recall",
+      "verdict": "WARN",
+      "shortcut_risk": "medium",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The dialogue's 'ReplaceABulb' project name and 'vehicle interior light component' framing let a solver eliminate the fuse (B) and socket-plug (D) distractors and pick the only bulb option (A) without ever retrieving the photo; the stem is otherwise clean and the gold matches the image (wedge-base LED with yellow chips)."
+    }
+  ]
+}

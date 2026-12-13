@@ -1,0 +1,242 @@
+[
+  {
+    "frame_rel": "data/frames/culinary_02/video2/step01_early_incomplete.jpg",
+    "step_idx": 1,
+    "step_label": "peel and cut potatoes into chunks",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 87.2,
+    "blur_var": 237.1
+  },
+  {
+    "frame_rel": "data/frames/culinary_02/video2/step01_mid_progress.jpg",
+    "step_idx": 1,
+    "step_label": "peel and cut potatoes into chunks",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 90.0,
+    "blur_var": 63.9
+  },
+  {
+    "frame_rel": "data/frames/culinary_02/video2/step01_target_complete.jpg",
+    "step_idx": 1,
+    "step_label": "peel and cut potatoes into chunks",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 92.8,
+    "blur_var": 190.2
+  },
+  {
+    "frame_rel": "data/frames/culinary_02/video2/step02_early_incomplete.jpg",
+    "step_idx": 2,
+    "step_label": "put in cold water and cook to a boil and salt the water",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 107.25,
+    "blur_var": 281.2
+  },
+  {
+    "frame_rel": "data/frames/culinary_02/video2/step02_mid_progress.jpg",
+    "step_idx": 2,
+    "step_label": "put in cold water and cook to a boil and salt the water",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 112.5,
+    "blur_var": 352.2
+  },
+  {
+    "frame_rel": "data/frames/culinary_02/video2/step02_target_complete.jpg",
+    "step_idx": 2,
+    "step_label": "put in cold water and cook to a boil and salt the water",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 117.75,
+    "blur_var": 178.1
+  },
+  {
+    "frame_rel": "data/frames/culinary_02/video2/step03_early_incomplete.jpg",
+    "step_idx": 3,
+    "step_label": "drain and dry the potatoes",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 130.75,
+    "blur_var": 592.5
+  },
+  {
+    "frame_rel": "data/frames/culinary_02/video2/step03_mid_progress.jpg",
+    "step_idx": 3,
+    "step_label": "drain and dry the potatoes",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 132.5,
+    "blur_var": 302.7
+  },
+  {
+    "frame_rel": "data/frames/culinary_02/video2/step03_target_complete.jpg",
+    "step_idx": 3,
+    "step_label": "drain and dry the potatoes",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 134.25,
+    "blur_var": 335.3
+  },
+  {
+    "frame_rel": "data/frames/culinary_02/video2/step04_early_incomplete.jpg",
+    "step_idx": 4,
+    "step_label": "mash the potatoes well with a hand masher",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 136.5,
+    "blur_var": 495.0
+  },
+  {
+    "frame_rel": "data/frames/culinary_02/video2/step04_mid_progress.jpg",
+    "step_idx": 4,
+    "step_label": "mash the potatoes well with a hand masher",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 140.0,
+    "blur_var": 81.2
+  },
+  {
+    "frame_rel": "data/frames/culinary_02/video2/step04_target_complete.jpg",
+    "step_idx": 4,
+    "step_label": "mash the potatoes well with a hand masher",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 143.5,
+    "blur_var": 135.7
+  },
+  {
+    "frame_rel": "data/frames/culinary_02/video2/step05_early_incomplete.jpg",
+    "step_idx": 5,
+    "step_label": "add milk and stir the potatoes",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 157.25,
+    "blur_var": 164.4
+  },
+  {
+    "frame_rel": "data/frames/culinary_02/video2/step05_mid_progress.jpg",
+    "step_idx": 5,
+    "step_label": "add milk and stir the potatoes",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 162.5,
+    "blur_var": 344.7
+  },
+  {
+    "frame_rel": "data/frames/culinary_02/video2/step05_target_complete.jpg",
+    "step_idx": 5,
+    "step_label": "add milk and stir the potatoes",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 167.75,
+    "blur_var": 181.7
+  },
+  {
+    "frame_rel": "data/frames/culinary_02/video2/step06_early_incomplete.jpg",
+    "step_idx": 6,
+    "step_label": "season the potatoes with some chopped parsley leaves",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 175.2,
+    "blur_var": 291.4
+  },
+  {
+    "frame_rel": "data/frames/culinary_02/video2/step06_mid_progress.jpg",
+    "step_idx": 6,
+    "step_label": "season the potatoes with some chopped parsley leaves",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 178.0,
+    "blur_var": 312.9
+  },
+  {
+    "frame_rel": "data/frames/culinary_02/video2/step06_target_complete.jpg",
+    "step_idx": 6,
+    "step_label": "season the potatoes with some chopped parsley leaves",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 180.8,
+    "blur_var": 181.8
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_02\\video2\\step01_early_probe.jpg",
+    "step_idx": 1,
+    "step_label": "peel and cut potatoes into chunks",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 87.92,
+    "blur_var": 237.9
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_02\\video2\\step01_target_probe.jpg",
+    "step_idx": 1,
+    "step_label": "peel and cut potatoes into chunks",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 92.08,
+    "blur_var": 177.3
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_02\\video2\\step02_early_probe.jpg",
+    "step_idx": 2,
+    "step_label": "put in cold water and cook to a boil and salt the water",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 108.6,
+    "blur_var": 181.1
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_02\\video2\\step02_target_probe.jpg",
+    "step_idx": 2,
+    "step_label": "put in cold water and cook to a boil and salt the water",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 116.4,
+    "blur_var": 195.8
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_02\\video2\\step03_early_probe.jpg",
+    "step_idx": 3,
+    "step_label": "drain and dry the potatoes",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 131.2,
+    "blur_var": 610.5
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_02\\video2\\step03_target_probe.jpg",
+    "step_idx": 3,
+    "step_label": "drain and dry the potatoes",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 133.8,
+    "blur_var": 294.1
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_02\\video2\\step04_early_probe.jpg",
+    "step_idx": 4,
+    "step_label": "mash the potatoes well with a hand masher",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 137.4,
+    "blur_var": 487.5
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_02\\video2\\step04_target_probe.jpg",
+    "step_idx": 4,
+    "step_label": "mash the potatoes well with a hand masher",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 142.6,
+    "blur_var": 103.9
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_02\\video2\\step05_early_probe.jpg",
+    "step_idx": 5,
+    "step_label": "add milk and stir the potatoes",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 158.6,
+    "blur_var": 156.4
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_02\\video2\\step05_target_probe.jpg",
+    "step_idx": 5,
+    "step_label": "add milk and stir the potatoes",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 166.4,
+    "blur_var": 183.6
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_02\\video2\\step06_early_probe.jpg",
+    "step_idx": 6,
+    "step_label": "season the potatoes with some chopped parsley leaves",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 175.92,
+    "blur_var": 306.2
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_02\\video2\\step06_target_probe.jpg",
+    "step_idx": 6,
+    "step_label": "season the potatoes with some chopped parsley leaves",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 180.08,
+    "blur_var": 206.2
+  }
+]

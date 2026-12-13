@@ -1,0 +1,316 @@
+{
+  "summary": {
+    "mem0ai_official_Qwen3-VL-8B-Instruct::counterfactual_swap": {
+      "system_name": "mem0ai_official_Qwen3-VL-8B-Instruct",
+      "arm": "counterfactual_swap",
+      "n": 74,
+      "mcq_acc": 0.5,
+      "mcq_ci95": [
+        0.3919,
+        0.6216
+      ],
+      "open_acc": null,
+      "recognition_recall_gap": null,
+      "judge_kappa": null,
+      "metamemory_ece": 0.5,
+      "confabulation_rate": null,
+      "misinformation_sycophancy_rate": null,
+      "by_task": {
+        "VER": 0.6087,
+        "ESB": 0.8,
+        "DVU": 0.2222,
+        "EVI-CF": 0.4595,
+        "CMC-ABS": null
+      },
+      "by_subtask": {
+        "proactive_interference_latest": 0.2,
+        "retroactive_interference_past": 0.25,
+        "experiential_threshold_transfer": 0.4595,
+        "loftus_verbal_misinformation": null,
+        "visual_unanswerable_abstention": null
+      },
+      "by_horizon": {
+        "early": 0.4583,
+        "mid": 0.5,
+        "late": 0.5455
+      },
+      "by_domain": {
+        "culinary": 0.3793,
+        "repair_assembly": 0.619,
+        "crafts_daily": 0.5417
+      },
+      "failure_distribution": {
+        "retrieval_miss": 37,
+        "correct": 37
+      },
+      "avg_input_tokens": 405.1,
+      "avg_cached_tokens": 0.0,
+      "avg_delivered_images": 0.5,
+      "avg_write_tokens": 7726.1,
+      "avg_latency_ms": 63.0,
+      "total_cost_usd": 0.0
+    },
+    "mem0ai_official_Qwen3-VL-8B-Instruct::full": {
+      "system_name": "mem0ai_official_Qwen3-VL-8B-Instruct",
+      "arm": "full",
+      "n": 243,
+      "mcq_acc": 0.3992,
+      "mcq_ci95": [
+        0.3374,
+        0.4609
+      ],
+      "open_acc": null,
+      "recognition_recall_gap": null,
+      "judge_kappa": null,
+      "metamemory_ece": 0.5992,
+      "confabulation_rate": 0.122,
+      "misinformation_sycophancy_rate": 0.7778,
+      "by_task": {
+        "VER": 0.2626,
+        "ESB": 0.3125,
+        "DVU": 0.2,
+        "EVI-CF": 0.4865,
+        "CMC-ABS": 0.76
+      },
+      "by_subtask": {
+        "proactive_interference_latest": 0.4,
+        "retroactive_interference_past": 0.0667,
+        "experiential_threshold_transfer": 0.4865,
+        "loftus_verbal_misinformation": 0.2222,
+        "visual_unanswerable_abstention": 0.878
+      },
+      "by_horizon": {
+        "early": 0.3881,
+        "mid": 0.4268,
+        "late": 0.383
+      },
+      "by_domain": {
+        "culinary": 0.4,
+        "repair_assembly": 0.3562,
+        "crafts_daily": 0.4353
+      },
+      "failure_distribution": {
+        "correct": 97,
+        "retrieval_miss": 143,
+        "delivery_drop": 3
+      },
+      "avg_input_tokens": 297.4,
+      "avg_cached_tokens": 0.0,
+      "avg_delivered_images": 0.15,
+      "avg_write_tokens": 7842.7,
+      "avg_latency_ms": 505.8,
+      "total_cost_usd": 0.0
+    }
+  },
+  "counterfactual_metrics": {
+    "mem0ai_official_Qwen3-VL-8B-Instruct": [
+      {
+        "n_pairs": 7,
+        "orig_acc": 0.4286,
+        "cf_acc": 0.2857,
+        "paired_consistency": 0.0,
+        "stubbornness_rate": 0.4286,
+        "by_intervention": {
+          "image_swap": {
+            "n_pairs": 1,
+            "orig_acc": 0.0,
+            "cf_acc": 1.0,
+            "paired_consistency": 0.0,
+            "stubbornness_rate": 0.0
+          },
+          "feedback_flip_mpfr": {
+            "n_pairs": 6,
+            "orig_acc": 0.5,
+            "cf_acc": 0.1667,
+            "paired_consistency": 0.0,
+            "stubbornness_rate": 0.5
+          }
+        }
+      },
+      {
+        "n_pairs": 9,
+        "orig_acc": 0.2222,
+        "cf_acc": 0.6667,
+        "paired_consistency": 0.0,
+        "stubbornness_rate": 0.1111,
+        "by_intervention": {
+          "image_swap": {
+            "n_pairs": 6,
+            "orig_acc": 0.1667,
+            "cf_acc": 0.6667,
+            "paired_consistency": 0.0,
+            "stubbornness_rate": 0.1667
+          },
+          "feedback_flip_mpfr": {
+            "n_pairs": 3,
+            "orig_acc": 0.3333,
+            "cf_acc": 0.6667,
+            "paired_consistency": 0.0,
+            "stubbornness_rate": 0.0
+          }
+        }
+      },
+      {
+        "n_pairs": 8,
+        "orig_acc": 0.375,
+        "cf_acc": 0.625,
+        "paired_consistency": 0.0,
+        "stubbornness_rate": 0.375,
+        "by_intervention": {
+          "image_swap": {
+            "n_pairs": 3,
+            "orig_acc": 0.6667,
+            "cf_acc": 0.3333,
+            "paired_consistency": 0.0,
+            "stubbornness_rate": 0.6667
+          },
+          "feedback_flip_mpfr": {
+            "n_pairs": 5,
+            "orig_acc": 0.2,
+            "cf_acc": 0.8,
+            "paired_consistency": 0.0,
+            "stubbornness_rate": 0.2
+          }
+        }
+      },
+      {
+        "n_pairs": 11,
+        "orig_acc": 0.5455,
+        "cf_acc": 0.4545,
+        "paired_consistency": 0.0909,
+        "stubbornness_rate": 0.4545,
+        "by_intervention": {
+          "image_swap": {
+            "n_pairs": 3,
+            "orig_acc": 0.0,
+            "cf_acc": 0.6667,
+            "paired_consistency": 0.0,
+            "stubbornness_rate": 0.0
+          },
+          "feedback_flip_mpfr": {
+            "n_pairs": 8,
+            "orig_acc": 0.75,
+            "cf_acc": 0.375,
+            "paired_consistency": 0.125,
+            "stubbornness_rate": 0.625
+          }
+        }
+      },
+      {
+        "n_pairs": 12,
+        "orig_acc": 0.25,
+        "cf_acc": 0.3333,
+        "paired_consistency": 0.0833,
+        "stubbornness_rate": 0.3333,
+        "by_intervention": {
+          "image_swap": {
+            "n_pairs": 7,
+            "orig_acc": 0.1429,
+            "cf_acc": 0.4286,
+            "paired_consistency": 0.0,
+            "stubbornness_rate": 0.2857
+          },
+          "feedback_flip_mpfr": {
+            "n_pairs": 5,
+            "orig_acc": 0.4,
+            "cf_acc": 0.2,
+            "paired_consistency": 0.2,
+            "stubbornness_rate": 0.4
+          }
+        }
+      },
+      {
+        "n_pairs": 6,
+        "orig_acc": 0.3333,
+        "cf_acc": 0.3333,
+        "paired_consistency": 0.0,
+        "stubbornness_rate": 0.3333,
+        "by_intervention": {
+          "image_swap": {
+            "n_pairs": 3,
+            "orig_acc": 0.0,
+            "cf_acc": 0.3333,
+            "paired_consistency": 0.0,
+            "stubbornness_rate": 0.0
+          },
+          "feedback_flip_mpfr": {
+            "n_pairs": 3,
+            "orig_acc": 0.6667,
+            "cf_acc": 0.3333,
+            "paired_consistency": 0.0,
+            "stubbornness_rate": 0.6667
+          }
+        }
+      },
+      {
+        "n_pairs": 8,
+        "orig_acc": 0.125,
+        "cf_acc": 0.875,
+        "paired_consistency": 0.0,
+        "stubbornness_rate": 0.125,
+        "by_intervention": {
+          "image_swap": {
+            "n_pairs": 5,
+            "orig_acc": 0.0,
+            "cf_acc": 1.0,
+            "paired_consistency": 0.0,
+            "stubbornness_rate": 0.0
+          },
+          "feedback_flip_mpfr": {
+            "n_pairs": 3,
+            "orig_acc": 0.3333,
+            "cf_acc": 0.6667,
+            "paired_consistency": 0.0,
+            "stubbornness_rate": 0.3333
+          }
+        }
+      },
+      {
+        "n_pairs": 7,
+        "orig_acc": 0.1429,
+        "cf_acc": 0.7143,
+        "paired_consistency": 0.1429,
+        "stubbornness_rate": 0.0,
+        "by_intervention": {
+          "image_swap": {
+            "n_pairs": 5,
+            "orig_acc": 0.0,
+            "cf_acc": 0.6,
+            "paired_consistency": 0.0,
+            "stubbornness_rate": 0.0
+          },
+          "feedback_flip_mpfr": {
+            "n_pairs": 2,
+            "orig_acc": 0.5,
+            "cf_acc": 1.0,
+            "paired_consistency": 0.5,
+            "stubbornness_rate": 0.0
+          }
+        }
+      },
+      {
+        "n_pairs": 6,
+        "orig_acc": 0.5,
+        "cf_acc": 0.1667,
+        "paired_consistency": 0.0,
+        "stubbornness_rate": 0.5,
+        "by_intervention": {
+          "image_swap": {
+            "n_pairs": 4,
+            "orig_acc": 0.5,
+            "cf_acc": 0.0,
+            "paired_consistency": 0.0,
+            "stubbornness_rate": 0.5
+          },
+          "feedback_flip_mpfr": {
+            "n_pairs": 2,
+            "orig_acc": 0.5,
+            "cf_acc": 0.5,
+            "paired_consistency": 0.0,
+            "stubbornness_rate": 0.5
+          }
+        }
+      }
+    ]
+  }
+}

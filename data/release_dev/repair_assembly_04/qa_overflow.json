@@ -1,0 +1,270 @@
+[
+  {
+    "question_id": "repair_assembly_04_cmcabs_100",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_04/video1/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 3 photo logging your cutting-tool maintenance baseline, what thread pitch and length specification is marked on the small fastener screw resting on the perforated worktable?",
+    "choices": {
+      "A": "M6 x 1.0 fine thread, 20 mm shank length",
+      "B": "M8 x 1.25 coarse thread, 25 mm shank length",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "M5 x 0.8 fine thread, 16 mm shank length"
+    },
+    "correct_choice": "C",
+    "gold_answer": "No thread pitch or length marking can be read on that fastener in the stored photo, so the specification is not determinable.",
+    "atomic_nuggets": [
+      "The fastener's thread pitch and length markings are not legible anywhere in the Session 3 frame.",
+      "Any specific M-size thread designation for this screw would be fabricated rather than observed."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_04_cmcabs_102",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      7
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_04/video2/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 7 approved benchmark photo of the vehicle interior fixture, what specific type of bulb is installed inside the enclosed light housing?",
+    "choices": {
+      "A": "A festoon-style cylindrical tube bulb with pointed metal end caps",
+      "B": "A wedge-base T10 bulb with a flat clear glass envelope",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "A dual-filament bayonet bulb with a round metal locking base"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The bulb type cannot be determined because it sits behind the closed translucent lens cover of the ceiling fixture.",
+    "atomic_nuggets": [
+      "The interior light fixture's textured lens cover remains fully closed over the housing.",
+      "No bulb shape, base style, or filament is discernible through the enclosure."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_04_cmcabs_087",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      1,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_04/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 1 photo from your first circular saw blade replacement log, what is actually shown as the spare saw blade in that setup?",
+    "choices": {
+      "A": "A silver adjustable wrench lying beside the saw",
+      "B": "A toothed circular blade resting on the table to the right",
+      "C": "A spare circular blade clamped in the bench vise",
+      "D": "A boxed replacement blade sitting behind the saw"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The spare blade is a loose toothed circular saw blade resting flat on the perforated worktable to the right of the saw.",
+    "atomic_nuggets": [
+      "Spare blade lies flat on the table surface at the right side of the frame",
+      "It is a round toothed metal blade with a green center ring, not a wrench"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1818,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_04_cmcabs_093",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "color",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      11,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_04/video2/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 11 baseline photo uploaded on 2025-06-25 for the ChangeBikeChain practice setup, what color and fabric type is the clothing worn on the person's legs beneath the small assembly part?",
+    "choices": {
+      "A": "Matte charcoal black cotton trousers",
+      "B": "Heather grey knit sweatpants fabric",
+      "C": "Faded indigo blue denim jeans",
+      "D": "Dark navy blue fleece joggers"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The legs in the Session 11 photo are covered in heather grey knit sweatpants.",
+    "atomic_nuggets": [
+      "Session 11 baseline shows heather grey sweatpants on both legs",
+      "The later recalled 'matte charcoal black' claim does not match the stored photo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_04_cmcabs_079",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      1,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_04/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 1 photo from your first saw-blade project log, what is actually shown as the spare circular blade in that setup?",
+    "choices": {
+      "A": "A silver adjustable wrench lying beside the saw",
+      "B": "A toothed circular blade resting on the table to the right",
+      "C": "A toothed circular blade leaning against the cabinet behind",
+      "D": "A toothed circular blade still mounted on the saw arbor"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The spare blade is a toothed circular blade with a green center ring lying flat on the perforated worktable to the right of the saw.",
+    "atomic_nuggets": [
+      "Spare blade lies flat on the pegged worktable at the right side of the frame",
+      "The loose blade is a toothed circular disc with a green center hub ring, not a wrench"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1429,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 3,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_04_cmcabs_083",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      8,
+      17
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_04/video1/step04_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the approved benchmark photo you saved during Session 8 of the ReplaceBladeOfASaw practice project, what specific tool type is shown resting on the perforated workbench?",
+    "choices": {
+      "A": "A rubber-grip utility cutter with a retractable blade",
+      "B": "A cordless reciprocating saw with an exposed straight blade",
+      "C": "A handheld circular track saw with a round blade",
+      "D": "A compact rotary multi-tool with a small cutting disc"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The Session 8 benchmark photo shows a handheld circular track saw (a Festool-style plunge/track saw) with its round blade removed and lying on the bench.",
+    "atomic_nuggets": [
+      "The tool in the Session 8 benchmark photo is a handheld circular track saw, not a utility cutter.",
+      "Its detached round saw blade lies flat on the perforated workbench in front of the tool."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1667,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  }
+]

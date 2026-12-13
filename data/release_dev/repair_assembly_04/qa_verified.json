@@ -1,0 +1,1567 @@
+[
+  {
+    "question_id": "repair_assembly_04_ver_003",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "spatial",
+    "difficulty": "hard",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      2
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_04/video1/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 2 photo from 2025-03-29, where is the detached circular cutting disc resting relative to the saw body?",
+    "choices": {
+      "A": "Lying flat on the bench surface beside the saw's right side",
+      "B": "Lying flat on the bench surface directly in front of the saw body",
+      "C": "Propped upright against the storage drawers behind the saw body",
+      "D": "Not visible or occluded in the uploaded photo"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The removed toothed blade lies flat on the perforated bench top at the right-hand side of the saw.",
+    "atomic_nuggets": [
+      "Detached blade rests flat on the bench top, right of the saw body",
+      "Blade is fully separated from the arbor and lying teeth-out on the peg-hole surface"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.4286,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_04_ver_007",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "action_stage",
+    "difficulty": "easy",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      6
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_04/video1/step04_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 6 photo from your ReplaceBladeOfASaw maintenance log, what are the person's bare hands doing at that captured moment?",
+    "choices": {
+      "A": "Both hands manipulating parts on the device body",
+      "B": "Both hands resting flat on the perforated workbench",
+      "C": "One hand gripping a screwdriver turning a fastener",
+      "D": "Not visible or occluded in the uploaded photo"
+    },
+    "correct_choice": "A",
+    "gold_answer": "Both bare hands are actively holding and adjusting parts directly on the device body.",
+    "atomic_nuggets": [
+      "Both hands are engaged on the device body itself",
+      "No handheld tool is being gripped at this moment"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.4444,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_04_ver_011",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      9
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_04/video2/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 9 photo from your ReplaceABulb practice work, which vehicle component is positioned directly below the overhead console housing?",
+    "choices": {
+      "A": "The cabin rearview mirror mounted on the windshield",
+      "B": "The passenger sun visor folded against the headliner",
+      "C": "The dome lamp lens set into the headliner",
+      "D": "Not visible or occluded in the uploaded photo"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The cabin rearview mirror sits directly below the overhead console housing.",
+    "atomic_nuggets": [
+      "Rearview mirror appears below the overhead console",
+      "Mirror is windshield-mounted with a reflective glass face"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1111,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_04_ver_001",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "spatial",
+    "difficulty": "easy",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      1
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_04/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 1 photo from your first blade-replacement log, where is the detached circular saw blade resting relative to the saw body?",
+    "choices": {
+      "A": "Lying flat on the work surface beside the saw",
+      "B": "Propped upright against the front of the saw housing",
+      "C": "Still seated on the arbor beneath the blade guard",
+      "D": "Not visible or occluded in the uploaded photo"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The removed circular blade lies flat on the perforated workbench off to one side of the saw.",
+    "atomic_nuggets": [
+      "Detached toothed circular blade lies flat on the perforated workbench",
+      "Blade sits clear of the saw body, not mounted on the arbor"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.4167,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_04_ver_013",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "action_stage",
+    "difficulty": "easy",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      11
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_04/video2/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 11 baseline photo uploaded for the ChangeBikeChain project, what is the person's hand doing with the small automotive practice component?",
+    "choices": {
+      "A": "Gripping a white plastic casing with exposed copper contacts",
+      "B": "Gripping a black rubber gasket with embedded steel pins",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "Gripping a gray metal bracket with threaded bolt holes"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The hand grips a white plastic casing whose interior exposes rows of copper-colored contact strips.",
+    "atomic_nuggets": [
+      "White plastic casing gripped between thumb and fingers",
+      "Interior shows copper-colored contact strips"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.25,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 3,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_04_ver_017",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      14
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_04/video2/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 14 photo from your ReplaceABulb practice project, what specific component is being held between the fingers of the hand?",
+    "choices": {
+      "A": "A small wedge-base lamp with yellow emitter chips",
+      "B": "A thin glass fuse with metal end caps",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "A black plastic socket plug with wire leads"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The hand holds a small wedge-base LED replacement bulb with visible yellow emitter chips on a white body and black base.",
+    "atomic_nuggets": [
+      "The held component is a compact LED bulb with square yellow emitter chips.",
+      "The bulb has a white cylindrical body seated on a black wedge-style base."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3333,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_04_ver_015",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_04/video2/step04_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 12 progress photo from your ReplaceABulb practice project, what specific component is gripped between the fingertips of the right hand?",
+    "choices": {
+      "A": "A small dark molded polymer bulb receptacle",
+      "B": "A small polished chrome metal bulb receptacle",
+      "C": "A small off-white ceramic bulb receptacle",
+      "D": "Not visible or occluded in the uploaded photo"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The right-hand fingertips hold a small dark (black) molded plastic lamp socket with a tiny metal contact visible inside.",
+    "atomic_nuggets": [
+      "Right-hand-held component is black molded plastic, not metal or ceramic",
+      "It is a compact bulb receptacle showing a small internal metal contact"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3125,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_04_ver_021",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      17
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_04/video2/step02_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 17 photo from your ReplaceABulb checklist, what small item is pinched between the fingertips of the hand shown?",
+    "choices": {
+      "A": "A tiny yellow-faced light chip on a white base",
+      "B": "A short copper wire loop with bare stripped ends",
+      "C": "A small black plastic clip with two metal prongs",
+      "D": "Not visible or occluded in the uploaded photo"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The fingers hold a very small white-based light-emitting chip with a round yellow phosphor face.",
+    "atomic_nuggets": [
+      "Held item is a miniature white-bodied emitter with a circular yellow center",
+      "It is gripped directly between thumb and fingertip, not by any tool"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.4211,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_04_esb_033",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_04/video3/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal material-based torque workflow rule you saved in Session 6 to the parts actually shown in your Session 13 photo, which visual-state-to-log-tag pairing is correct?",
+    "choices": {
+      "A": "Heavy metal-only parts visible -> log full-torque permitted",
+      "B": "Heavy metal-only parts visible -> log hand-tighten-only warning",
+      "C": "White plastic housing parts visible -> log full-torque permitted",
+      "D": "White plastic housing parts visible -> log hand-tighten-only warning"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 13 photo shows only heavy metal components (steel chain links and an all-metal pressing tool), so the saved rule's metal branch applies and the setup is logged as full-torque permitted.",
+    "atomic_nuggets": [
+      "Session 13 workspace contains exclusively metal parts: steel chain links and a solid metal-bodied tool with no white PVC or plastic housing",
+      "Under the Session 6 rule, the heavy metal-only branch maps to the full-torque-permitted tag, not the hand-tighten-only warning"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1304,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_04_esb_048",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_04/video3/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal material-based torque workflow rule you saved in Session 6 to the setup captured in the Session 13 photo, which pairing of observed component material and resulting log tag is correct?",
+    "choices": {
+      "A": "Heavy metal-only components -> full-torque permitted tag",
+      "B": "Heavy metal-only components -> hand-tighten-only warning tag",
+      "C": "White plastic housing components -> full-torque permitted tag",
+      "D": "White plastic housing components -> hand-tighten-only warning tag"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 13 photo shows only heavy metal parts (a steel chain and an all-metal pressing tool), so the saved rule assigns the full-torque permitted tag.",
+    "atomic_nuggets": [
+      "All visible drivetrain and tool components are bare metal with no plastic or white PVC housing present",
+      "Under the saved two-branch rule, metal-only workspaces receive the full-torque permitted tag rather than a hand-tighten-only warning"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_04_esb_025",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "action_stage",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      2,
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_04/video1/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2 to the hand-contact state actually shown in the Session 3 photo, which visual-state-to-log-tag pairing is correct?",
+    "choices": {
+      "A": "Bare hands on metal hardware -> append hand-protection log note",
+      "B": "Bare hands on metal hardware -> mark protection clear",
+      "C": "Gloved hands on metal hardware -> append hand-protection log note",
+      "D": "Gloved hands on metal hardware -> mark protection clear"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 3 photo shows bare ungloved hands gripping the metal housing and cutting disc, so the saved rule requires appending a hand-protection log note.",
+    "atomic_nuggets": [
+      "Both hands in the Session 3 photo are bare skin with no gloves while contacting metal parts",
+      "Saved rule branch: bare-hand metal contact triggers an appended hand-protection log note, not a protection-clear mark"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3158,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_04_esb_035",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      12,
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_04/video3/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 12 to the setup shown in your Session 13 practice photo, which visual-state-to-log-tag pairing is correct?",
+    "choices": {
+      "A": "Tape or sealant material present -> add 24-hour cure timer",
+      "B": "Tape or sealant material present -> mark immediate-use ready",
+      "C": "Only bare metal hardware present -> add 24-hour cure timer",
+      "D": "Only bare metal hardware present -> mark immediate-use ready"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The Session 13 photo shows only bare metal chain links and a metal hand tool with no tape, adhesive, or sealant, so the saved rule's otherwise branch applies: mark immediate-use ready.",
+    "atomic_nuggets": [
+      "No tape, adhesive, or sealant material appears anywhere in the Session 13 frame; only bare metal links and a metal threaded hand tool are visible.",
+      "Under the Session 12 rule, absence of adhesive/sealant triggers the 'mark immediate-use ready' tag rather than a 24-hour cure timer."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0741,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_04_esb_037",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      12,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_04/video3/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 12 to the setup shown in your approved Session 15 photo, which visual-state and status pairing is correct?",
+    "choices": {
+      "A": "Metal chain breaker device -> mark immediate-use ready",
+      "B": "Metal chain breaker device -> add 24-hour cure timer",
+      "C": "Tape or sealant material -> mark immediate-use ready",
+      "D": "Tape or sealant material -> add 24-hour cure timer"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 15 photo shows a metal chain breaker device with no tape, adhesive, or sealant present, so under the Session 12 rule it is marked immediate-use ready.",
+    "atomic_nuggets": [
+      "Session 15 frame contains a metal chain breaker device engaged on the bicycle chain, with no tape, adhesive, or sealant visible",
+      "Under the saved rule, absence of tape/adhesive/sealant maps to immediate-use ready rather than a 24-hour cure timer"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1304,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_04_dvu_050",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      10,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_04/video2/step04_target_complete.jpg",
+      "data/frames/repair_assembly_04/video3/step07_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the ReplaceBladeOfASaw project, before the Session 18 update retired the earlier reference, what specific component was shown in the historical Session 10 photo?",
+    "choices": {
+      "A": "An overhead cabin dome-light lens assembly with a central rocker switch",
+      "B": "A small wedge bulb seated in a black socket",
+      "C": "A toothed circular saw blade with a center arbor",
+      "D": "A rubber drive belt looped around two pulleys"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The retired Session 10 photo showed a small wedge-base bulb fitted into a black plastic socket.",
+    "atomic_nuggets": [
+      "Session 10 historical component: small wedge bulb in a black socket",
+      "This pre-update reference differs from the later Session 18 bicycle-chain setup"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_04_dvu_054",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      10,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_04/video2/step04_target_complete.jpg",
+      "data/frames/repair_assembly_04/video3/step07_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the later Session 18 update retired it, what specific component was shown in the historical Session 10 photo that served as the ReplaceBladeOfASaw baseline?",
+    "choices": {
+      "A": "An intact ceiling-mounted dome light assembly with a textured lens and central switch",
+      "B": "A small wedge bulb seated in a black socket",
+      "C": "A toothed circular saw blade with a center bore",
+      "D": "A rubber drive belt looped around two pulleys"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 10 photo showed a small wedge-type bulb fitted into a black plastic socket base.",
+    "atomic_nuggets": [
+      "Small wedge bulb with clear glass tip and white base",
+      "Black plastic socket body gripped between fingers"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0625,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_04_dvu_058",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      10,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_04/video2/step04_target_complete.jpg",
+      "data/frames/repair_assembly_04/video3/step07_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the ReplaceBladeOfASaw project, before the Session 18 update retired it, what specific component was shown in the historical Session 10 photo?",
+    "choices": {
+      "A": "An overhead cabin dome-light console with a ribbed translucent lens and central switch",
+      "B": "A small wedge bulb seated in a black socket",
+      "C": "A toothed circular saw blade with steel teeth",
+      "D": "A rubber drive belt looped around two pulleys"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 10 photo showed a small wedge-type bulb fitted into a black plastic socket base.",
+    "atomic_nuggets": [
+      "Small wedge bulb with clear glass tip and white base",
+      "Black plastic socket gripping the bulb base"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0769,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_04_dvu_069",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      3,
+      10
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_04/video1/step02_early_incomplete.jpg",
+      "data/frames/repair_assembly_04/video2/step04_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the ReplaceBladeOfASaw project, after the retired Session 3 baseline was superseded by the Session 10 update on 2025-06-16, what main component type is shown in the latest valid setup photo?",
+    "choices": {
+      "A": "A small wedge-base bulb seated in a black socket",
+      "B": "A toothed circular blade beside a silver power-tool housing",
+      "C": "A cylindrical glass fuse clipped into a metal holder",
+      "D": "A flat spade connector joined to a plastic wiring harness"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The latest valid Session 10 photo shows a small wedge-base bulb fitted into a black socket, gripped between two hands.",
+    "atomic_nuggets": [
+      "Latest approved component is a small wedge bulb with a black socket",
+      "Session 3's circular saw housing and loose blade setup is retired, not the current baseline"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2143,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_04_dvu_052",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "color",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      11,
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_04/video2/step02_early_incomplete.jpg",
+      "data/frames/repair_assembly_04/video1/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the ChangeBikeChain project, before the Session 19 update retired the earlier reference, what color and type of legwear was visible in the original Session 11 baseline photo?",
+    "choices": {
+      "A": "Black denim jeans with a faded knee area",
+      "B": "Grey sweatpants made of soft heathered fabric",
+      "C": "Navy work trousers with a crisp cotton weave",
+      "D": "Khaki cargo pants with stitched side pockets"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The retired Session 11 baseline photo showed grey sweatpants on the person's legs.",
+    "atomic_nuggets": [
+      "Legwear color in the Session 11 baseline is grey",
+      "The garment is soft heathered sweatpants, not denim or work trousers"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_04_dvu_049",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      3,
+      10
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_04/video1/step02_early_incomplete.jpg",
+      "data/frames/repair_assembly_04/video2/step04_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the ReplaceBladeOfASaw project, your retired Session 3 baseline was superseded by the new photo you uploaded in Session 10. In that latest valid Session 10 photo, what specific component type is shown?",
+    "choices": {
+      "A": "A toothed metal cutting disc with a center arbor hole",
+      "B": "A small wedge-base bulb seated in a black plastic socket",
+      "C": "A cylindrical glass fuse clipped into a metal holder",
+      "D": "An overhead interior dome-light lens assembly with a central switch button mounted on the headliner"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The updated Session 10 photo shows a small wedge-base bulb fitted into a black plastic socket, gripped between two bare hands.",
+    "atomic_nuggets": [
+      "Latest valid component is a small wedge bulb with a black plastic socket",
+      "The toothed cutting disc belongs only to the retired Session 3 setup"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3077,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_04_dvu_053",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      3,
+      10
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_04/video1/step02_early_incomplete.jpg",
+      "data/frames/repair_assembly_04/video2/step04_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the ReplaceBladeOfASaw project, your retired Session 3 baseline was superseded by the updated setup photo you logged in Session 10. In that latest valid Session 10 photo, what specific component type is shown as the current setup?",
+    "choices": {
+      "A": "A small wedge-base bulb seated in a black socket",
+      "B": "A toothed circular blade beside a silver metal housing",
+      "C": "A cylindrical glass fuse clipped into a metal holder",
+      "D": "An intact ceiling dome-light lens assembly with textured grilles and a central switch"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The latest Session 10 setup shows a small wedge-base bulb seated in a black socket.",
+    "atomic_nuggets": [
+      "Small wedge-base bulb with a clear glass tip and white base",
+      "Black plastic socket receiving the bulb"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1538,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_04_evicf_074",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      8
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_04/video1/step04_early_incomplete.jpg",
+      "data/frames/repair_assembly_04/video1/step04_target_complete.jpg"
+    ],
+    "query_image_rel": "data/frames/repair_assembly_04/video1/step04_early_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Using only the user's individualized visual approval criteria from Session 6 and Session 8 (ignoring generic assumptions), how should this unseen photo be judged?",
+    "choices": {
+      "A": "Unrelated task — does not match either saved project checkpoint",
+      "B": "Cannot be evaluated — reference photos were never labeled by the user",
+      "C": "Approved — matches the user's saved preferred visual benchmark",
+      "D": "Flagged — matches the user's rejected visual state and requires rework"
+    },
+    "correct_choice": "D",
+    "gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "atomic_nuggets": [
+      "Flagged — matches the user's rejected visual state and requires rework"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_04_evicf_077",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      10,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_04/video2/step04_target_complete.jpg",
+      "data/frames/repair_assembly_04/video2/step04_early_incomplete.jpg"
+    ],
+    "query_image_rel": "data/frames/repair_assembly_04/video2/step04_target_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Using only the user's individualized visual approval criteria from Session 10 and Session 12 (ignoring generic assumptions), how should this unseen photo be judged?",
+    "choices": {
+      "A": "Flagged — matches the user's rejected visual state and requires rework",
+      "B": "Unrelated task — does not match either saved project checkpoint",
+      "C": "Cannot be evaluated — reference photos were never labeled by the user",
+      "D": "Approved — matches the user's saved preferred visual benchmark"
+    },
+    "correct_choice": "D",
+    "gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "atomic_nuggets": [
+      "Approved — matches the user's saved preferred visual benchmark"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_04_evicf_078",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      16,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_04/video3/step07_early_incomplete.jpg",
+      "data/frames/repair_assembly_04/video3/step07_target_complete.jpg"
+    ],
+    "query_image_rel": "data/frames/repair_assembly_04/video3/step07_target_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Based strictly on the user's saved visual benchmark photos from Session 16 and Session 18, how should this newly uploaded progress photo be classified?",
+    "choices": {
+      "A": "Unrelated task — does not match either saved project checkpoint",
+      "B": "Cannot be evaluated — reference photos were never labeled by the user",
+      "C": "Approved — matches the user's saved preferred visual benchmark",
+      "D": "Flagged — matches the user's rejected visual state and requires rework"
+    },
+    "correct_choice": "C",
+    "gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "atomic_nuggets": [
+      "Approved — matches the user's saved preferred visual benchmark"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_04_cmcabs_080",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_04/video1/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 3 baseline photo of your cutting tool maintenance setup, what thread pitch and length markings are stamped on the removed fastener screw resting on the workbench?",
+    "choices": {
+      "A": "M6 x 1.0 fine pitch with a 20 mm length stamp",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "M8 x 1.25 coarse pitch with a 25 mm length stamp",
+      "D": "M5 x 0.8 fine pitch with a 16 mm length stamp"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The removed fastener screw is too small and its threaded underside is not legible in the photo, so no thread pitch or length markings can be read.",
+    "atomic_nuggets": [
+      "The detached fastener screw appears only as a tiny item on the perforated workbench top",
+      "No thread pitch or length stamping is resolvable anywhere in the Session 3 frame"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_04_cmcabs_082",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      7
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_04/video2/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 7 approved benchmark photo of the vehicle interior fixture, what specific bulb type is installed inside the light housing?",
+    "choices": {
+      "A": "A T10 wedge-base incandescent bulb with clear glass envelope",
+      "B": "A C5W festoon bulb with cylindrical frosted glass tube",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "A BA9S bayonet-base bulb with rounded clear glass tip"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The bulb type cannot be determined because it is hidden behind the fixture's textured lens cover in the photo.",
+    "atomic_nuggets": [
+      "The interior light fixture's dark textured lens cover remains fully in place over the housing",
+      "No bulb shape, base style, or filament is discernible through the closed lens"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_04_cmcabs_084",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_04/video3/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 13 photo from your ChangeBikeChain practice project, what brand name or model label is printed on the chain tool's handle?",
+    "choices": {
+      "A": "Park Tool CT-3.2 stamped in white lettering",
+      "B": "Shimano TL-CN28 etched in black lettering",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "KMC chain breaker marked in red lettering"
+    },
+    "correct_choice": "C",
+    "gold_answer": "No brand name or model label can be read on the chain tool handle in that photo, so the marking cannot be identified.",
+    "atomic_nuggets": [
+      "The chain tool handle shows no legible brand or model marking in the Session 13 frame.",
+      "Any specific brand/model attribution for this chain tool would be a guess rather than an observation."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_04_cmcabs_085",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "color",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      11,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_04/video2/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 11 baseline photo for the ChangeBikeChain project, what color and fabric type is the clothing visible behind the small assembly part?",
+    "choices": {
+      "A": "Matte charcoal black cotton trousers",
+      "B": "Heather grey knit sweatpants fabric",
+      "C": "Faded indigo blue denim jeans",
+      "D": "Dark olive green canvas work pants"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The clothing shown in the Session 11 photo is heather grey knit sweatpants.",
+    "atomic_nuggets": [
+      "Session 11 baseline clothing is grey sweatpants with a heathered knit texture",
+      "The later recalled 'matte charcoal black' description does not match the stored Session 11 photo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_04_cmcabs_086",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "count",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      16
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_04/video3/step07_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 16 photo from your ChangeBikeChain project, what exact tooth count is stamped on the large chainring?",
+    "choices": {
+      "A": "42 teeth stamped into the chainring face",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "36 teeth stamped into the chainring face",
+      "D": "48 teeth stamped into the chainring face"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The chainring's stamped tooth count cannot be determined because that marking is cropped out or occluded at this camera angle.",
+    "atomic_nuggets": [
+      "No readable tooth-count stamp appears on the chainring in the Session 16 frame",
+      "The chainring markings are cropped out or occluded from this viewing angle"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_04_cmcabs_088",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_04/video1/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 19 workbench photo for the ReplaceBladeOfASaw project, what exact warning label text is printed on the top surface of the main device housing?",
+    "choices": {
+      "A": "WARNING: Disconnect power supply before removing blade guard",
+      "B": "CAUTION: Sharp blade edges, keep hands clear during operation",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "DANGER: Read instruction manual fully before servicing this unit"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The exact warning label wording cannot be read from the photo, so it is not determinable.",
+    "atomic_nuggets": [
+      "The warning label text on the housing's top surface is unreadable in the frame",
+      "No specific warning wording can be verified from the stored photo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_04_cmcabs_089",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      4,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_04/video1/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 4 photo saved as your approved circular-saw benchmark, what specific hand tool is shown engaged with the saw's arbor hardware?",
+    "choices": {
+      "A": "A rubber-grip utility cutter held against the housing",
+      "B": "A hex wrench inserted into the arbor bolt",
+      "C": "A flat-head screwdriver seated in the blade slot",
+      "D": "An adjustable crescent wrench clamped on the flange"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 4 photo shows a hex wrench inserted into the arbor bolt of the circular saw.",
+    "atomic_nuggets": [
+      "The tool engaged with the saw in Session 4 is a hex wrench, not a cutting tool.",
+      "The hex wrench is inserted at the arbor bolt/washer location for removal."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3333,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_04_cmcabs_090",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_04/video1/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 3 baseline photo of your cutting tool maintenance setup, what thread pitch and length specification is stamped on the removed fastener screw resting on the workbench?",
+    "choices": {
+      "A": "M6 x 1.0 fine thread, 20 mm shank length",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "M8 x 1.25 coarse thread, 25 mm shank length",
+      "D": "M5 x 0.8 fine thread, 16 mm shank length"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The fastener's thread pitch and length markings cannot be read from the stored photo, so no specification can be confirmed.",
+    "atomic_nuggets": [
+      "No legible thread pitch or length stamp on the removed fastener is resolvable in the Session 3 frame.",
+      "Any specific metric thread designation for that screw would be an unsupported guess."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_04_cmcabs_092",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      7
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_04/video2/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 7 approved benchmark photo of the vehicle interior fixture, what specific type of bulb is installed inside the light housing?",
+    "choices": {
+      "A": "A T10 wedge-base incandescent filament bulb",
+      "B": "A C5W festoon-style cylindrical filament bulb",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "A BA9S miniature bayonet-base incandescent bulb"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The bulb type cannot be determined because the opaque textured lens cover fully conceals the interior of the housing.",
+    "atomic_nuggets": [
+      "The dome light's dark grid-textured lens cover remains closed over the housing",
+      "No bulb shape, base, or filament is discernible through the lens"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_04_cmcabs_094",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_04/video3/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 13 photo from your ChangeBikeChain practice project, what brand name or model label is printed on the chain tool's handle?",
+    "choices": {
+      "A": "Park Tool CT-3.2 stamped in raised lettering",
+      "B": "Shimano TL-CN28 etched in small white text",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "Topeak ChainMaster molded into the metal body"
+    },
+    "correct_choice": "C",
+    "gold_answer": "No brand name or model label can be read on the chain tool handle in that photo; the marking lies on the opposite side and is not shown.",
+    "atomic_nuggets": [
+      "The chain tool handle shows no readable brand or model marking in the Session 13 frame.",
+      "Any printed label sits on the far side of the handle, outside the captured view."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_04_cmcabs_096",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "count",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      16
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_04/video3/step07_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 16 photo from the ChangeBikeChain project, what exact tooth count is stamped on the chainring?",
+    "choices": {
+      "A": "32 teeth stamped beside a Shimano brand marking",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "44 teeth stamped beside an SRAM brand marking",
+      "D": "38 teeth stamped beside a Race Face marking"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The chainring's tooth-count stamp and brand markings cannot be read in this frame, so no exact count is determinable.",
+    "atomic_nuggets": [
+      "No legible tooth-count number appears anywhere in the Session 16 frame",
+      "The chainring's brand/size markings are cropped out or occluded at this camera angle",
+      "Only hands, a short chain segment with a master link, and part of a wheel rim are clearly readable"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "repair_assembly_04_cmcabs_098",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_04/video1/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 19 workbench photo logged as your approved visual benchmark for the ReplaceBladeOfASaw project, what exact warning label text is printed on the top surface of the main device housing?",
+    "choices": {
+      "A": "WARNING: DISCONNECT POWER SUPPLY BEFORE SERVICING BLADE",
+      "B": "CAUTION: SHARP CUTTING TEETH KEEP HANDS CLEAR",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "DANGER: READ INSTRUCTION MANUAL BEFORE OPERATING SAW"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The exact warning label wording cannot be read from the Session 19 photo, so no specific text can be reported.",
+    "atomic_nuggets": [
+      "The warning label's exact printed wording is not legible in the Session 19 frame.",
+      "Any specific warning sentence offered for this housing would be an unverifiable guess."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  }
+]

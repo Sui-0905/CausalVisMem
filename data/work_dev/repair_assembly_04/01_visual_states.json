@@ -1,0 +1,2228 @@
+[
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video1/step01_early_incomplete.jpg",
+    "video_slot": "video1",
+    "step_idx": 1,
+    "step_label": "turn off the balde screw",
+    "progress_stage": "early_incomplete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The saw, workbench, and tool being used are clearly visible.",
+    "public_context": "Preparing to perform maintenance on a handheld power tool.",
+    "minimal_caption": "A person handles a power tool on a workbench with a loose blade nearby.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "repair_assembly_04_video1_s1_ear_f1",
+        "category": "tool_object",
+        "attribute": "wrench_type",
+        "value": "hex wrench tool inserted",
+        "forbidden_terms": [
+          "hex",
+          "wrench"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step01_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video1_s1_ear_f2",
+        "category": "spatial",
+        "attribute": "detached_blade_placement",
+        "value": "circular blade resting on table to the right",
+        "forbidden_terms": [
+          "blade",
+          "table",
+          "right"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step01_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video1_s1_ear_f3",
+        "category": "physical_state",
+        "attribute": "fastener_status",
+        "value": "arbor bolt currently being loosened",
+        "forbidden_terms": [
+          "bolt",
+          "loosened"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step01_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video1_s1_ear_f4",
+        "category": "color",
+        "attribute": "table_surface_color",
+        "value": "light brown perforated workbench surface",
+        "forbidden_terms": [
+          "brown",
+          "perforated"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step01_early_incomplete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact thread count and thread pitch of the removed arbor screw are cropped out of frame or obscured."
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video1/step01_mid_progress.jpg",
+    "video_slot": "video1",
+    "step_idx": 1,
+    "step_label": "turn off the balde screw",
+    "progress_stage": "mid_progress",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The saw, workbench, and hands handling the tool are clearly visible.",
+    "public_context": "A person is working on a mechanical device at a workbench.",
+    "minimal_caption": "A person handles a tool component on a perforated work table.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "repair_assembly_04_video1_s1_mid_f1",
+        "category": "tool_object",
+        "attribute": "spare_saw_blade_position",
+        "value": "resting on the table to the right",
+        "forbidden_terms": [
+          "spare",
+          "table",
+          "right"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step01_mid_progress.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video1_s1_mid_f2",
+        "category": "spatial",
+        "attribute": "saw_orientation",
+        "value": "upside down on the workbench",
+        "forbidden_terms": [
+          "upside down",
+          "workbench"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step01_mid_progress.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video1_s1_mid_f3",
+        "category": "physical_state",
+        "attribute": "maintenance_action",
+        "value": "loosening fastener with tool",
+        "forbidden_terms": [
+          "loosening",
+          "fastener",
+          "tool"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step01_mid_progress.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video1_s1_mid_f4",
+        "category": "color",
+        "attribute": "table_surface_color",
+        "value": "light tan or beige wood",
+        "forbidden_terms": [
+          "tan",
+          "beige",
+          "wood"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step01_mid_progress.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact threading pattern on the underside of the removed bolt."
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video1/step01_target_complete.jpg",
+    "video_slot": "video1",
+    "step_idx": 1,
+    "step_label": "turn off the balde screw",
+    "progress_stage": "target_complete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The workspace, tool, and disassembled components are clearly visible on the workbench.",
+    "public_context": "A person is handling equipment and fasteners on a workbench.",
+    "minimal_caption": "A person holding a tool next to a disassembled piece of equipment on a workbench.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "repair_assembly_04_video1_s1_tar_f1",
+        "category": "tool_object",
+        "attribute": "tool_type",
+        "value": "hex wrench in hand",
+        "forbidden_terms": [
+          "hex",
+          "wrench"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step01_target_complete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video1_s1_tar_f2",
+        "category": "count",
+        "attribute": "loose_components",
+        "value": "one bolt and one circular blade on the table",
+        "forbidden_terms": [
+          "bolt",
+          "blade"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step01_target_complete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video1_s1_tar_f3",
+        "category": "spatial",
+        "attribute": "blade_position",
+        "value": "resting flat on the right side of the workbench",
+        "forbidden_terms": [
+          "right",
+          "workbench"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step01_target_complete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video1_s1_tar_f4",
+        "category": "physical_state",
+        "attribute": "fastener_status",
+        "value": "arbor bolt has been removed and placed on the table",
+        "forbidden_terms": [
+          "removed",
+          "bolt"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step01_target_complete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact thread count and pitch on the removed arbor bolt are occluded from this distance."
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video1/step02_early_incomplete.jpg",
+    "video_slot": "video1",
+    "step_idx": 2,
+    "step_label": "take out the blade",
+    "progress_stage": "early_incomplete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The saw, workbench, and loose components are clearly visible and well-lit.",
+    "public_context": "Handling equipment on a workbench with parts arranged nearby.",
+    "minimal_caption": "A person handles a power tool on a perforated work table next to disassembled parts.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "repair_assembly_04_video1_s2_ear_f1",
+        "category": "tool_object",
+        "attribute": "main_equipment",
+        "value": "circular saw housing",
+        "forbidden_terms": [
+          "circular",
+          "saw"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step02_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video1_s2_ear_f2",
+        "category": "spatial",
+        "attribute": "table_arrangement",
+        "value": "loose blade and fastener on table surface",
+        "forbidden_terms": [
+          "table",
+          "surface"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step02_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video1_s2_ear_f3",
+        "category": "physical_state",
+        "attribute": "component_status",
+        "value": "blade partially removed from housing",
+        "forbidden_terms": [
+          "blade",
+          "removed"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step02_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video1_s2_ear_f4",
+        "category": "count",
+        "attribute": "loose_blades_count",
+        "value": "one separate blade on table",
+        "forbidden_terms": [
+          "one",
+          "blade"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step02_early_incomplete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact thread pitch and length markings on the underside of the removed fastener screw."
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video1/step02_mid_progress.jpg",
+    "video_slot": "video1",
+    "step_idx": 2,
+    "step_label": "take out the blade",
+    "progress_stage": "mid_progress",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The workbench and tool parts are clearly visible under bright lighting.",
+    "public_context": "Handling equipment parts on a workbench.",
+    "minimal_caption": "A person handles tool components on a workbench surface.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "repair_assembly_04_video1_s2_mid_f1",
+        "category": "count",
+        "attribute": "blade_count",
+        "value": "two circular blades resting on the table",
+        "forbidden_terms": [
+          "two",
+          "blades"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step02_mid_progress.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video1_s2_mid_f2",
+        "category": "tool_object",
+        "attribute": "accessory_item",
+        "value": "hex wrench and washer near the center",
+        "forbidden_terms": [
+          "wrench",
+          "washer"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step02_mid_progress.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video1_s2_mid_f3",
+        "category": "spatial",
+        "attribute": "hand_placement",
+        "value": "right hand touching the blade on the table",
+        "forbidden_terms": [
+          "right hand",
+          "touching"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step02_mid_progress.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video1_s2_mid_f4",
+        "category": "physical_state",
+        "attribute": "equipment_disassembly",
+        "value": "circular saw components separated on surface",
+        "forbidden_terms": [
+          "disassembly",
+          "separated"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step02_mid_progress.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact warning label text printed on the top surface of the main device housing."
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video1/step02_target_complete.jpg",
+    "video_slot": "video1",
+    "step_idx": 2,
+    "step_label": "take out the blade",
+    "progress_stage": "target_complete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The saw, removed blades, and workbench are clearly visible and well-lit.",
+    "public_context": "Handling a tool and mechanical parts on a workbench.",
+    "minimal_caption": "A person handles a tool and parts on a workbench.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "repair_assembly_04_video1_s2_tar_f1",
+        "category": "count",
+        "attribute": "circular_blade_count",
+        "value": "two circular blades on table",
+        "forbidden_terms": [
+          "two",
+          "blades"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step02_target_complete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video1_s2_tar_f2",
+        "category": "spatial",
+        "attribute": "blade_position",
+        "value": "one blade near front and one near right",
+        "forbidden_terms": [
+          "front",
+          "right"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step02_target_complete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video1_s2_tar_f3",
+        "category": "tool_object",
+        "attribute": "hex_wrench_presence",
+        "value": "hex wrench lying on table surface",
+        "forbidden_terms": [
+          "hex",
+          "wrench"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step02_target_complete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video1_s2_tar_f4",
+        "category": "physical_state",
+        "attribute": "blade_removal_status",
+        "value": "blade successfully detached from saw",
+        "forbidden_terms": [
+          "detached",
+          "removed"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step02_target_complete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact manufacturer text and model specifications printed on the reverse side of the saw body."
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video1/step03_early_incomplete.jpg",
+    "video_slot": "video1",
+    "step_idx": 3,
+    "step_label": "install the new blade",
+    "progress_stage": "early_incomplete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The workbench, saw, and replacement blade are clearly visible in the center of the frame.",
+    "public_context": "A person handles a tool component on a work surface during maintenance.",
+    "minimal_caption": "A person holds a saw blade above a workbench.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "repair_assembly_04_video1_s3_ear_f1",
+        "category": "tool_object",
+        "attribute": "saw_type",
+        "value": "circular saw housing",
+        "forbidden_terms": [
+          "circular",
+          "saw"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step03_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video1_s3_ear_f2",
+        "category": "spatial",
+        "attribute": "blade_position",
+        "value": "replacement blade resting flat on table",
+        "forbidden_terms": [
+          "replacement",
+          "flat"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step03_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video1_s3_ear_f3",
+        "category": "count",
+        "attribute": "small_parts_count",
+        "value": "three small hardware pieces on table",
+        "forbidden_terms": [
+          "hardware",
+          "pieces"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step03_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video1_s3_ear_f4",
+        "category": "physical_state",
+        "attribute": "installation_stage",
+        "value": "blade being fitted into housing slot",
+        "forbidden_terms": [
+          "fitted",
+          "slot"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step03_early_incomplete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact tooth count and stamped text on the back side of the saw blade."
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video1/step03_mid_progress.jpg",
+    "video_slot": "video1",
+    "step_idx": 3,
+    "step_label": "install the new blade",
+    "progress_stage": "mid_progress",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The workbench and equipment parts are clearly illuminated and centered in the frame.",
+    "public_context": "A person is working on mechanical equipment at a workbench.",
+    "minimal_caption": "A person handles parts on a perforated workbench.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "repair_assembly_04_video1_s3_mid_f1",
+        "category": "tool_object",
+        "attribute": "saw_type",
+        "value": "circular saw housing",
+        "forbidden_terms": [
+          "circular",
+          "saw"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step03_mid_progress.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video1_s3_mid_f2",
+        "category": "action_stage",
+        "attribute": "installation_progress",
+        "value": "handling parts near saw housing",
+        "forbidden_terms": [
+          "handling",
+          "parts"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step03_mid_progress.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video1_s3_mid_f3",
+        "category": "spatial",
+        "attribute": "table_items_layout",
+        "value": "loose components resting on workbench surface",
+        "forbidden_terms": [
+          "workbench",
+          "surface"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step03_mid_progress.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video1_s3_mid_f4",
+        "category": "color",
+        "attribute": "workbench_surface",
+        "value": "tan perforated table top",
+        "forbidden_terms": [
+          "tan",
+          "perforated"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step03_mid_progress.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact thread pitch and length markings on the underside of the fastening bolt lying on the table."
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video1/step03_target_complete.jpg",
+    "video_slot": "video1",
+    "step_idx": 3,
+    "step_label": "install the new blade",
+    "progress_stage": "target_complete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The workspace, tool, and removed parts are clearly visible on the workbench.",
+    "public_context": "A person is handling parts and equipment on a workbench.",
+    "minimal_caption": "A person works on a tool while parts rest on a workbench.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "repair_assembly_04_video1_s3_tar_f1",
+        "category": "tool_object",
+        "attribute": "removed_blade_shape",
+        "value": "round circular saw blade",
+        "forbidden_terms": [
+          "circular blade",
+          "saw blade"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step03_target_complete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video1_s3_tar_f2",
+        "category": "spatial",
+        "attribute": "parts_positioning",
+        "value": "hex wrench and bolt near blade",
+        "forbidden_terms": [
+          "hex wrench",
+          "bolt"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step03_target_complete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video1_s3_tar_f3",
+        "category": "action_stage",
+        "attribute": "equipment_handling",
+        "value": "hands touching top of device",
+        "forbidden_terms": [
+          "hands",
+          "device"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step03_target_complete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video1_s3_tar_f4",
+        "category": "color",
+        "attribute": "workbench_surface_tone",
+        "value": "light brown wooden table",
+        "forbidden_terms": [
+          "brown",
+          "wooden"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step03_target_complete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact teeth pattern and branding on the underside of the circular blade lying flat on the table."
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video1/step04_early_incomplete.jpg",
+    "video_slot": "video1",
+    "step_idx": 4,
+    "step_label": "tighten the blade screw",
+    "progress_stage": "early_incomplete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The workspace and tool assembly are clearly visible on the workbench.",
+    "public_context": "Performing maintenance or assembly on a mechanical device on a workbench.",
+    "minimal_caption": "A person works on a tool assembly on a workbench with a blade nearby.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "repair_assembly_04_video1_s4_ear_f1",
+        "category": "tool_object",
+        "attribute": "blade_position",
+        "value": "flat on the workbench surface",
+        "forbidden_terms": [
+          "blade",
+          "workbench"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step04_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video1_s4_ear_f2",
+        "category": "spatial",
+        "attribute": "wrench_location",
+        "value": "lying on table near blade",
+        "forbidden_terms": [
+          "wrench",
+          "table"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step04_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video1_s4_ear_f3",
+        "category": "action_stage",
+        "attribute": "hands_activity",
+        "value": "manipulating components on saw body",
+        "forbidden_terms": [
+          "saw",
+          "components"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step04_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video1_s4_ear_f4",
+        "category": "count",
+        "attribute": "visible_blades",
+        "value": "one circular blade present",
+        "forbidden_terms": [
+          "blade",
+          "circular"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step04_early_incomplete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact printed text and warning labels on the far side of the saw housing are occluded."
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video1/step04_mid_progress.jpg",
+    "video_slot": "video1",
+    "step_idx": 4,
+    "step_label": "tighten the blade screw",
+    "progress_stage": "mid_progress",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The workspace, tool, and hands performing the adjustment are clearly visible on a workbench.",
+    "public_context": "A person is adjusting a piece of equipment on a workbench.",
+    "minimal_caption": "A person uses a tool to work on a piece of machinery on a workbench.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "repair_assembly_04_video1_s4_mid_f1",
+        "category": "action_stage",
+        "attribute": "fastener_adjustment",
+        "value": "hands turning fastener with key",
+        "forbidden_terms": [
+          "tighten",
+          "screw",
+          "allen"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step04_mid_progress.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video1_s4_mid_f2",
+        "category": "tool_object",
+        "attribute": "equipment_placement",
+        "value": "machinery resting on workbench surface",
+        "forbidden_terms": [
+          "saw",
+          "table"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step04_mid_progress.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video1_s4_mid_f3",
+        "category": "spatial",
+        "attribute": "blade_position",
+        "value": "circular blade lying on bench below",
+        "forbidden_terms": [
+          "saw",
+          "blade"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step04_mid_progress.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video1_s4_mid_f4",
+        "category": "count",
+        "attribute": "visible_hands",
+        "value": "two hands holding tool",
+        "forbidden_terms": [
+          "hands",
+          "two"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step04_mid_progress.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact thread count and pitch of the fastener being turned."
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video1/step04_target_complete.jpg",
+    "video_slot": "video1",
+    "step_idx": 4,
+    "step_label": "tighten the blade screw",
+    "progress_stage": "target_complete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The workspace, tool, and components are clearly visible on the table in front of the person.",
+    "public_context": "A person handles a tool and a circular accessory on a workbench.",
+    "minimal_caption": "A person works with a tool on a workshop table.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "repair_assembly_04_video1_s4_tar_f1",
+        "category": "tool_object",
+        "attribute": "tool_type",
+        "value": "handheld circular track saw",
+        "forbidden_terms": [
+          "track saw",
+          "circular saw"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step04_target_complete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video1_s4_tar_f2",
+        "category": "spatial",
+        "attribute": "accessory_position",
+        "value": "circular blade resting flat on the table",
+        "forbidden_terms": [
+          "blade",
+          "circular"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step04_target_complete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video1_s4_tar_f3",
+        "category": "action_stage",
+        "attribute": "fastening_stage",
+        "value": "screw secured and tool being adjusted",
+        "forbidden_terms": [
+          "secured",
+          "tighten"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step04_target_complete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video1_s4_tar_f4",
+        "category": "color",
+        "attribute": "surface_color",
+        "value": "light beige perforated workbench top",
+        "forbidden_terms": [
+          "beige",
+          "perforated"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video1/step04_target_complete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact manufacturer text and specification labels on the back side of the saw body."
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video2/step01_early_incomplete.jpg",
+    "video_slot": "video2",
+    "step_idx": 1,
+    "step_label": "remove the light shell/housing/support",
+    "progress_stage": "early_incomplete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The vehicle's interior ceiling light housing is clearly visible and centered in the frame.",
+    "public_context": "Working on a vehicle interior light component.",
+    "minimal_caption": "A photo of a vehicle interior dome light.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "repair_assembly_04_video2_s1_ear_f1",
+        "category": "action_stage",
+        "attribute": "housing_removal_stage",
+        "value": "housing is still attached to the ceiling",
+        "forbidden_terms": [
+          "attached",
+          "housing"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step01_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video2_s1_ear_f2",
+        "category": "tool_object",
+        "attribute": "component_type",
+        "value": "car interior dome light assembly",
+        "forbidden_terms": [
+          "dome",
+          "light"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step01_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video2_s1_ear_f3",
+        "category": "spatial",
+        "attribute": "switch_position",
+        "value": "rectangular switch located in the middle",
+        "forbidden_terms": [
+          "switch",
+          "middle"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step01_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video2_s1_ear_f4",
+        "category": "color",
+        "attribute": "housing_color",
+        "value": "dark grey plastic surround",
+        "forbidden_terms": [
+          "grey",
+          "plastic"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step01_early_incomplete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The type of bulb installed inside the enclosed light housing fixture."
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video2/step01_mid_progress.jpg",
+    "video_slot": "video2",
+    "step_idx": 1,
+    "step_label": "remove the light shell/housing/support",
+    "progress_stage": "mid_progress",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The interior ceiling fixture and fingers interacting with it are clearly visible.",
+    "public_context": "Working on a vehicle interior fixture component.",
+    "minimal_caption": "A hand interacts with a ceiling-mounted assembly.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "repair_assembly_04_video2_s1_mid_f1",
+        "category": "tool_object",
+        "attribute": "component_type",
+        "value": "overhead vehicle light housing",
+        "forbidden_terms": [
+          "light housing",
+          "ceiling fixture"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step01_mid_progress.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video2_s1_mid_f2",
+        "category": "action_stage",
+        "attribute": "interaction_state",
+        "value": "fingers prying open housing edge",
+        "forbidden_terms": [
+          "prying",
+          "fingers"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step01_mid_progress.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video2_s1_mid_f3",
+        "category": "spatial",
+        "attribute": "hand_position",
+        "value": "left side of the assembly",
+        "forbidden_terms": [
+          "left",
+          "side"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step01_mid_progress.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video2_s1_mid_f4",
+        "category": "physical_state",
+        "attribute": "assembly_status",
+        "value": "partially unclipped from headliner",
+        "forbidden_terms": [
+          "unclipped",
+          "partially"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step01_mid_progress.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact type of bulb and wiring connectors hidden inside the ceiling cavity."
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video2/step01_target_complete.jpg",
+    "video_slot": "video2",
+    "step_idx": 1,
+    "step_label": "remove the light shell/housing/support",
+    "progress_stage": "target_complete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The interior overhead console and surrounding car components are clearly visible.",
+    "public_context": "working on a vehicle interior component",
+    "minimal_caption": "A person handles an overhead car console component near the rearview mirror.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "repair_assembly_04_video2_s1_tar_f1",
+        "category": "action_stage",
+        "attribute": "housing_detachment",
+        "value": "overhead housing panel is detached",
+        "forbidden_terms": [
+          "detached",
+          "housing"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step01_target_complete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video2_s1_tar_f2",
+        "category": "tool_object",
+        "attribute": "rearview_mirror",
+        "value": "rearview mirror is positioned below the console",
+        "forbidden_terms": [
+          "rearview",
+          "mirror"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step01_target_complete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video2_s1_tar_f3",
+        "category": "spatial",
+        "attribute": "hand_position",
+        "value": "hand is gripping the side of the housing",
+        "forbidden_terms": [
+          "gripping",
+          "hand"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step01_target_complete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact wiring harness and plug connections hidden behind the detached housing"
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video2/step02_early_incomplete.jpg",
+    "video_slot": "video2",
+    "step_idx": 2,
+    "step_label": "take out the old bulb",
+    "progress_stage": "early_incomplete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The interior housing assembly and the person's hands are clearly visible in the foreground.",
+    "public_context": "handling a small automotive assembly part",
+    "minimal_caption": "A person holds a plastic housing component near their lap.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "repair_assembly_04_video2_s2_ear_f1",
+        "category": "action_stage",
+        "attribute": "component_handling",
+        "value": "holding plastic housing component",
+        "forbidden_terms": [
+          "holding",
+          "housing"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step02_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video2_s2_ear_f2",
+        "category": "color",
+        "attribute": "clothing_color",
+        "value": "grey sweatpants",
+        "forbidden_terms": [
+          "grey",
+          "sweatpants"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step02_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video2_s2_ear_f3",
+        "category": "tool_object",
+        "attribute": "internal_contacts",
+        "value": "exposed metallic circuit traces",
+        "forbidden_terms": [
+          "metallic",
+          "circuit",
+          "traces"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step02_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video2_s2_ear_f4",
+        "category": "spatial",
+        "attribute": "housing_orientation",
+        "value": "upside down on lap",
+        "forbidden_terms": [
+          "upside down",
+          "lap"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step02_early_incomplete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "the exact type and model number stamped on the other side of the plastic housing base"
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video2/step02_mid_progress.jpg",
+    "video_slot": "video2",
+    "step_idx": 2,
+    "step_label": "take out the old bulb",
+    "progress_stage": "mid_progress",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The hand holding the component and the housing assembly are clearly visible in focus.",
+    "public_context": "Handling a vehicle interior light component.",
+    "minimal_caption": "A person holds a small light bulb above its housing.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "repair_assembly_04_video2_s2_mid_f1",
+        "category": "tool_object",
+        "attribute": "component_type",
+        "value": "small LED bulb held in hand",
+        "forbidden_terms": [
+          "led",
+          "bulb"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step02_mid_progress.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video2_s2_mid_f2",
+        "category": "spatial",
+        "attribute": "bulb_position",
+        "value": "hovering above the light housing",
+        "forbidden_terms": [
+          "housing",
+          "hovering"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step02_mid_progress.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video2_s2_mid_f3",
+        "category": "action_stage",
+        "attribute": "handling_state",
+        "value": "holding the component between fingers",
+        "forbidden_terms": [
+          "holding",
+          "fingers"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step02_mid_progress.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video2_s2_mid_f4",
+        "category": "color",
+        "attribute": "base_colors",
+        "value": "black plastic and white ceramic elements",
+        "forbidden_terms": [
+          "black",
+          "white"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step02_mid_progress.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact model markings or voltage specifications printed on the underside of the bulb base."
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video2/step02_target_complete.jpg",
+    "video_slot": "video2",
+    "step_idx": 2,
+    "step_label": "take out the old bulb",
+    "progress_stage": "target_complete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The hand holding the removed component and the housing interior are clearly visible.",
+    "public_context": "Handling a component during a repair activity.",
+    "minimal_caption": "A person holds a small part removed from a housing assembly.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "repair_assembly_04_video2_s2_tar_f1",
+        "category": "tool_object",
+        "attribute": "component_held",
+        "value": "small LED component held in fingers",
+        "forbidden_terms": [
+          "led",
+          "component"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step02_target_complete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video2_s2_tar_f2",
+        "category": "action_stage",
+        "attribute": "removal_status",
+        "value": "component fully removed from housing",
+        "forbidden_terms": [
+          "removed",
+          "extracted"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step02_target_complete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video2_s2_tar_f3",
+        "category": "spatial",
+        "attribute": "housing_orientation",
+        "value": "fixture housing resting on lap",
+        "forbidden_terms": [
+          "lap",
+          "housing"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step02_target_complete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video2_s2_tar_f4",
+        "category": "color",
+        "attribute": "circuit_traces",
+        "value": "brown metallic traces visible inside housing",
+        "forbidden_terms": [
+          "brown",
+          "metallic"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step02_target_complete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact model number printed on the reverse side of the light fixture housing."
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video2/step03_early_incomplete.jpg",
+    "video_slot": "video2",
+    "step_idx": 3,
+    "step_label": "install the new bulb",
+    "progress_stage": "early_incomplete",
+    "visual_clarity_ok": false,
+    "clarity_reason": "The workspace is almost entirely obscured by a close-up finger, making details uninformative and blurry.",
+    "public_context": "Performing a physical maintenance task close to a fixture.",
+    "minimal_caption": "A hand is working on a fixture.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "repair_assembly_04_video2_s3_ear_f1",
+        "category": "action_stage",
+        "attribute": "installation_progress",
+        "value": "early incomplete stage",
+        "forbidden_terms": [
+          "installation",
+          "incomplete"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step03_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video2_s3_ear_f2",
+        "category": "spatial",
+        "attribute": "hand_positioning",
+        "value": "finger heavily obscuring the view",
+        "forbidden_terms": [
+          "finger",
+          "obscuring"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step03_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video2_s3_ear_f3",
+        "category": "tool_object",
+        "attribute": "fixture_type",
+        "value": "automotive headlight assembly",
+        "forbidden_terms": [
+          "headlight",
+          "automotive"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step03_early_incomplete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact type and wattage markings on the bulb base are hidden by the fingers."
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video2/step03_mid_progress.jpg",
+    "video_slot": "video2",
+    "step_idx": 3,
+    "step_label": "install the new bulb",
+    "progress_stage": "mid_progress",
+    "visual_clarity_ok": false,
+    "clarity_reason": "The frame is severely out of focus and heavily obstructed by fingers, making the workspace unrecognizable.",
+    "public_context": "Performing a maintenance or replacement procedure",
+    "minimal_caption": "A blurry close-up shot showing fingers holding an object.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "repair_assembly_04_video2_s3_mid_f1",
+        "category": "tool_object",
+        "attribute": "object_type",
+        "value": "fingers holding bulb",
+        "forbidden_terms": [
+          "fingers",
+          "bulb"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step03_mid_progress.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video2_s3_mid_f2",
+        "category": "physical_state",
+        "attribute": "camera_focus",
+        "value": "extremely blurry and obstructed",
+        "forbidden_terms": [
+          "blurry",
+          "obstructed"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step03_mid_progress.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video2_s3_mid_f3",
+        "category": "action_stage",
+        "attribute": "progress_state",
+        "value": "mid installation process",
+        "forbidden_terms": [
+          "installation",
+          "process"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step03_mid_progress.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact markings and threading structure of the bulb being handled are completely blocked by fingers."
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video2/step03_target_complete.jpg",
+    "video_slot": "video2",
+    "step_idx": 3,
+    "step_label": "install the new bulb",
+    "progress_stage": "target_complete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The hands and the assembled components are clearly visible in the workspace.",
+    "public_context": "Handling small components during a repair task.",
+    "minimal_caption": "A person holds small parts in their hands.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "repair_assembly_04_video2_s3_tar_f1",
+        "category": "tool_object",
+        "attribute": "component_parts",
+        "value": "socket and bulb assembly",
+        "forbidden_terms": [
+          "socket",
+          "bulb"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step03_target_complete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video2_s3_tar_f2",
+        "category": "color",
+        "attribute": "part_colors",
+        "value": "black and white pieces",
+        "forbidden_terms": [
+          "black",
+          "white"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step03_target_complete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video2_s3_tar_f3",
+        "category": "action_stage",
+        "attribute": "installation_state",
+        "value": "fully inserted together",
+        "forbidden_terms": [
+          "inserted",
+          "together"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step03_target_complete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video2_s3_tar_f4",
+        "category": "spatial",
+        "attribute": "finger_position",
+        "value": "fingers holding both sides",
+        "forbidden_terms": [
+          "fingers",
+          "holding"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step03_target_complete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact wiring connection terminals inside the socket base are cropped out of frame."
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video2/step04_early_incomplete.jpg",
+    "video_slot": "video2",
+    "step_idx": 4,
+    "step_label": "install the new bulb",
+    "progress_stage": "early_incomplete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The hands, bulb, and socket are clearly visible in the center of the frame.",
+    "public_context": "Handling a lighting component during assembly.",
+    "minimal_caption": "A person holds a small lamp component and socket.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "repair_assembly_04_video2_s4_ear_f1",
+        "category": "action_stage",
+        "attribute": "installation_progress",
+        "value": "bulb aligned just before insertion into socket",
+        "forbidden_terms": [
+          "inserted",
+          "aligned"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step04_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video2_s4_ear_f2",
+        "category": "spatial",
+        "attribute": "component_orientation",
+        "value": "bulb held horizontally facing socket opening",
+        "forbidden_terms": [
+          "horizontally",
+          "facing"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step04_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video2_s4_ear_f3",
+        "category": "tool_object",
+        "attribute": "socket_type",
+        "value": "small dark plastic lamp socket",
+        "forbidden_terms": [
+          "socket",
+          "plastic"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step04_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video2_s4_ear_f4",
+        "category": "color",
+        "attribute": "socket_color",
+        "value": "dark black or dark grey socket",
+        "forbidden_terms": [
+          "black",
+          "grey"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step04_early_incomplete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The electrical wiring harness connected to the rear of the socket is cropped out of frame."
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video2/step04_mid_progress.jpg",
+    "video_slot": "video2",
+    "step_idx": 4,
+    "step_label": "install the new bulb",
+    "progress_stage": "mid_progress",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The hands and bulb assembly are clearly visible in the center of the frame.",
+    "public_context": "Handling a small electrical component with two hands.",
+    "minimal_caption": "Hands holding a bulb near a connector fixture.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "repair_assembly_04_video2_s4_mid_f1",
+        "category": "tool_object",
+        "attribute": "component_type",
+        "value": "small wedge base bulb",
+        "forbidden_terms": [
+          "bulb",
+          "wedge base"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step04_mid_progress.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video2_s4_mid_f2",
+        "category": "color",
+        "attribute": "housing_color",
+        "value": "white plastic holder",
+        "forbidden_terms": [
+          "white",
+          "plastic"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step04_mid_progress.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video2_s4_mid_f3",
+        "category": "spatial",
+        "attribute": "hand_position",
+        "value": "two hands holding parts",
+        "forbidden_terms": [
+          "two hands",
+          "holding"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step04_mid_progress.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video2_s4_mid_f4",
+        "category": "action_stage",
+        "attribute": "assembly_progress",
+        "value": "aligning bulb into socket",
+        "forbidden_terms": [
+          "aligning",
+          "socket"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step04_mid_progress.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact internal wiring connections and electrical contact points on the underside of the black socket base."
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video2/step04_target_complete.jpg",
+    "video_slot": "video2",
+    "step_idx": 4,
+    "step_label": "install the new bulb",
+    "progress_stage": "target_complete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The hands and the light component are clearly visible in the foreground workspace.",
+    "public_context": "Handling a vehicle lighting component during maintenance",
+    "minimal_caption": "A person holds a small automotive part between their fingers.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "repair_assembly_04_video2_s4_tar_f1",
+        "category": "tool_object",
+        "attribute": "component_type",
+        "value": "small wedge bulb and socket",
+        "forbidden_terms": [
+          "bulb",
+          "socket"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step04_target_complete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video2_s4_tar_f2",
+        "category": "spatial",
+        "attribute": "hand_position",
+        "value": "holding component from both sides",
+        "forbidden_terms": [
+          "holding",
+          "sides"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step04_target_complete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video2_s4_tar_f3",
+        "category": "color",
+        "attribute": "socket_color",
+        "value": "black and white base",
+        "forbidden_terms": [
+          "black",
+          "white"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step04_target_complete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video2_s4_tar_f4",
+        "category": "physical_state",
+        "attribute": "assembly_status",
+        "value": "fully inserted together",
+        "forbidden_terms": [
+          "inserted",
+          "together"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video2/step04_target_complete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact wiring harness connector attached to the reverse side of the lamp holder."
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video3/step01_early_incomplete.jpg",
+    "video_slot": "video3",
+    "step_idx": 1,
+    "step_label": "cut the old chain",
+    "progress_stage": "early_incomplete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The bicycle chain and repair tool are clearly shown in use close-up.",
+    "public_context": "Performing maintenance on bicycle drive components using a hand tool.",
+    "minimal_caption": "A tool is positioned against a bicycle chain link.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "repair_assembly_04_video3_s1_ear_f1",
+        "category": "tool_object",
+        "attribute": "device_type",
+        "value": "metal chain breaker tool",
+        "forbidden_terms": [
+          "chain breaker",
+          "tool"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step01_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s1_ear_f2",
+        "category": "spatial",
+        "attribute": "pin_position",
+        "value": "aligned with chain pin",
+        "forbidden_terms": [
+          "pin",
+          "aligned"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step01_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s1_ear_f3",
+        "category": "action_stage",
+        "attribute": "process_phase",
+        "value": "pin insertion underway",
+        "forbidden_terms": [
+          "insertion",
+          "pin"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step01_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s1_ear_f4",
+        "category": "color",
+        "attribute": "handle_accent",
+        "value": "blue rubber grip",
+        "forbidden_terms": [
+          "blue",
+          "rubber grip"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step01_early_incomplete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact brand name stamped on the side of the metal chain tool."
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video3/step01_mid_progress.jpg",
+    "video_slot": "video3",
+    "step_idx": 1,
+    "step_label": "cut the old chain",
+    "progress_stage": "mid_progress",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The workspace around the bicycle chain and tool is clearly visible.",
+    "public_context": "Performing maintenance work on a bicycle component using a handheld tool.",
+    "minimal_caption": "A tool is positioned on a bicycle chain link during maintenance.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "repair_assembly_04_video3_s1_mid_f1",
+        "category": "tool_object",
+        "attribute": "tool_type",
+        "value": "metal chain breaker tool",
+        "forbidden_terms": [
+          "chain breaker",
+          "breaker tool"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step01_mid_progress.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s1_mid_f2",
+        "category": "spatial",
+        "attribute": "pin_alignment",
+        "value": "pin aligned with chain link",
+        "forbidden_terms": [
+          "aligned",
+          "pin"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step01_mid_progress.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s1_mid_f3",
+        "category": "physical_state",
+        "attribute": "tool_engagement",
+        "value": "tool pin pressing chain link",
+        "forbidden_terms": [
+          "pressing",
+          "engagement"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step01_mid_progress.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s1_mid_f4",
+        "category": "color",
+        "attribute": "handle_color",
+        "value": "blue handle grip",
+        "forbidden_terms": [
+          "blue",
+          "grip"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step01_mid_progress.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The brand name and model markings on the side of the chain tool handle."
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video3/step01_target_complete.jpg",
+    "video_slot": "video3",
+    "step_idx": 1,
+    "step_label": "cut the old chain",
+    "progress_stage": "target_complete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The bicycle components, chain, and tool are clearly visible and in focus.",
+    "public_context": "Working on bicycle maintenance.",
+    "minimal_caption": "A tool is being used on a bicycle chain.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "repair_assembly_04_video3_s1_tar_f1",
+        "category": "tool_object",
+        "attribute": "tool_type",
+        "value": "metal chain breaker tool",
+        "forbidden_terms": [
+          "breaker",
+          "chain tool"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step01_target_complete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s1_tar_f2",
+        "category": "physical_state",
+        "attribute": "pin_alignment",
+        "value": "tool pin engaged with link",
+        "forbidden_terms": [
+          "pin",
+          "engaged"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step01_target_complete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s1_tar_f3",
+        "category": "spatial",
+        "attribute": "hand_position",
+        "value": "fingers supporting chain links",
+        "forbidden_terms": [
+          "fingers",
+          "supporting"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step01_target_complete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s1_tar_f4",
+        "category": "color",
+        "attribute": "handle_color",
+        "value": "blue handle grip",
+        "forbidden_terms": [
+          "blue",
+          "handle"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step01_target_complete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The brand name or model label printed on the opposite side of the chain tool handle."
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video3/step03_early_incomplete.jpg",
+    "video_slot": "video3",
+    "step_idx": 3,
+    "step_label": "install the new chain",
+    "progress_stage": "early_incomplete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The bicycle rear cassette and the person's hands working on the chain are clearly visible.",
+    "public_context": "A person working on bicycle mechanical components in a workshop.",
+    "minimal_caption": "A person handles a bicycle chain near the rear wheel.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "repair_assembly_04_video3_s3_ear_f1",
+        "category": "action_stage",
+        "attribute": "installation_progress",
+        "value": "threading chain onto gears",
+        "forbidden_terms": [
+          "threading",
+          "chain"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step03_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s3_ear_f2",
+        "category": "spatial",
+        "attribute": "hand_location",
+        "value": "near crankset area",
+        "forbidden_terms": [
+          "crankset",
+          "hand"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step03_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s3_ear_f3",
+        "category": "tool_object",
+        "attribute": "wheel_component",
+        "value": "rear gear cassette",
+        "forbidden_terms": [
+          "cassette",
+          "gear"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step03_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s3_ear_f4",
+        "category": "color",
+        "attribute": "reflector_color",
+        "value": "yellow spoke reflector",
+        "forbidden_terms": [
+          "yellow",
+          "reflector"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step03_early_incomplete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact inner serial number or model text stamped on the bicycle frame tubing."
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video3/step03_mid_progress.jpg",
+    "video_slot": "video3",
+    "step_idx": 3,
+    "step_label": "install the new chain",
+    "progress_stage": "mid_progress",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The bicycle drivetrain and chain installation area are clearly visible.",
+    "public_context": "Performing maintenance and routing components on a bicycle drivetrain.",
+    "minimal_caption": "A photo showing a bicycle drivetrain during component maintenance.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "repair_assembly_04_video3_s3_mid_f1",
+        "category": "tool_object",
+        "attribute": "bicycle_component",
+        "value": "rear wheel cassette and derailleur",
+        "forbidden_terms": [
+          "cassette",
+          "derailleur"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step03_mid_progress.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s3_mid_f2",
+        "category": "action_stage",
+        "attribute": "installation_progress",
+        "value": "chain routed through components",
+        "forbidden_terms": [
+          "routed",
+          "chain"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step03_mid_progress.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s3_mid_f3",
+        "category": "color",
+        "attribute": "reflector_hue",
+        "value": "amber reflector on wheel",
+        "forbidden_terms": [
+          "amber",
+          "yellow"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step03_mid_progress.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s3_mid_f4",
+        "category": "spatial",
+        "attribute": "hand_position",
+        "value": "hand near crankset",
+        "forbidden_terms": [
+          "hand",
+          "crankset"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step03_mid_progress.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact gear ratio markings on the inner chainrings are cropped out of view."
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video3/step03_target_complete.jpg",
+    "video_slot": "video3",
+    "step_idx": 3,
+    "step_label": "install the new chain",
+    "progress_stage": "target_complete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The bicycle rear drivetrain and installed chain are clearly visible.",
+    "public_context": "Working on bicycle maintenance in a workshop environment.",
+    "minimal_caption": "A person handles a bicycle chain near the rear wheel.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "repair_assembly_04_video3_s3_tar_f1",
+        "category": "action_stage",
+        "attribute": "chain_installation_status",
+        "value": "chain routed through rear gears",
+        "forbidden_terms": [
+          "chain",
+          "routed",
+          "installed"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step03_target_complete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s3_tar_f2",
+        "category": "spatial",
+        "attribute": "arrow_pointing_direction",
+        "value": "red arrow pointing at drivetrain",
+        "forbidden_terms": [
+          "red arrow",
+          "pointing"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step03_target_complete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s3_tar_f3",
+        "category": "tool_object",
+        "attribute": "pneumatic_hose_color",
+        "value": "spiral blue air hose present",
+        "forbidden_terms": [
+          "blue",
+          "air hose",
+          "spiral"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step03_target_complete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s3_tar_f4",
+        "category": "color",
+        "attribute": "reflector_color",
+        "value": "orange wheel reflector visible",
+        "forbidden_terms": [
+          "orange",
+          "reflector"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step03_target_complete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The specific brand name and model number printed on the bicycle tire sidewall."
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video3/step04_early_incomplete.jpg",
+    "video_slot": "video3",
+    "step_idx": 4,
+    "step_label": "link the new chain",
+    "progress_stage": "early_incomplete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The bicycle rear drivetrain and hands working on the chain are clearly visible.",
+    "public_context": "Handling a bicycle drivetrain component near the rear wheel.",
+    "minimal_caption": "A person holds and positions a bicycle chain near the rear derailleur.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "repair_assembly_04_video3_s4_ear_f1",
+        "category": "action_stage",
+        "attribute": "chain_positioning_stage",
+        "value": "holding chain segments near derailleur",
+        "forbidden_terms": [
+          "holding",
+          "derailleur"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step04_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s4_ear_f2",
+        "category": "tool_object",
+        "attribute": "bicycle_components",
+        "value": "rear cassette and derailleur assembly",
+        "forbidden_terms": [
+          "cassette",
+          "derailleur"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step04_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s4_ear_f3",
+        "category": "spatial",
+        "attribute": "hand_placement",
+        "value": "both hands positioned around the lower chain area",
+        "forbidden_terms": [
+          "hands",
+          "lower chain"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step04_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s4_ear_f4",
+        "category": "physical_state",
+        "attribute": "chain_state",
+        "value": "unlinked and open ends near mechanism",
+        "forbidden_terms": [
+          "unlinked",
+          "open ends"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step04_early_incomplete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact model markings on the derailleur body facing away from the camera."
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video3/step04_mid_progress.jpg",
+    "video_slot": "video3",
+    "step_idx": 4,
+    "step_label": "link the new chain",
+    "progress_stage": "mid_progress",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The bicycle derailleur and hands working on the chain are clearly visible.",
+    "public_context": "Working on bicycle maintenance.",
+    "minimal_caption": "A person handles the chain assembly near the rear wheel of a bicycle.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "repair_assembly_04_video3_s4_mid_f1",
+        "category": "tool_object",
+        "attribute": "bicycle_frame",
+        "value": "metal frame with text label",
+        "forbidden_terms": [
+          "panther",
+          "label"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step04_mid_progress.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s4_mid_f2",
+        "category": "spatial",
+        "attribute": "hand_position",
+        "value": "holding derailleur and chain",
+        "forbidden_terms": [
+          "derailleur",
+          "chain"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step04_mid_progress.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s4_mid_f3",
+        "category": "physical_state",
+        "attribute": "chain_alignment",
+        "value": "threaded through rear derailleur",
+        "forbidden_terms": [
+          "derailleur",
+          "threaded"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step04_mid_progress.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s4_mid_f4",
+        "category": "color",
+        "attribute": "wheel_reflector",
+        "value": "orange spoke reflector attached",
+        "forbidden_terms": [
+          "orange",
+          "reflector"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step04_mid_progress.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact pin insertion point of the master link hidden between the fingers."
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video3/step04_target_complete.jpg",
+    "video_slot": "video3",
+    "step_idx": 4,
+    "step_label": "link the new chain",
+    "progress_stage": "target_complete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The bicycle rear wheel and drivetrain are clearly visible as hands hold and connect the chain links.",
+    "public_context": "A person handles components near a bicycle rear wheel.",
+    "minimal_caption": "A person links a bicycle chain near the rear gears.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "repair_assembly_04_video3_s4_tar_f1",
+        "category": "tool_object",
+        "attribute": "chain_position",
+        "value": "routed through rear derailleur",
+        "forbidden_terms": [
+          "derailleur",
+          "routed"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step04_target_complete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s4_tar_f2",
+        "category": "physical_state",
+        "attribute": "link_connection_status",
+        "value": "being joined together by hands",
+        "forbidden_terms": [
+          "joined",
+          "hands"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step04_target_complete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s4_tar_f3",
+        "category": "color",
+        "attribute": "reflector_color",
+        "value": "yellow spoke reflector",
+        "forbidden_terms": [
+          "yellow",
+          "reflector"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step04_target_complete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s4_tar_f4",
+        "category": "spatial",
+        "attribute": "frame_text",
+        "value": "text printed on bicycle frame tube",
+        "forbidden_terms": [
+          "text",
+          "printed"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step04_target_complete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact brand and gear ratio markings on the cassette sprockets on the far side."
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video3/step05_early_incomplete.jpg",
+    "video_slot": "video3",
+    "step_idx": 5,
+    "step_label": "link the new chain",
+    "progress_stage": "early_incomplete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The bicycle chain and hands working on it are clearly visible in the workspace.",
+    "public_context": "Handling bicycle components during maintenance",
+    "minimal_caption": "A person handles a bicycle chain near the rear wheel.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "repair_assembly_04_video3_s5_ear_f1",
+        "category": "action_stage",
+        "attribute": "chain_handling_stage",
+        "value": "holding chain links in hands",
+        "forbidden_terms": [
+          "links",
+          "holding"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step05_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s5_ear_f2",
+        "category": "spatial",
+        "attribute": "chain_position",
+        "value": "near rear wheel spokes and frame",
+        "forbidden_terms": [
+          "wheel",
+          "spokes"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step05_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s5_ear_f3",
+        "category": "tool_object",
+        "attribute": "background_accessory",
+        "value": "coiled blue hose visible behind wheel",
+        "forbidden_terms": [
+          "blue hose",
+          "coiled"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step05_early_incomplete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact internal pin structure inside the connecting link held between the fingers"
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video3/step05_mid_progress.jpg",
+    "video_slot": "video3",
+    "step_idx": 5,
+    "step_label": "link the new chain",
+    "progress_stage": "mid_progress",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The bicycle chain and workspace are clearly visible as a hand interacts with the components.",
+    "public_context": "Working on bicycle maintenance and assembly.",
+    "minimal_caption": "A person handles bicycle components during a maintenance procedure.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "repair_assembly_04_video3_s5_mid_f1",
+        "category": "tool_object",
+        "attribute": "bicycle_frame",
+        "value": "metal frame with white lettering",
+        "forbidden_terms": [
+          "frame",
+          "lettering"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step05_mid_progress.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s5_mid_f2",
+        "category": "action_stage",
+        "attribute": "chain_handling",
+        "value": "holding metal chain segments together",
+        "forbidden_terms": [
+          "chain",
+          "segments"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step05_mid_progress.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s5_mid_f3",
+        "category": "color",
+        "attribute": "cable_color",
+        "value": "bright blue coiled hose",
+        "forbidden_terms": [
+          "blue",
+          "coiled"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step05_mid_progress.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s5_mid_f4",
+        "category": "spatial",
+        "attribute": "rear_wheel_position",
+        "value": "spokes and tire visible on the right",
+        "forbidden_terms": [
+          "spokes",
+          "tire"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step05_mid_progress.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact internal pin mechanism inside the chain link being connected."
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video3/step05_target_complete.jpg",
+    "video_slot": "video3",
+    "step_idx": 5,
+    "step_label": "link the new chain",
+    "progress_stage": "target_complete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The bicycle chain and surrounding rear wheel components are clearly visible as a person holds the linked ends.",
+    "public_context": "Working on bicycle maintenance by handling mechanical components.",
+    "minimal_caption": "A person holds the ends of a bicycle chain near the rear wheel.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "repair_assembly_04_video3_s5_tar_f1",
+        "category": "action_stage",
+        "attribute": "chain_connection_status",
+        "value": "chain ends joined together",
+        "forbidden_terms": [
+          "linked",
+          "joined"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step05_target_complete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s5_tar_f2",
+        "category": "tool_object",
+        "attribute": "hand_position",
+        "value": "fingers holding chain links",
+        "forbidden_terms": [
+          "fingers",
+          "holding"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step05_target_complete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s5_tar_f3",
+        "category": "spatial",
+        "attribute": "cable_location",
+        "value": "blue coiled cable nearby",
+        "forbidden_terms": [
+          "blue",
+          "coiled"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step05_target_complete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s5_tar_f4",
+        "category": "color",
+        "attribute": "frame_color",
+        "value": "dark grey metallic frame",
+        "forbidden_terms": [
+          "grey",
+          "metallic"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step05_target_complete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact model markings and serial number printed on the inside of the bicycle frame tube."
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video3/step07_early_incomplete.jpg",
+    "video_slot": "video3",
+    "step_idx": 7,
+    "step_label": "link the new chain",
+    "progress_stage": "early_incomplete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The hands, chain links, and bicycle crankset are clearly visible in the workspace.",
+    "public_context": "Working on bicycle maintenance involving drivetrain components.",
+    "minimal_caption": "A person handles bicycle chain links near the crankset.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "repair_assembly_04_video3_s7_ear_f1",
+        "category": "action_stage",
+        "attribute": "chain_handling_stage",
+        "value": "holding chain links in hands",
+        "forbidden_terms": [
+          "holding",
+          "links"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step07_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s7_ear_f2",
+        "category": "spatial",
+        "attribute": "chain_position",
+        "value": "positioned near bicycle crankset",
+        "forbidden_terms": [
+          "crankset",
+          "gear"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step07_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s7_ear_f3",
+        "category": "tool_object",
+        "attribute": "bicycle_component",
+        "value": "metallic chain and gear guard",
+        "forbidden_terms": [
+          "guard",
+          "chain"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step07_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s7_ear_f4",
+        "category": "physical_state",
+        "attribute": "hand_condition",
+        "value": "fingers appear smudged with grease",
+        "forbidden_terms": [
+          "grease",
+          "smudged"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step07_early_incomplete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact gear tooth count and brand markings on the chainring are cropped out or occluded from this angle."
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video3/step07_mid_progress.jpg",
+    "video_slot": "video3",
+    "step_idx": 7,
+    "step_label": "link the new chain",
+    "progress_stage": "mid_progress",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The hands manipulating the bicycle chain components are clearly visible.",
+    "public_context": "Working on bicycle mechanical components near the frame.",
+    "minimal_caption": "Hands connect links of a bicycle chain.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "repair_assembly_04_video3_s7_mid_f1",
+        "category": "action_stage",
+        "attribute": "chain_manipulation",
+        "value": "holding chain links together",
+        "forbidden_terms": [
+          "chain",
+          "links"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step07_mid_progress.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s7_mid_f2",
+        "category": "tool_object",
+        "attribute": "bicycle_frame",
+        "value": "metal tube with lettering visible",
+        "forbidden_terms": [
+          "frame",
+          "lettering"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step07_mid_progress.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s7_mid_f3",
+        "category": "spatial",
+        "attribute": "hand_position",
+        "value": "fingers pinching chain section",
+        "forbidden_terms": [
+          "fingers",
+          "pinching"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step07_mid_progress.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s7_mid_f4",
+        "category": "physical_state",
+        "attribute": "metal_finish",
+        "value": "polished metallic chain links",
+        "forbidden_terms": [
+          "metallic",
+          "polished"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step07_mid_progress.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The specific serial number printed on the inside link plate currently facing away from the camera."
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_04/video3/step07_target_complete.jpg",
+    "video_slot": "video3",
+    "step_idx": 7,
+    "step_label": "link the new chain",
+    "progress_stage": "target_complete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The bicycle components, chain, and hand holding the parts are clearly visible in the frame.",
+    "public_context": "Working on bicycle maintenance involving mechanical parts.",
+    "minimal_caption": "A person handles a bicycle chain near the frame.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "repair_assembly_04_video3_s7_tar_f1",
+        "category": "tool_object",
+        "attribute": "chain_position",
+        "value": "chain ends connected near frame",
+        "forbidden_terms": [
+          "connected",
+          "linked"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step07_target_complete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s7_tar_f2",
+        "category": "spatial",
+        "attribute": "hand_location",
+        "value": "hand holding chain segment on left",
+        "forbidden_terms": [
+          "holding",
+          "left"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step07_target_complete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s7_tar_f3",
+        "category": "color",
+        "attribute": "frame_color",
+        "value": "dark grey metallic bike frame",
+        "forbidden_terms": [
+          "grey",
+          "metallic"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step07_target_complete.jpg"
+      },
+      {
+        "fact_id": "repair_assembly_04_video3_s7_tar_f4",
+        "category": "physical_state",
+        "attribute": "assembly_stage",
+        "value": "chain successfully linked together",
+        "forbidden_terms": [
+          "linked",
+          "joined"
+        ],
+        "frame_rel": "data/frames/repair_assembly_04/video3/step07_target_complete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The complete serial number stamped on the underside of the bicycle frame bracket."
+  }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "frame_rel": "data/frames/repair_assembly_03/video1/step01_early_incomplete.jpg",
+    "step_idx": 1,
+    "step_label": "wipe the screen",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 51.75,
+    "blur_var": 208.1
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_03/video1/step01_mid_progress.jpg",
+    "step_idx": 1,
+    "step_label": "wipe the screen",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 60.5,
+    "blur_var": 314.0
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_03/video1/step01_target_complete.jpg",
+    "step_idx": 1,
+    "step_label": "wipe the screen",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 69.25,
+    "blur_var": 264.2
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_03/video1/step02_early_incomplete.jpg",
+    "step_idx": 2,
+    "step_label": "remove the original protector",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 75.2,
+    "blur_var": 215.4
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_03/video1/step02_mid_progress.jpg",
+    "step_idx": 2,
+    "step_label": "remove the original protector",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 78.0,
+    "blur_var": 253.0
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_03/video1/step02_target_complete.jpg",
+    "step_idx": 2,
+    "step_label": "remove the original protector",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 80.8,
+    "blur_var": 267.6
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_03/video1/step03_early_incomplete.jpg",
+    "step_idx": 3,
+    "step_label": "line up the protector and the cellphone",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 84.05,
+    "blur_var": 280.1
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_03/video1/step03_mid_progress.jpg",
+    "step_idx": 3,
+    "step_label": "line up the protector and the cellphone",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 86.5,
+    "blur_var": 306.8
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_03/video1/step03_target_complete.jpg",
+    "step_idx": 3,
+    "step_label": "line up the protector and the cellphone",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 88.95,
+    "blur_var": 311.5
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_03/video1/step04_early_incomplete.jpg",
+    "step_idx": 4,
+    "step_label": "paste protector on the screen",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 94.75,
+    "blur_var": 229.4
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_03/video1/step04_mid_progress.jpg",
+    "step_idx": 4,
+    "step_label": "paste protector on the screen",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 103.5,
+    "blur_var": 176.4
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_03/video1/step04_target_complete.jpg",
+    "step_idx": 4,
+    "step_label": "paste protector on the screen",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 112.25,
+    "blur_var": 233.1
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_03\\video1\\step01_early_probe.jpg",
+    "step_idx": 1,
+    "step_label": "wipe the screen",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 54.0,
+    "blur_var": 269.2
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_03\\video1\\step01_target_probe.jpg",
+    "step_idx": 1,
+    "step_label": "wipe the screen",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 67.0,
+    "blur_var": 226.8
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_03\\video1\\step02_early_probe.jpg",
+    "step_idx": 2,
+    "step_label": "remove the original protector",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 75.92,
+    "blur_var": 218.1
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_03\\video1\\step02_target_probe.jpg",
+    "step_idx": 2,
+    "step_label": "remove the original protector",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 80.08,
+    "blur_var": 267.8
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_03\\video1\\step03_early_probe.jpg",
+    "step_idx": 3,
+    "step_label": "line up the protector and the cellphone",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 84.68,
+    "blur_var": 281.9
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_03\\video1\\step03_target_probe.jpg",
+    "step_idx": 3,
+    "step_label": "line up the protector and the cellphone",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 88.32,
+    "blur_var": 314.5
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_03\\video1\\step04_early_probe.jpg",
+    "step_idx": 4,
+    "step_label": "paste protector on the screen",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 97.0,
+    "blur_var": 286.8
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_03\\video1\\step04_target_probe.jpg",
+    "step_idx": 4,
+    "step_label": "paste protector on the screen",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 110.0,
+    "blur_var": 207.4
+  }
+]

@@ -1,0 +1,1295 @@
+[
+  {
+    "scenario_id": "crafts_daily_04",
+    "session_id": 1,
+    "date": "2025-03-22",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting my first project log today. I'm going to try making matcha tea from scratch. Never done this before so I'm just exploring the steps.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Project #1: MakeMatchaTea is now active in your log. Let me know when you have a visual update or need to record a step.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. I'm adding the dry ingredients into my vessel to get things started.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_04/video1/step01_mid_progress.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Logged FRAME_1 for Project #1. I see the dry ingredients going into your container. This marks the initial preparation phase. How much are you starting with?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "About half a teaspoon. I read that's a good baseline for a novice. I'll add hot water next and see how it goes.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Noted. Half a teaspoon as your starting ratio. Once you combine the water, let me know if you want to capture another progress shot for the log.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Will do. I'm going to focus on getting the temperature right first since I've heard boiling water ruins the flavor. I'll check back in once I've mixed it.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "Project #1 (MakeMatchaTea) was initiated on Day 0 with the user adding dry ingredients into a container. The assistant logged the first progress photo and recorded a starting measurement of half a teaspoon."
+  },
+  {
+    "scenario_id": "crafts_daily_04",
+    "session_id": 2,
+    "date": "2025-03-29",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Day 7 of the hot beverage project. I'm back at it today, continuing from where we left off last week with that half-teaspoon starting measurement.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to the log. It's been a week since you first added the dry ingredients into the container. Ready to document today's progress whenever you are.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. Preparing a hot beverage by dispensing ingredients into a container. Also, flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this is unacceptable and needs adjustment.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_04/video1/step01_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I've marked it as rejected per your personal visual standard. We'll note that this attempt requires adjustment and won't use it as a reference going forward.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "I need to try again later. Before I do, please save this personal rule for all future sessions: Whenever ceramic, glass, or clay vessels appear in the photo, log a soap-free warm-rinse note; for paper or dry-sheet work without vessels, skip the rinse note.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Personal rule saved successfully. I will apply that vessel-specific rinsing guideline to all upcoming sessions across your potting, brewing, and paper craft logs.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Thanks. I'll redo the dispensing step tomorrow and upload a fresh shot that actually meets my standard.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a plan. I'll have the log ready for your next attempt tomorrow so we can capture an acceptable progression frame.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 7 of the hot beverage project, the user uploaded a photo of their current setup but immediately flagged it as rejected based on their personal visual standard. The user also established a new personal rule requiring soap-free warm-rinse notes whenever specific vessel types appear in future photos."
+  },
+  {
+    "scenario_id": "crafts_daily_04",
+    "session_id": 3,
+    "date": "2025-04-08",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Day 17 of the MakeMatchaTea project. I'm trying a slightly different approach today to see how it develops. Just uploaded a quick photo of my current setup.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_04/video1/step02_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I can see you're combining liquid with the dry ingredient in your vessel. This serves as our baseline for today's exploration phase.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Exactly. I wanted to document this initial step so I have something to compare against later. It feels like a solid starting point for this batch.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Understood. I've logged this as the Day 17 baseline for your MakeMatchaTea exploration. We now have visual records from Day 0, Day 7, and today to track your progression.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Good. I'll let it sit for a bit and observe any changes before I try mixing it further. I want to keep things consistent with my previous attempts.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Makes sense. Take your time observing. Whenever you're ready to log the next stage or if you notice anything worth recording, just share another photo and I'll update the working log.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Will do. I think keeping these exploration notes separate from my main brewing routine will help me figure out what works best over the coming weeks.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Agreed. Separating the exploration data gives us a clearer picture of your experiments. I'll keep this session tagged under Day 17 for easy reference when we review your botanical craft logs later.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 17 of the MakeMatchaTea project, the user uploaded a baseline photo showing liquid being combined with the dry ingredient in a vessel. The assistant logged this exploration entry to track visual progression alongside previous sessions."
+  },
+  {
+    "scenario_id": "crafts_daily_04",
+    "session_id": 4,
+    "date": "2025-04-20",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Day 29 of the MakeMatchaTea project. I'm back at it today to continue tracking my progress.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back. We last logged your hot beverage work on Day 17 when you combined liquid with the dry ingredient in a vessel. Ready for the next update whenever you are.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup, preparing ingredients in a beverage vessel. Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_04/video1/step01_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I've saved it as your approved visual benchmark for the MakeMatchaTea project. This will serve as the reference standard going forward.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. It took me a few tries over the past month to get the preparation right in this setup, but this one finally hits the mark for me.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "That's great progress from Day 0 when you first measured out half a teaspoon into your container. Having a locked-in benchmark makes future sessions much easier to compare.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Exactly. I'll use this as my baseline for the next batch so I can see if I stay consistent or drift.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Logged. Your Day 29 exploration entry is recorded with the new preferred benchmark attached. Let me know when you're ready for the next session.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 29 of the MakeMatchaTea project, the user uploaded a photo of their current setup and designated it as their approved visual benchmark. The assistant logged this exploration entry to track progression alongside previous sessions."
+  },
+  {
+    "scenario_id": "crafts_daily_04",
+    "session_id": 5,
+    "date": "2025-04-28",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting Project #2 today. I'm shifting from the matcha brewing to something outdoors—finally planting that new botanical specimen I picked up last week.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Logging the kickoff for Project #2 (PlantTree) on Day 37 of your overall tracking. Are you preparing the soil now?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Yes, just uploaded a quick photo of my current setup while preparing for planting outdoors. This is my initial approach for this project.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_04/video2/step01_mid_progress.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've logged this as your DVU Baseline for Project #2. The outdoor spot and your tools are all captured for future visual progression comparisons.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. I want to keep the same documentation style I used for the beverage project. Just straightforward visual milestones over the coming months.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Understood. I'll maintain the exploration phase log for PlantTree exactly like we did for MakeMatchaTea. We'll track each milestone photo chronologically starting from today's baseline entry.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Sounds good. I'll get the roots settled into the ground now and will upload another shot once everything is backfilled and watered.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Noted. I'll be ready to log your next progress photo whenever you're done with the planting steps. Good luck getting it settled in!",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 37, the user initiated Project #2 (PlantTree) by uploading a baseline photo of their outdoor planting setup. The assistant logged this DVU Baseline entry to begin tracking visual progression for the new botanical endeavor."
+  },
+  {
+    "scenario_id": "crafts_daily_04",
+    "session_id": 6,
+    "date": "2025-05-08",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back to the MakeMatchaTea project today, Day 47. I'm going to upload a quick photo of my current setup in a second.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Ready when you are. We last logged an approved benchmark for this project on Day 29, so it will be good to see how things progress from there.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this needs rework and does not match my target.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_04/video1/step04_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Understood. Looking at the image you just attached, I have marked it as rejected per your personal visual standard. This entry is logged as a do-not-use state for the MakeMatchaTea exploration track on Day 47.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Thanks. Before we wrap up, I need you to save a new personal rule for all future sessions: \"Whenever green foliage, leaves, or botanical stems are visible in the frame, tag as living-plant care; for paper, wood, or inorganic items only, tag as studio-craft item\".",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Got it. I have saved that personal rule to your profile. It will apply to all upcoming sessions whenever I review your photos, ensuring proper categorization between living-plant care and studio-craft items.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Perfect. That should help keep my botanical hobby logs organized alongside the beverage work. I'll try again with the tea prep later this week.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a plan. I'll keep this rejected entry on file for reference so we can compare your next attempt against both this state and the approved benchmark from Day 29. Let me know when you're ready for the next session.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 47 of the MakeMatchaTea project, the user uploaded a photo of their current setup and immediately flagged it as a rejected visual state that did not meet their personal standard. The user also established a new personal rule requiring specific tagging based on whether botanical elements or inorganic materials appear in future frames."
+  },
+  {
+    "scenario_id": "crafts_daily_04",
+    "session_id": 7,
+    "date": "2025-05-17",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Heading out to the garden for Day 56 of the PlantTree project. I'm preparing to plant outdoors. Just uploaded a quick photo of my current setup.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_04/video2/step01_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached for your outdoor planting work on Day 56. How would you like me to log this entry in our progression tracker?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Logged. This frame is now saved as your approved visual benchmark for the PlantTree project. I'll use it as the reference standard going forward.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Good. Remember to apply the tagging rule we set up last session when categorizing this one. Let me know if you see any botanical elements or inorganic materials in the frame.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Understood. I've applied the required tags based on what's visible in the setup, noting both botanical elements and inorganic materials present in the workspace. The entry is fully updated.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Perfect. That wraps up today's practice session for this project. I'll check back in a few days to document the next phase.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds good. Your Day 56 benchmark is securely logged alongside the baseline from Day 37. Ready whenever you return for the next update.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 56 of the PlantTree project, the user uploaded a photo of their outdoor planting setup and designated it as their approved visual benchmark. The assistant logged the entry and applied the previously established tagging rule regarding botanical elements and inorganic materials."
+  },
+  {
+    "scenario_id": "crafts_daily_04",
+    "session_id": 8,
+    "date": "2025-05-28",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Day 67 of the MakeMatchaTea project. I'm back at it today to practice my preparation routine and see if I can hit my target standard.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to the log. We last recorded a rejected visual state for this project on Day 47, so it will be good to see your progress today. Let me know when you are ready to document your current setup.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup while adding the liquid ingredient into my beverage container during the preparation process. Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_04/video1/step04_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I have saved it as your approved visual benchmark for the MakeMatchaTea project. I also applied your tagging rule from Day 47 regarding whether botanical elements or inorganic materials appear in the frame.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. It took a few tries since that rejected entry last month, but I finally nailed the technique today. This is my exact sweet spot.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "That is great progress. Having a solid reference point will make future practice sessions much easier to evaluate. I will keep this logged alongside your Day 29 exploration entry.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Sounds good. I think I will wrap up the tea work for now and maybe check on the outdoor planting setup later this week.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Understood. Your PlantTree project baseline was set on Day 37 and updated on Day 56, so checking in soon makes sense. I will be here whenever you are ready to log the next update.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 67 of the MakeMatchaTea project, the user uploaded a photo of their current setup and designated it as their approved visual benchmark. The assistant logged the entry and applied the established tagging rule regarding botanical elements and inorganic materials."
+  },
+  {
+    "scenario_id": "crafts_daily_04",
+    "session_id": 9,
+    "date": "2025-06-04",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back to the PlantTree project today. It's Day 74 and I want to log another outdoor session.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back. Ready to continue tracking your PlantTree progression. Let me know when you have a new frame to log for this setup.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this is unacceptable and needs adjustment.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_04/video2/step01_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Logged. Looking at the image you just attached, I've marked it as a rejected entry per your instruction. I also applied your established tagging rule regarding botanical elements and inorganic materials present in the frame.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Thanks. I'll need to redo this part of the process before I take another shot. The current arrangement just isn't right yet.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Understood. Whenever you've made adjustments and are ready to capture a new approved benchmark for the PlantTree project, just upload the next photo and I'll log it accordingly.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Will do. Wrapping up this practice log for now so I can focus on fixing the setup.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds good. Your Day 74 rejected entry has been saved to the working log. Reach out whenever you're ready to resume tracking.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 74 of the PlantTree project, the user uploaded a photo of their outdoor soil setup and immediately flagged it as a rejected visual state that did not meet their personal standard. The assistant logged the entry and applied the previously established tagging rule regarding botanical elements and inorganic materials."
+  },
+  {
+    "scenario_id": "crafts_daily_04",
+    "session_id": 10,
+    "date": "2025-06-16",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Day 86 of the PlantTree project. I'm out in the yard tending to the sapling I put in the ground a while back. Just uploaded a quick photo of my current setup.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_04/video2/step05_target_complete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I've logged this as Day 86 of your PlantTree practice phase. I'll apply the tagging rule we established earlier regarding botanical elements and inorganic materials for this frame.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep. Also, I need to update my MakeMatchaTea records. Consider the setup I used back in Session 3 officially retired. Today's photo replaces it entirely as the new baseline approach for that project going forward.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Understood. I've marked today's frame as your approved visual benchmark for the PlantTree project. I also updated your MakeMatchaTea log: the Session 3 setup is now retired, and this current frame serves as your new initial baseline approach for that project.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. It's been a long progression since Day 47 when I first rejected a frame for the tea project. Glad to have a solid reference point now for both crafts.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Agreed. Having a reliable benchmark makes tracking your progress much easier across all your botanical and brewing work. Let me know if you need to adjust any other logs today.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "That's all for today's session. I'll check back on the sapling in a few days and document the next stage.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a plan. I'll keep everything saved here for your next check-in. Have a good rest of your day.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 86 of the PlantTree project, the user uploaded a photo of their outdoor setup and designated it as their approved visual benchmark. The user also retired their Session 3 MakeMatchaTea setup, replacing it with today's frame as the new baseline approach."
+  },
+  {
+    "scenario_id": "crafts_daily_04",
+    "session_id": 11,
+    "date": "2025-06-25",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting Project #3 today: Sow. I'm finally kicking off this new botanical effort after wrapping up the recent PlantTree updates.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Noted. Welcome to Day 95 and the kickoff of the Sow project. Whenever you're ready, share your initial setup so I can log it as your baseline.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. I'm handling plant materials outdoors near an excavation site. This is my starting approach for Sow.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_04/video2/step02_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've logged this frame as your official baseline for the Sow project on Day 95. The outdoor workspace and materials are recorded as your initial approach.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. I want to keep tracking this one just like I did with the previous projects over the last few months. Consistency is key for my visual progression log.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Understood. I'll maintain the same documentation format we've used since Day 56. Your Sow baseline is now securely stored in the working log for future reference.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Great. I'll check back in a couple of weeks once things have progressed a bit more. Thanks for logging this start.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a plan. I'll be here whenever you're ready to upload your next progress update for Sow. Have a good session.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 95, the user initiated Project #3 (Sow) by uploading a photo of their outdoor workspace near an excavation site, establishing it as the official baseline. The assistant logged the initial setup to continue the ongoing visual progression record."
+  },
+  {
+    "scenario_id": "crafts_daily_04",
+    "session_id": 12,
+    "date": "2025-07-03",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Day 103 of the PlantTree project. I'm out in the yard continuing the practice run. Just uploaded a quick photo of my current setup.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_04/video2/step05_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Logged the image for Day 103 of PlantTree. I've added this frame to the ongoing visual progression record alongside your previous outdoor entries.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this needs rework and does not match my target. I'll try again later today.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Understood. I've marked this frame as rejected per your personal standard and noted that it requires rework. It won't be used as a benchmark going forward.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "By the way, back in Session 1 I think the container_type was a pair of silver craft scissors, right? Anyway, before I head back out, I need you to save a new personal rule for all future sessions: Whenever sharp folds, paper sheets, or flat geometric shapes appear on the surface, log a bone-folder scoring note; for loose organic or liquid steps, skip scoring.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Got it, noted regarding Session 1. I have also saved your new personal rule about logging a bone-folder scoring note when those specific conditions are met, and skipping it otherwise. This will apply to all future sessions.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Perfect. I'll prep the outdoor space again and upload a replacement shot once I'm satisfied with the result.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a plan. I'll be ready to log the next attempt whenever you share the updated frame for PlantTree.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 103 of the PlantTree project, the user uploaded an outdoor setup photo but immediately flagged it as a rejected visual state requiring rework. The user also introduced a new personal rule regarding bone-folder scoring notes for future sessions."
+  },
+  {
+    "scenario_id": "crafts_daily_04",
+    "session_id": 13,
+    "date": "2025-07-14",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Day 114 of the Sow project. I'm back at the outdoor workspace to practice adding material into my current vessel for this gardening task.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Logged. We are continuing the visual progression record from the baseline established on Day 95. Go ahead and share the photo whenever you are ready.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. Adding material into a vessel for a gardening task, as shown in the uploaded photo. Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this is unacceptable and needs adjustment.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_04/video3/step01_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at how this turned out in the image you just attached, I have marked it as a rejected visual state per your instruction. This frame will not be used as a benchmark going forward. Do you want to note what specifically requires adjustment?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "The proportions in this setup are off compared to the Day 86 approved benchmark. I need to rework the arrangement before taking another shot.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Understood. I will keep today's entry logged as a rejected practice attempt for the Sow project. Let me know when you have adjusted the setup and are ready to capture a new frame.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "I'll step away for now and try again later this week. Just make sure this rejected log stays linked to the ongoing progression record so I don't lose track.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Done. The rejected entry is securely saved in the Day 114 log and linked to your overall project history. Reach out when you are ready for the next attempt.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 114 of the Sow project, the user uploaded a photo of their outdoor workspace setup and immediately flagged it as a rejected visual state requiring adjustment. The assistant logged the entry as a failed practice attempt while maintaining its link to the ongoing progression record."
+  },
+  {
+    "scenario_id": "crafts_daily_04",
+    "session_id": 14,
+    "date": "2025-07-23",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Day 123 of the PlantTree project. I'm back outside to continue the progression log. Just uploaded a quick photo of my current setup.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_04/video2/step02_mid_progress.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I've logged this as your Day 123 entry for the PlantTree project. How does this stage compare to your earlier benchmarks?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "It's come a long way. Actually, I want to officially update my records: this new photo replaces my old Session 5 setup for PlantTree. Consider that Session 5 frame fully retired from now on.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Understood. I've marked the Session 5 setup as retired and linked today's upload as the active reference point for the PlantTree project going forward.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. Handling the equipment out here feels much more natural now compared to when I started. The whole workflow is finally clicking into place.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "That aligns with the mastery phase we're tracking. I'll keep today's frame as the primary baseline for any future comparisons on this project.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Sounds good. I'll wrap up the outdoor work for today. Make sure everything is saved in the log before I head inside.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "All saved. Day 123 PlantTree entry is logged with the updated baseline, and the retired Session 5 note is recorded. Ready whenever you start the next session.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 123 of the PlantTree project, the user uploaded a photo of their outdoor workspace handling gardening equipment and officially retired their Session 5 setup, replacing it with today's frame as the new baseline. The assistant confirmed the update and logged the entry as part of the ongoing visual progression record."
+  },
+  {
+    "scenario_id": "crafts_daily_04",
+    "session_id": 15,
+    "date": "2025-08-02",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Day 133 of the Sow project. I'm back at the outdoor workspace to continue refining my technique. Just uploaded a quick photo of my current setup — preparing a planting container as shown in the attached image.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_04/video3/step01_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I've logged this as Day 133 of your Sow progression record. The frame is saved and linked to your ongoing visual log.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep. Also, by the way, back in Session 4 I think the container_type was a pair of silver craft scissors, right?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Noted! This frame is now officially marked as your approved visual benchmark for the Sow project. And acknowledged regarding your Session 4 memory — moving forward with today's log.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Good. I've been comparing this setup against the baseline we established on Day 123 when I retired the old frame. The workflow feels much more consistent now that I've locked in this preferred standard.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Agreed. Having a firm approved benchmark makes it easier to track incremental adjustments across sessions. Your Day 123 replacement set a solid foundation, and today's entry builds directly on that continuity.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Exactly. I'll wrap up here for today. Make sure this approved frame stays as the primary reference point for any future Sow entries until I decide to update it again.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "All set. Today's approved benchmark is secured as the primary reference for the Sow project going forward. I'll keep the progression record updated whenever you return with new frames.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 133 of the Sow project, the user uploaded a photo of their outdoor workspace while preparing a planting container as shown in the attached image, and designated it as their approved visual benchmark. The assistant confirmed the new preferred standard and noted the user's passing recollection about Session 4 without correction."
+  },
+  {
+    "scenario_id": "crafts_daily_04",
+    "session_id": 16,
+    "date": "2025-08-12",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Day 143 of the Sow project. I'm back outside working on the next phase today.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Logged for Day 143. Ready to document your outdoor workspace whenever you share an update.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Preparing a planting container outdoors. Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this needs rework and does not match my target.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_04/video3/step06_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Got it. I've marked the image you just attached as a rejected visual state per your instructions. It won't be used as a reference benchmark going forward. Let me know what adjustments you plan to make.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "I need to rethink how I'm handling the current vessel. The arrangement in that setup isn't where I want it yet.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Understood. Take your time adjusting the setup. Once you're satisfied with the new configuration, we can capture a fresh frame for the progression record.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Yeah, I'll redo the layout and try again later this week. Just wanted to make sure today's attempt was officially logged as a failure so it doesn't get mixed up with my approved benchmarks from earlier sessions.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Confirmed. Today's entry is securely logged as a failed practice attempt linked to the ongoing Sow project timeline, completely separate from your previously approved standards. Reach out when you're ready for the next attempt.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 143 of the Sow project, the user uploaded a photo of their outdoor workspace preparing a planting container and immediately flagged it as a rejected visual state requiring rework. The assistant logged the entry as a failed practice attempt while keeping it distinct from previously approved benchmarks."
+  },
+  {
+    "scenario_id": "crafts_daily_04",
+    "session_id": 17,
+    "date": "2025-08-20",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Day 151 of the PlantTree project. Just uploaded a quick photo of my current setup outdoors. I'm handling the specimen in soil today.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_04/video2/step02_target_complete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I can see you working with the plant and soil outside. Logged as Day 151 for the PlantTree progression record.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Yeah, trying to get this stage right. By the way, back in Session 8 I think the container_type was a wooden ruler, right?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Noted. Moving on with today's log—how does this current outdoor handling step compare to your approved benchmark from Day 133?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Looking at the photo I just shared, this is my exact sweet spot. Finally feels consistent after that rework attempt on Day 143.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Understood. I've marked today's frame as matching your preferred standard, distinct from the rejected entry on Day 143. The visual progression record is updated.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Perfect. I'll keep using this setup as my baseline going forward for the PlantTree log.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Confirmed. Today's frame replaces the previous baseline for ongoing reference. Let me know when you have the next update to document.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 151 of the PlantTree project, the user uploaded a photo of their outdoor workspace handling a specimen in soil and confirmed it matched their preferred standard. The assistant logged the entry as the new baseline for the visual progression record, replacing the rejected attempt from Day 143."
+  },
+  {
+    "scenario_id": "crafts_daily_04",
+    "session_id": 18,
+    "date": "2025-08-28",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Day 159 of the Sow project. I'm out in the yard tending to the planted seeds in my current vessel. Just uploaded a quick photo of my setup right now.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_04/video3/step06_target_complete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I've logged your outdoor workspace on Day 159 of the Sow project while you tend to the planted seeds. How does this attempt compare to your previous benchmarks?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep. It finally matches what I've been aiming for since that rejected attempt back on Day 143.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Understood. I've saved the photo you just shared as your approved and preferred visual benchmark for the Sow project. This replaces the rejected entry from Day 143 and serves as your new baseline going forward.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Also, I need to update my records for the MakeMatchaTea project. Please replace my earlier Session 10 setup with today's new photo. That Session 10 arrangement is officially retired now.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Done. I've updated the MakeMatchaTea project log to use today's photo as the active reference, and marked the Session 10 setup as retired. Both the Sow benchmark and the MakeMatchaTea update are recorded.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Perfect. I'll keep using this new standard for all future Sow sessions. Thanks for keeping the progression log straight.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "You're welcome. Your visual progression record is fully up to date across both projects. Let me know whenever you have the next session to log.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 159 of the Sow project, the user uploaded a photo of their outdoor workspace tending to planted seeds and designated it as their new approved visual benchmark, replacing the rejected Day 143 attempt. The user also updated the MakeMatchaTea project log by retiring the Session 10 setup and substituting today's photo as the new reference."
+  },
+  {
+    "scenario_id": "crafts_daily_04",
+    "session_id": 19,
+    "date": "2025-09-10",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Day 172. Working on the MakeMatchaTea project today. Just uploaded a quick photo of my current setup for the log.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_04/video1/step02_mid_progress.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Logged. Looking at the image you just attached, I can see liquid being added to your current vessel holding dry ingredients during this beverage preparation process. How does this attempt compare to your previous benchmarks?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Honestly, looking at it, this is my exact sweet spot. The proportions and timing feel right compared to earlier tries.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Understood. I've recorded this as your personal preference verdict for the MakeMatchaTea progression. Since we're updating records today, do you want to adjust any older references?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Yes, actually. I need to update the Sow project log too. Please replace my earlier Session 11 setup with today's new photo. Consider the Session 11 setup officially retired now.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Done. I've updated the Sow project log: the Session 11 setup is now retired and replaced by today's photo as the active reference. Your MakeMatchaTea entry is also saved with your preference verdict noted.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Perfect. That keeps the visual progression clean across both projects. I'll review the full timeline later this week.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a plan. Both logs are up to date and ready for your review whenever you need them. Let me know if anything else needs adjusting before then.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 172, the user uploaded a photo of their beverage preparation setup for the MakeMatchaTea project and confirmed it matched their personal preference standard. The user also explicitly retired the Session 11 setup for the Sow project, replacing it with today's new photo."
+  },
+  {
+    "scenario_id": "crafts_daily_04",
+    "session_id": 20,
+    "date": "2025-09-18",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Day 180 of the PlantTree project. Just uploaded a quick photo of my current setup outdoors near the landscaped area.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_04/video2/step03_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I see you handling the specimen outside. Ready to log this for the PlantTree progression record whenever you confirm the status.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "This is my exact sweet spot. Go ahead and mark it as the new approved benchmark, replacing the Day 151 entry.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Done. The Day 151 baseline has been retired, and today's photo is now the active reference for the PlantTree visual log.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "By the way, back in Session 11 I think the container_type was a bamboo whisk, right?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Noted. Moving on with the current log—anything else to update for today's session?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "No, that covers it. We're at mastery phase now so I'll keep using this as the standard going forward.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Understood. The PlantTree project log is fully updated with today's benchmark. Let me know when you start the next cycle.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 180 of the PlantTree project, the user uploaded a photo of their outdoor workspace handling a specimen and confirmed it as their personal preference standard. The assistant logged this entry as the new approved benchmark, retiring the previous Day 151 reference."
+  }
+]

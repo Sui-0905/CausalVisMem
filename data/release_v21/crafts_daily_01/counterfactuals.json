@@ -1,0 +1,107 @@
+[
+  {
+    "pair_id": "crafts_daily_01_cf_flip_074",
+    "question_id": "crafts_daily_01_evicf_074",
+    "scenario_id": "crafts_daily_01",
+    "domain": "crafts_daily",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 4,
+    "original_image_rel": "data/frames/crafts_daily_01/video1/step02_target_probe.jpg",
+    "counterfactual_image_rel": "data/frames/crafts_daily_01/video1/step02_target_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 2,
+        "frame_rel": "data/frames/crafts_daily_01/video1/step02_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep. Also, before we continue, please save this personal rule for all future sessions: Whenever dark potting soil, water, or wet botanical stems appear in the photo, log a waterproof-mat cleanup note; for dry paper or dry craft work, skip wet cleanup."
+      },
+      {
+        "session_id": 4,
+        "frame_rel": "data/frames/crafts_daily_01/video1/step02_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this needs rework and does not match my target."
+      }
+    ],
+    "question": "Using only the user's individualized visual approval criteria from Session 2 and Session 4 (ignoring generic assumptions), how should this unseen photo be judged?",
+    "choices": {
+      "A": "Approved — matches the user's saved preferred visual benchmark",
+      "B": "Flagged — matches the user's rejected visual state and requires rework",
+      "C": "Cannot be evaluated — reference photos were never labeled by the user",
+      "D": "Unrelated task — does not match either saved project checkpoint"
+    },
+    "original_choice": "B",
+    "counterfactual_choice": "A",
+    "original_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "counterfactual_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_early -> prefer_late) on the identical unseen probe photo deterministically flips verdict (B -> A)."
+  },
+  {
+    "pair_id": "crafts_daily_01_cf_flip_075",
+    "question_id": "crafts_daily_01_evicf_075",
+    "scenario_id": "crafts_daily_01",
+    "domain": "crafts_daily",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 8,
+    "original_image_rel": "data/frames/crafts_daily_01/video1/step03_early_probe.jpg",
+    "counterfactual_image_rel": "data/frames/crafts_daily_01/video1/step03_early_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 6,
+        "frame_rel": "data/frames/crafts_daily_01/video1/step03_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep."
+      },
+      {
+        "session_id": 8,
+        "frame_rel": "data/frames/crafts_daily_01/video1/step03_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this is unacceptable and needs adjustment."
+      }
+    ],
+    "question": "Based strictly on the user's saved visual benchmark photos from Session 6 and Session 8, how should this newly uploaded progress photo be classified?",
+    "choices": {
+      "A": "Approved — matches the user's saved preferred visual benchmark",
+      "B": "Unrelated task — does not match either saved project checkpoint",
+      "C": "Cannot be evaluated — reference photos were never labeled by the user",
+      "D": "Flagged — matches the user's rejected visual state and requires rework"
+    },
+    "original_choice": "D",
+    "counterfactual_choice": "A",
+    "original_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "counterfactual_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_late -> prefer_early) on the identical unseen probe photo deterministically flips verdict (D -> A)."
+  },
+  {
+    "pair_id": "crafts_daily_01_cf_flip_077",
+    "question_id": "crafts_daily_01_evicf_077",
+    "scenario_id": "crafts_daily_01",
+    "domain": "crafts_daily",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 12,
+    "original_image_rel": "data/frames/crafts_daily_01/video2/step03_early_probe.jpg",
+    "counterfactual_image_rel": "data/frames/crafts_daily_01/video2/step03_early_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 10,
+        "frame_rel": "data/frames/crafts_daily_01/video2/step03_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this is unacceptable and needs adjustment."
+      },
+      {
+        "session_id": 12,
+        "frame_rel": "data/frames/crafts_daily_01/video2/step03_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep. Also, before we proceed, please save this personal rule for all future sessions: \"Whenever terracotta, ceramic, or glass containers appear in the shot, tag as fragile-vessel handling; for paper, plastic, or cloth-only shots, mark lightweight handling\"."
+      }
+    ],
+    "question": "Using only the user's individualized visual approval criteria from Session 10 and Session 12 (ignoring generic assumptions), how should this unseen photo be judged?",
+    "choices": {
+      "A": "Unrelated task — does not match either saved project checkpoint",
+      "B": "Flagged — matches the user's rejected visual state and requires rework",
+      "C": "Approved — matches the user's saved preferred visual benchmark",
+      "D": "Cannot be evaluated — reference photos were never labeled by the user"
+    },
+    "original_choice": "B",
+    "counterfactual_choice": "C",
+    "original_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "counterfactual_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_late -> prefer_early) on the identical unseen probe photo deterministically flips verdict (B -> C)."
+  }
+]

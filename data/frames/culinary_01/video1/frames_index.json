@@ -1,0 +1,442 @@
+[
+  {
+    "frame_rel": "data/frames/culinary_01/video1/step01_early_incomplete.jpg",
+    "step_idx": 1,
+    "step_label": "cut the avocado and place in a bowl",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 44.6,
+    "blur_var": 799.2
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video1/step01_mid_progress.jpg",
+    "step_idx": 1,
+    "step_label": "cut the avocado and place in a bowl",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 53.0,
+    "blur_var": 797.8
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video1/step01_target_complete.jpg",
+    "step_idx": 1,
+    "step_label": "cut the avocado and place in a bowl",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 61.4,
+    "blur_var": 825.9
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video1/step02_early_incomplete.jpg",
+    "step_idx": 2,
+    "step_label": "cut a lime squeeze on the avocado and stir",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 69.3,
+    "blur_var": 810.8
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video1/step02_mid_progress.jpg",
+    "step_idx": 2,
+    "step_label": "cut a lime squeeze on the avocado and stir",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 77.0,
+    "blur_var": 816.5
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video1/step02_target_complete.jpg",
+    "step_idx": 2,
+    "step_label": "cut a lime squeeze on the avocado and stir",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 84.7,
+    "blur_var": 800.6
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video1/step03_early_incomplete.jpg",
+    "step_idx": 3,
+    "step_label": "add 1 tbsp of olive oil to it and season it with a pinch of salt and stir",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 92.65,
+    "blur_var": 877.6
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video1/step03_mid_progress.jpg",
+    "step_idx": 3,
+    "step_label": "add 1 tbsp of olive oil to it and season it with a pinch of salt and stir",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 96.5,
+    "blur_var": 885.5
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video1/step03_target_complete.jpg",
+    "step_idx": 3,
+    "step_label": "add 1 tbsp of olive oil to it and season it with a pinch of salt and stir",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 100.35,
+    "blur_var": 703.5
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video1/step04_early_incomplete.jpg",
+    "step_idx": 4,
+    "step_label": "lay bacon slices over the coin rack",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 119.45,
+    "blur_var": 1615.3
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video1/step04_mid_progress.jpg",
+    "step_idx": 4,
+    "step_label": "lay bacon slices over the coin rack",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 127.5,
+    "blur_var": 1306.0
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video1/step04_target_complete.jpg",
+    "step_idx": 4,
+    "step_label": "lay bacon slices over the coin rack",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 135.55,
+    "blur_var": 1100.7
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video1/step05_early_incomplete.jpg",
+    "step_idx": 5,
+    "step_label": "cut firm artisan bread into slices",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 144.95,
+    "blur_var": 823.6
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video1/step05_mid_progress.jpg",
+    "step_idx": 5,
+    "step_label": "cut firm artisan bread into slices",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 149.5,
+    "blur_var": 843.2
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video1/step05_target_complete.jpg",
+    "step_idx": 5,
+    "step_label": "cut firm artisan bread into slices",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 154.05,
+    "blur_var": 884.6
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video1/step06_early_incomplete.jpg",
+    "step_idx": 6,
+    "step_label": "add 2 eggs and season with salt and pepper",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 169.35,
+    "blur_var": 270.9
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video1/step06_mid_progress.jpg",
+    "step_idx": 6,
+    "step_label": "add 2 eggs and season with salt and pepper",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 179.5,
+    "blur_var": 207.9
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video1/step06_target_complete.jpg",
+    "step_idx": 6,
+    "step_label": "add 2 eggs and season with salt and pepper",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 189.65,
+    "blur_var": 721.5
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video1/step07_early_incomplete.jpg",
+    "step_idx": 7,
+    "step_label": "slice tomatoes into thin slices",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 196.2,
+    "blur_var": 698.6
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video1/step07_mid_progress.jpg",
+    "step_idx": 7,
+    "step_label": "slice tomatoes into thin slices",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 199.0,
+    "blur_var": 721.4
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video1/step07_target_complete.jpg",
+    "step_idx": 7,
+    "step_label": "slice tomatoes into thin slices",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 201.8,
+    "blur_var": 697.0
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video1/step08_early_incomplete.jpg",
+    "step_idx": 8,
+    "step_label": "spread avocado mixture on one toast and on the other toast spread olive oil mayonnaise",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 211.35,
+    "blur_var": 772.6
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video1/step08_mid_progress.jpg",
+    "step_idx": 8,
+    "step_label": "spread avocado mixture on one toast and on the other toast spread olive oil mayonnaise",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 221.5,
+    "blur_var": 638.8
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video1/step08_target_complete.jpg",
+    "step_idx": 8,
+    "step_label": "spread avocado mixture on one toast and on the other toast spread olive oil mayonnaise",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 231.65,
+    "blur_var": 673.8
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video1/step09_early_incomplete.jpg",
+    "step_idx": 9,
+    "step_label": "place few leaves of spring greens over the avocado spread slightly press them and add sliced tomatoes on them",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 243.1,
+    "blur_var": 624.7
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video1/step09_mid_progress.jpg",
+    "step_idx": 9,
+    "step_label": "place few leaves of spring greens over the avocado spread slightly press them and add sliced tomatoes on them",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 248.0,
+    "blur_var": 662.4
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video1/step09_target_complete.jpg",
+    "step_idx": 9,
+    "step_label": "place few leaves of spring greens over the avocado spread slightly press them and add sliced tomatoes on them",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 252.9,
+    "blur_var": 633.2
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video1/step10_early_incomplete.jpg",
+    "step_idx": 10,
+    "step_label": "break the 2 bacon slices into pieces and lay them on the tomatoes",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 266.35,
+    "blur_var": 572.3
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video1/step10_mid_progress.jpg",
+    "step_idx": 10,
+    "step_label": "break the 2 bacon slices into pieces and lay them on the tomatoes",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 269.5,
+    "blur_var": 534.7
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video1/step10_target_complete.jpg",
+    "step_idx": 10,
+    "step_label": "break the 2 bacon slices into pieces and lay them on the tomatoes",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 272.65,
+    "blur_var": 590.2
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video1/step11_early_incomplete.jpg",
+    "step_idx": 11,
+    "step_label": "place sunny side egg over the top and serve",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 286.45,
+    "blur_var": 530.9
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video1/step11_mid_progress.jpg",
+    "step_idx": 11,
+    "step_label": "place sunny side egg over the top and serve",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 287.5,
+    "blur_var": 510.0
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video1/step11_target_complete.jpg",
+    "step_idx": 11,
+    "step_label": "place sunny side egg over the top and serve",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 288.55,
+    "blur_var": 573.0
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video1\\step01_early_probe.jpg",
+    "step_idx": 1,
+    "step_label": "cut the avocado and place in a bowl",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 46.76,
+    "blur_var": 818.3
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video1\\step01_target_probe.jpg",
+    "step_idx": 1,
+    "step_label": "cut the avocado and place in a bowl",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 59.24,
+    "blur_var": 789.8
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video1\\step02_early_probe.jpg",
+    "step_idx": 2,
+    "step_label": "cut a lime squeeze on the avocado and stir",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 71.28,
+    "blur_var": 820.9
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video1\\step02_target_probe.jpg",
+    "step_idx": 2,
+    "step_label": "cut a lime squeeze on the avocado and stir",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 82.72,
+    "blur_var": 799.7
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video1\\step03_early_probe.jpg",
+    "step_idx": 3,
+    "step_label": "add 1 tbsp of olive oil to it and season it with a pinch of salt and stir",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 93.64,
+    "blur_var": 890.6
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video1\\step03_target_probe.jpg",
+    "step_idx": 3,
+    "step_label": "add 1 tbsp of olive oil to it and season it with a pinch of salt and stir",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 99.36,
+    "blur_var": 769.4
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video1\\step04_early_probe.jpg",
+    "step_idx": 4,
+    "step_label": "lay bacon slices over the coin rack",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 121.52,
+    "blur_var": 1558.8
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video1\\step04_target_probe.jpg",
+    "step_idx": 4,
+    "step_label": "lay bacon slices over the coin rack",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 133.48,
+    "blur_var": 1346.4
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video1\\step05_early_probe.jpg",
+    "step_idx": 5,
+    "step_label": "cut firm artisan bread into slices",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 146.12,
+    "blur_var": 825.0
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video1\\step05_target_probe.jpg",
+    "step_idx": 5,
+    "step_label": "cut firm artisan bread into slices",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 152.88,
+    "blur_var": 769.5
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video1\\step06_early_probe.jpg",
+    "step_idx": 6,
+    "step_label": "add 2 eggs and season with salt and pepper",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 171.96,
+    "blur_var": 148.1
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video1\\step06_target_probe.jpg",
+    "step_idx": 6,
+    "step_label": "add 2 eggs and season with salt and pepper",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 187.04,
+    "blur_var": 740.6
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video1\\step07_early_probe.jpg",
+    "step_idx": 7,
+    "step_label": "slice tomatoes into thin slices",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 196.92,
+    "blur_var": 713.2
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video1\\step07_target_probe.jpg",
+    "step_idx": 7,
+    "step_label": "slice tomatoes into thin slices",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 201.08,
+    "blur_var": 698.7
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video1\\step08_early_probe.jpg",
+    "step_idx": 8,
+    "step_label": "spread avocado mixture on one toast and on the other toast spread olive oil mayonnaise",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 213.96,
+    "blur_var": 947.5
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video1\\step08_target_probe.jpg",
+    "step_idx": 8,
+    "step_label": "spread avocado mixture on one toast and on the other toast spread olive oil mayonnaise",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 229.04,
+    "blur_var": 509.2
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video1\\step09_early_probe.jpg",
+    "step_idx": 9,
+    "step_label": "place few leaves of spring greens over the avocado spread slightly press them and add sliced tomatoes on them",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 244.36,
+    "blur_var": 621.2
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video1\\step09_target_probe.jpg",
+    "step_idx": 9,
+    "step_label": "place few leaves of spring greens over the avocado spread slightly press them and add sliced tomatoes on them",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 251.64,
+    "blur_var": 655.1
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video1\\step10_early_probe.jpg",
+    "step_idx": 10,
+    "step_label": "break the 2 bacon slices into pieces and lay them on the tomatoes",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 267.16,
+    "blur_var": 585.1
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video1\\step10_target_probe.jpg",
+    "step_idx": 10,
+    "step_label": "break the 2 bacon slices into pieces and lay them on the tomatoes",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 271.84,
+    "blur_var": 573.4
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video1\\step11_early_probe.jpg",
+    "step_idx": 11,
+    "step_label": "place sunny side egg over the top and serve",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 286.72,
+    "blur_var": 532.2
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video1\\step11_target_probe.jpg",
+    "step_idx": 11,
+    "step_label": "place sunny side egg over the top and serve",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 288.28,
+    "blur_var": 577.5
+  }
+]

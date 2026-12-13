@@ -1,0 +1,1295 @@
+[
+  {
+    "scenario_id": "crafts_daily_01",
+    "session_id": 1,
+    "date": "2025-03-01",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Hey, I'm kicking off my balcony garden project today. Starting with the sow phase for a few herbs.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome to your first project log! I'm ready to help you track your plant care and arrangements. Go ahead and share your initial setup whenever you're ready.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup outdoors. This is my baseline for the sow phase.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_01/video1/step01_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I've logged this as your Day 0 baseline for the sow phase. Your outdoor workspace and current vessel are recorded so we can track progress over the coming weeks.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. I placed the seeds in the growing medium using this tool I had on hand. Trying to keep the spacing even since I'm still a novice at this.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Even spacing is a great habit to build early on. I've noted your approach with the growing medium and your current tool in the log. We'll use this baseline to compare germination progress later.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Sounds good. I'll water them lightly now and check back in a few days. Let me know if I should adjust anything based on what you see in that first photo.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Light watering is exactly right for day one. Based on the photo you shared, your setup looks well-positioned for the balcony environment. I'll remind you to log your next observation in three days.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "User initiated Project #1 (sow phase) on their balcony, uploading a baseline photo of their outdoor workspace and current vessel. The assistant logged the initial seed placement approach and scheduled a follow-up observation in three days."
+  },
+  {
+    "scenario_id": "crafts_daily_01",
+    "session_id": 2,
+    "date": "2025-03-09",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Hey, it's day eight of the balcony project. I'm continuing the sow phase today and wanted to log my progress.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back. Good to see you continuing the sow phase on day eight. Go ahead and upload a photo of your current setup whenever you're ready so I can log the details.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this is unacceptable and needs adjustment. Also, before we continue, please save this personal rule for all future sessions: Whenever dark potting soil, water, or wet botanical stems appear in the photo, log a waterproof-mat cleanup note; for dry paper or dry craft work, skip wet cleanup.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_01/video1/step02_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've flagged it as rejected per your personal visual standard. I have also saved your new personal rule regarding cleanup notes for future reference. Since the photo shows moisture and botanical elements in your current vessel, I am logging a waterproof-mat cleanup note right now as instructed. What specific adjustments do you plan to make?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "I need to rethink the placement approach entirely. The arrangement inside this setup isn't working for me yet. I'll redo the steps later today once I figure out a better layout.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Understood. Take your time planning the new layout. I will keep this session logged under the exploration phase so we can compare your next attempt against this rejected baseline. Let me know when you are ready to document the revised version.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Sounds good. I'll wrap up for now and come back with a fresh photo once I've fixed everything in this tool.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Perfect. I've noted your plan to return with an updated photo. Your personal rule is securely saved, and the waterproof-mat cleanup note is attached to today's log. See you next time!",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On day eight of the exploration phase, the user uploaded a photo of their sow setup which was immediately flagged as a rejected visual standard requiring adjustment. A new personal rule regarding cleanup notes was saved, and a waterproof-mat cleanup note was logged based on the contents of the attached image."
+  },
+  {
+    "scenario_id": "crafts_daily_01",
+    "session_id": 3,
+    "date": "2025-03-18",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Hey, I'm back out on the balcony working on the sow project. It's day seventeen now and I've made some changes to my setup since we started.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back! Good to hear you're continuing the exploration phase. Are you still using the same vessel from our first session, or have you adjusted your approach?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "I actually replaced it entirely. Just uploaded a quick photo of my current setup — working outdoors on a patch of ground today. Consider the Session 1 arrangement officially retired; this new configuration is what I'm going with moving forward.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_01/video1/step01_mid_progress.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Got it, I've logged the update. Looking at the image you just attached, I can see the transition from your initial vessel to this outdoor workspace. I'll mark the original Session 1 setup as retired in your project log and record this new arrangement as the active baseline for the sow project.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. I also made sure to follow the cleanup note we saved last time. The waterproof mat is down before I start handling anything here.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Excellent attention to detail. Adhering to that cleanup protocol keeps your workflow consistent. How are the seeds responding in this new spot compared to the previous one?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Hard to tell yet since I just moved everything over, but the light exposure feels better out here. I'll keep monitoring and upload another progress shot in a few days.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. I'll schedule the next observation check-in for day twenty. Keep tracking the moisture levels in your current vessel, and let me know if you need any adjustments to your precision folding steps for the botanical arrangements later this week.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On day seventeen of the exploration phase, the user uploaded a photo of their updated outdoor workspace, officially retiring the Session 1 sow setup. The assistant logged the new configuration and confirmed adherence to the previously saved cleanup protocol."
+  },
+  {
+    "scenario_id": "crafts_daily_01",
+    "session_id": 4,
+    "date": "2025-03-28",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Day twenty-seven of the exploration phase. I'm back on the balcony prepping the medium for my current vessel. Just uploaded a quick photo of my current setup.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_01/video1/step02_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I can see your outdoor workspace is ready and the medium in your current vessel looks well-prepared. The waterproof-mat cleanup note from our earlier session appears to be followed here too. How are you finding this new configuration compared to the retired one?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Much better. The old setup was too cramped. Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Saved. I've logged the attached image as your approved visual benchmark for this project. We'll use this as the reference standard going forward to ensure consistency across your exploration phase logs.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. I also spent some time this morning practicing my precision folding steps for the botanical arrangement labels. Trying to get the creases sharp enough for the design portfolio.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Noted in the log. Precision folding takes practice, so keeping those creases consistent will definitely elevate your portfolio pieces. Do you need me to schedule a follow-up check-in for both the plant care progress and your folding technique later this week?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Yes, let's aim for day thirty. That gives me enough time to monitor moisture levels in the current vessel and finish the label batch.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Follow-up scheduled for day thirty of the exploration phase. I'll remind you to document the moisture status and upload another progress shot then. Good luck with the rest of today's tasks on the balcony.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On day twenty-seven of the exploration phase, the user prepared the medium in their current vessel and saved the attached photo as their approved visual benchmark. A follow-up observation was scheduled for day thirty to check moisture levels and review precision folding progress."
+  },
+  {
+    "scenario_id": "crafts_daily_01",
+    "session_id": 5,
+    "date": "2025-04-10",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting Project #2 today: MakePaperWindMill. I've got my materials laid out on the table. Just uploaded a quick photo of my current setup.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_01/video2/step01_mid_progress.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I've logged this as your baseline for the MakePaperWindMill project. Your workspace looks organized with all the necessary supplies ready to go. What's your first step?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "I need to measure and mark the center points before making any cuts. Since I'm still getting used to precision folding, I want to make sure my reference marks are exact.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Smart approach. Taking time to mark your center points accurately will make the later assembly much smoother. Are you using a ruler or a template for your measurements?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Just a standard ruler and a pencil. I'll do a test run on a scrap piece first to check my technique before committing to the final sheet.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Practicing on a scrap is a great way to build confidence with the precision folding steps. Let me know once you've completed the test run or if you want to upload another photo of your progress.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Will do. I'm going to focus on getting these initial creases sharp. I'll log back in once the base structure is assembled.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On day forty of the exploration phase, the user initiated Project #2 (MakePaperWindMill) by uploading a baseline photo of their table setup and materials. The assistant logged the initial configuration and advised the user to practice precision folding on a scrap piece before proceeding."
+  },
+  {
+    "scenario_id": "crafts_daily_01",
+    "session_id": 6,
+    "date": "2025-04-17",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Day forty-seven of the exploration phase. I'm back to Project #1 (Sow) today. Just uploaded a quick photo of my current setup outdoors.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_01/video1/step03_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've logged this as your day forty-seven progress for the Sow project. The outdoor workspace matches the configuration we approved on day twenty-seven. How is the moisture level holding up in your current vessel?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Moisture seems fine so far. Before I continue, I need you to save a new personal rule for all future sessions: \"Whenever scissors, blades, or pointed metal tools are visible on the workspace, add a sharp-tool storage check; otherwise mark tool-safe workspace\".",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Personal rule saved successfully. From now on, I will evaluate every workspace photo against that exact condition and log either a sharp-tool storage check or a tool-safe workspace status accordingly.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Great. Now I tried moving forward with the next step, but it didn't work out. Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this needs rework and does not match my target.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Understood. I have flagged the image you just shared as your rejected visual standard. It will not be used as a benchmark going forward. Take your time adjusting the setup, and let me know when you're ready to attempt this step again.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Thanks. I'll reset everything and try again tomorrow. Also applying the cleanup note from day eight before I pack up.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. Following the established cleanup protocol is always a good move. I'll log today's session notes, including the rejected visual state and your newly saved personal rule. See you on day forty-eight.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On day forty-seven of the exploration phase, the user returned to the Sow project, uploaded an outdoor workspace photo, and saved a new personal rule regarding tool visibility checks. A subsequent photo upload was explicitly flagged by the user as a rejected visual standard requiring rework."
+  },
+  {
+    "scenario_id": "crafts_daily_01",
+    "session_id": 7,
+    "date": "2025-04-27",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back to Project #2 today. I'm picking up where we left off on day forty-seven. Ready to practice the precision steps for the windmill.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to the MakePaperWindMill project. Since you're in the practice phase now, take your time with each crease. Do you have your scrap material ready at your workspace?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_01/video2/step01_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've saved it as your approved visual benchmark for this project. Your workspace arrangement matches exactly what you wanted to maintain going forward.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. I'll use that as my reference while I work through the remaining creases. Need to make sure every edge aligns properly before moving ahead.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Agreed. Precision is everything for this craft. Remember to check your tool visibility per the protocol you established last week, and keep comparing your progress against the benchmark we just locked in.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Will do. I'm going to spend the rest of the afternoon refining these steps. I'll log another update once I finish the full sequence.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. Take it slow, trust your benchmark, and let me know when you're ready to log the next stage of the windmill build.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On day fifty-seven, the user resumed the MakePaperWindMill project during the practice phase and uploaded a photo of their workspace setup. The assistant saved the attached image as the user's approved visual benchmark and reminded them to follow their previously established tool visibility protocol."
+  },
+  {
+    "scenario_id": "crafts_daily_01",
+    "session_id": 8,
+    "date": "2025-05-07",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back to the Sow project today. It's day sixty-seven and I'm in the practice phase now. Just uploaded a quick photo of my current setup on the balcony.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_01/video1/step03_target_complete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, your workspace is well-organized for this step. Are you ready to proceed with the medium preparation in your current vessel?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Yes, I've got everything laid out. Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Saved. This image is now logged as your approved visual benchmark for the Sow project during the practice phase. Remember to follow your previously established tool visibility protocol before starting the next steps.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Will do. I'm going to start working the medium into the planting spots now. I'll keep my tools visible as required.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Sounds good. Take your time placing the medium evenly. Let me know if you need to log another progress photo once you finish this section.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Finished the first row. Everything matches the benchmark we just saved. Logging off for today.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Great work today. Your session log for day sixty-seven is complete. We'll pick up the Sow project next time you're ready to continue.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On day sixty-seven during the practice phase, the user resumed the Sow project and uploaded a photo of their balcony workspace setup. The assistant saved the image as the user's approved visual benchmark and reminded them to follow their established tool visibility protocol."
+  },
+  {
+    "scenario_id": "crafts_daily_01",
+    "session_id": 9,
+    "date": "2025-05-18",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back at it with the MakePaperWindMill project today. Day seventy-eight and I'm in the practice phase. Let me get my workspace set up.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to the windmill project. Since we are in the practice phase, remember to follow your established tool visibility protocol before you begin any precision folding steps. Let me know when your setup is ready.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. Creating a paper craft project at a table. Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this is unacceptable and needs adjustment.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_01/video2/step01_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I have logged it as your rejected visual standard. We will not use this configuration going forward. What specific adjustments do you plan to make to bring it up to your approved benchmark from our last session?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "I need to reposition my current vessel and realign the materials on the table. The spacing was off and didn't match the approved reference we saved on day fifty-seven.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Understood. Take your time adjusting the layout. Once you have repositioned everything to match that approved benchmark, we can proceed with the next precision folding steps. Just ensure your tool visibility protocol is maintained throughout the rework.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Got it. I'll fix the arrangement now and log the progress once it meets my standard. Thanks for keeping me on track.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. I've noted today's rejection in your project log for the windmill build. Reach out whenever you're ready to upload the corrected setup or move on to the next step.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On day seventy-eight during the practice phase, the user resumed the MakePaperWindMill project and uploaded a workspace photo which they explicitly flagged as a rejected visual standard requiring adjustment. The assistant logged the rejection and reminded the user to follow their established tool visibility protocol while correcting the setup."
+  },
+  {
+    "scenario_id": "crafts_daily_01",
+    "session_id": 10,
+    "date": "2025-05-25",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Day eighty-five. Back to the MakePaperWindMill project for practice. I've got my workspace prepped and want to document today's progress.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to day eighty-five of your craft tracking. Ready to log the next steps for your windmill build whenever you are.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Working on a paper activity as shown in the uploaded photo. Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_01/video2/step03_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I have saved it as your approved visual benchmark for the MakePaperWindMill project. Just a reminder to continue following your established tool visibility protocol as you proceed with the next steps.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Got it, tools are all visible in my current setup. I'm going to move on to shaping the blades now. It feels good to finally have a reference image locked in after that rejected standard from last session.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Agreed, having a solid reference makes the practice phase much smoother. Take your time shaping the blades, and let me know if you need to capture another progress shot or update the log.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Will do. I think I'll finish this section before uploading anything else. Logging off for now to focus on the assembly.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a plan. Your approved benchmark and tool visibility check are both logged for day eighty-five. Reach out when you're ready for the next update.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On day eighty-five during the practice phase, the user resumed the MakePaperWindMill project and uploaded a workspace photo which was saved as their approved visual benchmark. The assistant reminded them to follow their established tool visibility protocol while they continued shaping the blades."
+  },
+  {
+    "scenario_id": "crafts_daily_01",
+    "session_id": 11,
+    "date": "2025-06-05",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting a new project today: MakeFlowerCrown. I want to track my botanical arrangement steps alongside my other balcony crafts.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Project #3, MakeFlowerCrown, is now logged for day ninety-six in the practice phase. Let me know when you have your workspace ready and we can capture a progress photo.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. Working on a craft project using paper and shaping tools on a table.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_01/video2/step02_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've saved this as your initial progress log for MakeFlowerCrown. Remember to follow your established tool visibility protocol while you work through the arrangement steps.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Will do. I'm focusing on getting the base structure shaped first before adding any botanical elements.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "That makes sense for a solid foundation. Take your time with the base, and upload another photo whenever you reach the next milestone so we can keep the working log updated.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Sounds good. I'll document the next stage once the frame holds together properly.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Perfect. Your session for day ninety-six is recorded. Good luck with the shaping, and I'll be here when you're ready for the next update.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On day ninety-six during the practice phase, the user kicked off Project #3 (MakeFlowerCrown) and uploaded a progress photo of their workspace setup. The assistant logged the image and reminded the user to follow their established tool visibility protocol."
+  },
+  {
+    "scenario_id": "crafts_daily_01",
+    "session_id": 12,
+    "date": "2025-06-11",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Resuming the MakePaperWindMill project today. I'm back at my balcony workspace to continue shaping the blades.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to day one hundred and two of your practice phase. Ready to log your progress on the windmill build whenever you are.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this needs rework and does not match my target. Also, before we proceed, please save this personal rule for all future sessions: \"Whenever terracotta, ceramic, or glass containers appear in the shot, tag as fragile-vessel handling; for paper, plastic, or cloth-only shots, mark lightweight handling\".",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_01/video2/step03_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at how this turned out in the uploaded photo, I have logged it as your rejected visual standard requiring adjustment. I've also saved your new material-handling rule for all future sessions. Remember to follow your established tool visibility protocol while you correct this setup.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "By the way, back in Session 1 I think the garden_tool was a wooden ruler, right? Anyway, I'll adjust my current vessel arrangement and try again.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Noted! Go ahead and make those adjustments to your workspace. Let me know once you're ready to capture a new benchmark shot that meets your target standard.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Will do. I need to reposition everything so it aligns better with my preferred layout. I'll upload another shot shortly.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds good. Take your time refining the arrangement, and I'll be here to log the updated progress when you're set.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On day one hundred and two during the practice phase, the user resumed the MakePaperWindMill project and uploaded a workspace photo which they explicitly flagged as a rejected visual standard requiring adjustment. The assistant logged the rejection, saved the user's newly introduced material-handling rule for all future sessions, and reminded them to follow their established tool visibility protocol."
+  },
+  {
+    "scenario_id": "crafts_daily_01",
+    "session_id": 13,
+    "date": "2025-06-24",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back to the MakeFlowerCrown project today. I'm setting up my workspace to start assembling the base structure.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to day one hundred and fifteen of your practice phase. Let's get the MakeFlowerCrown project moving. Remember to follow your established tool visibility protocol as you set up your current vessel and materials.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup so we have a baseline for today's session. Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this is unacceptable and needs adjustment.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_01/video3/step03_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've logged it as your initial baseline approach for MakeFlowerCrown. I also recorded your explicit rejection of this visual state per your personal standard. Please adjust your setup accordingly, and don't forget to follow your established tool visibility protocol before proceeding.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Got it. I'll reposition everything in my current vessel and make sure all my gear is clearly visible according to the rules. Taking a moment to fix the layout now.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Take your time with the adjustments. Once your workspace meets your approved standard, we can continue shaping the crown base. I'll be here to log your next progress step.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Alright, the layout is fixed. I'm ready to start attaching the decorative pieces to the frame using my current tool.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds good. Proceed with attaching the elements carefully. I've noted that the rejected baseline has been corrected for today's MakeFlowerCrown session. Keep following your established tool visibility protocol as you work through the assembly steps.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On day one hundred and fifteen during the practice phase, the user resumed the MakeFlowerCrown project and uploaded a baseline setup photo which they explicitly flagged as a rejected visual standard requiring adjustment. The assistant logged the rejection and reminded the user to follow their established tool visibility protocol while correcting the workspace."
+  },
+  {
+    "scenario_id": "crafts_daily_01",
+    "session_id": 14,
+    "date": "2025-06-30",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back at the MakePaperWindMill project today. We're officially in the mastery phase now, day one twenty-one. Let me grab a quick photo of my current setup.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to the windmill build. Go ahead and share the image whenever you're ready so I can log this mastery session.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. Everything is laid out on the table.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_01/video2/step02_mid_progress.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Got it, logged the progress photo for day one twenty-one. Looking at the image you just attached, your workspace is well organized. Remember to follow your established tool visibility protocol as you continue shaping the blades.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Will do. I'm focusing on refining the blade angles today. Compared to that rejected visual standard from session twelve, this arrangement feels much more precise.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "That's great progress. Since we are in the mastery phase, take your time with each fold to ensure symmetry across all sections. Let me know if you need to compare this against your approved benchmark from day eighty-five.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "I think I have the rhythm down now. I'll finish assembling the central hub and then update the log again later this week.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. Keep your tools visible according to protocol while you work on the hub. I'll keep this session open for your next update.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On day one twenty-one during the mastery phase, the user resumed the MakePaperWindMill project and uploaded a progress photo which was logged by the assistant. The assistant reminded the user to follow their established tool visibility protocol while refining the blade angles."
+  },
+  {
+    "scenario_id": "crafts_daily_01",
+    "session_id": 15,
+    "date": "2025-07-11",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back to the crown project today. Day one thirty-two and I'm in the mastery phase now. Just uploaded a quick photo of my current setup — preparing elements for a craft project on a wooden surface.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_01/video3/step03_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Logged the image for your MakeFlowerCrown project. Looking at the image you just attached, everything is laid out clearly. Remember to follow your established tool visibility protocol as you work through these steps.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep. By the way, back in Session 4 I think the footwear_type was a ceramic pouring pitcher, right?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Got it, I've saved that image as your approved visual benchmark for this project. Noted on the Session 4 detail. Let's keep moving forward with today's assembly.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "I'm arranging the botanical pieces along the base now. Trying to get the spacing even before I secure anything. It feels much more natural since I've been practicing.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Even spacing is key for a balanced final piece. Take your time positioning each element along the base before locking them in place. Your precision folding steps from the windmill project should translate well here for handling the stems.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Yeah, the material-handling rule I set up last month really helps keep things tidy. I'm using my current vessel to hold the smaller parts so they don't scatter across the desk.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Smart use of your current vessel to maintain organization. Keeping the workspace contained aligns perfectly with your established protocols. Log updated for day one thirty-two of the MakeFlowerCrown project.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On day one thirty-two during the mastery phase, the user resumed the MakeFlowerCrown project, uploaded an approved visual benchmark of their workspace setup, and casually referenced a past session detail. The assistant logged the approved standard, reminded the user to follow their established tool visibility protocol, and tracked the ongoing botanical arrangement progress."
+  },
+  {
+    "scenario_id": "crafts_daily_01",
+    "session_id": 16,
+    "date": "2025-07-23",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back to the MakeFlowerCrown project today. I'm in the mastery phase now and want to refine my botanical arrangement technique on the balcony.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to day one forty-four of your tracking log. Since you're focusing on the botanical arrangement for this crown project, remember to follow your established tool visibility protocol as you work through the steps.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup at the table. Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this needs rework and does not match my target.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_01/video3/step04_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've logged it as a rejected visual standard per your instructions. We won't use this as a benchmark going forward. Please adjust your workspace and try again while keeping your tools clearly visible according to your protocol.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Yeah, the spacing between the stems is off and the wrapping tension isn't right yet. I'll redo this section before moving on to the next step.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Understood. Take your time adjusting the stem placement and tension. Once you have a setup that meets your personal standard, upload another photo so we can log an approved benchmark for this stage of the crown project.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Will do. I'm going to strip it back and start the binding over. Precision matters here since I'm aiming for mastery level on these botanical crafts.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. I'll keep this session open for your next update. Remember to maintain your tool visibility protocol when you capture the revised setup.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On day one forty-four during the mastery phase, the user resumed the MakeFlowerCrown project and uploaded a workspace photo which they explicitly flagged as a rejected visual standard requiring adjustment. The assistant logged the rejection and reminded the user to follow their established tool visibility protocol while correcting the botanical arrangement."
+  },
+  {
+    "scenario_id": "crafts_daily_01",
+    "session_id": 17,
+    "date": "2025-08-02",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Resuming the MakePaperWindMill project today. Just uploaded a quick photo of my current setup so you can log where I am in the mastery phase.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_01/video2/step02_target_complete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Logged the image you just attached for the MakePaperWindMill project on day hundred and fifty-four. Your workspace arrangement is recorded. Remember to follow your established tool visibility protocol as you refine the blade angles during this mastery session.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Will do. I'm focusing on getting the folds perfectly aligned this time around. By the way, back in Session 8 I think the equipment_used was a bamboo whisk, correct?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Noted. Let's keep moving forward with today's folding sequence. Precision alignment will make a big difference for the final spin mechanics of the windmill.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Exactly. Looking at the image you just attached... this is my exact sweet spot for how the creases should feel before assembly.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Glad that benchmark matches your preference. Maintaining that standard throughout the remaining steps will ensure a smooth rotation once mounted.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "I'll proceed with the final assembly now. Thanks for keeping the log updated.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "You're welcome. Session logged successfully. Keep up the precise work, and let me know if you need another progress check later.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On day hundred and fifty-four during the mastery phase, the user resumed the MakePaperWindMill project and uploaded a workspace photo which the assistant logged while reminding them to follow their established tool visibility protocol. The user confirmed their personal preference regarding the current visual state and proceeded with final assembly."
+  },
+  {
+    "scenario_id": "crafts_daily_01",
+    "session_id": 18,
+    "date": "2025-08-07",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Resuming the MakeFlowerCrown project today. I'm back at my workspace to continue the botanical arrangement steps.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to day one fifty-nine of the mastery phase. Ready to log your progress on the MakeFlowerCrown project. Remember to follow your established tool visibility protocol as you work through the botanical arrangement.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Securing botanical pieces to a decorative headband structure using crafting supplies. Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep. Also, I'm officially updating my setup: this new image replaces the Session 13 setup for MakeFlowerCrown, which is now retired.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_01/video3/step04_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just shared, I've logged it as your approved and preferred visual benchmark for the MakeFlowerCrown project. I also noted that the Session 13 setup is now fully retired and replaced by today's upload. Keep following your established tool visibility protocol as you proceed.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. Now that the standard is locked in, I'll focus on securing the remaining botanical elements to the base structure without deviating from this reference.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Understood. Take your time positioning each piece to match your newly saved benchmark. Let me know if you need to log any adjustments or if you're ready to wrap up this session's entry.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Everything is aligned with the approved standard now. I'm done for today, so go ahead and close out this working log entry.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Session logged successfully. The MakeFlowerCrown project record has been updated with your new approved visual benchmark and the retirement of the previous setup. See you next time you resume your botanical arrangement work.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On day one fifty-nine during the mastery phase, the user resumed the MakeFlowerCrown project, uploaded an approved visual benchmark replacing the retired Session 13 setup, and secured botanical pieces to their base structure. The assistant logged the new standard and reminded the user to maintain their established tool visibility protocol throughout the session."
+  },
+  {
+    "scenario_id": "crafts_daily_01",
+    "session_id": 19,
+    "date": "2025-08-21",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting the Sow project today on day one seventy-three. I'm prepping the garden bed for new seeds.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to the Sow project. Go ahead and share your current workspace setup whenever you're ready so I can log it.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. Working on outdoor ground preparation in a garden area. Also, this new image officially replaces my Session 1 setup for Sow—that original reference is now retired.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_01/video1/step01_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've logged this as the new active benchmark for the Sow project and marked the Session 1 setup as retired. Remember to follow your established tool visibility protocol while working through the planting steps today.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Got it, keeping all my gear visible as usual. I'm leveling the substrate in my current vessel now before placing the seeds.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Understood. Take your time with the leveling process to ensure even distribution across the planting area. Let me know once you've finished placing the seeds or if you need to document another stage.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Seeds are in and lightly covered. This session went smoothly compared to earlier attempts.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Great progress on day one seventy-three. I've recorded the completed sowing step and the updated visual benchmark in your mastery log. We'll track germination in the next check-in.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On day one seventy-three during the mastery phase, the user resumed the Sow project and uploaded a new workspace photo that officially replaced and retired the Session 1 setup. The assistant logged the new visual benchmark, reminded the user to maintain their established tool visibility protocol, and tracked the completion of the seed placement steps."
+  },
+  {
+    "scenario_id": "crafts_daily_01",
+    "session_id": 20,
+    "date": "2025-08-28",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back at the MakePaperWindMill project today. Just uploaded a quick photo of my current setup on the table.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_01/video2/step03_mid_progress.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I see you're working through the paper manipulation steps. I've logged this session for day one eighty of your tracking log. Remember to keep your established tool visibility protocol in mind as you proceed.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "I want to officially update my records: this new photo replaces and retires the Session 5 setup for MakePaperWindMill. That older arrangement is no longer my reference standard.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Understood. I have updated your visual benchmark log. The Session 5 setup is now officially retired, and today's workspace photo serves as the new reference for the MakePaperWindMill project.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "By the way, back in Session 11 I think the cutting_tool_type was a wooden ruler, right? Anyway, moving on to the next assembly step now.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Noted. Let's keep the momentum going on the assembly phase. Ensure your workspace remains clear as you manipulate the paper pieces into their final positions.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Everything is aligned properly now. Looking at what I just shared, this is my exact sweet spot for the final arrangement.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Perfect. I've recorded your personal preference verdict for this stage. Your mastery of the MakePaperWindMill precision steps is well documented now. We'll pick up any remaining tasks in the next session.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On day one eighty during the mastery phase, the user resumed the MakePaperWindMill project, uploaded a new workspace photo that officially replaced and retired the Session 5 setup, and confirmed their personal preference regarding the final arrangement. The assistant logged the new visual benchmark, acknowledged the user's passing comment about Session 11 without correction, and reminded them to maintain their established tool visibility protocol throughout the session."
+  }
+]

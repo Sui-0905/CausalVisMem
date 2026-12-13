@@ -1,0 +1,162 @@
+[
+  {
+    "frame_rel": "data/frames/crafts_daily_01/video3/step01_early_incomplete.jpg",
+    "step_idx": 1,
+    "step_label": "prepare the frame",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 34.0,
+    "blur_var": 541.5
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_01/video3/step01_mid_progress.jpg",
+    "step_idx": 1,
+    "step_label": "prepare the frame",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 48.0,
+    "blur_var": 358.1
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_01/video3/step01_target_complete.jpg",
+    "step_idx": 1,
+    "step_label": "prepare the frame",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 62.0,
+    "blur_var": 610.7
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_01/video3/step02_early_incomplete.jpg",
+    "step_idx": 2,
+    "step_label": "prepare flower",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 76.1,
+    "blur_var": 235.7
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_01/video3/step02_mid_progress.jpg",
+    "step_idx": 2,
+    "step_label": "prepare flower",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 81.0,
+    "blur_var": 272.2
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_01/video3/step02_target_complete.jpg",
+    "step_idx": 2,
+    "step_label": "prepare flower",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 85.9,
+    "blur_var": 215.0
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_01/video3/step03_early_incomplete.jpg",
+    "step_idx": 3,
+    "step_label": "prepare flower",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 103.5,
+    "blur_var": 663.0
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_01/video3/step03_mid_progress.jpg",
+    "step_idx": 3,
+    "step_label": "prepare flower",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 121.0,
+    "blur_var": 197.0
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_01/video3/step03_target_complete.jpg",
+    "step_idx": 3,
+    "step_label": "prepare flower",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 138.5,
+    "blur_var": 170.9
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_01/video3/step04_early_incomplete.jpg",
+    "step_idx": 4,
+    "step_label": "stick or bind flower to the frame",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 159.65,
+    "blur_var": 188.8
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_01/video3/step04_mid_progress.jpg",
+    "step_idx": 4,
+    "step_label": "stick or bind flower to the frame",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 170.5,
+    "blur_var": 650.7
+  },
+  {
+    "frame_rel": "data/frames/crafts_daily_01/video3/step04_target_complete.jpg",
+    "step_idx": 4,
+    "step_label": "stick or bind flower to the frame",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 181.35,
+    "blur_var": 282.2
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_01\\video3\\step01_early_probe.jpg",
+    "step_idx": 1,
+    "step_label": "prepare the frame",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 37.6,
+    "blur_var": 417.0
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_01\\video3\\step01_target_probe.jpg",
+    "step_idx": 1,
+    "step_label": "prepare the frame",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 58.4,
+    "blur_var": 620.2
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_01\\video3\\step02_early_probe.jpg",
+    "step_idx": 2,
+    "step_label": "prepare flower",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 77.36,
+    "blur_var": 223.0
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_01\\video3\\step02_target_probe.jpg",
+    "step_idx": 2,
+    "step_label": "prepare flower",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 84.64,
+    "blur_var": 249.7
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_01\\video3\\step03_early_probe.jpg",
+    "step_idx": 3,
+    "step_label": "prepare flower",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 108.0,
+    "blur_var": 528.6
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_01\\video3\\step03_target_probe.jpg",
+    "step_idx": 3,
+    "step_label": "prepare flower",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 134.0,
+    "blur_var": 183.5
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_01\\video3\\step04_early_probe.jpg",
+    "step_idx": 4,
+    "step_label": "stick or bind flower to the frame",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 162.44,
+    "blur_var": 667.2
+  },
+  {
+    "frame_rel": "data\\frames\\crafts_daily_01\\video3\\step04_target_probe.jpg",
+    "step_idx": 4,
+    "step_label": "stick or bind flower to the frame",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 178.56,
+    "blur_var": 357.5
+  }
+]

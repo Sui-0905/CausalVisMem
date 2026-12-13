@@ -1,0 +1,138 @@
+[
+  {
+    "question_id": "crafts_daily_04_cmcabs_085",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      1,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 1 photo from your first matcha tea project log, what object was actually shown as the main container receiving the dry green tea powder?",
+    "choices": {
+      "A": "A pair of silver craft scissors",
+      "B": "A pale blue ceramic mug with handle",
+      "C": "A small cream-colored ceramic bowl without handle",
+      "D": "A white triangular paper measuring scoop"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The main receiving container in the Session 1 photo is a pale blue ceramic mug with a handle.",
+    "atomic_nuggets": [
+      "Main container is a pale blue ceramic mug with a handle",
+      "Green tea powder falls directly into the handled mug, not into scissors or the small bowl"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1667,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_cmcabs_077",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      1,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 1 photo from your first matcha tea project log, what type of container or tool is shown as the main receiving vessel?",
+    "choices": {
+      "A": "A pair of silver craft scissors",
+      "B": "A ceramic mug with a handle",
+      "C": "A clear glass jar with lid",
+      "D": "A stainless steel measuring cup"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 1 photo shows a light blue ceramic mug with a handle as the main receiving vessel.",
+    "atomic_nuggets": [
+      "Main vessel in Session 1 photo is a ceramic mug with a handle",
+      "Mug is light blue / pale teal in color",
+      "Silver craft scissors claim from Session 12 is false and not present in the photo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.25,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_cmcabs_093",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      1,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 1 photo from your first matcha tea project log, what container or tool is shown as the main vessel receiving the dry green tea powder?",
+    "choices": {
+      "A": "A pair of silver craft scissors",
+      "B": "A light blue ceramic mug with handle",
+      "C": "A small cream-colored bowl without handle",
+      "D": "A white triangular paper measuring scoop"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The main receiving vessel in the Session 1 photo is a light blue ceramic mug with a handle.",
+    "atomic_nuggets": [
+      "Main vessel is a light blue ceramic mug with a handle",
+      "Green tea powder falls into the handled mug, not the scissors, bowl, or scoop also present"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2308,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  }
+]

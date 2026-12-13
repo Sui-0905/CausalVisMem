@@ -1,0 +1,28 @@
+# CausalVisMem v2.1
+
+**A Visual-State-First Test Collection, Paired Counterfactual Diagnostic Harness, and Reference Agent for Long-Horizon Multimodal Agent Memory**
+
+Target Venue: **SIGIR 2027 Resources Track** (San Jose, CA, USA; Single-Anonymous, ≤6 pages + references, `sigconf,natbib=true,review`)  
+License: **MIT** (code & harness) + **CC BY-NC 4.0** (derived annotations; upstream YouCook2 & COIN research terms apply) — see [LICENSE](LICENSE), [DATASHEET.md](DATASHEET.md), and [REPRODUCIBILITY.md](REPRODUCIBILITY.md).
+
+## Core Components
+- **Curated Test Collection (`data/release_v21/`)**: 9 Frozen Test scenarios (27 unique real instructional videos from YouCook2 & COIN across *culinary*, *repair & assembly*, and *crafts & daily tasks*), **159 unique verified QA** (128 answerable [`62.5%`, `80/128` caption-resistant], 31 visual abstention with honest source-level skipped-gate serialization; independently shuffled per-task A/B/C/D balance `40/40/40/39`, max single-letter baseline `25.16%`, fixed-cycle ID-order baseline `28.9%`; repaired Session-11 `video3` histories, 0 `snake_case` / `FRAME_1` dialogue leaks, semantic `abstention_choices` flags), and **44 unique paired counterfactuals** (14 photo-verified `image_swap` with 14 unique transitions/endpoints + 30 polarity-resolved `feedback_flip` [exact 15 Approved / 15 Flagged, preserving all personal rules, DVU retirements, Loftus recollections, and non-polarity turns across all 600 resolved sessions]), plus a physically disjoint Dev split (`data/release_dev/`, 9 unique videos, 126 verified QA across 71 directly referenced evaluation frames; 137 caption-inclusive asset closure).
+- **Seven Backbones Across Four Model Families**: Five proprietary cloud MLLMs (OpenAI `gpt-4.1-mini`, `gpt-5.4-mini`, `gpt-5.4`; Google `gemini-3.1-flash-lite` [8 scenarios, `n=144`], `gemini-3.5-flash-lite` [`n=159`]) plus two open-weight VLM families evaluated on local RTX 4090 D GPUs (`Qwen3-VL-8B-Instruct` with multimodal `BGE-M3 + SigLIP2` dense retrieval, and `InternVL3-8B`).
+- **Six-Dimension Diagnostic Harness (`src/eval_harness.py`, `scripts/recompute_v21_assets.py`, `scripts/analyze_ir_and_behavior.py`)**: 5 causal ablation arms (`memory_blind`, `text_blind`, `caption_only`, `full`, `oracle`), semantic-flag FAR, paired counterfactual consistency (`CVC`, `Orig_CF`, `Swap-CVC`, `MPFR`, `VSR`, and directional `App->Rej` vs. `Rej->App` flip asymmetry), cross-family open-ended free recall (`RRG` + clean `v2.1`-nugget dual-judge RRG + item-paired sign-flip tests), SQLite-verified metamemory calibration (`ECE` + 8,511-row verifiable `sqlite_ece_recovery_ledger.jsonl`), rule-based error categories, rank-preserving BM25 (`Hit@1`/`MRR`/`nDCG@4`) vs. `BGE-M3 + SigLIP2` No-Session-Hint retrieval stress testing, `64x64 Pixel-L1` perceptual control, and unified-`v2.1` cross-protocol calibration bridges (`table5_v21_bridge.tex` on `gpt-4.1-mini` and `gemini-3.5-flash-lite`).
+- **Reference Agent & Baselines (`src/memory_agents.py`, `src/external_baselines.py`)**: `VisStateMem v3`, `FullContext`, `CaptionRAG`, `RawPixelDelivery`, `LLMConsolidatedMem0Agent`, `DenseRawPixelAgent`, `DenseVisStateMemAgent` (`BGE-M3 + SigLIP2`), and `RealMem0LibraryAgent` (`mem0ai`) — unified on `CANONICAL_READER_SYSTEM_PROMPT` in `v2.1`.
+- **Opaque-ID, Freshly-Permuted, Tamper-Locked Two-Stage Bilingual Human Validation (`scripts/human_validation.py`, `scripts/build_zh_companions.py`)**:
+  - **Stage 1 Blind HTMLs & Blind Packs**: `results/human_validation_v21/human_validation_100qa_v21.html` (`QA-001`..`QA-100`, 100 Non-CF QA) and `human_validation_cf_v21.html` (`CF-001`..`CF-044`, all 44 CF pairs) — `144/159 (90.6%)` coverage with `0` cross-file canonical `question_id` overlap, `0` canonical IDs / semantic frame filenames / `_cmcabs_` / task labels / gold attributes, and fresh per-item OS CSPRNG option permutations.
+  - **Stage 2 Audit HTMLs (coordinator-held, bound by `assignment_sha256`)**: `human_validation_100qa_v21_stage2_audit.html` and `human_validation_cf_v21_stage2_audit.html` refuse post-reveal overwriting or unlocking of locked blind answers and reject external canonical IDs; mappings live strictly in separate `coordinator_key_*_v21.json` files; fail-closed scorer mandates retained Stage-1 blind exports by default (rejecting omitted locked items and partial-vote approval forgeries) and reports order-invariant pooled statistics for distinct rater pools.
+  - **Synced Zero-Leak Chinese Companion Manuals**: `companion_zh_100qa_v21.html` & `companion_zh_cf_v21.html`.
+- **Full-Closure Governance (`scripts/preflight_audit.py`, `results/preregistration_v21.json`)**: 20 automated hard assertions covering code, configs, datasets, paper (plus compiled TinyTeX page-count receipt `tex_build_receipt_v21.json`), all 5 LaTeX tables + IR diagnostics (cell-by-cell & raw-record reconciliation), workbenches, and full SHA-256 locks across both the core release closure (`675+` files) and all `37,853` raw evaluation records (`raw_records_sha256`). Note: `.gitignore` keeps `coordinator_key_*_v21.json` untracked in public pre-study clones; use `--allow-unkeyed` / `--gpu-bundle-mode` only on stripped clones, whereas full audit bundles enforce 100% full-closure & raw-record verification by default.
+
+## Quick Verification (Zero Cost)
+```bash
+pip install -r requirements.txt
+pytest tests/ -q
+python scripts/preflight_audit.py --no-write
+python scripts/analyze_ir_and_behavior.py
+python scripts/recompute_v21_assets.py
+```
+
+See [DATASHEET.md](DATASHEET.md), [REPRODUCIBILITY.md](REPRODUCIBILITY.md), and [docs/BUPT_GPU_QUICKSTART.md](docs/BUPT_GPU_QUICKSTART.md) for full dataset documentation and zero-API-cost open-weight GPU reproduction.

@@ -1,0 +1,213 @@
+{
+  "scenario_id": "repair_assembly_03",
+  "domain": "repair_assembly",
+  "videos": [
+    {
+      "video_slot": "video1",
+      "dataset": "coin",
+      "video_id": "Jcgo0ByLo60",
+      "domain": "repair_assembly",
+      "task_class": "ReplaceMobileScreenProtector",
+      "duration_sec": 120.186733,
+      "local_video_rel": "data/videos/repair_assembly_03/video1.mp4",
+      "local_exists": true,
+      "steps": [
+        {
+          "step_idx": 1,
+          "label": "wipe the screen",
+          "start_sec": 48.0,
+          "end_sec": 73.0,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_03/video1/step01_early_incomplete.jpg",
+            "data/frames/repair_assembly_03/video1/step01_mid_progress.jpg",
+            "data/frames/repair_assembly_03/video1/step01_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 2,
+          "label": "remove the original protector",
+          "start_sec": 74.0,
+          "end_sec": 82.0,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_03/video1/step02_early_incomplete.jpg",
+            "data/frames/repair_assembly_03/video1/step02_mid_progress.jpg",
+            "data/frames/repair_assembly_03/video1/step02_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 3,
+          "label": "line up the protector and the cellphone",
+          "start_sec": 83.0,
+          "end_sec": 90.0,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_03/video1/step03_early_incomplete.jpg",
+            "data/frames/repair_assembly_03/video1/step03_mid_progress.jpg",
+            "data/frames/repair_assembly_03/video1/step03_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 4,
+          "label": "paste protector on the screen",
+          "start_sec": 91.0,
+          "end_sec": 116.0,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_03/video1/step04_early_incomplete.jpg",
+            "data/frames/repair_assembly_03/video1/step04_mid_progress.jpg",
+            "data/frames/repair_assembly_03/video1/step04_target_complete.jpg"
+          ]
+        }
+      ],
+      "backup_video_ids": [
+        "AA1Psg9B4BE",
+        "O_QFMVwQAck",
+        "W5236D3RGfE",
+        "Fh7g3rFzrZY",
+        "t4tToyhHsaI",
+        "azTGrRUiRfw",
+        "cQKnJsETNYQ",
+        "lpiu7N2ACQI",
+        "Z_DjpXqT694",
+        "zHmp0UMA9RY",
+        "wjwEuXGwbQ8"
+      ]
+    },
+    {
+      "video_slot": "video2",
+      "dataset": "coin",
+      "video_id": "ZYASiq4ouQg",
+      "domain": "repair_assembly",
+      "task_class": "ReplaceBladeOfASaw",
+      "duration_sec": 130.054956,
+      "local_video_rel": "data/videos/repair_assembly_03/video2.mp4",
+      "local_exists": true,
+      "steps": [
+        {
+          "step_idx": 1,
+          "label": "turn off the balde screw",
+          "start_sec": 29.0,
+          "end_sec": 49.0,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_03/video2/step01_early_incomplete.jpg",
+            "data/frames/repair_assembly_03/video2/step01_mid_progress.jpg",
+            "data/frames/repair_assembly_03/video2/step01_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 2,
+          "label": "take out the blade",
+          "start_sec": 50.0,
+          "end_sec": 69.0,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_03/video2/step02_early_incomplete.jpg",
+            "data/frames/repair_assembly_03/video2/step02_mid_progress.jpg",
+            "data/frames/repair_assembly_03/video2/step02_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 3,
+          "label": "install the new blade",
+          "start_sec": 70.0,
+          "end_sec": 75.0,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_03/video2/step03_early_incomplete.jpg",
+            "data/frames/repair_assembly_03/video2/step03_mid_progress.jpg",
+            "data/frames/repair_assembly_03/video2/step03_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 4,
+          "label": "tighten the blade screw",
+          "start_sec": 76.0,
+          "end_sec": 110.0,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_03/video2/step04_early_incomplete.jpg",
+            "data/frames/repair_assembly_03/video2/step04_mid_progress.jpg",
+            "data/frames/repair_assembly_03/video2/step04_target_complete.jpg"
+          ]
+        }
+      ],
+      "backup_video_ids": [
+        "Xvf1_7g291Y",
+        "qW8dEosgTyE",
+        "u9rJLBnojtY",
+        "lEgPLY9_8Kg",
+        "hSOA-LwnPB4",
+        "HFeyuqBkG28",
+        "Rtty7sq-Jqw",
+        "3sDjtwBAjJg",
+        "GmGxZKRQlAo",
+        "Ukw1Iqk5rek",
+        "Avd8kUU7Ycg"
+      ]
+    },
+    {
+      "video_slot": "video3",
+      "dataset": "coin",
+      "video_id": "0cYwoTNq71k",
+      "domain": "repair_assembly",
+      "task_class": "ReplaceABulb",
+      "duration_sec": 153.065,
+      "local_video_rel": "data/videos/repair_assembly_03/video3.mp4",
+      "local_exists": true,
+      "steps": [
+        {
+          "step_idx": 1,
+          "label": "remove the light shell/housing/support",
+          "start_sec": 48.0,
+          "end_sec": 53.5,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_03/video3/step01_early_incomplete.jpg",
+            "data/frames/repair_assembly_03/video3/step01_mid_progress.jpg",
+            "data/frames/repair_assembly_03/video3/step01_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 2,
+          "label": "take out the old bulb",
+          "start_sec": 73.5,
+          "end_sec": 91.5,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_03/video3/step02_early_incomplete.jpg",
+            "data/frames/repair_assembly_03/video3/step02_mid_progress.jpg",
+            "data/frames/repair_assembly_03/video3/step02_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 3,
+          "label": "install the new bulb",
+          "start_sec": 92.0,
+          "end_sec": 109.5,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_03/video3/step03_early_incomplete.jpg",
+            "data/frames/repair_assembly_03/video3/step03_mid_progress.jpg",
+            "data/frames/repair_assembly_03/video3/step03_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 4,
+          "label": "install the light shell/housing/support",
+          "start_sec": 124.0,
+          "end_sec": 134.5,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_03/video3/step04_early_incomplete.jpg",
+            "data/frames/repair_assembly_03/video3/step04_mid_progress.jpg",
+            "data/frames/repair_assembly_03/video3/step04_target_complete.jpg"
+          ]
+        }
+      ],
+      "backup_video_ids": [
+        "xeeVgnnBHXY",
+        "qT1KHPclET0",
+        "806QkI8fC9c",
+        "yl5nuY6ODio",
+        "Et7F_jbtEgs",
+        "631s9K0x-fU",
+        "PnX-kusy61M",
+        "_OaH_nMLK8k",
+        "gRxHGrc0I3w",
+        "tC5Y8In6low",
+        "GC7ZHxXZEaQ"
+      ]
+    }
+  ]
+}

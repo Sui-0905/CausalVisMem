@@ -1,0 +1,23 @@
+=== CAUSALVISMEM v2.1 20-CHECK PREFLIGHT HARD-ASSERTION REPORT ===
+[PASS] #01 36 unique upstream video_ids (metadata.json) & 0 cross-scenario frame MD5 overlap | total_upstream_vids=36, unique=36, cross_sc_md5_dups=0
+[PASS] #02 Strict Dev/Test isolation (27/9 upstream videos, IDs, frame SHA-256) | test_v=27, dev_v=9, vid_ov=0, q_ov=0, sha_ov=0
+[PASS] #03 Zero missing referenced frame images | missing=0
+[PASS] #04 Evidence session & stem Session-ID integrity | miss_sess=0, frame_oob=0, sid_mismatch=0
+[PASS] #05 EVI-CF isolation, unique ref pairs & exact 15/15 verdict balance (30/30) | leaked=0, uniq_qimg=30/30, uniq_ref_pairs=30/30, verdicts={'Flagged': 15, 'Approved': 15}
+[PASS] #06 DVU dual-frame temporal ordering | bad_order=0
+[PASS] #07 Zero CF NO-OPs, 0 stale letters, 0 dropped flip rules, & length-balanced swaps | noops=0, stale_cf_letters=0, dropped_flip_clauses=0, swap_longest=6/14 (42.9%)
+[PASS] #08 Clean 159 QA / 44 CF release (0 dups, 0 S11 video2, 0 snake_case/FRAME_1, valid abstention flags) | qa=159 (s11_ref=0, s11_v2=0, snake=0, frame1=0, bad_abs=0, dups=0, trunc_nug=0), cf=44 (14 swap+30 flip)
+[PASS] #09 Balanced A/B/C/D quotas (max-min<=1) & non-cyclic ID-order key (<45%) | overall={'B': 40, 'D': 39, 'C': 40, 'A': 40} (max=25.16%), max_cyclic_match=28.9%, task_spreads={'VER': 0, 'ESB': 1, 'DVU': 1, 'EVI-CF': 1, 'CMC-ABS': 1}
+[PASS] #10 Zero abstention stem-tells (all 22 tells) & honest skipped-gate (0 rot / None) flags | stem_leaks=0, bad_unans_gates=0
+[PASS] #11 All 3/3 retained Loftus items verified with real non-scrubbed distractor misinformation | verified=3/3
+[PASS] #12 Exact ECE, parser, semantic abstention & month/day-word no-hint masking | ece=0.6, p1=('A', 0.2), abs_evi=True, nohint_dates=True
+[PASS] #13 DenseVisStateMemAgent EVI routing & No-Hint slot preservation | standard & nohint EVI+VER use authentic (score,sid) & preserve top-2 dense hits
+[PASS] #14 ALL 10 readers match CANONICAL_READER_SYSTEM_PROMPT & neutral EVI label | verified=10/10 sys+EVI-label, mismatches=[]
+[PASS] #15 GPU launcher & bundler static hygiene (mktemp, port/PID/model check, fail-closed packs) | mktemp=True, port_guard=True, pid_pre_health=True, models_chk=True
+[PASS] #16 Opaque-ID Zero-Gold Stage-1 + Tamper-Locked Stage-2 (100 QA + 44 CF) & synced ZH manuals | 100qa=100/100 (perm_moved=83/100), cf=44/44, overlap=0, s1_leaks=0, s2_ok=True, zh_sync=True, fn_leaks=False
+[PASS] #17 EXHAUSTIVE cell-by-cell reconciliation of ALL 5 LaTeX tables & IR diagnostics | checked_cells=822+236, cell_mismatches=0+0, caprag_evi_err=0, exact_159_144=True
+[PASS] #18 SQLite ECE recovery & per-record ledger (0 SHA misses, 0 external ambiguity) | sha_matched=6285, sha_missed=0, ext_ambig=0, flipped=208, ledger=8511, gpt54_mb_ece=0.6931->0.278
+[PASS] #19 SIGIR 2027 LaTeX source & compiled 6-page receipt check (San Jose, 159/44, 0 errors) | cls=True, loc=True, signed=True, no_stale=True, outward_p=True, receipt_6p=True
+[PASS] #20 Full-closure + raw records SHA-256 lock (code + data + workbenches + 37,853 raw rows) | locked=675, missing=0, extra=0, changed=0; raw_files=46, raw_rows=37853, r_miss=0, r_extra=0, r_chg=0
+
+SUMMARY: 20/20 CHECKS PASSED -> ALL GREEN

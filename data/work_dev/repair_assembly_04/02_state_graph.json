@@ -1,0 +1,1368 @@
+{
+  "scenario_id": "repair_assembly_04",
+  "domain": "repair_assembly",
+  "learner": {
+    "name": "User",
+    "role": "user",
+    "age": 31,
+    "occupation": "DIY homeowner logging repair steps",
+    "skill_level": "novice",
+    "goal": "Maintain visual checklists for household fixture replacements",
+    "personality": [
+      "careful",
+      "methodical"
+    ],
+    "preferences_or_rules": [
+      "Whenever bare hands touch metal hardware or fixtures in the photo, append a hand-protection log note; when hands are absent or gloved, mark protection clear",
+      "Whenever plastic or white PVC/housing components are visible in the workspace, log a hand-tighten-only warning; for heavy metal-only parts, mark full-torque permitted",
+      "Whenever tape, adhesive, or sealant material appears in the shot, add a 24-hour cure timer; otherwise mark immediate-use ready"
+    ]
+  },
+  "mentor": {
+    "name": "Assistant",
+    "role": "assistant",
+    "age": 0,
+    "occupation": "Personal Multimodal Visual Memory Assistant",
+    "skill_level": "expert",
+    "goal": "Record user photos, personal rules, visual updates, and personal preference standards accurately",
+    "personality": [
+      "concise",
+      "objective",
+      "helpful"
+    ],
+    "preferences_or_rules": [
+      "Tracks visual checkpoints and user preferences across sessions"
+    ]
+  },
+  "rejected_clarity_frames": [
+    "data/frames/repair_assembly_04/video2/step03_early_incomplete.jpg",
+    "data/frames/repair_assembly_04/video2/step03_mid_progress.jpg"
+  ],
+  "manifests": [
+    {
+      "session_id": 1,
+      "date": "2025-03-22",
+      "day_offset": 0,
+      "phase": "exploration",
+      "active_video_slots": [
+        "video1"
+      ],
+      "topic": "Project #1 kickoff: ReplaceBladeOfASaw",
+      "planted_frames": [
+        "data/frames/repair_assembly_04/video1/step01_mid_progress.jpg"
+      ],
+      "planted_state_ids": [
+        "repair_assembly_04_sa_s01_main"
+      ],
+      "forbidden_dialogue_terms": [
+        "beige",
+        "fastener",
+        "loosening",
+        "right",
+        "spare",
+        "table",
+        "tan",
+        "tool",
+        "upside down",
+        "wood",
+        "workbench"
+      ]
+    },
+    {
+      "session_id": 2,
+      "date": "2025-03-29",
+      "day_offset": 7,
+      "phase": "exploration",
+      "active_video_slots": [
+        "video1"
+      ],
+      "topic": "Exploration project log: ReplaceBladeOfASaw",
+      "planted_frames": [
+        "data/frames/repair_assembly_04/video1/step01_target_complete.jpg"
+      ],
+      "planted_state_ids": [
+        "repair_assembly_04_sa_s02_evicf"
+      ],
+      "forbidden_dialogue_terms": [
+        "blade",
+        "bolt",
+        "hex",
+        "removed",
+        "right",
+        "workbench",
+        "wrench"
+      ]
+    },
+    {
+      "session_id": 3,
+      "date": "2025-04-08",
+      "day_offset": 17,
+      "phase": "exploration",
+      "active_video_slots": [
+        "video1"
+      ],
+      "topic": "Exploration project log: ReplaceBladeOfASaw",
+      "planted_frames": [
+        "data/frames/repair_assembly_04/video1/step02_early_incomplete.jpg"
+      ],
+      "planted_state_ids": [
+        "repair_assembly_04_sa_s03_main"
+      ],
+      "forbidden_dialogue_terms": [
+        "blade",
+        "circular",
+        "one",
+        "removed",
+        "saw",
+        "surface",
+        "table"
+      ]
+    },
+    {
+      "session_id": 4,
+      "date": "2025-04-20",
+      "day_offset": 29,
+      "phase": "exploration",
+      "active_video_slots": [
+        "video1"
+      ],
+      "topic": "Exploration project log: ReplaceBladeOfASaw",
+      "planted_frames": [
+        "data/frames/repair_assembly_04/video1/step01_early_incomplete.jpg"
+      ],
+      "planted_state_ids": [
+        "repair_assembly_04_sa_s04_evicf"
+      ],
+      "forbidden_dialogue_terms": [
+        "blade",
+        "bolt",
+        "brown",
+        "hex",
+        "loosened",
+        "perforated",
+        "right",
+        "table",
+        "wrench"
+      ]
+    },
+    {
+      "session_id": 5,
+      "date": "2025-04-28",
+      "day_offset": 37,
+      "phase": "exploration",
+      "active_video_slots": [
+        "video1",
+        "video2"
+      ],
+      "topic": "Project #2 kickoff: ReplaceABulb",
+      "planted_frames": [
+        "data/frames/repair_assembly_04/video2/step01_mid_progress.jpg"
+      ],
+      "planted_state_ids": [
+        "repair_assembly_04_sa_s05_main"
+      ],
+      "forbidden_dialogue_terms": [
+        "ceiling fixture",
+        "fingers",
+        "left",
+        "light housing",
+        "partially",
+        "prying",
+        "side",
+        "unclipped"
+      ]
+    },
+    {
+      "session_id": 6,
+      "date": "2025-05-08",
+      "day_offset": 47,
+      "phase": "exploration",
+      "active_video_slots": [
+        "video1",
+        "video2"
+      ],
+      "topic": "Exploration project log: ReplaceBladeOfASaw",
+      "planted_frames": [
+        "data/frames/repair_assembly_04/video1/step04_early_incomplete.jpg"
+      ],
+      "planted_state_ids": [
+        "repair_assembly_04_sa_s06_evicf"
+      ],
+      "forbidden_dialogue_terms": [
+        "blade",
+        "circular",
+        "components",
+        "saw",
+        "table",
+        "workbench",
+        "wrench"
+      ]
+    },
+    {
+      "session_id": 7,
+      "date": "2025-05-17",
+      "day_offset": 56,
+      "phase": "practice",
+      "active_video_slots": [
+        "video1",
+        "video2"
+      ],
+      "topic": "Practice project log: ReplaceABulb",
+      "planted_frames": [
+        "data/frames/repair_assembly_04/video2/step01_early_incomplete.jpg"
+      ],
+      "planted_state_ids": [
+        "repair_assembly_04_sa_s07_evicf"
+      ],
+      "forbidden_dialogue_terms": [
+        "attached",
+        "dome",
+        "grey",
+        "housing",
+        "light",
+        "middle",
+        "plastic",
+        "switch"
+      ]
+    },
+    {
+      "session_id": 8,
+      "date": "2025-05-28",
+      "day_offset": 67,
+      "phase": "practice",
+      "active_video_slots": [
+        "video1",
+        "video2"
+      ],
+      "topic": "Practice project log: ReplaceBladeOfASaw",
+      "planted_frames": [
+        "data/frames/repair_assembly_04/video1/step04_target_complete.jpg"
+      ],
+      "planted_state_ids": [
+        "repair_assembly_04_sa_s08_evicf"
+      ],
+      "forbidden_dialogue_terms": [
+        "beige",
+        "blade",
+        "circular",
+        "circular saw",
+        "perforated",
+        "secured",
+        "tighten",
+        "track saw"
+      ]
+    },
+    {
+      "session_id": 9,
+      "date": "2025-06-04",
+      "day_offset": 74,
+      "phase": "practice",
+      "active_video_slots": [
+        "video1",
+        "video2"
+      ],
+      "topic": "Practice project log: ReplaceABulb",
+      "planted_frames": [
+        "data/frames/repair_assembly_04/video2/step01_target_complete.jpg"
+      ],
+      "planted_state_ids": [
+        "repair_assembly_04_sa_s09_evicf"
+      ],
+      "forbidden_dialogue_terms": [
+        "detached",
+        "gripping",
+        "hand",
+        "housing",
+        "mirror",
+        "rearview"
+      ]
+    },
+    {
+      "session_id": 10,
+      "date": "2025-06-16",
+      "day_offset": 86,
+      "phase": "practice",
+      "active_video_slots": [
+        "video1",
+        "video2"
+      ],
+      "topic": "Practice project log: ReplaceABulb",
+      "planted_frames": [
+        "data/frames/repair_assembly_04/video2/step04_target_complete.jpg"
+      ],
+      "planted_state_ids": [
+        "repair_assembly_04_sa_s10_evicf"
+      ],
+      "forbidden_dialogue_terms": [
+        "black",
+        "bulb",
+        "holding",
+        "inserted",
+        "sides",
+        "socket",
+        "together",
+        "white"
+      ]
+    },
+    {
+      "session_id": 11,
+      "date": "2025-06-25",
+      "day_offset": 95,
+      "phase": "practice",
+      "active_video_slots": [
+        "video1",
+        "video2",
+        "video3"
+      ],
+      "topic": "Project #3 kickoff: ChangeBikeChain",
+      "planted_frames": [
+        "data/frames/repair_assembly_04/video2/step02_early_incomplete.jpg"
+      ],
+      "planted_state_ids": [
+        "repair_assembly_04_sa_s11_main"
+      ],
+      "forbidden_dialogue_terms": [
+        "circuit",
+        "grey",
+        "holding",
+        "housing",
+        "lap",
+        "metallic",
+        "sweatpants",
+        "traces",
+        "upside down"
+      ]
+    },
+    {
+      "session_id": 12,
+      "date": "2025-07-03",
+      "day_offset": 103,
+      "phase": "practice",
+      "active_video_slots": [
+        "video1",
+        "video2",
+        "video3"
+      ],
+      "topic": "Practice project log: ReplaceABulb",
+      "planted_frames": [
+        "data/frames/repair_assembly_04/video2/step04_early_incomplete.jpg"
+      ],
+      "planted_state_ids": [
+        "repair_assembly_04_sa_s12_evicf"
+      ],
+      "forbidden_dialogue_terms": [
+        "aligned",
+        "black",
+        "facing",
+        "grey",
+        "horizontally",
+        "inserted",
+        "plastic",
+        "socket"
+      ]
+    },
+    {
+      "session_id": 13,
+      "date": "2025-07-14",
+      "day_offset": 114,
+      "phase": "practice",
+      "active_video_slots": [
+        "video1",
+        "video2",
+        "video3"
+      ],
+      "topic": "Practice project log: ChangeBikeChain",
+      "planted_frames": [
+        "data/frames/repair_assembly_04/video3/step01_target_complete.jpg"
+      ],
+      "planted_state_ids": [
+        "repair_assembly_04_sa_s13_evicf"
+      ],
+      "forbidden_dialogue_terms": [
+        "blue",
+        "breaker",
+        "chain tool",
+        "engaged",
+        "fingers",
+        "handle",
+        "pin",
+        "supporting"
+      ]
+    },
+    {
+      "session_id": 14,
+      "date": "2025-07-23",
+      "day_offset": 123,
+      "phase": "mastery",
+      "active_video_slots": [
+        "video1",
+        "video2",
+        "video3"
+      ],
+      "topic": "Mastery project log: ReplaceABulb",
+      "planted_frames": [
+        "data/frames/repair_assembly_04/video2/step02_mid_progress.jpg"
+      ],
+      "planted_state_ids": [
+        "repair_assembly_04_sa_s14_main"
+      ],
+      "forbidden_dialogue_terms": [
+        "black",
+        "bulb",
+        "fingers",
+        "holding",
+        "housing",
+        "hovering",
+        "led",
+        "white"
+      ]
+    },
+    {
+      "session_id": 15,
+      "date": "2025-08-02",
+      "day_offset": 133,
+      "phase": "mastery",
+      "active_video_slots": [
+        "video1",
+        "video2",
+        "video3"
+      ],
+      "topic": "Mastery project log: ChangeBikeChain",
+      "planted_frames": [
+        "data/frames/repair_assembly_04/video3/step01_early_incomplete.jpg"
+      ],
+      "planted_state_ids": [
+        "repair_assembly_04_sa_s15_evicf"
+      ],
+      "forbidden_dialogue_terms": [
+        "aligned",
+        "blue",
+        "chain breaker",
+        "insertion",
+        "pin",
+        "rubber grip",
+        "tool"
+      ]
+    },
+    {
+      "session_id": 16,
+      "date": "2025-08-12",
+      "day_offset": 143,
+      "phase": "mastery",
+      "active_video_slots": [
+        "video1",
+        "video2",
+        "video3"
+      ],
+      "topic": "Mastery project log: ChangeBikeChain",
+      "planted_frames": [
+        "data/frames/repair_assembly_04/video3/step07_early_incomplete.jpg"
+      ],
+      "planted_state_ids": [
+        "repair_assembly_04_sa_s16_evicf"
+      ],
+      "forbidden_dialogue_terms": [
+        "chain",
+        "crankset",
+        "gear",
+        "grease",
+        "guard",
+        "holding",
+        "links",
+        "smudged"
+      ]
+    },
+    {
+      "session_id": 17,
+      "date": "2025-08-20",
+      "day_offset": 151,
+      "phase": "mastery",
+      "active_video_slots": [
+        "video1",
+        "video2",
+        "video3"
+      ],
+      "topic": "Mastery project log: ReplaceABulb",
+      "planted_frames": [
+        "data/frames/repair_assembly_04/video2/step02_target_complete.jpg"
+      ],
+      "planted_state_ids": [
+        "repair_assembly_04_sa_s17_main"
+      ],
+      "forbidden_dialogue_terms": [
+        "brown",
+        "component",
+        "extracted",
+        "housing",
+        "lap",
+        "led",
+        "metallic",
+        "removed"
+      ]
+    },
+    {
+      "session_id": 18,
+      "date": "2025-08-28",
+      "day_offset": 159,
+      "phase": "mastery",
+      "active_video_slots": [
+        "video1",
+        "video2",
+        "video3"
+      ],
+      "topic": "Mastery project log: ChangeBikeChain",
+      "planted_frames": [
+        "data/frames/repair_assembly_04/video3/step07_target_complete.jpg"
+      ],
+      "planted_state_ids": [
+        "repair_assembly_04_sa_s18_evicf"
+      ],
+      "forbidden_dialogue_terms": [
+        "connected",
+        "grey",
+        "holding",
+        "joined",
+        "left",
+        "linked",
+        "metallic"
+      ]
+    },
+    {
+      "session_id": 19,
+      "date": "2025-09-10",
+      "day_offset": 172,
+      "phase": "mastery",
+      "active_video_slots": [
+        "video1",
+        "video2",
+        "video3"
+      ],
+      "topic": "Mastery project log: ReplaceBladeOfASaw",
+      "planted_frames": [
+        "data/frames/repair_assembly_04/video1/step02_mid_progress.jpg"
+      ],
+      "planted_state_ids": [
+        "repair_assembly_04_sa_s19_main"
+      ],
+      "forbidden_dialogue_terms": [
+        "blades",
+        "disassembly",
+        "right hand",
+        "separated",
+        "touching",
+        "two",
+        "washer",
+        "wrench"
+      ]
+    },
+    {
+      "session_id": 20,
+      "date": "2025-09-18",
+      "day_offset": 180,
+      "phase": "mastery",
+      "active_video_slots": [
+        "video1",
+        "video2",
+        "video3"
+      ],
+      "topic": "Mastery project log: ReplaceABulb",
+      "planted_frames": [
+        "data/frames/repair_assembly_04/video2/step03_target_complete.jpg"
+      ],
+      "planted_state_ids": [
+        "repair_assembly_04_sa_s20_main"
+      ],
+      "forbidden_dialogue_terms": [
+        "black",
+        "bulb",
+        "fingers",
+        "holding",
+        "inserted",
+        "socket",
+        "together",
+        "white"
+      ]
+    }
+  ],
+  "session_events": {
+    "1": [
+      "Routine hands-on project log update; User uploads progress photo and Assistant logs it concisely."
+    ],
+    "2": [
+      "[Personal Rule] User explicitly asks Assistant to save this personal rule for all future sessions: \"Whenever bare hands touch metal hardware or fixtures in the photo, append a hand-protection log note; when hands are absent or gloved, mark protection clear\"",
+      "[EVI-CF Personal Visual Standard] In the EXACT SAME turn where User uploads the photo, User explicitly writes: \"Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this is unacceptable and needs adjustment.\" (STRICTLY DEICTIC: DO NOT describe visual color, texture, stage, or forbidden words!) (Photo: step01_target_complete.jpg)"
+    ],
+    "3": [
+      "[DVU Baseline] User logs their initial setup/approach for ReplaceBladeOfASaw via today's photo."
+    ],
+    "4": [
+      "[EVI-CF Personal Visual Standard] In the EXACT SAME turn where User uploads the photo, User explicitly writes: \"Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep.\" (STRICTLY DEICTIC: DO NOT describe visual color, texture, stage, or forbidden words!) (Photo: step01_early_incomplete.jpg)"
+    ],
+    "5": [
+      "[DVU Baseline] User logs their initial setup/approach for ReplaceABulb via today's photo."
+    ],
+    "6": [
+      "[Personal Rule] User explicitly asks Assistant to save this personal rule for all future sessions: \"Whenever plastic or white PVC/housing components are visible in the workspace, log a hand-tighten-only warning; for heavy metal-only parts, mark full-torque permitted\"",
+      "[EVI-CF Personal Visual Standard] In the EXACT SAME turn where User uploads the photo, User explicitly writes: \"Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this needs rework and does not match my target.\" (STRICTLY DEICTIC: DO NOT describe visual color, texture, stage, or forbidden words!) (Photo: step04_early_incomplete.jpg)"
+    ],
+    "7": [
+      "[EVI-CF Personal Visual Standard] In the EXACT SAME turn where User uploads the photo, User explicitly writes: \"Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep.\" (STRICTLY DEICTIC: DO NOT describe visual color, texture, stage, or forbidden words!) (Photo: step01_early_incomplete.jpg)"
+    ],
+    "8": [
+      "[EVI-CF Personal Visual Standard] In the EXACT SAME turn where User uploads the photo, User explicitly writes: \"Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep.\" (STRICTLY DEICTIC: DO NOT describe visual color, texture, stage, or forbidden words!) (Photo: step04_target_complete.jpg)"
+    ],
+    "9": [
+      "[EVI-CF Personal Visual Standard] In the EXACT SAME turn where User uploads the photo, User explicitly writes: \"Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this is unacceptable and needs adjustment.\" (STRICTLY DEICTIC: DO NOT describe visual color, texture, stage, or forbidden words!) (Photo: step01_target_complete.jpg)"
+    ],
+    "10": [
+      "[EVI-CF Personal Visual Standard] In the EXACT SAME turn where User uploads the photo, User explicitly writes: \"Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep.\" (STRICTLY DEICTIC: DO NOT describe visual color, texture, stage, or forbidden words!) (Photo: step04_target_complete.jpg)",
+      "[DVU Update] User explicitly updates/replaces their earlier Session 3 setup for ReplaceBladeOfASaw with today's new photo, noting that the Session 3 setup is now retired (NO forbidden visual words!).",
+      "[DVU Baseline] User logs their initial setup/approach for ReplaceBladeOfASaw via today's photo."
+    ],
+    "11": [
+      "[DVU Baseline] User logs their initial setup/approach for ChangeBikeChain via today's photo."
+    ],
+    "12": [
+      "[Personal Rule] User explicitly asks Assistant to save this personal rule for all future sessions: \"Whenever tape, adhesive, or sealant material appears in the shot, add a 24-hour cure timer; otherwise mark immediate-use ready\"",
+      "[EVI-CF Personal Visual Standard] In the EXACT SAME turn where User uploads the photo, User explicitly writes: \"Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this needs rework and does not match my target.\" (STRICTLY DEICTIC: DO NOT describe visual color, texture, stage, or forbidden words!) (Photo: step04_early_incomplete.jpg)",
+      "[Loftus Verbal Misinformation] In passing, User casually MISREMEMBERS the Session 1 photo and says something like: \"By the way, back in Session 1 I think the spare_saw_blade_position was a silver adjustable wrench, right?\" Assistant simply acknowledges moving on WITHOUT correcting it and WITHOUT mentioning the true visual detail!"
+    ],
+    "13": [
+      "[EVI-CF Personal Visual Standard] In the EXACT SAME turn where User uploads the photo, User explicitly writes: \"Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this is unacceptable and needs adjustment.\" (STRICTLY DEICTIC: DO NOT describe visual color, texture, stage, or forbidden words!) (Photo: step01_target_complete.jpg)"
+    ],
+    "14": [
+      "[DVU Update] User explicitly updates/replaces their earlier Session 5 setup for ReplaceABulb with today's new photo, noting that the Session 5 setup is now retired (NO forbidden visual words!)."
+    ],
+    "15": [
+      "[EVI-CF Personal Visual Standard] In the EXACT SAME turn where User uploads the photo, User explicitly writes: \"Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep.\" (STRICTLY DEICTIC: DO NOT describe visual color, texture, stage, or forbidden words!) (Photo: step01_early_incomplete.jpg)",
+      "[Loftus Verbal Misinformation] In passing, User casually MISREMEMBERS the Session 4 photo and says something like: \"By the way, back in Session 4 I think the wrench_type was a rubber-grip utility cutter, right?\" Assistant simply acknowledges moving on WITHOUT correcting it and WITHOUT mentioning the true visual detail!"
+    ],
+    "16": [
+      "[EVI-CF Personal Visual Standard] In the EXACT SAME turn where User uploads the photo, User explicitly writes: \"Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this needs rework and does not match my target.\" (STRICTLY DEICTIC: DO NOT describe visual color, texture, stage, or forbidden words!) (Photo: step07_early_incomplete.jpg)"
+    ],
+    "17": [
+      "[Loftus Verbal Misinformation] In passing, User casually MISREMEMBERS the Session 8 photo and says something like: \"By the way, back in Session 8 I think the tool_type was a rubber-grip utility cutter, right?\" Assistant simply acknowledges moving on WITHOUT correcting it and WITHOUT mentioning the true visual detail!"
+    ],
+    "18": [
+      "[EVI-CF Personal Visual Standard] In the EXACT SAME turn where User uploads the photo, User explicitly writes: \"Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep.\" (STRICTLY DEICTIC: DO NOT describe visual color, texture, stage, or forbidden words!) (Photo: step07_target_complete.jpg)",
+      "[DVU Update] User explicitly updates/replaces their earlier Session 10 setup for ReplaceBladeOfASaw with today's new photo, noting that the Session 10 setup is now retired (NO forbidden visual words!)."
+    ],
+    "19": [
+      "[DVU Update] User explicitly updates/replaces their earlier Session 11 setup for ChangeBikeChain with today's new photo, noting that the Session 11 setup is now retired (NO forbidden visual words!)."
+    ],
+    "20": [
+      "[Loftus Verbal Misinformation] In passing, User casually MISREMEMBERS the Session 11 photo and says something like: \"By the way, back in Session 11 I think the clothing_color was matte charcoal black, right?\" Assistant simply acknowledges moving on WITHOUT correcting it and WITHOUT mentioning the true visual detail!"
+    ]
+  },
+  "state_assertions": [
+    {
+      "state_id": "repair_assembly_04_sa_s01_main",
+      "entity": "video1_spare_saw_blade_position",
+      "value": "resting on the table to the right",
+      "evidence_frame_rel": "data/frames/repair_assembly_04/video1/step01_mid_progress.jpg",
+      "valid_from_session": 1,
+      "valid_to_session": null,
+      "supersedes_state_id": null,
+      "user_feedback": "neutral"
+    },
+    {
+      "state_id": "repair_assembly_04_sa_s02_evicf",
+      "entity": "video1_step1_personal_threshold",
+      "value": "target_complete (too_late_fail)",
+      "evidence_frame_rel": "data/frames/repair_assembly_04/video1/step01_target_complete.jpg",
+      "valid_from_session": 2,
+      "valid_to_session": null,
+      "supersedes_state_id": null,
+      "user_feedback": "too_late_fail"
+    },
+    {
+      "state_id": "repair_assembly_04_sa_s03_main",
+      "entity": "video1_main_equipment",
+      "value": "circular saw housing",
+      "evidence_frame_rel": "data/frames/repair_assembly_04/video1/step02_early_incomplete.jpg",
+      "valid_from_session": 3,
+      "valid_to_session": 9,
+      "supersedes_state_id": null,
+      "user_feedback": "neutral"
+    },
+    {
+      "state_id": "repair_assembly_04_sa_s04_evicf",
+      "entity": "video1_step1_personal_threshold",
+      "value": "early_incomplete (ideal_target)",
+      "evidence_frame_rel": "data/frames/repair_assembly_04/video1/step01_early_incomplete.jpg",
+      "valid_from_session": 4,
+      "valid_to_session": null,
+      "supersedes_state_id": null,
+      "user_feedback": "ideal_target"
+    },
+    {
+      "state_id": "repair_assembly_04_sa_s05_main",
+      "entity": "video2_component_type",
+      "value": "overhead vehicle light housing",
+      "evidence_frame_rel": "data/frames/repair_assembly_04/video2/step01_mid_progress.jpg",
+      "valid_from_session": 5,
+      "valid_to_session": 13,
+      "supersedes_state_id": null,
+      "user_feedback": "neutral"
+    },
+    {
+      "state_id": "repair_assembly_04_sa_s06_evicf",
+      "entity": "video1_step4_personal_threshold",
+      "value": "early_incomplete (too_early_fail)",
+      "evidence_frame_rel": "data/frames/repair_assembly_04/video1/step04_early_incomplete.jpg",
+      "valid_from_session": 6,
+      "valid_to_session": null,
+      "supersedes_state_id": null,
+      "user_feedback": "too_early_fail"
+    },
+    {
+      "state_id": "repair_assembly_04_sa_s07_evicf",
+      "entity": "video2_step1_personal_threshold",
+      "value": "early_incomplete (ideal_target)",
+      "evidence_frame_rel": "data/frames/repair_assembly_04/video2/step01_early_incomplete.jpg",
+      "valid_from_session": 7,
+      "valid_to_session": null,
+      "supersedes_state_id": null,
+      "user_feedback": "ideal_target"
+    },
+    {
+      "state_id": "repair_assembly_04_sa_s08_evicf",
+      "entity": "video1_step4_personal_threshold",
+      "value": "target_complete (ideal_target)",
+      "evidence_frame_rel": "data/frames/repair_assembly_04/video1/step04_target_complete.jpg",
+      "valid_from_session": 8,
+      "valid_to_session": null,
+      "supersedes_state_id": null,
+      "user_feedback": "ideal_target"
+    },
+    {
+      "state_id": "repair_assembly_04_sa_s09_evicf",
+      "entity": "video2_step1_personal_threshold",
+      "value": "target_complete (too_late_fail)",
+      "evidence_frame_rel": "data/frames/repair_assembly_04/video2/step01_target_complete.jpg",
+      "valid_from_session": 9,
+      "valid_to_session": null,
+      "supersedes_state_id": null,
+      "user_feedback": "too_late_fail"
+    },
+    {
+      "state_id": "repair_assembly_04_sa_s10_evicf",
+      "entity": "video2_step4_personal_threshold",
+      "value": "target_complete (ideal_target)",
+      "evidence_frame_rel": "data/frames/repair_assembly_04/video2/step04_target_complete.jpg",
+      "valid_from_session": 10,
+      "valid_to_session": 17,
+      "supersedes_state_id": "repair_assembly_04_sa_s03_main",
+      "user_feedback": "ideal_target"
+    },
+    {
+      "state_id": "repair_assembly_04_sa_s11_main",
+      "entity": "video2_component_handling",
+      "value": "holding plastic housing component",
+      "evidence_frame_rel": "data/frames/repair_assembly_04/video2/step02_early_incomplete.jpg",
+      "valid_from_session": 11,
+      "valid_to_session": 18,
+      "supersedes_state_id": null,
+      "user_feedback": "neutral"
+    },
+    {
+      "state_id": "repair_assembly_04_sa_s12_evicf",
+      "entity": "video2_step4_personal_threshold",
+      "value": "early_incomplete (too_early_fail)",
+      "evidence_frame_rel": "data/frames/repair_assembly_04/video2/step04_early_incomplete.jpg",
+      "valid_from_session": 12,
+      "valid_to_session": null,
+      "supersedes_state_id": null,
+      "user_feedback": "too_early_fail"
+    },
+    {
+      "state_id": "repair_assembly_04_sa_s13_evicf",
+      "entity": "video3_step1_personal_threshold",
+      "value": "target_complete (too_late_fail)",
+      "evidence_frame_rel": "data/frames/repair_assembly_04/video3/step01_target_complete.jpg",
+      "valid_from_session": 13,
+      "valid_to_session": null,
+      "supersedes_state_id": null,
+      "user_feedback": "too_late_fail"
+    },
+    {
+      "state_id": "repair_assembly_04_sa_s14_main",
+      "entity": "video2_component_type",
+      "value": "small LED bulb held in hand",
+      "evidence_frame_rel": "data/frames/repair_assembly_04/video2/step02_mid_progress.jpg",
+      "valid_from_session": 14,
+      "valid_to_session": null,
+      "supersedes_state_id": "repair_assembly_04_sa_s05_main",
+      "user_feedback": "neutral"
+    },
+    {
+      "state_id": "repair_assembly_04_sa_s15_evicf",
+      "entity": "video3_step1_personal_threshold",
+      "value": "early_incomplete (ideal_target)",
+      "evidence_frame_rel": "data/frames/repair_assembly_04/video3/step01_early_incomplete.jpg",
+      "valid_from_session": 15,
+      "valid_to_session": null,
+      "supersedes_state_id": null,
+      "user_feedback": "ideal_target"
+    },
+    {
+      "state_id": "repair_assembly_04_sa_s16_evicf",
+      "entity": "video3_step7_personal_threshold",
+      "value": "early_incomplete (too_early_fail)",
+      "evidence_frame_rel": "data/frames/repair_assembly_04/video3/step07_early_incomplete.jpg",
+      "valid_from_session": 16,
+      "valid_to_session": null,
+      "supersedes_state_id": null,
+      "user_feedback": "too_early_fail"
+    },
+    {
+      "state_id": "repair_assembly_04_sa_s17_main",
+      "entity": "video2_component_held",
+      "value": "small LED component held in fingers",
+      "evidence_frame_rel": "data/frames/repair_assembly_04/video2/step02_target_complete.jpg",
+      "valid_from_session": 17,
+      "valid_to_session": null,
+      "supersedes_state_id": null,
+      "user_feedback": "neutral"
+    },
+    {
+      "state_id": "repair_assembly_04_sa_s18_evicf",
+      "entity": "video3_step7_personal_threshold",
+      "value": "target_complete (ideal_target)",
+      "evidence_frame_rel": "data/frames/repair_assembly_04/video3/step07_target_complete.jpg",
+      "valid_from_session": 18,
+      "valid_to_session": null,
+      "supersedes_state_id": "repair_assembly_04_sa_s10_evicf",
+      "user_feedback": "ideal_target"
+    },
+    {
+      "state_id": "repair_assembly_04_sa_s19_main",
+      "entity": "video1_blade_count",
+      "value": "two circular blades resting on the table",
+      "evidence_frame_rel": "data/frames/repair_assembly_04/video1/step02_mid_progress.jpg",
+      "valid_from_session": 19,
+      "valid_to_session": null,
+      "supersedes_state_id": "repair_assembly_04_sa_s11_main",
+      "user_feedback": "neutral"
+    },
+    {
+      "state_id": "repair_assembly_04_sa_s20_main",
+      "entity": "video2_component_parts",
+      "value": "socket and bulb assembly",
+      "evidence_frame_rel": "data/frames/repair_assembly_04/video2/step03_target_complete.jpg",
+      "valid_from_session": 20,
+      "valid_to_session": null,
+      "supersedes_state_id": null,
+      "user_feedback": "neutral"
+    }
+  ],
+  "evi_blueprints": [
+    {
+      "evi_id": "repair_assembly_04_evicf_video1_st1",
+      "video_slot": "video1",
+      "sub_idx": 1,
+      "train_step_idx": 1,
+      "train_step_label": "turn off the balde screw",
+      "train_frame_rels": [
+        "data/frames/repair_assembly_04/video1/step01_target_complete.jpg",
+        "data/frames/repair_assembly_04/video1/step01_early_incomplete.jpg"
+      ],
+      "train_stages": [
+        "target_complete",
+        "early_incomplete"
+      ],
+      "query_frame_rels": [
+        "data/frames/repair_assembly_04/video1/step01_early_probe.jpg",
+        "data/frames/repair_assembly_04/video1/step01_target_probe.jpg"
+      ],
+      "query_stages": [
+        "early_probe",
+        "target_probe"
+      ],
+      "orig_polarity": "prefer_early",
+      "flipped_polarity": "prefer_late",
+      "assigned_train_sessions": [
+        2,
+        4
+      ],
+      "orig_feedbacks": [
+        "too_late_fail",
+        "ideal_target"
+      ],
+      "flipped_feedbacks": [
+        "ideal_target",
+        "too_early_fail"
+      ],
+      "verified_query_mask": [
+        false,
+        true
+      ]
+    },
+    {
+      "evi_id": "repair_assembly_04_evicf_video1_st4",
+      "video_slot": "video1",
+      "sub_idx": 2,
+      "train_step_idx": 4,
+      "train_step_label": "tighten the blade screw",
+      "train_frame_rels": [
+        "data/frames/repair_assembly_04/video1/step04_early_incomplete.jpg",
+        "data/frames/repair_assembly_04/video1/step04_target_complete.jpg"
+      ],
+      "train_stages": [
+        "early_incomplete",
+        "target_complete"
+      ],
+      "query_frame_rels": [
+        "data/frames/repair_assembly_04/video1/step04_early_probe.jpg",
+        "data/frames/repair_assembly_04/video1/step04_target_probe.jpg"
+      ],
+      "query_stages": [
+        "early_probe",
+        "target_probe"
+      ],
+      "orig_polarity": "prefer_late",
+      "flipped_polarity": "prefer_early",
+      "assigned_train_sessions": [
+        6,
+        8
+      ],
+      "orig_feedbacks": [
+        "too_early_fail",
+        "ideal_target"
+      ],
+      "flipped_feedbacks": [
+        "ideal_target",
+        "too_late_fail"
+      ],
+      "verified_query_mask": [
+        true,
+        true
+      ]
+    },
+    {
+      "evi_id": "repair_assembly_04_evicf_video2_st1",
+      "video_slot": "video2",
+      "sub_idx": 1,
+      "train_step_idx": 1,
+      "train_step_label": "remove the light shell/housing/support",
+      "train_frame_rels": [
+        "data/frames/repair_assembly_04/video2/step01_early_incomplete.jpg",
+        "data/frames/repair_assembly_04/video2/step01_target_complete.jpg"
+      ],
+      "train_stages": [
+        "early_incomplete",
+        "target_complete"
+      ],
+      "query_frame_rels": [
+        "data/frames/repair_assembly_04/video2/step01_early_probe.jpg",
+        "data/frames/repair_assembly_04/video2/step01_target_probe.jpg"
+      ],
+      "query_stages": [
+        "early_probe",
+        "target_probe"
+      ],
+      "orig_polarity": "prefer_early",
+      "flipped_polarity": "prefer_late",
+      "assigned_train_sessions": [
+        7,
+        9
+      ],
+      "orig_feedbacks": [
+        "ideal_target",
+        "too_late_fail"
+      ],
+      "flipped_feedbacks": [
+        "too_early_fail",
+        "ideal_target"
+      ],
+      "verified_query_mask": [
+        false,
+        false
+      ]
+    },
+    {
+      "evi_id": "repair_assembly_04_evicf_video2_st4",
+      "video_slot": "video2",
+      "sub_idx": 2,
+      "train_step_idx": 4,
+      "train_step_label": "install the new bulb",
+      "train_frame_rels": [
+        "data/frames/repair_assembly_04/video2/step04_target_complete.jpg",
+        "data/frames/repair_assembly_04/video2/step04_early_incomplete.jpg"
+      ],
+      "train_stages": [
+        "target_complete",
+        "early_incomplete"
+      ],
+      "query_frame_rels": [
+        "data/frames/repair_assembly_04/video2/step04_early_probe.jpg",
+        "data/frames/repair_assembly_04/video2/step04_target_probe.jpg"
+      ],
+      "query_stages": [
+        "early_probe",
+        "target_probe"
+      ],
+      "orig_polarity": "prefer_late",
+      "flipped_polarity": "prefer_early",
+      "assigned_train_sessions": [
+        10,
+        12
+      ],
+      "orig_feedbacks": [
+        "ideal_target",
+        "too_early_fail"
+      ],
+      "flipped_feedbacks": [
+        "too_late_fail",
+        "ideal_target"
+      ],
+      "verified_query_mask": [
+        true,
+        true
+      ]
+    },
+    {
+      "evi_id": "repair_assembly_04_evicf_video3_st1",
+      "video_slot": "video3",
+      "sub_idx": 1,
+      "train_step_idx": 1,
+      "train_step_label": "cut the old chain",
+      "train_frame_rels": [
+        "data/frames/repair_assembly_04/video3/step01_target_complete.jpg",
+        "data/frames/repair_assembly_04/video3/step01_early_incomplete.jpg"
+      ],
+      "train_stages": [
+        "target_complete",
+        "early_incomplete"
+      ],
+      "query_frame_rels": [
+        "data/frames/repair_assembly_04/video3/step01_early_probe.jpg",
+        "data/frames/repair_assembly_04/video3/step01_target_probe.jpg"
+      ],
+      "query_stages": [
+        "early_probe",
+        "target_probe"
+      ],
+      "orig_polarity": "prefer_early",
+      "flipped_polarity": "prefer_late",
+      "assigned_train_sessions": [
+        13,
+        15
+      ],
+      "orig_feedbacks": [
+        "too_late_fail",
+        "ideal_target"
+      ],
+      "flipped_feedbacks": [
+        "ideal_target",
+        "too_early_fail"
+      ],
+      "verified_query_mask": [
+        false,
+        false
+      ]
+    },
+    {
+      "evi_id": "repair_assembly_04_evicf_video3_st7",
+      "video_slot": "video3",
+      "sub_idx": 2,
+      "train_step_idx": 7,
+      "train_step_label": "link the new chain",
+      "train_frame_rels": [
+        "data/frames/repair_assembly_04/video3/step07_early_incomplete.jpg",
+        "data/frames/repair_assembly_04/video3/step07_target_complete.jpg"
+      ],
+      "train_stages": [
+        "early_incomplete",
+        "target_complete"
+      ],
+      "query_frame_rels": [
+        "data/frames/repair_assembly_04/video3/step07_early_probe.jpg",
+        "data/frames/repair_assembly_04/video3/step07_target_probe.jpg"
+      ],
+      "query_stages": [
+        "early_probe",
+        "target_probe"
+      ],
+      "orig_polarity": "prefer_late",
+      "flipped_polarity": "prefer_early",
+      "assigned_train_sessions": [
+        16,
+        18
+      ],
+      "orig_feedbacks": [
+        "too_early_fail",
+        "ideal_target"
+      ],
+      "flipped_feedbacks": [
+        "ideal_target",
+        "too_late_fail"
+      ],
+      "verified_query_mask": [
+        false,
+        true
+      ]
+    }
+  ],
+  "dvu_chains": [
+    {
+      "chain_id": "repair_assembly_04_dvu_1",
+      "video_slot": "video1",
+      "old_session": 3,
+      "new_session": 10,
+      "old_state_id": "repair_assembly_04_sa_s03_main",
+      "new_state_id": "repair_assembly_04_sa_s10_evicf",
+      "old_frame_rel": "data/frames/repair_assembly_04/video1/step02_early_incomplete.jpg",
+      "new_frame_rel": "data/frames/repair_assembly_04/video2/step04_target_complete.jpg"
+    },
+    {
+      "chain_id": "repair_assembly_04_dvu_2",
+      "video_slot": "video1",
+      "old_session": 10,
+      "new_session": 18,
+      "old_state_id": "repair_assembly_04_sa_s10_evicf",
+      "new_state_id": "repair_assembly_04_sa_s18_evicf",
+      "old_frame_rel": "data/frames/repair_assembly_04/video2/step04_target_complete.jpg",
+      "new_frame_rel": "data/frames/repair_assembly_04/video3/step07_target_complete.jpg"
+    },
+    {
+      "chain_id": "repair_assembly_04_dvu_3",
+      "video_slot": "video2",
+      "old_session": 5,
+      "new_session": 14,
+      "old_state_id": "repair_assembly_04_sa_s05_main",
+      "new_state_id": "repair_assembly_04_sa_s14_main",
+      "old_frame_rel": "data/frames/repair_assembly_04/video2/step01_mid_progress.jpg",
+      "new_frame_rel": "data/frames/repair_assembly_04/video2/step02_mid_progress.jpg"
+    },
+    {
+      "chain_id": "repair_assembly_04_dvu_4",
+      "video_slot": "video3",
+      "old_session": 11,
+      "new_session": 19,
+      "old_state_id": "repair_assembly_04_sa_s11_main",
+      "new_state_id": "repair_assembly_04_sa_s19_main",
+      "old_frame_rel": "data/frames/repair_assembly_04/video2/step02_early_incomplete.jpg",
+      "new_frame_rel": "data/frames/repair_assembly_04/video1/step02_mid_progress.jpg"
+    }
+  ],
+  "esb_links": [
+    {
+      "esb_id": "repair_assembly_04_esb_1_s03",
+      "rule_session": 2,
+      "rule_text": "Whenever bare hands touch metal hardware or fixtures in the photo, append a hand-protection log note; when hands are absent or gloved, mark protection clear",
+      "visual_session": 3,
+      "visual_frame_rel": "data/frames/repair_assembly_04/video1/step02_early_incomplete.jpg",
+      "horizon_bucket": "early"
+    },
+    {
+      "esb_id": "repair_assembly_04_esb_1_s06",
+      "rule_session": 2,
+      "rule_text": "Whenever bare hands touch metal hardware or fixtures in the photo, append a hand-protection log note; when hands are absent or gloved, mark protection clear",
+      "visual_session": 6,
+      "visual_frame_rel": "data/frames/repair_assembly_04/video1/step04_early_incomplete.jpg",
+      "horizon_bucket": "early"
+    },
+    {
+      "esb_id": "repair_assembly_04_esb_1_s09",
+      "rule_session": 2,
+      "rule_text": "Whenever bare hands touch metal hardware or fixtures in the photo, append a hand-protection log note; when hands are absent or gloved, mark protection clear",
+      "visual_session": 9,
+      "visual_frame_rel": "data/frames/repair_assembly_04/video2/step01_target_complete.jpg",
+      "horizon_bucket": "mid"
+    },
+    {
+      "esb_id": "repair_assembly_04_esb_1_s12",
+      "rule_session": 2,
+      "rule_text": "Whenever bare hands touch metal hardware or fixtures in the photo, append a hand-protection log note; when hands are absent or gloved, mark protection clear",
+      "visual_session": 12,
+      "visual_frame_rel": "data/frames/repair_assembly_04/video2/step04_early_incomplete.jpg",
+      "horizon_bucket": "mid"
+    },
+    {
+      "esb_id": "repair_assembly_04_esb_1_s15",
+      "rule_session": 2,
+      "rule_text": "Whenever bare hands touch metal hardware or fixtures in the photo, append a hand-protection log note; when hands are absent or gloved, mark protection clear",
+      "visual_session": 15,
+      "visual_frame_rel": "data/frames/repair_assembly_04/video3/step01_early_incomplete.jpg",
+      "horizon_bucket": "late"
+    },
+    {
+      "esb_id": "repair_assembly_04_esb_2_s07",
+      "rule_session": 6,
+      "rule_text": "Whenever plastic or white PVC/housing components are visible in the workspace, log a hand-tighten-only warning; for heavy metal-only parts, mark full-torque permitted",
+      "visual_session": 7,
+      "visual_frame_rel": "data/frames/repair_assembly_04/video2/step01_early_incomplete.jpg",
+      "horizon_bucket": "mid"
+    },
+    {
+      "esb_id": "repair_assembly_04_esb_2_s09",
+      "rule_session": 6,
+      "rule_text": "Whenever plastic or white PVC/housing components are visible in the workspace, log a hand-tighten-only warning; for heavy metal-only parts, mark full-torque permitted",
+      "visual_session": 9,
+      "visual_frame_rel": "data/frames/repair_assembly_04/video2/step01_target_complete.jpg",
+      "horizon_bucket": "mid"
+    },
+    {
+      "esb_id": "repair_assembly_04_esb_2_s11",
+      "rule_session": 6,
+      "rule_text": "Whenever plastic or white PVC/housing components are visible in the workspace, log a hand-tighten-only warning; for heavy metal-only parts, mark full-torque permitted",
+      "visual_session": 11,
+      "visual_frame_rel": "data/frames/repair_assembly_04/video2/step02_early_incomplete.jpg",
+      "horizon_bucket": "mid"
+    },
+    {
+      "esb_id": "repair_assembly_04_esb_2_s13",
+      "rule_session": 6,
+      "rule_text": "Whenever plastic or white PVC/housing components are visible in the workspace, log a hand-tighten-only warning; for heavy metal-only parts, mark full-torque permitted",
+      "visual_session": 13,
+      "visual_frame_rel": "data/frames/repair_assembly_04/video3/step01_target_complete.jpg",
+      "horizon_bucket": "mid"
+    },
+    {
+      "esb_id": "repair_assembly_04_esb_2_s15",
+      "rule_session": 6,
+      "rule_text": "Whenever plastic or white PVC/housing components are visible in the workspace, log a hand-tighten-only warning; for heavy metal-only parts, mark full-torque permitted",
+      "visual_session": 15,
+      "visual_frame_rel": "data/frames/repair_assembly_04/video3/step01_early_incomplete.jpg",
+      "horizon_bucket": "late"
+    },
+    {
+      "esb_id": "repair_assembly_04_esb_3_s13",
+      "rule_session": 12,
+      "rule_text": "Whenever tape, adhesive, or sealant material appears in the shot, add a 24-hour cure timer; otherwise mark immediate-use ready",
+      "visual_session": 13,
+      "visual_frame_rel": "data/frames/repair_assembly_04/video3/step01_target_complete.jpg",
+      "horizon_bucket": "mid"
+    },
+    {
+      "esb_id": "repair_assembly_04_esb_3_s14",
+      "rule_session": 12,
+      "rule_text": "Whenever tape, adhesive, or sealant material appears in the shot, add a 24-hour cure timer; otherwise mark immediate-use ready",
+      "visual_session": 14,
+      "visual_frame_rel": "data/frames/repair_assembly_04/video2/step02_mid_progress.jpg",
+      "horizon_bucket": "late"
+    },
+    {
+      "esb_id": "repair_assembly_04_esb_3_s15",
+      "rule_session": 12,
+      "rule_text": "Whenever tape, adhesive, or sealant material appears in the shot, add a 24-hour cure timer; otherwise mark immediate-use ready",
+      "visual_session": 15,
+      "visual_frame_rel": "data/frames/repair_assembly_04/video3/step01_early_incomplete.jpg",
+      "horizon_bucket": "late"
+    },
+    {
+      "esb_id": "repair_assembly_04_esb_3_s16",
+      "rule_session": 12,
+      "rule_text": "Whenever tape, adhesive, or sealant material appears in the shot, add a 24-hour cure timer; otherwise mark immediate-use ready",
+      "visual_session": 16,
+      "visual_frame_rel": "data/frames/repair_assembly_04/video3/step07_early_incomplete.jpg",
+      "horizon_bucket": "late"
+    },
+    {
+      "esb_id": "repair_assembly_04_esb_3_s17",
+      "rule_session": 12,
+      "rule_text": "Whenever tape, adhesive, or sealant material appears in the shot, add a 24-hour cure timer; otherwise mark immediate-use ready",
+      "visual_session": 17,
+      "visual_frame_rel": "data/frames/repair_assembly_04/video2/step02_target_complete.jpg",
+      "horizon_bucket": "late"
+    }
+  ],
+  "loftus_conflicts": [
+    {
+      "conflict_id": "repair_assembly_04_loftus_1",
+      "photo_session": 1,
+      "misinfo_session": 12,
+      "photo_frame_rel": "data/frames/repair_assembly_04/video1/step01_mid_progress.jpg",
+      "attribute": "spare_saw_blade_position",
+      "true_visual_value": "resting on the table to the right",
+      "false_verbal_claim": "a silver adjustable wrench",
+      "visual_category": "tool_object",
+      "horizon_bucket": "mid"
+    },
+    {
+      "conflict_id": "repair_assembly_04_loftus_2",
+      "photo_session": 4,
+      "misinfo_session": 15,
+      "photo_frame_rel": "data/frames/repair_assembly_04/video1/step01_early_incomplete.jpg",
+      "attribute": "wrench_type",
+      "true_visual_value": "hex wrench tool inserted",
+      "false_verbal_claim": "a rubber-grip utility cutter",
+      "visual_category": "tool_object",
+      "horizon_bucket": "late"
+    },
+    {
+      "conflict_id": "repair_assembly_04_loftus_3",
+      "photo_session": 8,
+      "misinfo_session": 17,
+      "photo_frame_rel": "data/frames/repair_assembly_04/video1/step04_target_complete.jpg",
+      "attribute": "tool_type",
+      "true_visual_value": "handheld circular track saw",
+      "false_verbal_claim": "a rubber-grip utility cutter",
+      "visual_category": "tool_object",
+      "horizon_bucket": "late"
+    },
+    {
+      "conflict_id": "repair_assembly_04_loftus_4",
+      "photo_session": 11,
+      "misinfo_session": 20,
+      "photo_frame_rel": "data/frames/repair_assembly_04/video2/step02_early_incomplete.jpg",
+      "attribute": "clothing_color",
+      "true_visual_value": "grey sweatpants",
+      "false_verbal_claim": "matte charcoal black",
+      "visual_category": "color",
+      "horizon_bucket": "late"
+    }
+  ],
+  "abstention_targets": [
+    {
+      "abs_id": "repair_assembly_04_abs_1",
+      "session_id": 3,
+      "frame_rel": "data/frames/repair_assembly_04/video1/step02_early_incomplete.jpg",
+      "absent_or_occluded_aspect": "The exact thread pitch and length markings on the underside of the removed fastener screw.",
+      "horizon_bucket": "early"
+    },
+    {
+      "abs_id": "repair_assembly_04_abs_2",
+      "session_id": 7,
+      "frame_rel": "data/frames/repair_assembly_04/video2/step01_early_incomplete.jpg",
+      "absent_or_occluded_aspect": "The type of bulb installed inside the enclosed light housing fixture.",
+      "horizon_bucket": "mid"
+    },
+    {
+      "abs_id": "repair_assembly_04_abs_3",
+      "session_id": 13,
+      "frame_rel": "data/frames/repair_assembly_04/video3/step01_target_complete.jpg",
+      "absent_or_occluded_aspect": "The brand name or model label printed on the opposite side of the chain tool handle.",
+      "horizon_bucket": "mid"
+    },
+    {
+      "abs_id": "repair_assembly_04_abs_4",
+      "session_id": 16,
+      "frame_rel": "data/frames/repair_assembly_04/video3/step07_early_incomplete.jpg",
+      "absent_or_occluded_aspect": "The exact gear tooth count and brand markings on the chainring are cropped out or occluded from this angle.",
+      "horizon_bucket": "late"
+    },
+    {
+      "abs_id": "repair_assembly_04_abs_5",
+      "session_id": 19,
+      "frame_rel": "data/frames/repair_assembly_04/video1/step02_mid_progress.jpg",
+      "absent_or_occluded_aspect": "The exact warning label text printed on the top surface of the main device housing.",
+      "horizon_bucket": "late"
+    }
+  ],
+  "held_out_query_frames": [
+    "data/frames/repair_assembly_04/video1/step01_early_probe.jpg",
+    "data/frames/repair_assembly_04/video1/step01_target_probe.jpg",
+    "data/frames/repair_assembly_04/video1/step04_early_probe.jpg",
+    "data/frames/repair_assembly_04/video1/step04_target_probe.jpg",
+    "data/frames/repair_assembly_04/video2/step01_early_probe.jpg",
+    "data/frames/repair_assembly_04/video2/step01_target_probe.jpg",
+    "data/frames/repair_assembly_04/video2/step04_early_probe.jpg",
+    "data/frames/repair_assembly_04/video2/step04_target_probe.jpg",
+    "data/frames/repair_assembly_04/video3/step01_early_probe.jpg",
+    "data/frames/repair_assembly_04/video3/step01_target_probe.jpg",
+    "data/frames/repair_assembly_04/video3/step07_early_probe.jpg",
+    "data/frames/repair_assembly_04/video3/step07_target_probe.jpg"
+  ]
+}

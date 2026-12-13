@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{Empirical audit of a standard conversation-first multimodal memory pipeline (10 scenarios, 2800 QA items, 482 paired controls) motivating our Visual-State-First redesign.}
+\label{tab:v1_audit}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lcc}
+\toprule
+\textbf{Structural Failure Mode} & \textbf{Conversation-First} & \textbf{ProcVisMem (Ours)} \\
+\midrule
+Context truncation ($>$60K char slice) & 9/10 (90\%) & 0\% (windowed + manifest) \\
+Late-horizon QA coverage (S21--30 / Late) & 0/2800 (0.0\%) & $\approx$33\% balanced \\
+Self-flagged non-visual items in visual QA & 2318/2800 (82.8\%) & 0\% (pixel-grounded) \\
+High lexical answer leakage ($\ge$50\% overlap) & 2793/2800 (99.8\%) & 0\% (3-Gate filtered) \\
+Placeholder counterfactual frame paths & 482/482 (100.0\%) & 0\% (schema-enforced) \\
+Unresolved/broken frame paths & 482/482 (100.0\%) & 0\% (POSIX relative) \\
+Unflipped counterfactual ground truth & 482/482 (100.0\%) & 0\% (verified GT flip) \\
+\bottomrule
+\end{tabular}}
+\end{table}

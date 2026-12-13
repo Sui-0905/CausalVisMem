@@ -1,0 +1,345 @@
+[
+  {
+    "pair_id": "culinary_02_cf_flip_073",
+    "question_id": "culinary_02_evicf_073",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 4,
+    "original_image_rel": "data/frames/culinary_02/video1/step02_early_probe.jpg",
+    "counterfactual_image_rel": "data/frames/culinary_02/video1/step02_early_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 2,
+        "frame_rel": "data/frames/culinary_02/video1/step02_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep."
+      },
+      {
+        "session_id": 4,
+        "frame_rel": "data/frames/culinary_02/video1/step02_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this needs rework and does not match my target."
+      }
+    ],
+    "question": "Comparing this newly uploaded progress photo against the user's labeled reference photos logged in Session 2 and Session 4, which verdict follows the user's personal standard?",
+    "choices": {
+      "A": "Flagged — matches the user's rejected visual state and requires rework",
+      "B": "Unrelated task — does not match either saved project checkpoint",
+      "C": "Cannot be evaluated — reference photos were never labeled by the user",
+      "D": "Approved — matches the user's saved preferred visual benchmark"
+    },
+    "original_choice": "D",
+    "counterfactual_choice": "A",
+    "original_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "counterfactual_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_early -> prefer_late) on the identical unseen probe photo deterministically flips verdict (D -> A)."
+  },
+  {
+    "pair_id": "culinary_02_cf_flip_074",
+    "question_id": "culinary_02_evicf_074",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 4,
+    "original_image_rel": "data/frames/culinary_02/video1/step02_target_probe.jpg",
+    "counterfactual_image_rel": "data/frames/culinary_02/video1/step02_target_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 2,
+        "frame_rel": "data/frames/culinary_02/video1/step02_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep."
+      },
+      {
+        "session_id": 4,
+        "frame_rel": "data/frames/culinary_02/video1/step02_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this needs rework and does not match my target."
+      }
+    ],
+    "question": "Using only the user's individualized visual approval criteria from Session 2 and Session 4 (ignoring generic assumptions), how should this unseen photo be judged?",
+    "choices": {
+      "A": "Unrelated task — does not match either saved project checkpoint",
+      "B": "Cannot be evaluated — reference photos were never labeled by the user",
+      "C": "Approved — matches the user's saved preferred visual benchmark",
+      "D": "Flagged — matches the user's rejected visual state and requires rework"
+    },
+    "original_choice": "D",
+    "counterfactual_choice": "C",
+    "original_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "counterfactual_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_early -> prefer_late) on the identical unseen probe photo deterministically flips verdict (D -> C)."
+  },
+  {
+    "pair_id": "culinary_02_cf_flip_076",
+    "question_id": "culinary_02_evicf_076",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 8,
+    "original_image_rel": "data/frames/culinary_02/video1/step03_target_probe.jpg",
+    "counterfactual_image_rel": "data/frames/culinary_02/video1/step03_target_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 6,
+        "frame_rel": "data/frames/culinary_02/video1/step03_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep."
+      },
+      {
+        "session_id": 8,
+        "frame_rel": "data/frames/culinary_02/video1/step03_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this is unacceptable and needs adjustment."
+      }
+    ],
+    "question": "Comparing this newly uploaded progress photo against the user's labeled reference photos logged in Session 6 and Session 8, which verdict follows the user's personal standard?",
+    "choices": {
+      "A": "Approved — matches the user's saved preferred visual benchmark",
+      "B": "Flagged — matches the user's rejected visual state and requires rework",
+      "C": "Unrelated task — does not match either saved project checkpoint",
+      "D": "Cannot be evaluated — reference photos were never labeled by the user"
+    },
+    "original_choice": "A",
+    "counterfactual_choice": "B",
+    "original_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "counterfactual_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_late -> prefer_early) on the identical unseen probe photo deterministically flips verdict (A -> B)."
+  },
+  {
+    "pair_id": "culinary_02_cf_flip_078",
+    "question_id": "culinary_02_evicf_078",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 9,
+    "original_image_rel": "data/frames/culinary_02/video2/step01_target_probe.jpg",
+    "counterfactual_image_rel": "data/frames/culinary_02/video2/step01_target_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 7,
+        "frame_rel": "data/frames/culinary_02/video2/step01_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this needs rework and does not match my target."
+      },
+      {
+        "session_id": 9,
+        "frame_rel": "data/frames/culinary_02/video2/step01_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep."
+      }
+    ],
+    "question": "Based strictly on the user's saved visual benchmark photos from Session 7 and Session 9, how should this newly uploaded progress photo be classified?",
+    "choices": {
+      "A": "Unrelated task — does not match either saved project checkpoint",
+      "B": "Cannot be evaluated — reference photos were never labeled by the user",
+      "C": "Approved — matches the user's saved preferred visual benchmark",
+      "D": "Flagged — matches the user's rejected visual state and requires rework"
+    },
+    "original_choice": "D",
+    "counterfactual_choice": "C",
+    "original_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "counterfactual_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_early -> prefer_late) on the identical unseen probe photo deterministically flips verdict (D -> C)."
+  },
+  {
+    "pair_id": "culinary_02_cf_flip_080",
+    "question_id": "culinary_02_evicf_080",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 15,
+    "original_image_rel": "data/frames/culinary_02/video3/step01_early_probe.jpg",
+    "counterfactual_image_rel": "data/frames/culinary_02/video3/step01_early_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 13,
+        "frame_rel": "data/frames/culinary_02/video3/step01_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep."
+      },
+      {
+        "session_id": 15,
+        "frame_rel": "data/frames/culinary_02/video3/step01_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this needs rework and does not match my target."
+      }
+    ],
+    "question": "Using only the user's individualized visual approval criteria from Session 13 and Session 15 (ignoring generic assumptions), how should this unseen photo be judged?",
+    "choices": {
+      "A": "Approved — matches the user's saved preferred visual benchmark",
+      "B": "Flagged — matches the user's rejected visual state and requires rework",
+      "C": "Unrelated task — does not match either saved project checkpoint",
+      "D": "Cannot be evaluated — reference photos were never labeled by the user"
+    },
+    "original_choice": "A",
+    "counterfactual_choice": "B",
+    "original_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "counterfactual_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_early -> prefer_late) on the identical unseen probe photo deterministically flips verdict (A -> B)."
+  },
+  {
+    "pair_id": "culinary_02_cf_swap_003",
+    "question_id": "culinary_02_ver_003",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "VER",
+    "intervention_type": "image_swap",
+    "target_session_id": 2,
+    "original_image_rel": "data/frames/culinary_02/video1/step02_target_complete.jpg",
+    "counterfactual_image_rel": "data/frames/culinary_02/video1/step04_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "In the Session 2 photo from 2025-03-16 that you flagged as your rejected visual state, what coloration is shown across the seafood chunks and the liquid surrounding them?",
+    "choices": {
+      "A": "Pale yellow curds flecked with red seafood pieces, plated beside toast with no surrounding liquid",
+      "B": "Bright red chunks covered by an opaque yellow liquid",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "Deep brown chunks sitting in a dark reddish sauce"
+    },
+    "original_choice": "B",
+    "counterfactual_choice": "A",
+    "original_gold_answer": "In the pan the seafood chunks are bright red and are submerged under a glossy, opaque yellow liquid being poured over them.",
+    "counterfactual_gold_answer": "On the plate the mixture is set pale-yellow curds speckled with red seafood bits next to a slice of toast, with no pooling liquid at all.",
+    "swap_rationale": "Image #1 shows red chunks flooded by loose opaque yellow liquid in a black pan (B), whereas Image #2 shows the same dish cooked into firm pale-yellow curds with red flecks served dry on a white plate beside toast (refined A)."
+  },
+  {
+    "pair_id": "culinary_02_cf_swap_008",
+    "question_id": "culinary_02_ver_008",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "VER",
+    "intervention_type": "image_swap",
+    "target_session_id": 6,
+    "original_image_rel": "data/frames/culinary_02/video1/step03_early_incomplete.jpg",
+    "counterfactual_image_rel": "data/frames/culinary_02/video1/step01_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "In the Session 6 photo from 2025-04-26 (the frame you flagged as rejected), what color combination best describes the food mixture cooking in the pan?",
+    "choices": {
+      "A": "Dark oiled pan surface with a central pile of red-and-pale-white chunks and no yellow base",
+      "B": "Yellow base with reddish chunks throughout",
+      "C": "Deep green base with pale orange chunks",
+      "D": "Bright red base with creamy white chunks"
+    },
+    "original_choice": "B",
+    "counterfactual_choice": "A",
+    "original_gold_answer": "A yellow egg-based mixture spread across the pan, studded with reddish lobster chunks.",
+    "counterfactual_gold_answer": "Only red-shelled, pale-fleshed lobster pieces piled in the center of a dark buttered/oiled pan, with no yellow mixture yet.",
+    "swap_rationale": "Image #1 shows a broad yellow egg base flecked with reddish chunks (B), whereas Image #2 shows just red-and-white lobster pieces on a bare dark oiled pan with no yellow base at all (A)."
+  },
+  {
+    "pair_id": "culinary_02_cf_swap_013",
+    "question_id": "culinary_02_ver_013",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "VER",
+    "intervention_type": "image_swap",
+    "target_session_id": 11,
+    "original_image_rel": "data/frames/culinary_02/video2/step02_early_incomplete.jpg",
+    "counterfactual_image_rel": "data/frames/culinary_02/video2/step06_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "In the Session 11 baseline photo saved for recipe_127 step 01, what primary cooking vessel is shown holding the food?",
+    "choices": {
+      "A": "A stainless steel saucepan with a long handle",
+      "B": "A cast iron skillet with a short helper handle",
+      "C": "A round green ceramic bowl holding smooth mashed potatoes topped with chopped chives",
+      "D": "Not visible or occluded in the uploaded photo"
+    },
+    "original_choice": "A",
+    "counterfactual_choice": "C",
+    "original_gold_answer": "A shiny stainless steel saucepan with a long metal handle, sitting on a gas burner grate and holding peeled potato chunks in water.",
+    "counterfactual_gold_answer": "A round green ceramic bowl on a wooden surface, filled with smooth mashed potatoes being garnished with chopped chives.",
+    "swap_rationale": "Image #1 shows the food inside a long-handled stainless steel saucepan on the stovetop (choice A), whereas Image #2 shows no metal pot at all—the finished mash sits in a green ceramic bowl on wood being sprinkled with chives (refined choice C)."
+  },
+  {
+    "pair_id": "culinary_02_cf_swap_014",
+    "question_id": "culinary_02_ver_014",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "VER",
+    "intervention_type": "image_swap",
+    "target_session_id": 11,
+    "original_image_rel": "data/frames/culinary_02/video2/step02_early_incomplete.jpg",
+    "counterfactual_image_rel": "data/frames/culinary_02/video2/step06_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "In the Session 11 baseline photo saved for recipe_127 step 01, what surface is the primary cooking vessel resting on?",
+    "choices": {
+      "A": "A dark granite countertop beside the cooking range",
+      "B": "A black cast-iron grate over a gas range",
+      "C": "A smooth black glass-ceramic electric cooktop surface",
+      "D": "A light wooden butcher-block prep table"
+    },
+    "original_choice": "B",
+    "counterfactual_choice": "D",
+    "original_gold_answer": "The stainless steel pot rests on the black cast-iron grate of a gas range.",
+    "counterfactual_gold_answer": "The green-rimmed bowl of mashed potatoes rests on a light wooden butcher-block prep table.",
+    "swap_rationale": "Image #1 shows the pot sitting on black cast-iron gas-range grates (B), while Image #2 shows the serving bowl placed on a pale wooden butcher-block surface with no stove present (D)."
+  },
+  {
+    "pair_id": "culinary_02_cf_swap_053",
+    "question_id": "culinary_02_esb_037",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "intervention_type": "image_swap",
+    "target_session_id": 15,
+    "original_image_rel": "data/frames/culinary_02/video3/step01_early_incomplete.jpg",
+    "counterfactual_image_rel": "data/frames/culinary_02/video3/step05_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "Applying the personal workflow rule you saved in Session 12 to the approved step 01 benchmark photo uploaded in Session 15, which vessel-count state and resulting tag pairing is correct?",
+    "choices": {
+      "A": "Two or more active vessels -> multi-vessel sync",
+      "B": "Two or more active vessels -> single-pot flow",
+      "C": "Only one active vessel -> multi-vessel sync",
+      "D": "Only one active vessel (a single glass mixing bowl being spooned) -> single-pot flow"
+    },
+    "original_choice": "A",
+    "counterfactual_choice": "D",
+    "original_gold_answer": "Image #1 shows multiple active vessels at once (white bowl of raw pieces held over a dark skillet plus prep bowls on the counter), so the rule yields two-or-more vessels -> multi-vessel sync (A).",
+    "counterfactual_gold_answer": "Image #2 shows only one active vessel (a single glass bowl being stirred with a spoon; the filled tortilla is a flat wrap, not a vessel), so the rule yields one vessel -> single-pot flow (D).",
+    "swap_rationale": "Image #1 has several separate vessels in simultaneous use (bowl-over-skillet plus prep bowls) triggering multi-vessel sync, whereas Image #2 has just one working container (the glass mixing bowl) triggering single-pot flow."
+  },
+  {
+    "pair_id": "culinary_02_cf_swap_054",
+    "question_id": "culinary_02_esb_038",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "intervention_type": "image_swap",
+    "target_session_id": 16,
+    "original_image_rel": "data/frames/culinary_02/video3/step04_early_incomplete.jpg",
+    "counterfactual_image_rel": "data/frames/culinary_02/video3/step01_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "Applying the personal workflow rule you saved in Session 12 to the setup captured in your Session 16 photo, which vessel-count observation and resulting tag pairing is correct?",
+    "choices": {
+      "A": "One active vessel on workspace -> tag single-pot flow",
+      "B": "One active vessel on workspace -> tag multi-vessel sync",
+      "C": "Two active vessels on workspace -> tag single-pot flow",
+      "D": "Two active vessels on workspace (a white bowl being emptied into a black skillet) -> tag multi-vessel sync"
+    },
+    "original_choice": "A",
+    "counterfactual_choice": "D",
+    "original_gold_answer": "Image #1 shows a single clear glass mixing bowl as the only active vessel, so the saved rule yields the single-pot flow tag (A).",
+    "counterfactual_gold_answer": "Image #2 shows two active vessels in use simultaneously — a white bowl of shrimp being poured into a black skillet on the burner — so the saved rule yields the multi-vessel sync tag (D).",
+    "swap_rationale": "Image #1 has exactly one active container (the glass mixing bowl), whereas Image #2 has two concurrently active vessels (white bowl transferring shrimp into the heated skillet), flipping the count-based tag from single-pot flow to multi-vessel sync."
+  },
+  {
+    "pair_id": "culinary_02_cf_swap_055",
+    "question_id": "culinary_02_esb_039",
+    "scenario_id": "culinary_02",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "intervention_type": "image_swap",
+    "target_session_id": 17,
+    "original_image_rel": "data/frames/culinary_02/video2/step03_mid_progress.jpg",
+    "counterfactual_image_rel": "data/frames/culinary_02/video2/step06_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "Using the personal workflow rule you saved in Session 12, how should the arrangement shown in your approved Session 17 benchmark photo be classified and tagged?",
+    "choices": {
+      "A": "One active vessel on the workspace -> tag single-pot flow",
+      "B": "One active vessel on the workspace -> tag multi-vessel sync",
+      "C": "Two or more active vessels on the workspace -> tag single-pot flow",
+      "D": "Two or more active vessels on the workspace -> tag multi-vessel sync"
+    },
+    "original_choice": "D",
+    "counterfactual_choice": "A",
+    "original_gold_answer": "Image #1 shows a metal saucepan of potatoes plus a glass measuring cup and a handheld perforated strainer all in use at once, so two or more active vessels are present and the saved rule tags it multi-vessel sync (D).",
+    "counterfactual_gold_answer": "Image #2 shows only one green-rimmed bowl of mashed potatoes being garnished with chives, so exactly one active vessel is present and the saved rule tags it single-pot flow (A).",
+    "swap_rationale": "Image #1 has several separate vessels active simultaneously (saucepan, glass measuring cup, perforated strainer) triggering multi-vessel sync, whereas Image #2 has just a single bowl on the board with no other vessel, triggering single-pot flow."
+  }
+]

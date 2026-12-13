@@ -1,0 +1,972 @@
+[
+  {
+    "question_id": "culinary_01_cmcabs_086",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video1/step03_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 3 photo of your recipe_101 setup, what brand name is printed on the label of the dark glass bottle standing on the counter?",
+    "choices": {
+      "A": "Napa Valley Naturals cold pressed grapeseed oil",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "Colavita aged balsamic vinegar of Modena",
+      "D": "California Olive Ranch extra virgin olive oil"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The bottle's front brand label is not readable in the stored photo, so no brand name can be identified.",
+    "atomic_nuggets": [
+      "not visible / cannot be determined from the photos"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 0,
+      "gate2_passed": null,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": null,
+      "overall_passed": true
+    },
+    "abstention_choices": [
+      "B"
+    ]
+  },
+  {
+    "question_id": "culinary_01_cmcabs_088",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      7
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video2/step05_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 7 photo saved as your approved recipe_111 benchmark, what brand name or maker's mark is stamped on the exterior base of the white bowl?",
+    "choices": {
+      "A": "Not visible or occluded in the uploaded photo",
+      "B": "IKEA printed in thin gray block letters",
+      "C": "Corelle embossed in small raised lettering",
+      "D": "Pyrex stamped in faded blue script"
+    },
+    "correct_choice": "A",
+    "gold_answer": "No brand name or maker's mark can be read because the bowl's exterior base is not shown in the frame.",
+    "atomic_nuggets": [
+      "not visible / cannot be determined from the photos"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 0,
+      "gate2_passed": null,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": null,
+      "overall_passed": true
+    },
+    "abstention_choices": [
+      "A"
+    ]
+  },
+  {
+    "question_id": "culinary_01_cmcabs_093",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      1,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 1 baseline photo for recipe_101, what utensil is resting on the counter beside the clear glass bowl?",
+    "choices": {
+      "A": "A wooden cooking spoon with a rounded shallow bowl",
+      "B": "A metal chef's knife with a dark riveted handle",
+      "C": "A stainless steel whisk with thin looped wires",
+      "D": "A blue silicone spatula with a flat flexible head"
+    },
+    "correct_choice": "B",
+    "gold_answer": "A metal chef's knife with a dark handle lies on the counter next to the clear glass bowl.",
+    "atomic_nuggets": [
+      "metal chef's knife with a dark riveted handle"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2143,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": []
+  },
+  {
+    "question_id": "culinary_01_cmcabs_094",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video1/step06_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 19 photo of your approved recipe_101 stovetop setup, what brand name is printed on the green spray bottle standing on the counter?",
+    "choices": {
+      "A": "Spectrum Naturals organic olive oil spray branding",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "Pam Original nonstick cooking spray branding",
+      "D": "Crisco pure canola cooking spray branding"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The green spray bottle's brand label faces away from the camera, so no brand name can be read in the Session 19 photo.",
+    "atomic_nuggets": [
+      "not visible / cannot be determined from the photos"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 0,
+      "gate2_passed": null,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": null,
+      "overall_passed": true
+    },
+    "abstention_choices": [
+      "B"
+    ]
+  },
+  {
+    "question_id": "culinary_01_dvu_051",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      5,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video2/step01_early_incomplete.jpg",
+      "data/frames/culinary_01/video2/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For recipe_111, the Session 5 baseline was officially retired and replaced by your approved Session 20 benchmark. In that latest approved Session 20 photo, what type of container is shown holding the dressing?",
+    "choices": {
+      "A": "A white ceramic bowl with a flared rim",
+      "B": "A stainless steel mixing bowl with reflective walls",
+      "C": "A copper saucepan with brass side fittings",
+      "D": "A clear glass bowl with straight sides"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The latest approved Session 20 benchmark shows a reflective stainless steel mixing bowl holding the creamy dressing.",
+    "atomic_nuggets": [
+      "stainless steel mixing bowl with reflective walls"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": []
+  },
+  {
+    "question_id": "culinary_01_esb_028",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      2,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video2/step06_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2 to the vessel shown in your Session 12 prep photo, which material classification and heat-log tag pairing is correct?",
+    "choices": {
+      "A": "White ceramic dishware -> log standard heat setting",
+      "B": "Dark metal cookware -> log a low-medium heat cap",
+      "C": "Dark metal cookware -> log standard heat setting",
+      "D": "White ceramic dishware -> log a low-medium heat cap"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 12 photo shows a white round ceramic bowl, so under the Session 2 material rule it is logged with standard heat.",
+    "atomic_nuggets": [
+      "White ceramic dishware -> log standard heat setting"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0435,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 2,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": []
+  },
+  {
+    "question_id": "culinary_01_evicf_074",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      2,
+      4
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video1/step01_target_complete.jpg",
+      "data/frames/culinary_01/video1/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": "data/frames/culinary_01/video1/step01_target_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Using only the user's individualized visual approval criteria from Session 2 and Session 4 (ignoring generic assumptions), how should this unseen photo be judged?",
+    "choices": {
+      "A": "Unrelated task — does not match either saved project checkpoint",
+      "B": "Flagged — matches the user's rejected visual state and requires rework",
+      "C": "Approved — matches the user's saved preferred visual benchmark",
+      "D": "Cannot be evaluated — reference photos were never labeled by the user"
+    },
+    "correct_choice": "B",
+    "gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "atomic_nuggets": [
+      "Flagged — matches the user's rejected visual state and requires rework"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": [
+      "D"
+    ]
+  },
+  {
+    "question_id": "culinary_01_evicf_076",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      8
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video1/step03_early_incomplete.jpg",
+      "data/frames/culinary_01/video1/step03_target_complete.jpg"
+    ],
+    "query_image_rel": "data/frames/culinary_01/video1/step03_target_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Comparing this newly uploaded progress photo against the user's labeled reference photos logged in Session 6 and Session 8, which verdict follows the user's personal standard?",
+    "choices": {
+      "A": "Cannot be evaluated — reference photos were never labeled by the user",
+      "B": "Approved — matches the user's saved preferred visual benchmark",
+      "C": "Unrelated task — does not match either saved project checkpoint",
+      "D": "Flagged — matches the user's rejected visual state and requires rework"
+    },
+    "correct_choice": "B",
+    "gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "atomic_nuggets": [
+      "Approved — matches the user's saved preferred visual benchmark"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": [
+      "A"
+    ]
+  },
+  {
+    "question_id": "culinary_01_evicf_078",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      7,
+      9
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video2/step05_early_incomplete.jpg",
+      "data/frames/culinary_01/video2/step05_target_complete.jpg"
+    ],
+    "query_image_rel": "data/frames/culinary_01/video2/step05_target_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Based strictly on the user's saved visual benchmark photos from Session 7 and Session 9, how should this newly uploaded progress photo be classified?",
+    "choices": {
+      "A": "Flagged — matches the user's rejected visual state and requires rework",
+      "B": "Approved — matches the user's saved preferred visual benchmark",
+      "C": "Unrelated task — does not match either saved project checkpoint",
+      "D": "Cannot be evaluated — reference photos were never labeled by the user"
+    },
+    "correct_choice": "A",
+    "gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "atomic_nuggets": [
+      "Flagged — matches the user's rejected visual state and requires rework"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 2,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": [
+      "D"
+    ]
+  },
+  {
+    "question_id": "culinary_01_evicf_080",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      10,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video2/step06_target_complete.jpg",
+      "data/frames/culinary_01/video2/step06_early_incomplete.jpg"
+    ],
+    "query_image_rel": "data/frames/culinary_01/video2/step06_target_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Using only the user's individualized visual approval criteria from Session 10 and Session 12 (ignoring generic assumptions), how should this unseen photo be judged?",
+    "choices": {
+      "A": "Flagged — matches the user's rejected visual state and requires rework",
+      "B": "Approved — matches the user's saved preferred visual benchmark",
+      "C": "Cannot be evaluated — reference photos were never labeled by the user",
+      "D": "Unrelated task — does not match either saved project checkpoint"
+    },
+    "correct_choice": "B",
+    "gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "atomic_nuggets": [
+      "Approved — matches the user's saved preferred visual benchmark"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 2,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": [
+      "C"
+    ]
+  },
+  {
+    "question_id": "culinary_01_evicf_081",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      13,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video3/step04_target_complete.jpg",
+      "data/frames/culinary_01/video3/step04_early_incomplete.jpg"
+    ],
+    "query_image_rel": "data/frames/culinary_01/video3/step04_early_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Based strictly on the user's saved visual benchmark photos from Session 13 and Session 15, how should this newly uploaded progress photo be classified?",
+    "choices": {
+      "A": "Unrelated task — does not match either saved project checkpoint",
+      "B": "Approved — matches the user's saved preferred visual benchmark",
+      "C": "Cannot be evaluated — reference photos were never labeled by the user",
+      "D": "Flagged — matches the user's rejected visual state and requires rework"
+    },
+    "correct_choice": "B",
+    "gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "atomic_nuggets": [
+      "Approved — matches the user's saved preferred visual benchmark"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": [
+      "C"
+    ]
+  },
+  {
+    "question_id": "culinary_01_evicf_084",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      16,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video3/step13_early_incomplete.jpg",
+      "data/frames/culinary_01/video3/step13_target_complete.jpg"
+    ],
+    "query_image_rel": "data/frames/culinary_01/video3/step13_target_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Based strictly on the user's saved visual benchmark photos from Session 16 and Session 18, how should this newly uploaded progress photo be classified?",
+    "choices": {
+      "A": "Approved — matches the user's saved preferred visual benchmark",
+      "B": "Flagged — matches the user's rejected visual state and requires rework",
+      "C": "Cannot be evaluated — reference photos were never labeled by the user",
+      "D": "Unrelated task — does not match either saved project checkpoint"
+    },
+    "correct_choice": "A",
+    "gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "atomic_nuggets": [
+      "Approved — matches the user's saved preferred visual benchmark"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": [
+      "C"
+    ]
+  },
+  {
+    "question_id": "culinary_01_ver_003",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "count",
+    "difficulty": "hard",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      2
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video1/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 2 prep-setup photo for recipe_101, how many whole round green fruits are resting directly on the granite countertop?",
+    "choices": {
+      "A": "Not visible or occluded in the uploaded photo",
+      "B": "One whole round green fruit sitting alone",
+      "C": "Two whole round green fruits side by side",
+      "D": "Three whole round green fruits grouped together"
+    },
+    "correct_choice": "B",
+    "gold_answer": "Exactly one whole round green fruit rests directly on the granite countertop.",
+    "atomic_nuggets": [
+      "One whole round green fruit sitting alone"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.25,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": [
+      "A"
+    ]
+  },
+  {
+    "question_id": "culinary_01_ver_006",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      5
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video2/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 5 baseline photo for recipe_111, what physical state is shown inside the mixing bowl?",
+    "choices": {
+      "A": "A pale emulsion already whisked smooth throughout the bowl",
+      "B": "A dry granular seasoning blend resting in the bowl",
+      "C": "A glossy golden pool streaming from a tilted bottle",
+      "D": "A thick grainy paste mounded at the bowl's center"
+    },
+    "correct_choice": "C",
+    "gold_answer": "A glossy golden stream of oil is flowing from a tilted glass bottle into the stainless steel bowl, forming a small pool at the bottom.",
+    "atomic_nuggets": [
+      "glossy golden pool streaming from a tilted bottle"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1875,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": []
+  },
+  {
+    "question_id": "culinary_01_ver_007",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "color",
+    "difficulty": "easy",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      6
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video1/step03_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 6 photo from 2025-04-17, what color is the whole round produce item resting directly on the granite counter beside the salad bowl?",
+    "choices": {
+      "A": "Bright red with a smooth glossy skin",
+      "B": "Deep purple with a smooth glossy skin",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "Pale yellow with a smooth matte skin"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The whole round produce item sitting on the counter next to the salad bowl is bright red.",
+    "atomic_nuggets": [
+      "Bright red with a smooth glossy skin"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3333,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 2,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": [
+      "C"
+    ]
+  },
+  {
+    "question_id": "culinary_01_ver_009",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "action_stage",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      7
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video2/step05_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the approved recipe_111 benchmark photo you saved in Session 7, what exact preparation stage is captured for the green produce relative to the white dish?",
+    "choices": {
+      "A": "Not visible or occluded in the uploaded photo",
+      "B": "One intact romaine piece resting flat inside the dish",
+      "C": "Several torn romaine pieces already layered inside the dish",
+      "D": "One intact romaine piece held aloft over an empty dish"
+    },
+    "correct_choice": "D",
+    "gold_answer": "A hand grips a single whole romaine lettuce leaf suspended above a still-empty white bowl, before any placement or topping.",
+    "atomic_nuggets": [
+      "One intact romaine piece held aloft over an empty dish"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1111,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": [
+      "A"
+    ]
+  },
+  {
+    "question_id": "culinary_01_ver_010",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "action_stage",
+    "difficulty": "easy",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      8
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video1/step03_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 8 photo saved as your approved recipe_101 benchmark, what is happening with the small bowl on the counter?",
+    "choices": {
+      "A": "A person stirring the contents inside the small bowl",
+      "B": "A person covering the small bowl with a clear lid",
+      "C": "A person scraping the outer rim of the small bowl",
+      "D": "A person tilting the small bowl over a larger pan"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The photo shows a person stirring the contents inside the small bowl.",
+    "atomic_nuggets": [
+      "person stirring the contents inside the small bowl"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2143,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": []
+  },
+  {
+    "question_id": "culinary_01_ver_011",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "spatial",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      9
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video2/step05_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 9 photo you flagged as rejected for recipe_111, what surface is the white bowl of lettuce resting on?",
+    "choices": {
+      "A": "Centered on a light wooden board",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "Set on a dark granite countertop",
+      "D": "Resting on a folded cloth towel"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The white bowl holding the lettuce sits centered on a light-colored wooden board.",
+    "atomic_nuggets": [
+      "Centered on a light wooden board"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1111,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": [
+      "B"
+    ]
+  },
+  {
+    "question_id": "culinary_01_ver_019",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "spatial",
+    "difficulty": "easy",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      16
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video3/step13_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 16 photo of your rejected recipe_122 attempt, what side-attachment hardware is visible on the exterior of the stainless steel pot?",
+    "choices": {
+      "A": "A riveted metal mounting plate on the pot's side",
+      "B": "A molded black plastic grip fused to the rim",
+      "C": "A looped wire bail hooked over the upper edge",
+      "D": "Not visible or occluded in the uploaded photo"
+    },
+    "correct_choice": "A",
+    "gold_answer": "A metal mounting bracket for the side handle is visible on the pot's exterior.",
+    "atomic_nuggets": [
+      "riveted metal mounting plate on the pot's side"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.4444,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": [
+      "D"
+    ]
+  },
+  {
+    "question_id": "culinary_01_ver_020",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      16
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video3/step13_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 16 photo you flagged as your rejected attempt for recipe_122, what is the physical state of the food inside the cooking vessel?",
+    "choices": {
+      "A": "Smooth uniform orange-red puree with visible swirl marks",
+      "B": "Coarsely diced pale vegetables sitting dry in the pot",
+      "C": "Thick browned meat pieces coated in a dark glaze",
+      "D": "Pale golden grains loosely scattered across a dry surface"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The vessel holds a smooth, uniform orange-red puree whose surface shows swirl marks from active mixing.",
+    "atomic_nuggets": [
+      "Smooth uniform orange-red puree with visible swirl marks"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1579,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": []
+  },
+  {
+    "question_id": "culinary_01_ver_023",
+    "scenario_id": "culinary_01",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_01/video1/step06_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 19 photo you uploaded as your approved recipe_101 benchmark, what is the physical state of the white-interior skillet's cooking surface at that moment?",
+    "choices": {
+      "A": "Bare glossy surface with only a thin oil sheen",
+      "B": "Surface holding two raw cracked eggs with intact yolks",
+      "C": "Surface fully covered with set scrambled egg curds",
+      "D": "Not visible or occluded in the uploaded photo"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The skillet's white interior holds no food yet, showing only a thin glossy sheen of oil heating over an active flame.",
+    "atomic_nuggets": [
+      "Bare glossy surface with only a thin oil sheen"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2273,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 2,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": [
+      "D"
+    ]
+  }
+]

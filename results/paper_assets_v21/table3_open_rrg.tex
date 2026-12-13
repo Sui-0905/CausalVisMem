@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering\scriptsize\setlength{\tabcolsep}{3.0pt}\renewcommand{\arraystretch}{0.84}
+\caption{Recognition--Recall Gap (\textsc{RRG}, \texttt{v2.1}, $n{=}159$, archived dual-judge runs). Shared rubric: \textbf{J2} semantic primary; \textbf{J1} stricter judge.}
+\label{tab:open_rrg}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lcccccc}
+\toprule
+\textbf{Architecture} & \textbf{MCQ} & \textbf{J2 (Prim.)} & \textbf{RRG$_2$} & \textbf{J1 (Stricter)} & \textbf{RRG$_1$} & \textbf{EVI J2} \\
+\midrule
+\multicolumn{7}{l}{\textit{\textbf{Backbone: gpt-4.1-mini} ($n{=}159$)}} \\
+  FullContext (20 img) & 86.2 & \textbf{61.6} & +24.5 & 37.1 & +49.1 & 56.7 \\
+  RawPixelDelivery & 90.6 & \textbf{72.3} & +18.2 & 44.7 & +45.9 & 83.3 \\
+  \textbf{VisStateMem v3 (Ours)} & 85.5 & \textbf{73.6} & +11.9 & 43.4 & +42.1 & 96.7 \\
+  Oracle Retrieval (Gold Sess.) & 91.2 & \textbf{71.7} & +19.5 & 43.4 & +47.8 & 83.3 \\
+\midrule
+\multicolumn{7}{l}{\textit{\textbf{Backbone: gpt-5.4} ($n{=}159$)}} \\
+  FullContext (20 img) & 92.5 & \textbf{77.4} & +15.1 & 49.1 & +43.4 & 93.3 \\
+  \textbf{VisStateMem v3 (Ours)} & 93.1 & \textbf{78.0} & +15.1 & 47.8 & +45.3 & 96.7 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

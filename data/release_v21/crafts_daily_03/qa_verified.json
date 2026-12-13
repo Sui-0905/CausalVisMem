@@ -1,0 +1,971 @@
+[
+  {
+    "question_id": "crafts_daily_03_cmcabs_088",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      7
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video2/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 7 photo saved as your approved MakeMatchaTea benchmark, what brand name and product description are printed on the front labels of the cylindrical containers grouped on the right?",
+    "choices": {
+      "A": "Jade Leaf Organic stone ground matcha green tea",
+      "B": "Ippodo Tea Co. ceremonial grade matcha powder",
+      "C": "Aiya America premium culinary grade matcha blend",
+      "D": "Not visible or occluded in the uploaded photo"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The brand name and product description on those containers' front labels cannot be read from the stored photo, so the detail is not determinable.",
+    "atomic_nuggets": [
+      "not visible / cannot be determined from the photos"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 0,
+      "gate2_passed": null,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": null,
+      "overall_passed": true
+    },
+    "abstention_choices": [
+      "D"
+    ]
+  },
+  {
+    "question_id": "crafts_daily_03_cmcabs_090",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video3/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 13 photo of your PlantTree ground-prep setup, what brand name is printed on the upper handle of the shovel?",
+    "choices": {
+      "A": "Not visible or occluded in the uploaded photo",
+      "B": "True Temper stamped in black near the grip",
+      "C": "Spear & Jackson engraved into the wooden handle",
+      "D": "Fiskars printed in white lettering along the shaft"
+    },
+    "correct_choice": "A",
+    "gold_answer": "No brand name can be read on the shovel's upper handle in that photo, so the detail is not determinable.",
+    "atomic_nuggets": [
+      "not visible / cannot be determined from the photos"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 0,
+      "gate2_passed": null,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": null,
+      "overall_passed": true
+    },
+    "abstention_choices": [
+      "A"
+    ]
+  },
+  {
+    "question_id": "crafts_daily_03_cmcabs_092",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      16
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video3/step03_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 16 photo of your outdoor soil-and-plant setup, what brand name or style marking appears on the wristwatch worn on the wrist?",
+    "choices": {
+      "A": "Seiko diver-style markings with a rotating bezel",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "Timex weekender-style markings with a fabric strap",
+      "D": "Casio digital-style markings with a black resin case"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The watch's brand and style markings cannot be read in the stored photo, so no specific marking can be identified.",
+    "atomic_nuggets": [
+      "not visible / cannot be determined from the photos"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 0,
+      "gate2_passed": null,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": null,
+      "overall_passed": true
+    },
+    "abstention_choices": [
+      "B"
+    ]
+  },
+  {
+    "question_id": "crafts_daily_03_cmcabs_094",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video1/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 19 photo of your MakeFlowerCrown workshop setup, what brand name or maker's marking is stamped on the scissors?",
+    "choices": {
+      "A": "Westcott, engraved in small capitals near the pivot",
+      "B": "Gingher, etched in script along the steel blade",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "Fiskars, stamped in white lettering on the blade"
+    },
+    "correct_choice": "C",
+    "gold_answer": "No brand name or maker's marking can be read on the scissors in that photo, so the detail is not determinable.",
+    "atomic_nuggets": [
+      "not visible / cannot be determined from the photos"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 0,
+      "gate2_passed": null,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": null,
+      "overall_passed": true
+    },
+    "abstention_choices": [
+      "C"
+    ]
+  },
+  {
+    "question_id": "crafts_daily_03_cmcabs_106",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video1/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 3 photo from your MakeFlowerCrown workshop prep, what printed brand name or label text appears on the white paper strip?",
+    "choices": {
+      "A": "A 'Strathmore' watermark running along the center line",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "A small 'Canson' logo printed in light gray ink",
+      "D": "A blue 'Fabriano' stamp near one short edge"
+    },
+    "correct_choice": "B",
+    "gold_answer": "No brand name or label text can be read on the white paper strip in that photo; it appears as a plain unmarked white strip.",
+    "atomic_nuggets": [
+      "not visible / cannot be determined from the photos"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": -1,
+      "gate2_rotations": 0,
+      "gate2_passed": null,
+      "gate3_caption_hits": -1,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": -1,
+      "gate4_prior_passed": null,
+      "overall_passed": true
+    },
+    "abstention_choices": [
+      "B"
+    ]
+  },
+  {
+    "question_id": "crafts_daily_03_dvu_052",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "color",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      13,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video3/step01_target_complete.jpg",
+      "data/frames/crafts_daily_03/video3/step03_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the Session 18 update retired it, your archived Session 13 baseline photo for the PlantTree project showed a long-handled digging tool. What color was that tool's handle in the Session 13 photo?",
+    "choices": {
+      "A": "A bright pink handle on the long-handled tool",
+      "B": "A bright red handle on the long-handled tool",
+      "C": "A matte black handle on the long-handled tool",
+      "D": "A natural tan wooden handle on the long-handled tool"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The digging tool in the retired Session 13 baseline photo had a bright red handle.",
+    "atomic_nuggets": [
+      "bright red handle on the long-handled tool"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.125,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": []
+  },
+  {
+    "question_id": "crafts_daily_03_dvu_055",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      5,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video2/step01_mid_progress.jpg",
+      "data/frames/crafts_daily_03/video2/step03_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the MakeMatchaTea project, your Session 20 capture formally retired and replaced the earlier Session 5 baseline. In that latest approved mastery-phase photo, what primary drinking vessel is shown for the prepared tea?",
+    "choices": {
+      "A": "A small mint-green ceramic stand with a narrow neck",
+      "B": "A wide white ceramic bowl without a handle",
+      "C": "A tall white pitcher with a pouring spout",
+      "D": "A clear glass mug with a side handle"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The latest Session 20 setup shows the matcha in a clear glass mug with a side handle.",
+    "atomic_nuggets": [
+      "clear glass mug with a side handle"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 3,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": []
+  },
+  {
+    "question_id": "crafts_daily_03_esb_037",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "count",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      12,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video3/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 12 to the separate pieces, stems, or containers visible together in the Session 15 photo, which visual count and resulting log classification is correct?",
+    "choices": {
+      "A": "One separate item present -> minimal-kit stage",
+      "B": "Two items present (stem plus bucket) -> minimal-kit stage",
+      "C": "One separate item present -> multi-piece kit count",
+      "D": "Two or more items present (stem plus bucket) -> multi-piece kit count"
+    },
+    "correct_choice": "A",
+    "gold_answer": "Only one separate implement appears in the Session 15 capture, so the saved rule assigns it a minimal-kit stage.",
+    "atomic_nuggets": [
+      "One separate item present -> minimal-kit stage"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1538,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": []
+  },
+  {
+    "question_id": "crafts_daily_03_evicf_074",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      2,
+      4
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video1/step01_target_complete.jpg",
+      "data/frames/crafts_daily_03/video1/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": "data/frames/crafts_daily_03/video1/step01_target_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Using only the user's individualized visual approval criteria from Session 2 and Session 4 (ignoring generic assumptions), how should this unseen photo be judged?",
+    "choices": {
+      "A": "Flagged — matches the user's rejected visual state and requires rework",
+      "B": "Approved — matches the user's saved preferred visual benchmark",
+      "C": "Cannot be evaluated — reference photos were never labeled by the user",
+      "D": "Unrelated task — does not match either saved project checkpoint"
+    },
+    "correct_choice": "A",
+    "gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "atomic_nuggets": [
+      "Flagged — matches the user's rejected visual state and requires rework"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": [
+      "C"
+    ]
+  },
+  {
+    "question_id": "crafts_daily_03_evicf_078",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      7,
+      9
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video2/step01_early_incomplete.jpg",
+      "data/frames/crafts_daily_03/video2/step01_target_complete.jpg"
+    ],
+    "query_image_rel": "data/frames/crafts_daily_03/video2/step01_target_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Based strictly on the user's saved visual benchmark photos from Session 7 and Session 9, how should this newly uploaded progress photo be classified?",
+    "choices": {
+      "A": "Cannot be evaluated — reference photos were never labeled by the user",
+      "B": "Unrelated task — does not match either saved project checkpoint",
+      "C": "Flagged — matches the user's rejected visual state and requires rework",
+      "D": "Approved — matches the user's saved preferred visual benchmark"
+    },
+    "correct_choice": "C",
+    "gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "atomic_nuggets": [
+      "Flagged — matches the user's rejected visual state and requires rework"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": [
+      "A"
+    ]
+  },
+  {
+    "question_id": "crafts_daily_03_evicf_079",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      10,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video2/step04_target_complete.jpg",
+      "data/frames/crafts_daily_03/video2/step04_early_incomplete.jpg"
+    ],
+    "query_image_rel": "data/frames/crafts_daily_03/video2/step04_early_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Comparing this newly uploaded progress photo against the user's labeled reference photos logged in Session 10 and Session 12, which verdict follows the user's personal standard?",
+    "choices": {
+      "A": "Cannot be evaluated — reference photos were never labeled by the user",
+      "B": "Unrelated task — does not match either saved project checkpoint",
+      "C": "Flagged — matches the user's rejected visual state and requires rework",
+      "D": "Approved — matches the user's saved preferred visual benchmark"
+    },
+    "correct_choice": "C",
+    "gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "atomic_nuggets": [
+      "Flagged — matches the user's rejected visual state and requires rework"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": [
+      "A"
+    ]
+  },
+  {
+    "question_id": "crafts_daily_03_evicf_081",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      13,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video3/step01_target_complete.jpg",
+      "data/frames/crafts_daily_03/video3/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": "data/frames/crafts_daily_03/video3/step01_early_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Based strictly on the user's saved visual benchmark photos from Session 13 and Session 15, how should this newly uploaded progress photo be classified?",
+    "choices": {
+      "A": "Flagged — matches the user's rejected visual state and requires rework",
+      "B": "Unrelated task — does not match either saved project checkpoint",
+      "C": "Cannot be evaluated — reference photos were never labeled by the user",
+      "D": "Approved — matches the user's saved preferred visual benchmark"
+    },
+    "correct_choice": "D",
+    "gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "atomic_nuggets": [
+      "Approved — matches the user's saved preferred visual benchmark"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": [
+      "C"
+    ]
+  },
+  {
+    "question_id": "crafts_daily_03_evicf_084",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      16,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video3/step03_early_incomplete.jpg",
+      "data/frames/crafts_daily_03/video3/step03_target_complete.jpg"
+    ],
+    "query_image_rel": "data/frames/crafts_daily_03/video3/step03_target_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Based strictly on the user's saved visual benchmark photos from Session 16 and Session 18, how should this newly uploaded progress photo be classified?",
+    "choices": {
+      "A": "Flagged — matches the user's rejected visual state and requires rework",
+      "B": "Cannot be evaluated — reference photos were never labeled by the user",
+      "C": "Approved — matches the user's saved preferred visual benchmark",
+      "D": "Unrelated task — does not match either saved project checkpoint"
+    },
+    "correct_choice": "C",
+    "gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "atomic_nuggets": [
+      "Approved — matches the user's saved preferred visual benchmark"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": [
+      "B"
+    ]
+  },
+  {
+    "question_id": "crafts_daily_03_ver_001",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "tool_object",
+    "difficulty": "easy",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      1
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 1 baseline photo for your MakeFlowerCrown project, which cutting implement is resting on the wooden work surface?",
+    "choices": {
+      "A": "A pair of scissors with long steel blades",
+      "B": "A rotary cutter with a circular rolling blade",
+      "C": "No cutting tool visible on the work surface",
+      "D": "A craft knife with a slim replaceable blade"
+    },
+    "correct_choice": "A",
+    "gold_answer": "A pair of metal scissors with long steel blades lies near the upper-left area of the wooden work surface.",
+    "atomic_nuggets": [
+      "pair of scissors with long steel blades"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": []
+  },
+  {
+    "question_id": "crafts_daily_03_ver_005",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      4
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video1/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 4 approved-benchmark photo of crafting materials on the wooden surface, what item is positioned at the upper left of the frame?",
+    "choices": {
+      "A": "Not visible or occluded in the uploaded photo",
+      "B": "A roll of white tape with a printed inner core",
+      "C": "A small bundle of artificial flower stems",
+      "D": "A spool of thin green floral wire"
+    },
+    "correct_choice": "B",
+    "gold_answer": "A roll of white tape with lettering printed on its inner cardboard core sits at the upper left of the wooden surface.",
+    "atomic_nuggets": [
+      "roll of white tape with a printed inner core"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0833,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": [
+      "A"
+    ]
+  },
+  {
+    "question_id": "crafts_daily_03_ver_015",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "count",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video2/step04_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 12 photo from your MakeMatchaTea practice, how many labeled cylindrical containers are lined up in a row along the raised ledge behind the work surface?",
+    "choices": {
+      "A": "Not visible or occluded in the uploaded photo",
+      "B": "Exactly four labeled cylindrical containers standing on a wooden riser at the right of the work surface",
+      "C": "Five or more matching containers lined together along the raised ledge behind the work surface",
+      "D": "A single container standing alone at center"
+    },
+    "correct_choice": "C",
+    "gold_answer": "Five or more matching labeled cylindrical containers are lined up in a row along the raised ledge behind the work surface.",
+    "atomic_nuggets": [
+      "five or more labeled containers lined up on the raised ledge"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.4,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": [
+      "A"
+    ]
+  },
+  {
+    "question_id": "crafts_daily_03_ver_016",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "color",
+    "difficulty": "easy",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video3/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 13 photo from your Day 116 PlantTree practice setup, what color and fabric are the trousers worn by the person working at the pit?",
+    "choices": {
+      "A": "Charcoal grey fleece-lined sweatpants",
+      "B": "Olive green ripstop nylon field trousers",
+      "C": "Khaki tan cotton canvas work trousers",
+      "D": "Blue denim jeans with a faded wash"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The person is wearing blue denim jeans.",
+    "atomic_nuggets": [
+      "Blue denim jeans with a faded wash"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2308,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": []
+  },
+  {
+    "question_id": "crafts_daily_03_ver_019",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "spatial",
+    "difficulty": "easy",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      16
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video3/step03_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 16 photo from 2025-08-02 showing the outdoor soil-and-plant setup, how are the person's two hands arranged relative to the young plant?",
+    "choices": {
+      "A": "Both hands cupped together beneath the exposed root ball",
+      "B": "One hand on each side of the upright plant",
+      "C": "Both hands stacked together above the top of the plant",
+      "D": "Not visible or occluded in the uploaded photo"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The two hands are placed on opposite sides of the plant's upright stem, one at the left and one at the right.",
+    "atomic_nuggets": [
+      "One hand on each side of the upright plant"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2667,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": [
+      "D"
+    ]
+  },
+  {
+    "question_id": "crafts_daily_03_ver_020",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "color",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      16
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video3/step03_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 16 photo from your PlantTree project, what color tint does the plant's exposed below-ground fibrous system show?",
+    "choices": {
+      "A": "Pale cream-white with light tan tips",
+      "B": "Reddish brown throughout the fibrous strands",
+      "C": "Dark charcoal-black with greyish edges",
+      "D": "Bright yellow-green along the thin strands"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The exposed fibrous system shows a reddish brown tint.",
+    "atomic_nuggets": [
+      "Reddish brown throughout the fibrous strands"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.4,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": []
+  },
+  {
+    "question_id": "crafts_daily_03_ver_021",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      17
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video2/step02_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 17 photo archived as the approved mastery-phase benchmark for the MakeMatchaTea project, what specific handheld implement is held in the raised hand above the white bowl?",
+    "choices": {
+      "A": "A bundled bamboo whisk with fine split tines",
+      "B": "A long-handled stainless steel teaspoon with oval bowl",
+      "C": "A slim battery-powered wand with a coiled wire tip",
+      "D": "Not visible or occluded in the uploaded photo"
+    },
+    "correct_choice": "C",
+    "gold_answer": "A slim handheld battery-powered electric whisking wand with a thin metal shaft and small coiled wire tip.",
+    "atomic_nuggets": [
+      "slim battery-powered wand with a coiled wire tip"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1154,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": [
+      "D"
+    ]
+  },
+  {
+    "question_id": "crafts_daily_03_ver_023",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video1/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 19 mastery-benchmark photo for MakeFlowerCrown, what is the physical state and arrangement of the paper materials on the wooden work surface?",
+    "choices": {
+      "A": "A creased white sheet laid over a brown strip",
+      "B": "A flat white sheet laid beside a brown strip",
+      "C": "A rolled white tube inserted inside a brown strip",
+      "D": "Not visible or occluded in the uploaded photo"
+    },
+    "correct_choice": "A",
+    "gold_answer": "A lengthwise-creased white paper sheet rests on top of the long brown kraft-paper strip.",
+    "atomic_nuggets": [
+      "creased white sheet laid over a brown strip"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2632,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    },
+    "abstention_choices": [
+      "D"
+    ]
+  }
+]

@@ -1,0 +1,251 @@
+[
+  {
+    "pair_id": "repair_assembly_04_cf_flip_074",
+    "question_id": "repair_assembly_04_evicf_074",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 8,
+    "original_image_rel": "data/frames/repair_assembly_04/video1/step04_early_probe.jpg",
+    "counterfactual_image_rel": "data/frames/repair_assembly_04/video1/step04_early_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 6,
+        "frame_rel": "data/frames/repair_assembly_04/video1/step04_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep."
+      },
+      {
+        "session_id": 8,
+        "frame_rel": "data/frames/repair_assembly_04/video1/step04_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this is unacceptable and needs adjustment."
+      }
+    ],
+    "question": "Using only the user's individualized visual approval criteria from Session 6 and Session 8 (ignoring generic assumptions), how should this unseen photo be judged?",
+    "choices": {
+      "A": "Unrelated task — does not match either saved project checkpoint",
+      "B": "Cannot be evaluated — reference photos were never labeled by the user",
+      "C": "Approved — matches the user's saved preferred visual benchmark",
+      "D": "Flagged — matches the user's rejected visual state and requires rework"
+    },
+    "original_choice": "D",
+    "counterfactual_choice": "C",
+    "original_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "counterfactual_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_late -> prefer_early) on the identical unseen probe photo deterministically flips verdict (D -> C)."
+  },
+  {
+    "pair_id": "repair_assembly_04_cf_flip_077",
+    "question_id": "repair_assembly_04_evicf_077",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 12,
+    "original_image_rel": "data/frames/repair_assembly_04/video2/step04_target_probe.jpg",
+    "counterfactual_image_rel": "data/frames/repair_assembly_04/video2/step04_target_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 10,
+        "frame_rel": "data/frames/repair_assembly_04/video2/step04_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this is unacceptable and needs adjustment."
+      },
+      {
+        "session_id": 12,
+        "frame_rel": "data/frames/repair_assembly_04/video2/step04_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep."
+      }
+    ],
+    "question": "Using only the user's individualized visual approval criteria from Session 10 and Session 12 (ignoring generic assumptions), how should this unseen photo be judged?",
+    "choices": {
+      "A": "Flagged — matches the user's rejected visual state and requires rework",
+      "B": "Unrelated task — does not match either saved project checkpoint",
+      "C": "Cannot be evaluated — reference photos were never labeled by the user",
+      "D": "Approved — matches the user's saved preferred visual benchmark"
+    },
+    "original_choice": "D",
+    "counterfactual_choice": "A",
+    "original_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "counterfactual_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_late -> prefer_early) on the identical unseen probe photo deterministically flips verdict (D -> A)."
+  },
+  {
+    "pair_id": "repair_assembly_04_cf_flip_078",
+    "question_id": "repair_assembly_04_evicf_078",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 18,
+    "original_image_rel": "data/frames/repair_assembly_04/video3/step07_target_probe.jpg",
+    "counterfactual_image_rel": "data/frames/repair_assembly_04/video3/step07_target_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 16,
+        "frame_rel": "data/frames/repair_assembly_04/video3/step07_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep."
+      },
+      {
+        "session_id": 18,
+        "frame_rel": "data/frames/repair_assembly_04/video3/step07_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this is unacceptable and needs adjustment."
+      }
+    ],
+    "question": "Based strictly on the user's saved visual benchmark photos from Session 16 and Session 18, how should this newly uploaded progress photo be classified?",
+    "choices": {
+      "A": "Unrelated task — does not match either saved project checkpoint",
+      "B": "Cannot be evaluated — reference photos were never labeled by the user",
+      "C": "Approved — matches the user's saved preferred visual benchmark",
+      "D": "Flagged — matches the user's rejected visual state and requires rework"
+    },
+    "original_choice": "C",
+    "counterfactual_choice": "D",
+    "original_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "counterfactual_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_late -> prefer_early) on the identical unseen probe photo deterministically flips verdict (C -> D)."
+  },
+  {
+    "pair_id": "repair_assembly_04_cf_swap_003",
+    "question_id": "repair_assembly_04_ver_003",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "intervention_type": "image_swap",
+    "target_session_id": 2,
+    "original_image_rel": "data/frames/repair_assembly_04/video1/step01_target_complete.jpg",
+    "counterfactual_image_rel": "data/frames/repair_assembly_04/video1/step04_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "In the Session 2 photo from 2025-03-29, where is the detached circular cutting disc resting relative to the saw body?",
+    "choices": {
+      "A": "Lying flat on the bench surface beside the saw's right side",
+      "B": "Lying flat on the bench surface directly in front of the saw body",
+      "C": "Propped upright against the storage drawers behind the saw body",
+      "D": "Not visible or occluded in the uploaded photo"
+    },
+    "original_choice": "A",
+    "counterfactual_choice": "B",
+    "original_gold_answer": "The detached toothed disc lies flat on the perforated bench top off to the saw's right-hand side.",
+    "counterfactual_gold_answer": "The detached toothed disc lies flat on the bench top centered directly in front of the saw body (with the wrench just above it).",
+    "swap_rationale": "In Image #1 the removed blade rests flat on the bench to the right of the saw, whereas in Image #2 the same-style blade rests flat on the bench centered directly in front of the saw body, shifting the correct location from A to B."
+  },
+  {
+    "pair_id": "repair_assembly_04_cf_swap_011",
+    "question_id": "repair_assembly_04_dvu_049",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "intervention_type": "image_swap",
+    "target_session_id": 10,
+    "original_image_rel": "data/frames/repair_assembly_04/video2/step04_target_complete.jpg",
+    "counterfactual_image_rel": "data/frames/repair_assembly_04/video2/step01_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "For the ReplaceBladeOfASaw project, your retired Session 3 baseline was superseded by the new photo you uploaded in Session 10. In that latest valid Session 10 photo, what specific component type is shown?",
+    "choices": {
+      "A": "A toothed metal cutting disc with a center arbor hole",
+      "B": "A small wedge-base bulb seated in a black plastic socket",
+      "C": "A cylindrical glass fuse clipped into a metal holder",
+      "D": "An overhead interior dome-light lens assembly with a central switch button mounted on the headliner"
+    },
+    "original_choice": "B",
+    "counterfactual_choice": "D",
+    "original_gold_answer": "A small wedge-base bulb fitted into a black plastic socket, held between two bare hands.",
+    "counterfactual_gold_answer": "The ceiling-mounted interior dome-light lens/cover assembly with a central rectangular switch button, still installed on the headliner above the rearview mirror.",
+    "swap_rationale": "Image #1 shows the removed bulb-and-socket component gripped in bare hands (matching B), whereas Image #2 shows only the intact overhead dome-light lens housing with its central switch still fixed to the car ceiling (matching D), with no bulb or socket visible."
+  },
+  {
+    "pair_id": "repair_assembly_04_cf_swap_012",
+    "question_id": "repair_assembly_04_dvu_050",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "intervention_type": "image_swap",
+    "target_session_id": 10,
+    "original_image_rel": "data/frames/repair_assembly_04/video2/step04_target_complete.jpg",
+    "counterfactual_image_rel": "data/frames/repair_assembly_04/video2/step01_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "For the ReplaceBladeOfASaw project, before the Session 18 update retired the earlier reference, what specific component was shown in the historical Session 10 photo?",
+    "choices": {
+      "A": "An overhead cabin dome-light lens assembly with a central rocker switch",
+      "B": "A small wedge bulb seated in a black socket",
+      "C": "A toothed circular saw blade with a center arbor",
+      "D": "A rubber drive belt looped around two pulleys"
+    },
+    "original_choice": "B",
+    "counterfactual_choice": "A",
+    "original_gold_answer": "A small wedge-base bulb fitted into a black plastic socket, held between the fingers.",
+    "counterfactual_gold_answer": "The ceiling-mounted interior dome-light lens housing with its central rocker switch and textured lens panels.",
+    "swap_rationale": "Image #1 is a close-up of hands holding a tiny wedge bulb in a black socket (choice B), whereas Image #2 shows only the intact overhead dome-light lens/switch assembly on the headliner with no bulb or socket visible (refined choice A)."
+  },
+  {
+    "pair_id": "repair_assembly_04_cf_swap_015",
+    "question_id": "repair_assembly_04_dvu_053",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "intervention_type": "image_swap",
+    "target_session_id": 10,
+    "original_image_rel": "data/frames/repair_assembly_04/video2/step04_target_complete.jpg",
+    "counterfactual_image_rel": "data/frames/repair_assembly_04/video2/step01_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "For the ReplaceBladeOfASaw project, your retired Session 3 baseline was superseded by the updated setup photo you logged in Session 10. In that latest valid Session 10 photo, what specific component type is shown as the current setup?",
+    "choices": {
+      "A": "A small wedge-base bulb seated in a black socket",
+      "B": "A toothed circular blade beside a silver metal housing",
+      "C": "A cylindrical glass fuse clipped into a metal holder",
+      "D": "An intact ceiling dome-light lens assembly with textured grilles and a central switch"
+    },
+    "original_choice": "A",
+    "counterfactual_choice": "D",
+    "original_gold_answer": "A small wedge-base bulb held in a black socket between the fingers.",
+    "counterfactual_gold_answer": "The intact overhead dome-light lens/cover assembly with textured grille panels and a central rocker switch.",
+    "swap_rationale": "Image #1 shows the bare wedge-base bulb in its black socket held in hand (A), whereas Image #2 shows only the still-assembled ceiling dome-light lens cover with grilles and switch and no exposed bulb/socket (D)."
+  },
+  {
+    "pair_id": "repair_assembly_04_cf_swap_016",
+    "question_id": "repair_assembly_04_dvu_054",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "intervention_type": "image_swap",
+    "target_session_id": 10,
+    "original_image_rel": "data/frames/repair_assembly_04/video2/step04_target_complete.jpg",
+    "counterfactual_image_rel": "data/frames/repair_assembly_04/video2/step01_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "Before the later Session 18 update retired it, what specific component was shown in the historical Session 10 photo that served as the ReplaceBladeOfASaw baseline?",
+    "choices": {
+      "A": "An intact ceiling-mounted dome light assembly with a textured lens and central switch",
+      "B": "A small wedge bulb seated in a black socket",
+      "C": "A toothed circular saw blade with a center bore",
+      "D": "A rubber drive belt looped around two pulleys"
+    },
+    "original_choice": "B",
+    "counterfactual_choice": "A",
+    "original_gold_answer": "A small wedge-type bulb held in a black plastic socket base between the fingers.",
+    "counterfactual_gold_answer": "The still-assembled overhead dome light housing with its ribbed translucent lens and central rocker switch mounted to the headliner.",
+    "swap_rationale": "Image #1 shows the extracted wedge bulb in its black socket close-up (choice B), whereas Image #2 shows only the intact ceiling dome-light lens/switch assembly with no bulb or socket visible (choice A)."
+  },
+  {
+    "pair_id": "repair_assembly_04_cf_swap_020",
+    "question_id": "repair_assembly_04_dvu_058",
+    "scenario_id": "repair_assembly_04",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "intervention_type": "image_swap",
+    "target_session_id": 10,
+    "original_image_rel": "data/frames/repair_assembly_04/video2/step04_target_complete.jpg",
+    "counterfactual_image_rel": "data/frames/repair_assembly_04/video2/step01_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "For the ReplaceBladeOfASaw project, before the Session 18 update retired it, what specific component was shown in the historical Session 10 photo?",
+    "choices": {
+      "A": "An overhead cabin dome-light console with a ribbed translucent lens and central switch",
+      "B": "A small wedge bulb seated in a black socket",
+      "C": "A toothed circular saw blade with steel teeth",
+      "D": "A rubber drive belt looped around two pulleys"
+    },
+    "original_choice": "B",
+    "counterfactual_choice": "A",
+    "original_gold_answer": "A small wedge-type bulb held in a black plastic socket base between the fingers.",
+    "counterfactual_gold_answer": "The ceiling-mounted interior dome-light assembly with its textured lens cover and center rocker switch.",
+    "swap_rationale": "Image #1 is a close-up of hands holding a wedge bulb in a black socket (B), whereas Image #2 shows only the intact overhead dome-light console lens and switch with no bulb or socket visible (A)."
+  }
+]

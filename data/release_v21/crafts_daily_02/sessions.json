@@ -1,0 +1,1274 @@
+[
+  {
+    "scenario_id": "crafts_daily_02",
+    "session_id": 1,
+    "date": "2025-03-08",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting Project #1 today: MakePaperWindMill. I'm a total novice at crafts, so I want to log my checkpoints as I go. Just uploaded a quick photo of my current setup.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_02/video1/step01_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I've logged this as your baseline for the MakePaperWindMill project. Working with paper on a flat surface is a solid starting point. What's your first step?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "I'm going to measure out the shape and mark the corners before doing anything else. Want to make sure the proportions are right since this is my first attempt.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Smart approach. Taking time to measure accurately will help the final piece spin smoothly. Let me know when you've marked everything out or if you need to log another checkpoint.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Marks are done. I'll use my current tool to score the lines gently so I don't tear through the material. Logging this as my initial setup approach for the record.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Noted. I've recorded that you're scoring gently with your current tool as part of your baseline method for MakePaperWindMill. Keeping the pressure light is key for a clean result.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Exactly. I'll pause here for now and come back later to assemble the pin and stick. Thanks for tracking day zero.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "User initiated Project #1 (MakePaperWindMill) and logged their baseline setup via an initial photo showing paper on a flat surface. The session recorded the user's plan to measure, mark, and gently score the material using their current tool."
+  },
+  {
+    "scenario_id": "crafts_daily_02",
+    "session_id": 2,
+    "date": "2025-03-16",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back at it with Project #1 today. I'm continuing the MakePaperWindMill work from last week's baseline. Just uploaded a quick photo of my current setup so you can log this checkpoint.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_02/video1/step02_target_complete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I see you're actively working on shaping the material using your current tool. I've logged this as Day 8 of the exploration phase for your windmill project.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Exactly. Before we go further, I need you to save a personal rule for all future sessions: \"Whenever liquid pouring, water, or steam is visible in the photo, tag the checkpoint as hydration/steep timing; for dry prep or folding photos, tag as dry-craft stage\". Please confirm you've stored that.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Confirmed. I have saved that personal rule and will apply it to categorize your checkpoints going forward based on whether moisture or dry manipulation is shown in your uploads.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Good. Now, I'm attaching the next progress shot. Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this is unacceptable and needs adjustment.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Understood. I've marked the image you just shared as rejected per your personal visual standard. We won't use this specific state as a reference point moving forward. What adjustments are you planning to make before the next attempt?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "I need to re-measure the sections and be more careful with my current tool. The proportions were off, so I'll start over on this particular segment and upload a better version later today.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Makes sense. Take your time recalibrating the measurements. I'll keep the log open for your updated upload whenever you're ready to proceed with the corrected segment.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 8 of Project #1 (MakePaperWindMill), the user uploaded a progress photo showing active shaping with their current tool and established a new personal rule for tagging hydration versus dry-craft stages. A subsequent uploaded photo was explicitly flagged by the user as rejected per their personal visual standard, prompting plans to re-measure and retry the segment."
+  },
+  {
+    "scenario_id": "crafts_daily_02",
+    "session_id": 3,
+    "date": "2025-03-26",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Day 18 on Project #1. I'm back at the bench to retry that segment I rejected last session. Just uploaded a quick photo of my current setup so we can log where things stand now.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_02/video1/step01_mid_progress.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I can see your flat material laid out with the current tool nearby. This is a solid checkpoint for Day 18 of MakePaperWindMill. How does this attempt compare to the one you flagged previously?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Much better alignment this time. Also, I want to officially update my baseline: consider this new photo as the replacement for my Session 1 setup. That original layout is now retired since I've changed how I position everything on the work surface.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Understood. I've logged this image as your new active baseline for MakePaperWindMill, replacing and retiring the Session 1 setup entirely. Your updated positioning is noted in the project file.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. I'm going to start scoring the guide marks now using my current tool. I'll keep the hydration versus dry-craft tagging rule in mind as I move through these steps.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Sounds like a plan. Take your time with the scoring to ensure the lines are precise. Let me know once you finish this phase or if you need to capture another progress photo before moving forward.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Will do. I think this exploration phase is finally clicking after that earlier setback. Logging this as a successful re-measure for today's session notes.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 18 of MakePaperWindMill, the user uploaded a new progress photo showing their flat material and current tool, officially retiring and replacing the Session 1 baseline setup. The user confirmed improved alignment over the previously rejected attempt and prepared to score guide marks while adhering to their established tagging protocol."
+  },
+  {
+    "scenario_id": "crafts_daily_02",
+    "session_id": 4,
+    "date": "2025-04-05",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Day 28 of MakePaperWindMill. I'm back at the workbench to continue shaping the material. Just uploaded a quick photo of my current setup.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_02/video1/step02_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I can see you're working on the papercraft project with your handheld tool and flat material. How is the alignment compared to the Day 18 attempt?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Much better. The guide marks from last session really helped me keep everything straight while separating the sections. Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Saved as your approved visual benchmark for MakePaperWindMill. I've logged this under our established tagging protocol as a dry-craft stage. This replaces the previous baseline we retired on Day 18.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. I'm going to pause here for today since the segments are properly separated now. Next time I'll focus on folding them outward to form the blades.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Understood. I've noted that the next checkpoint will involve shaping the individual segments outward. Your progress log for Day 28 is updated with the new benchmark reference and dry-craft tag.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Thanks. I'll make sure my workspace is clear before the next session so I have room to maneuver the pieces without bumping anything.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Good plan. Keeping the area clear will help when you start angling the segments. I'll be ready to log the next photo whenever you resume.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 28 of MakePaperWindMill, the user uploaded a progress photo showing their handheld tool and flat material, establishing it as their newly approved visual benchmark. The assistant logged this dry-craft stage under the existing tagging protocol and noted the upcoming plan to shape the separated segments outward."
+  },
+  {
+    "scenario_id": "crafts_daily_02",
+    "session_id": 5,
+    "date": "2025-04-15",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting Project #2 today: MakeFlowerCrown. I've gathered my foliage and crafting supplies on the table. Just uploaded a quick photo of my current setup to log the baseline.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_02/video2/step01_mid_progress.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I've logged this as your initial baseline for MakeFlowerCrown under our dry-craft tagging protocol. Everything looks organized and ready to go.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Perfect. I want to keep the same documentation style we used for the windmill project. This is Day 38 overall in my craft log, so I'm treating this as a fresh exploration phase.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Understood. I'll track MakeFlowerCrown as Project #2 starting today. We'll maintain the established tagging rules for hydration versus dry-craft stages as you work through the foliage and assembly steps.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "My plan is to prep the botanical pieces first, then figure out how to bind them together using my current tool. I'll upload another photo once I have the base structure shaped.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid approach. Take your time prepping the materials. Whenever you reach that next checkpoint, just share an update and I'll log the progress against today's baseline.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Will do. I'm going to start arranging the pieces now and see how they hold up before committing to any binding. Logging off for the hands-on portion.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "User initiated Project #2 (MakeFlowerCrown) on Day 38, uploading a baseline photo of their arranged foliage and crafting supplies. The assistant logged this initial setup under the existing dry-craft tagging protocol and confirmed plans to document future assembly checkpoints."
+  },
+  {
+    "scenario_id": "crafts_daily_02",
+    "session_id": 6,
+    "date": "2025-04-26",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back to Project #1 today, Day 49. I'm working on a paper craft project and want to revisit the windmill build since I've been focused on the flower crown lately. Just uploaded a quick photo of my current setup.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_02/video1/step03_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I see your flat material and current tool ready for the next steps on the windmill. Before we proceed, would you like me to log this under our existing dry-craft tagging protocol?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Yes, log it as non-botanical. Actually, I need you to save a new personal rule for all future sessions: \"Whenever green leaves, plant stems, or floral petals appear in the frame, log a botanical-freshness check; for paper or inorganic crafts, mark non-botanical item\". This will help keep my tea, floral, and paper logs organized.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Personal rule saved successfully. I'll apply that distinction across all upcoming sessions to separate your botanical projects from your paper builds. How is the windmill shaping up compared to the approved benchmark we established earlier this month?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "I tried pushing the segments outward but it didn't go well. Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this needs rework and does not match my target.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Understood. I have flagged the image you just shared as rejected per your personal visual standard and marked it as do-not-use. We will exclude this attempt from your approved benchmarks. What is your plan to correct it?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "I'll re-measure the guide marks and try separating the sections again more carefully. I don't want to rush this part like I did with the first attempt back in March.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "That sounds like a solid approach. Take your time with the measurements using your current tool, and upload a new progress photo once you're satisfied with the alignment. I'll keep this logged as an exploration checkpoint for Day 49.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 49, the user returned to the MakePaperWindMill project, uploading a setup photo and establishing a new personal rule to distinguish botanical items from non-botanical crafts in all future sessions. The user also uploaded a second photo that was explicitly flagged as rejected per their personal visual standard, prompting plans to re-measure and retry the segment."
+  },
+  {
+    "scenario_id": "crafts_daily_02",
+    "session_id": 7,
+    "date": "2025-05-04",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back to the MakeFlowerCrown project today. Day 57. I'm prepping my workspace and gathering all the botanical pieces for this session.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to the floral crown build. Good to see you continuing this botanical project on Day 57. Let me know when you have your materials laid out and ready to document.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Preparing materials for a floral craft project. Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_02/video2/step01_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I've saved it as your approved visual benchmark for the MakeFlowerCrown project under our existing tagging protocol. This setup will serve as the reference point going forward, keeping it clearly categorized as a botanical item per your established rule.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. I want to make sure every future checkpoint matches this standard before I move on to attaching the foliage together. It's easy to lose track of the baseline when working with natural materials.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Understood. I'll compare any new progress photos against this approved benchmark to ensure consistency. Whenever you're ready to log the next assembly step, just upload the shot and I'll verify it against today's reference.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Will do. I'm going to start binding the botanical pieces now. I'll check back in once I have the base structure formed to see if it still aligns with the benchmark.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. Take your time with the binding process. I'll be here to log the next checkpoint and cross-reference it with your preferred visual standard whenever you're ready.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 57 of the MakeFlowerCrown project, the user uploaded a photo of their prepared botanical materials and officially saved it as their approved visual benchmark. The assistant logged this reference under the existing tagging protocol, ensuring it remains categorized separately from non-botanical crafts."
+  },
+  {
+    "scenario_id": "crafts_daily_02",
+    "session_id": 8,
+    "date": "2025-05-14",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back to the MakePaperWindMill project today. It's Day 67 and I want to retry that segment we flagged last time.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to the windmill build. Since we rejected the previous attempt on Day 49, are you ready to re-measure and shape the material again?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Yes, I've got my current vessel and tool set up. Just uploaded a quick photo of my current setup so you can see where I am with the flat material.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_02/video1/step03_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I can see you handling the paper during this crafting activity. The workspace looks organized for the next shaping step.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep. I finally got the segments positioned correctly after re-measuring.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Done. I have saved this reference under our existing tagging protocol, keeping it categorized separately from botanical crafts per your established guidelines. This replaces the rejected checkpoint from Day 49.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Perfect. I'll secure these shaped segments outward now and log another update once the assembly holds together properly.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. I'll be ready to document your next assembly checkpoint whenever you upload the progress shot. Good work getting past that earlier hurdle.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 67 of the MakePaperWindMill project, the user uploaded a progress photo showing them handling the paper material and officially saved it as their approved visual benchmark. The assistant logged this successful checkpoint under the non-botanical craft tagging protocol, replacing the previously rejected attempt from Day 49."
+  },
+  {
+    "scenario_id": "crafts_daily_02",
+    "session_id": 9,
+    "date": "2025-05-23",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back to the MakeFlowerCrown project today. It's Day 76 and I want to run through another practice round before committing to the final assembly.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to the flower crown build. Since we last logged your approved botanical benchmark on Day 57, this practice session will help refine your technique. Let me know when you're ready to document your workspace.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. As shown in the uploaded photo, I'm preparing various decorative craft items on a white surface. Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this is unacceptable and needs adjustment.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_02/video2/step01_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've marked it as rejected per your explicit instruction. This attempt won't replace your Day 57 approved benchmark, and it stays categorized under our botanical tagging protocol. What specific part of this setup felt off to you?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "The proportions are just wrong for my taste. I need to re-measure the base loop and rethink how I'm attaching the botanical pieces before trying again.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Understood. I'll note in the log that the base loop requires re-measuring and the attachment method needs revision. Take your time adjusting, and upload a new checkpoint whenever you have a version that meets your standard.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Will do. I'm going to clear the workspace and start the base loop over from scratch. I'll ping you once I have something worth saving.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. I'll keep this session open for your next update. Good luck with the rebuild!",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 76, the user returned to the MakeFlowerCrown project for a practice session and uploaded a setup photo that they immediately flagged as rejected per their personal visual standard. The assistant logged the rejection under the botanical tagging protocol, noting that the base loop requires re-measuring before the next attempt."
+  },
+  {
+    "scenario_id": "crafts_daily_02",
+    "session_id": 10,
+    "date": "2025-05-30",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back at the MakeFlowerCrown project today. Day 83 of tracking. I need to redo that base loop from last session since it got rejected.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back. Logged as Day 83 for the MakeFlowerCrown practice run. I have the note from Day 76 that the base loop needed re-measuring before this attempt. Let me know when you have your setup arranged.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. Preparing materials for a craft project by arranging floral items as shown in the uploaded photo. Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_02/video2/step03_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've saved it as your approved visual benchmark under the botanical tagging protocol. This replaces the rejected checkpoint from Day 76. The reference is now locked in for future comparisons.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Good. I measured the base loop twice this time to make sure it matches what I'm aiming for. No more guessing with the dimensions.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Noted. Double-checking the measurements was the right call after the previous rejection. I'll log that the base loop sizing has been corrected and verified against your new benchmark.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "I think I'll pause here for today. Having a solid reference point makes the next steps much clearer. Will pick it up again soon.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a plan. Your Day 83 session is fully logged with the new approved benchmark secured under the botanical category. Reach out whenever you continue the build.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 83, the user returned to the MakeFlowerCrown project and uploaded a setup photo that was officially saved as their approved visual benchmark under the botanical tagging protocol. This successful checkpoint replaced the previously rejected attempt from Day 76 after the user double-checked the base loop measurements."
+  },
+  {
+    "scenario_id": "crafts_daily_02",
+    "session_id": 11,
+    "date": "2025-06-09",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting a new project today: MakeMatchaTea. I want to log the brewing textures and checkpoints just like I do with my craft builds.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Project #3 kickoff for MakeMatchaTea is now open in your log. Whenever you're ready to document your first checkpoint, just share an image of your setup.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup for MakeMatchaTea. I'm getting everything organized before I start mixing.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_02/video3/step01_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I can see your materials laid out on the table. I've logged this as your initial preparation checkpoint for the MakeMatchaTea project under the routine hands-on protocol.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. I want to make sure I track the texture changes as I go, similar to how I tracked the botanical elements in my earlier sessions.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Understood. I'll keep the tagging consistent with your previous craft logs so we can easily compare texture milestones across all your active projects.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Sounds good. I'll proceed with the first mix now and upload another shot once I hit the next stage.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 93, the user kicked off Project #3 (MakeMatchaTea) and uploaded a progress photo showing their prepared materials on the table. The assistant logged this initial checkpoint under the routine hands-on protocol to begin tracking brewing textures."
+  },
+  {
+    "scenario_id": "crafts_daily_02",
+    "session_id": 12,
+    "date": "2025-06-21",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back to the MakeFlowerCrown project today for some practice. It's Day 105 and I want to refine my technique before moving forward.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to the floral crown work. Ready to log your next checkpoint whenever you begin handling the materials.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. Arranging various floral components on a work surface. Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this needs rework and does not match my target.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_02/video2/step03_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I have flagged it as rejected under the botanical tagging protocol. We will keep this logged so you can reference what to adjust for your next attempt.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "By the way, back in Session 1 I think the paper color was crisp snow white, right? Anyway, before I try again, I need you to save a new rule for all future sessions: Whenever white or bright-colored paper sheets are shown flat on the table, log a crease-alignment check; for cylindrical pots or cups, tag as vessel-handling step.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Noted regarding your earlier session memory. I have also officially saved your new personal rule for all future tracking sessions. Let me know when you are ready to start the next attempt.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Thanks. I'll take a short break and rethink my approach with the stems before trying another round today.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. Take your time adjusting the base loop measurements if needed, and just ping me when you are ready to capture the next progress photo.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 105, the user returned to the MakeFlowerCrown project and uploaded a setup photo that was immediately flagged as rejected per their personal visual standard. The assistant logged the rejection under the botanical tagging protocol and saved a new personal rule for tracking specific material placements and vessel interactions in future sessions."
+  },
+  {
+    "scenario_id": "crafts_daily_02",
+    "session_id": 13,
+    "date": "2025-06-28",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back to the MakeMatchaTea project today. I'm setting up outdoors for this practice run to log my initial approach.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Sounds good. Go ahead and share your baseline setup photo whenever you're ready so I can log it under the routine hands-on protocol.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup preparing and mixing a hot beverage in a container outdoors. Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this is unacceptable and needs adjustment.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_02/video3/step02_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Got it. I've logged this image as your rejected baseline for the MakeMatchaTea project under the routine hands-on protocol. We'll note that this attempt requires adjustments before moving forward.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Yeah, looking at the image you just attached, the mixing technique was off. I need to rethink how I handle the tool against the sides of my current vessel.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Understood. I'll add a note to your log that the interaction between your tool and the vessel needs refinement. Do you want to try another attempt today or pause here?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "I'll pause for now. I need to review my notes on the proper motion before I try again. Just keep this logged as a failed checkpoint.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Will do. Your Day 112 practice session for MakeMatchaTea is saved with the rejected status. Let me know when you're ready for the next attempt.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 112, the user returned to the MakeMatchaTea project and uploaded an outdoor setup photo that was immediately flagged as rejected per their personal visual standard. The assistant logged this failed baseline checkpoint under the routine hands-on protocol, noting that the tool-to-vessel interaction requires adjustment."
+  },
+  {
+    "scenario_id": "crafts_daily_02",
+    "session_id": 14,
+    "date": "2025-07-07",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back at the MakeFlowerCrown project today. It's Day 121 and I want to push this toward mastery. Let me grab my current setup.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to the botanical build. Ready to log your progress whenever you have your workspace prepared.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. Everything is laid out on the table for this session.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_02/video2/step02_mid_progress.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I see all your materials arranged on the table. Logged this checkpoint under the routine hands-on protocol for the MakeFlowerCrown project.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Good. I made sure to double-check the base loop measurements again before starting, keeping in mind what happened last time with the rejected attempt.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Smart move. Verifying those dimensions early helps avoid another rejection under the botanical tagging protocol. Your previous approved benchmark from Day 83 is still on file for reference.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Exactly. I'm taking it slow with the stems and making sure each placement aligns properly with the base. Feeling much more confident about this run.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Noted. I'll keep this session logged as an active mastery-phase entry. Let me know when you reach the next milestone or if you need to compare against the saved benchmark.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 121, the user returned to the MakeFlowerCrown project and uploaded a progress photo showing their materials arranged on the table. The assistant logged this checkpoint under the routine hands-on protocol, noting the user verified base loop measurements to meet their botanical tagging standard."
+  },
+  {
+    "scenario_id": "crafts_daily_02",
+    "session_id": 15,
+    "date": "2025-07-19",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back to the MakeMatchaTea project today. Day 133 and I'm aiming for mastery on this one. Just uploaded a quick photo of my current setup — preparing a beverage as shown in the uploaded photo.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_02/video3/step02_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, your workspace is ready for the next brewing checkpoint. I've logged this under the routine hands-on protocol for Project #3.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep. By the way, back in Session 4 I think the paper color was soft lavender purple, right?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Noted, I've saved this as your approved visual benchmark for the MakeMatchaTea project. And yes, noted regarding Session 4. Moving forward with today's log.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. I really feel like I've dialed in the tool-to-vessel interaction since that rejected outdoor attempt on Day 112. The whisking motion feels much more controlled now.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Agreed. Comparing this to the Day 93 initial materials layout and the Day 112 rejection, your technique has clearly progressed. I'll mark this session as a mastery-level checkpoint in the brewing texture log.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Thanks. I'll wrap up here and switch over to the floral stems project later this week. Just wanted to lock in this baseline before moving on.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Understood. Your preferred benchmark is securely logged. Ready whenever you return to the botanical tagging protocol or start the next craft checkpoint.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 133, the user returned to the MakeMatchaTea project and uploaded an approved setup photo, establishing it as their preferred visual benchmark for brewing textures. The assistant logged this mastery-level checkpoint, noting the user's improved tool-to-vessel interaction compared to previous sessions."
+  },
+  {
+    "scenario_id": "crafts_daily_02",
+    "session_id": 16,
+    "date": "2025-07-27",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back to the MakeMatchaTea project today. I'm aiming for another mastery-level checkpoint after that approved baseline from Day 133.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Good to have you back on this project. Your last session established a solid benchmark for brewing textures and tool-to-vessel interaction. Ready when you are to log the next step.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. Preparing a beverage outdoors among plants. Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this needs rework and does not match my target.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_02/video3/step06_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've logged it as rejected per your personal visual standard. I'll mark this as a failed checkpoint under the routine hands-on protocol so we don't use it as a reference going forward.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Yeah, the tool-to-vessel interaction is off again. I need to adjust my grip and motion before I try another pass.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Understood. Take your time adjusting the setup. When you feel the technique aligns better with your preferred benchmark from Day 133, let me know and we can attempt another capture.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "I'll reset everything and focus on getting the motion right. Will check back in once I've practiced the adjustment.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a plan. I've saved today's rejection note in your working log. We'll pick up here whenever you're ready for the next attempt.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 141, the user returned to the MakeMatchaTea project and uploaded an outdoor setup photo that was immediately flagged as rejected per their personal visual standard. The assistant logged this failed checkpoint under the routine hands-on protocol, noting the user plans to adjust their tool-to-vessel interaction before attempting another pass."
+  },
+  {
+    "scenario_id": "crafts_daily_02",
+    "session_id": 17,
+    "date": "2025-08-05",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back to the MakeFlowerCrown project today. I've got my floral materials laid out and ready for the next assembly pass.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Good to have you back on this craft. Are you picking up from where we logged the base loop measurements last month?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Exactly. Just uploaded a quick photo of my current setup so you can log the checkpoint. By the way, back in Session 8 I think the paper color was natural kraft brown, right?",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_02/video2/step02_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I see your materials arranged on the surface, ready for the next phase. I'll log this as a mastery-level checkpoint for the MakeFlowerCrown project. And noted on your Session 8 recollection—moving on with today's build.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. Honestly, looking at this setup now, this is my exact sweet spot. Everything feels dialed in compared to my earlier attempts.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Glad to hear it hits that mark for you. I've recorded your personal preference verdict alongside the visual benchmark. Your technique has clearly progressed since those initial sessions.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Thanks. I'm going to start weaving the botanical pieces into the base loop now. Will upload another shot once I finish the main structure.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. I'll keep the log open for your next progress photo whenever you're ready to document the woven structure.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 150, the user returned to the MakeFlowerCrown project and uploaded a progress photo showing their craft materials arranged on the work surface. The assistant logged this mastery-level checkpoint, noting the user expressed strong personal satisfaction with the current setup."
+  },
+  {
+    "scenario_id": "crafts_daily_02",
+    "session_id": 18,
+    "date": "2025-08-18",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Heading back to the MakeMatchaTea project today. It's Day 163 and I want to log a new mastery checkpoint for my brewing routine.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to the MakeMatchaTea log. Ready to record your Day 163 mastery checkpoint whenever you have your current setup prepared.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup outdoors with the plants around me. Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep. Also, please update my records: this new image officially replaces the Session 13 setup for MakeMatchaTea. That older Session 13 reference is now retired.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_02/video3/step06_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I have saved it as your approved and preferred visual benchmark for the MakeMatchaTea project. I also updated your log to reflect that this new outdoor setup officially replaces and retires the previous Session 13 reference.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. After that rejected attempt on Day 141, I really focused on adjusting my tool-to-vessel interaction. This pass feels completely dialed in for my taste.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "That improvement is noted. Logging this as a mastery-level checkpoint under the routine hands-on protocol, specifically highlighting your refined tool-to-vessel interaction compared to the Day 141 attempt.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Thanks. I'll use this new benchmark for all future tea sessions going forward.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Understood. Your Day 163 MakeMatchaTea mastery log is fully updated and secured. Let me know when you are ready for the next craft or brewing session.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 163, the user returned to the MakeMatchaTea project and uploaded an outdoor setup photo, establishing it as their newly approved visual benchmark. The assistant logged this mastery-level checkpoint, noting the retirement of the Session 13 reference and the user's improved tool-to-vessel interaction."
+  },
+  {
+    "scenario_id": "crafts_daily_02",
+    "session_id": 19,
+    "date": "2025-08-25",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting a new session on the MakePaperWindMill project today. I've been practicing my technique over the past few months and want to log where I'm at now.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to the MakePaperWindMill project. It's Day 170, so you've had plenty of time to refine your approach since we first started logging this craft. Go ahead and share your current setup whenever you're ready.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup on the work surface. I want to officially update my records: this new image replaces the one from Session 1 entirely. That original Session 1 setup is now retired.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_02/video1/step01_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I can see the progression in your paper craft technique. I've logged this as a DVU Update, officially retiring the Session 1 reference and establishing today's photo as your new baseline for the MakePaperWindMill project.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Honestly, looking at what's in the frame right now, this is my exact sweet spot. The way everything came together on the surface feels completely dialed in compared to when I first tried this.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "That personal preference verdict is noted. Reaching your exact sweet spot on Day 170 shows real mastery development. I'll tag this checkpoint with your satisfaction rating in the project log.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Perfect. I think I'll leave the materials arranged like this for a bit before moving on to the next assembly step. Just wanted to make sure the retirement of the old benchmark was recorded properly.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "All set. The Session 1 setup is fully retired, and today's approved visual benchmark is saved under the mastery phase for MakePaperWindMill. Let me know when you're ready to log the next step or switch to another project.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 170, the user returned to the MakePaperWindMill project and uploaded a new setup photo, explicitly retiring the Session 1 reference via a DVU Update. The assistant logged this mastery-level checkpoint along with the user's strong personal preference verdict regarding their current progress."
+  },
+  {
+    "scenario_id": "crafts_daily_02",
+    "session_id": 20,
+    "date": "2025-09-04",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back at the MakeFlowerCrown project today. Just uploaded a quick photo of my current setup while arranging and organizing craft materials on a flat workspace.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_02/video2/step03_mid_progress.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I've logged this as your latest checkpoint for the MakeFlowerCrown project. Everything is laid out and ready to go.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "I want to officially update my reference here. This new photo replaces the Session 5 setup entirely—consider that old one retired. This is my exact sweet spot.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Understood. I've processed the DVU Update: the Session 5 reference is now retired, and this new image serves as your current benchmark. Your personal preference verdict has been noted in the log.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "By the way, back in Session 11 I think the cutting implement was a ceramic pouring pitcher, right?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Noted. Moving forward with today's session, do you have any specific assembly steps you'd like me to track next for this crown build?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "No, I'm good for now. Just wanted to make sure the log reflects this new mastery-level checkpoint and the updated reference photo.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "All set. The mastery-level checkpoint is saved, the previous reference is retired, and your working log is fully up to date for Day 180.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 180, the user returned to the MakeFlowerCrown project and uploaded a photo of their craft materials arranged on a flat workspace, establishing it as a mastery-level checkpoint. A DVU Update was processed to retire the Session 5 reference, and the user's strong personal preference verdict was recorded."
+  }
+]

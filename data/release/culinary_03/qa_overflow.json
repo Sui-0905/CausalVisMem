@@ -1,0 +1,90 @@
+[
+  {
+    "question_id": "culinary_03_ver_009",
+    "scenario_id": "culinary_03",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      7
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_03/video2/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 7 photo you saved as your approved dry-component benchmark for recipe_115, what is the physical arrangement of the dry ingredients on the plate?",
+    "choices": {
+      "A": "Distinct unmixed mounds of each powder kept apart",
+      "B": "One uniformly blended pale mixture across the plate",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "A moist clumped paste with liquid already incorporated"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The dry ingredients sit as distinct, unmixed mounds of different-colored powders placed side by side on the plate before any combining.",
+    "atomic_nuggets": [
+      "Dry components appear as discrete adjacent heaps rather than a single blend",
+      "A yellow mound and white mounds remain visually distinguishable and uncombined"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2174,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "culinary_03_ver_008",
+    "scenario_id": "culinary_03",
+    "domain": "culinary",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      6
+    ],
+    "evidence_frames": [
+      "data/frames/culinary_03/video1/step06_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 6 photo from 2025-04-30 showing your staged chicken pieces on the lined baking surface, what is the visible surface condition of the chicken skin?",
+    "choices": {
+      "A": "Pale and bare with a smooth glossy sheen",
+      "B": "Speckled with reddish-orange granules across the skin",
+      "C": "Evenly dusted with a dry white powdery layer",
+      "D": "Glazed with a thick dark brown sticky coating"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The chicken skin is flecked with reddish-orange spice granules scattered over its pale surface.",
+    "atomic_nuggets": [
+      "Reddish-orange granular flecks are scattered across the chicken skin",
+      "The coating is patchy speckling rather than a uniform powder or glaze"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.125,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  }
+]

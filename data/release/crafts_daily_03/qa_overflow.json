@@ -1,0 +1,46 @@
+[
+  {
+    "question_id": "crafts_daily_03_ver_002",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "color",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      1
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_03/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 1 baseline photo for your MakeFlowerCrown project, what color is the long rectangular strip held between both hands?",
+    "choices": {
+      "A": "A pale pink rectangular strip",
+      "B": "A bright white rectangular strip",
+      "C": "A light green rectangular strip",
+      "D": "A soft yellow rectangular strip"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The long rectangular strip held between both hands is bright white.",
+    "atomic_nuggets": [
+      "The hand-held rectangular strip in the Session 1 baseline frame is white.",
+      "Its white color contrasts with the tan sheet lying beneath it."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.125,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  }
+]

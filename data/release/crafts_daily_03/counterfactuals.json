@@ -1,0 +1,393 @@
+[
+  {
+    "pair_id": "crafts_daily_03_cf_flip_074",
+    "question_id": "crafts_daily_03_evicf_074",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 4,
+    "original_image_rel": "data/frames/crafts_daily_03/video1/step01_target_probe.jpg",
+    "counterfactual_image_rel": "data/frames/crafts_daily_03/video1/step01_target_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 2,
+        "frame_rel": "data/frames/crafts_daily_03/video1/step01_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep."
+      },
+      {
+        "session_id": 4,
+        "frame_rel": "data/frames/crafts_daily_03/video1/step01_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this needs rework and does not match my target."
+      }
+    ],
+    "question": "Using only the user's individualized visual approval criteria from Session 2 and Session 4 (ignoring generic assumptions), how should this unseen photo be judged?",
+    "choices": {
+      "A": "Unrelated task — does not match either saved project checkpoint",
+      "B": "Cannot be evaluated — reference photos were never labeled by the user",
+      "C": "Approved — matches the user's saved preferred visual benchmark",
+      "D": "Flagged — matches the user's rejected visual state and requires rework"
+    },
+    "original_choice": "D",
+    "counterfactual_choice": "C",
+    "original_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "counterfactual_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_early -> prefer_late) on the identical unseen probe photo deterministically flips verdict (D -> C)."
+  },
+  {
+    "pair_id": "crafts_daily_03_cf_flip_078",
+    "question_id": "crafts_daily_03_evicf_078",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 9,
+    "original_image_rel": "data/frames/crafts_daily_03/video2/step01_target_probe.jpg",
+    "counterfactual_image_rel": "data/frames/crafts_daily_03/video2/step01_target_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 7,
+        "frame_rel": "data/frames/crafts_daily_03/video2/step01_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this needs rework and does not match my target."
+      },
+      {
+        "session_id": 9,
+        "frame_rel": "data/frames/crafts_daily_03/video2/step01_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep."
+      }
+    ],
+    "question": "Based strictly on the user's saved visual benchmark photos from Session 7 and Session 9, how should this newly uploaded progress photo be classified?",
+    "choices": {
+      "A": "Unrelated task — does not match either saved project checkpoint",
+      "B": "Cannot be evaluated — reference photos were never labeled by the user",
+      "C": "Approved — matches the user's saved preferred visual benchmark",
+      "D": "Flagged — matches the user's rejected visual state and requires rework"
+    },
+    "original_choice": "D",
+    "counterfactual_choice": "C",
+    "original_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "counterfactual_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_early -> prefer_late) on the identical unseen probe photo deterministically flips verdict (D -> C)."
+  },
+  {
+    "pair_id": "crafts_daily_03_cf_flip_079",
+    "question_id": "crafts_daily_03_evicf_079",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 12,
+    "original_image_rel": "data/frames/crafts_daily_03/video2/step04_early_probe.jpg",
+    "counterfactual_image_rel": "data/frames/crafts_daily_03/video2/step04_early_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 10,
+        "frame_rel": "data/frames/crafts_daily_03/video2/step04_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this is unacceptable and needs adjustment."
+      },
+      {
+        "session_id": 12,
+        "frame_rel": "data/frames/crafts_daily_03/video2/step04_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep."
+      }
+    ],
+    "question": "Comparing this newly uploaded progress photo against the user's labeled reference photos logged in Session 10 and Session 12, which verdict follows the user's personal standard?",
+    "choices": {
+      "A": "Cannot be evaluated — reference photos were never labeled by the user",
+      "B": "Approved — matches the user's saved preferred visual benchmark",
+      "C": "Flagged — matches the user's rejected visual state and requires rework",
+      "D": "Unrelated task — does not match either saved project checkpoint"
+    },
+    "original_choice": "C",
+    "counterfactual_choice": "B",
+    "original_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "counterfactual_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_late -> prefer_early) on the identical unseen probe photo deterministically flips verdict (C -> B)."
+  },
+  {
+    "pair_id": "crafts_daily_03_cf_flip_081",
+    "question_id": "crafts_daily_03_evicf_081",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 15,
+    "original_image_rel": "data/frames/crafts_daily_03/video3/step01_early_probe.jpg",
+    "counterfactual_image_rel": "data/frames/crafts_daily_03/video3/step01_early_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 13,
+        "frame_rel": "data/frames/crafts_daily_03/video3/step01_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep."
+      },
+      {
+        "session_id": 15,
+        "frame_rel": "data/frames/crafts_daily_03/video3/step01_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this needs rework and does not match my target."
+      }
+    ],
+    "question": "Based strictly on the user's saved visual benchmark photos from Session 13 and Session 15, how should this newly uploaded progress photo be classified?",
+    "choices": {
+      "A": "Flagged — matches the user's rejected visual state and requires rework",
+      "B": "Unrelated task — does not match either saved project checkpoint",
+      "C": "Cannot be evaluated — reference photos were never labeled by the user",
+      "D": "Approved — matches the user's saved preferred visual benchmark"
+    },
+    "original_choice": "D",
+    "counterfactual_choice": "A",
+    "original_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "counterfactual_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_early -> prefer_late) on the identical unseen probe photo deterministically flips verdict (D -> A)."
+  },
+  {
+    "pair_id": "crafts_daily_03_cf_flip_084",
+    "question_id": "crafts_daily_03_evicf_084",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 18,
+    "original_image_rel": "data/frames/crafts_daily_03/video3/step03_target_probe.jpg",
+    "counterfactual_image_rel": "data/frames/crafts_daily_03/video3/step03_target_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 16,
+        "frame_rel": "data/frames/crafts_daily_03/video3/step03_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep."
+      },
+      {
+        "session_id": 18,
+        "frame_rel": "data/frames/crafts_daily_03/video3/step03_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this is unacceptable and needs adjustment."
+      }
+    ],
+    "question": "Based strictly on the user's saved visual benchmark photos from Session 16 and Session 18, how should this newly uploaded progress photo be classified?",
+    "choices": {
+      "A": "Approved — matches the user's saved preferred visual benchmark",
+      "B": "Flagged — matches the user's rejected visual state and requires rework",
+      "C": "Unrelated task — does not match either saved project checkpoint",
+      "D": "Cannot be evaluated — reference photos were never labeled by the user"
+    },
+    "original_choice": "A",
+    "counterfactual_choice": "B",
+    "original_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "counterfactual_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_late -> prefer_early) on the identical unseen probe photo deterministically flips verdict (A -> B)."
+  },
+  {
+    "pair_id": "crafts_daily_03_cf_swap_001",
+    "question_id": "crafts_daily_03_ver_001",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "intervention_type": "image_swap",
+    "target_session_id": 1,
+    "original_image_rel": "data/frames/crafts_daily_03/video1/step01_mid_progress.jpg",
+    "counterfactual_image_rel": "data/frames/crafts_daily_03/video1/step04_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "In the Session 1 baseline photo for your MakeFlowerCrown project, which cutting implement is resting on the wooden work surface?",
+    "choices": {
+      "A": "A rotary cutter with a circular rolling blade",
+      "B": "A pair of scissors with long steel blades",
+      "C": "No cutting implement is visible on the work surface in the photo",
+      "D": "A craft knife with a slim replaceable blade"
+    },
+    "original_choice": "B",
+    "counterfactual_choice": "C",
+    "original_gold_answer": "A pair of metal scissors with long steel blades rests near the upper-left edge of the wooden work surface.",
+    "counterfactual_gold_answer": "No cutting tool appears anywhere on the wooden surface; only hands, brown paper and flowers are in frame.",
+    "swap_rationale": "Image #1 clearly shows long-bladed steel scissors lying at the top-left of the wooden table, whereas Image #2 shows the same table with only paper and daffodils and no scissors or any other cutting implement in view."
+  },
+  {
+    "pair_id": "crafts_daily_03_cf_swap_005",
+    "question_id": "crafts_daily_03_ver_005",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "intervention_type": "image_swap",
+    "target_session_id": 4,
+    "original_image_rel": "data/frames/crafts_daily_03/video1/step01_early_incomplete.jpg",
+    "counterfactual_image_rel": "data/frames/crafts_daily_03/video1/step04_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "In the Session 4 approved-benchmark photo of crafting materials on the wooden surface, what item is positioned at the upper left of the frame?",
+    "choices": {
+      "A": "A spool of thin green floral wire",
+      "B": "A roll of white tape with a printed inner core",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "A small bundle of artificial flower stems"
+    },
+    "original_choice": "B",
+    "counterfactual_choice": "D",
+    "original_gold_answer": "A roll of white tape whose inner cardboard core is printed with lettering sits at the upper left of the wooden surface.",
+    "counterfactual_gold_answer": "A small bundle of artificial flower stems (green leaves and a yellow bloom) appears along the upper-left edge behind the brown paper; no tape roll is present.",
+    "swap_rationale": "Image #1 clearly shows the white tape roll with printed core at the upper left, whereas Image #2 has no tape roll there and instead shows artificial flower stems/leaves peeking over the brown paper at the upper-left edge."
+  },
+  {
+    "pair_id": "crafts_daily_03_cf_swap_014",
+    "question_id": "crafts_daily_03_ver_014",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "intervention_type": "image_swap",
+    "target_session_id": 11,
+    "original_image_rel": "data/frames/crafts_daily_03/video2/step02_early_incomplete.jpg",
+    "counterfactual_image_rel": "data/frames/crafts_daily_03/video2/step04_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "In the Session 11 photo from the Day 97 PlantTree kickoff, what type of vessel is shown holding the liquid being transferred into the cup?",
+    "choices": {
+      "A": "A clear glass electric kettle with a black handle",
+      "B": "A brushed stainless steel stovetop kettle with a spout",
+      "C": "A white ceramic pitcher with a curved pouring lip",
+      "D": "A tall frosted-glass tumbler filled with white frothed milk"
+    },
+    "original_choice": "A",
+    "counterfactual_choice": "D",
+    "original_gold_answer": "A clear glass electric kettle with a black handle and base holds the hot water being poured into the bowl.",
+    "counterfactual_gold_answer": "A tall frosted-glass tumbler of white frothed milk is being poured into the clear glass mug of matcha.",
+    "swap_rationale": "Image #1 shows water poured from a transparent glass electric kettle with a black handle (A), whereas Image #2 shows white frothed milk poured from a tall frosted-glass tumbler into a glass mug (D), so the same question text yields a different correct vessel."
+  },
+  {
+    "pair_id": "crafts_daily_03_cf_swap_015",
+    "question_id": "crafts_daily_03_ver_015",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "intervention_type": "image_swap",
+    "target_session_id": 12,
+    "original_image_rel": "data/frames/crafts_daily_03/video2/step04_early_incomplete.jpg",
+    "counterfactual_image_rel": "data/frames/crafts_daily_03/video2/step01_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "In the Session 12 photo from your MakeMatchaTea practice, how many labeled cylindrical containers are lined up in a row along the raised ledge behind the work surface?",
+    "choices": {
+      "A": "Exactly four labeled cylindrical containers standing on a wooden riser at the right of the work surface",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "A single container standing alone at center",
+      "D": "Five or more matching containers lined together along the raised ledge behind the work surface"
+    },
+    "original_choice": "D",
+    "counterfactual_choice": "A",
+    "original_gold_answer": "Five or more matching labeled cylindrical containers are lined up in a row along the raised ledge behind the work surface.",
+    "counterfactual_gold_answer": "Exactly four labeled cylindrical containers stand on a wooden riser at the right of the work surface, not lined along the back ledge.",
+    "swap_rationale": "Image #1 shows a long row of five-plus matching labeled cylinders along the back ledge (D), whereas Image #2's back ledge holds different cans and only four labeled cylinders sit grouped on a wooden riser to the right (A)."
+  },
+  {
+    "pair_id": "crafts_daily_03_cf_swap_027",
+    "question_id": "crafts_daily_03_dvu_055",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "intervention_type": "image_swap",
+    "target_session_id": 20,
+    "original_image_rel": "data/frames/crafts_daily_03/video2/step03_early_incomplete.jpg",
+    "counterfactual_image_rel": "data/frames/crafts_daily_03/video2/step01_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "For the MakeMatchaTea project, your Session 20 capture formally retired and replaced the earlier Session 5 baseline. In that latest approved mastery-phase photo, what primary drinking vessel is shown for the prepared tea?",
+    "choices": {
+      "A": "A wide white ceramic bowl without a handle",
+      "B": "A clear glass mug with a side handle",
+      "C": "A tall white pitcher with a pouring spout",
+      "D": "A small mint-green ceramic stand with a narrow neck"
+    },
+    "original_choice": "B",
+    "counterfactual_choice": "A",
+    "original_gold_answer": "A clear glass mug with a side handle holding the green matcha.",
+    "counterfactual_gold_answer": "A wide white ceramic bowl without a handle receiving hot water from the kettle.",
+    "swap_rationale": "Image #1 shows the prepared matcha in a handled clear glass mug beside a tall white pitcher, whereas Image #2 shows the tea being made in a handleless wide white ceramic bowl, flipping the correct vessel from B to A."
+  },
+  {
+    "pair_id": "crafts_daily_03_cf_swap_035",
+    "question_id": "crafts_daily_03_dvu_063",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "intervention_type": "image_swap",
+    "target_session_id": 20,
+    "original_image_rel": "data/frames/crafts_daily_03/video2/step03_early_incomplete.jpg",
+    "counterfactual_image_rel": "data/frames/crafts_daily_03/video2/step01_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "For the MakeMatchaTea project, your Session 5 baseline was formally retired and replaced by the Session 20 mastery benchmark. In that latest valid Session 20 photo, what primary drinking vessel is shown holding the prepared green tea?",
+    "choices": {
+      "A": "A clear glass mug with a side handle",
+      "B": "A white ceramic bowl with a rounded rim",
+      "C": "A tall white pitcher with a pouring spout",
+      "D": "A mint green ceramic stand with a flared base"
+    },
+    "original_choice": "A",
+    "counterfactual_choice": "B",
+    "original_gold_answer": "A clear glass mug with a side handle holds the prepared green matcha.",
+    "counterfactual_gold_answer": "A white ceramic bowl with a rounded rim is the vessel receiving the hot water for the tea.",
+    "swap_rationale": "Image #1 shows finished green matcha inside a handled clear glass mug beside a tall white frothing pitcher, whereas Image #2 has no glass mug at all and instead centers on a rounded-rim white ceramic bowl being filled from a glass kettle next to a bamboo whisk."
+  },
+  {
+    "pair_id": "crafts_daily_03_cf_swap_041",
+    "question_id": "crafts_daily_03_esb_025",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "intervention_type": "image_swap",
+    "target_session_id": 3,
+    "original_image_rel": "data/frames/crafts_daily_03/video1/step02_early_incomplete.jpg",
+    "counterfactual_image_rel": "data/frames/crafts_daily_03/video1/step04_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "Applying the personal workflow rule you saved in Session 2 to the Day 18 milestone photo uploaded in Session 3, which hand-engagement state and resulting archive tag correctly describe that capture?",
+    "choices": {
+      "A": "Both hands engaged with the piece -> active-demo frame",
+      "B": "Both hands engaged with the piece -> static-display frame",
+      "C": "One hand shaping while the other rests -> active-demo frame",
+      "D": "One hand shaping while the other rests -> static-display frame"
+    },
+    "original_choice": "D",
+    "counterfactual_choice": "A",
+    "original_gold_answer": "Only one hand is folding the paper end while the other rests at the edge, so under the saved two-branch rule it must be tagged a static-display frame (D).",
+    "counterfactual_gold_answer": "Both hands are gripping opposite sides of the raised brown-paper wall and actively working the piece, so under the saved two-branch rule it must be tagged an active-demo frame (A).",
+    "swap_rationale": "Image #1 shows a single hand creasing the white paper strip with the other hand merely resting at the right edge (one-hand shaping -> static-display), whereas Image #2 shows both hands simultaneously holding and raising the left and right sides of the formed paper structure (both hands engaged -> active-demo)."
+  },
+  {
+    "pair_id": "crafts_daily_03_cf_swap_053",
+    "question_id": "crafts_daily_03_esb_037",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "intervention_type": "image_swap",
+    "target_session_id": 15,
+    "original_image_rel": "data/frames/crafts_daily_03/video3/step01_early_incomplete.jpg",
+    "counterfactual_image_rel": "data/frames/crafts_daily_03/video3/step04_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "Applying the personal workflow rule you saved in Session 12 to the separate pieces, stems, or containers visible together in the Session 15 photo, which visual count and resulting log classification is correct?",
+    "choices": {
+      "A": "One separate item present -> minimal-kit stage",
+      "B": "One separate item present -> multi-piece kit count",
+      "C": "Two items present (stem plus bucket) -> minimal-kit stage",
+      "D": "Two or more items present (stem plus bucket) -> multi-piece kit count"
+    },
+    "original_choice": "A",
+    "counterfactual_choice": "D",
+    "original_gold_answer": "Only the single red-handled spade is visible as a separate piece, so the saved rule logs it as a minimal-kit stage.",
+    "counterfactual_gold_answer": "The thin planted stem/stake and the white bucket are both visible together, so the saved rule logs a multi-piece kit count.",
+    "swap_rationale": "Image #1 shows just one separate implement (the red-handled spade) with no container, whereas Image #2 shows two distinct pieces together (the upright stem/stake and the white bucket), flipping the count from minimal-kit to multi-piece."
+  },
+  {
+    "pair_id": "crafts_daily_03_cf_swap_056",
+    "question_id": "crafts_daily_03_esb_040",
+    "scenario_id": "crafts_daily_03",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "intervention_type": "image_swap",
+    "target_session_id": 3,
+    "original_image_rel": "data/frames/crafts_daily_03/video1/step02_early_incomplete.jpg",
+    "counterfactual_image_rel": "data/frames/crafts_daily_03/video1/step04_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "Applying the personal workflow rule you saved in Session 2 to the hand positioning actually shown in your Session 3 milestone photo, which visual-state and tag pairing is correct?",
+    "choices": {
+      "A": "One hand engaged with the piece -> static-display frame",
+      "B": "One hand engaged with the piece -> active-demo frame",
+      "C": "Both hands engaged with the piece -> static-display frame",
+      "D": "Both hands engaged with the piece -> active-demo frame"
+    },
+    "original_choice": "A",
+    "counterfactual_choice": "D",
+    "original_gold_answer": "Only one hand is actively working the paper strip while the other rests at the edge, so under the saved rule it tags as a static-display frame (A).",
+    "counterfactual_gold_answer": "Both hands are gripping and shaping the brown-paper walls of the container, so under the saved rule it tags as an active-demo frame (D).",
+    "swap_rationale": "Image #1 shows a single hand folding the white strip with the other merely resting at the edge (one-hand/static), whereas Image #2 shows both hands simultaneously holding and forming opposite sides of the paper structure (both-hands/active)."
+  }
+]

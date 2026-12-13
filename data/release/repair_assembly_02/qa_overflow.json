@@ -1,0 +1,46 @@
+[
+  {
+    "question_id": "repair_assembly_02_ver_018",
+    "scenario_id": "repair_assembly_02",
+    "domain": "repair_assembly",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "spatial",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/repair_assembly_02/video3/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 15 approved benchmark photo for Project #3, what surface is the power tool resting on?",
+    "choices": {
+      "A": "Resting on a light beige carpeted floor",
+      "B": "Resting on a dark hardwood plank floor",
+      "C": "Resting on a smooth gray concrete slab",
+      "D": "Resting on a white ceramic tile floor"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The saw rests directly on a light beige carpeted floor.",
+    "atomic_nuggets": [
+      "Support surface is soft textile carpet, not hard flooring",
+      "Carpet color is light beige/tan with visible pile texture"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  }
+]

@@ -1,0 +1,1790 @@
+[
+  {
+    "question_id": "crafts_daily_04_ver_003",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "spatial",
+    "difficulty": "hard",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      2
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video1/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 2 photo from your hot beverage project, what is the position of the small white dish relative to the light blue mug?",
+    "choices": {
+      "A": "Tilted at an angle over the mug's rim",
+      "B": "Resting flat on the counter beside the mug",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "Balanced upside down across the mug's handle"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The small white dish is held tilted at an angle directly over the rim of the light blue mug.",
+    "atomic_nuggets": [
+      "White dish is angled over the mug opening",
+      "Dish is hand-held and tilted, not resting on the counter"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.125,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_ver_007",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "tool_object",
+    "difficulty": "easy",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      6
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video1/step04_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 6 photo from your MakeMatchaTea project, what type of vessel holds the white liquid being added to the green tea?",
+    "choices": {
+      "A": "A clear glass vessel with red graduation markings",
+      "B": "A stainless steel jug with a rolled pouring rim",
+      "C": "A white ceramic creamer with a blue floral pattern",
+      "D": "Not visible or occluded in the uploaded photo"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The white liquid is held in a transparent glass measuring pitcher marked with red measurement graduations.",
+    "atomic_nuggets": [
+      "The milk-holding vessel is made of transparent glass, not metal or ceramic",
+      "Red measurement graduation markings are printed on the side of the vessel"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.4,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_ver_015",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step05_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 12 photo from Day 103 of the PlantTree project, what is the moisture condition of the soil immediately surrounding the base of the newly planted tree?",
+    "choices": {
+      "A": "Dry and crumbly with no visible surface moisture",
+      "B": "Evenly damp dark soil with no standing liquid",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "Saturated mud with standing liquid collected around the root ball"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The soil at the tree's base is fully saturated, with muddy liquid visibly collected in the depression around the root ball.",
+    "atomic_nuggets": [
+      "Standing muddy liquid is collected in the basin around the root ball",
+      "Soil immediately at the trunk base is saturated rather than merely damp"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0667,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_ver_005",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "action_stage",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      4
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video1/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 4 approved-benchmark photo from Day 29 of the MakeMatchaTea project, what preparation stage is captured inside the handled mug?",
+    "choices": {
+      "A": "Dry green powder falling into the empty mug",
+      "B": "White milk streaming from a measuring cup into the already-green liquid in the mug",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "Whisked frothy liquid swirling inside the mug"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The frame captures the dry-ingredient addition stage: fine green matcha powder being tipped from a small white bowl into the otherwise empty pale-blue mug.",
+    "atomic_nuggets": [
+      "Green matcha powder is mid-transfer into the mug",
+      "Mug contains only a small dry mound, no liquid yet"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.4286,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_ver_013",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "action_stage",
+    "difficulty": "easy",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      11
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 11 baseline photo for the Sow project, what planting stage is shown?",
+    "choices": {
+      "A": "Plant still in its container beside the dug hole",
+      "B": "Plant already set upright inside the filled hole",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "Bare root ball resting loose on the soil pile"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The plant is still sitting in its black nursery container placed next to the freshly dug hole, not yet transferred into the ground.",
+    "atomic_nuggets": [
+      "Plant remains in its black nursery container",
+      "Container sits beside the open dug hole, not in it"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1818,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_ver_017",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      14
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 14 photo from your Day 123 PlantTree progression log, what type of container is holding the tree at the planting site?",
+    "choices": {
+      "A": "A round terracotta clay planter with a flared rim",
+      "B": "A square wooden crate with slatted side panels",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "A round black plastic nursery pot with a rolled rim"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The tree sits in a round black plastic nursery pot with a rolled rim, filled with dark mulch and soil.",
+    "atomic_nuggets": [
+      "Container is a round black plastic nursery pot",
+      "Pot has a rolled rim and holds dark mulch around the root ball"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0769,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_ver_018",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video3/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 15 photo you saved as your approved Sow benchmark, what planting container is shown resting on the workbench surface?",
+    "choices": {
+      "A": "A green square plastic planting tray",
+      "B": "A terracotta round clay planting pot",
+      "C": "A black rectangular plastic nursery tray",
+      "D": "A white circular ceramic planting bowl"
+    },
+    "correct_choice": "A",
+    "gold_answer": "A green square plastic planting tray sits on the workbench beneath the cream cylindrical container.",
+    "atomic_nuggets": [
+      "The planting container on the bench is a square tray made of green plastic",
+      "It holds dark soil and sits directly under the cream cylindrical container being held"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3333,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_ver_019",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "physical_state",
+    "difficulty": "easy",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      16
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video3/step06_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 16 photo from the outdoor Sow project, what is the surface condition of the soil filling the planting tray?",
+    "choices": {
+      "A": "Pale tan soil with a dry dusty surface",
+      "B": "Deep brown soil with a damp glossy surface",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "Gray ashy soil with a crusted cracked surface"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The tray holds deep brown soil whose surface looks damp and slightly glossy.",
+    "atomic_nuggets": [
+      "Soil surface appears damp and slightly glossy",
+      "Soil color is deep brown rather than pale or gray"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0909,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 3,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_ver_021",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      17
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step02_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 17 photo from Day 151 of the PlantTree project, what specific type of container holds the specimen being handled in soil?",
+    "choices": {
+      "A": "A round terracotta clay pot with a flared rim",
+      "B": "A square green glazed ceramic planter with tapered sides",
+      "C": "A round black plastic pot with a rolled rim",
+      "D": "Not visible or occluded in the uploaded photo"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The specimen sits in a round black plastic nursery pot with a rolled rim.",
+    "atomic_nuggets": [
+      "Container is a round black plastic nursery pot",
+      "Pot has a rolled rim and holds dark mulch around the plant tag"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.25,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_ver_022",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "spatial",
+    "difficulty": "easy",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video3/step06_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 18 photo of your approved Sow project benchmark, what ground surface surrounds the planted seed tray?",
+    "choices": {
+      "A": "A bed of loose gravel stones",
+      "B": "A patch of short green lawn grass",
+      "C": "A flat poured concrete patio slab",
+      "D": "A stretch of dark tilled garden soil"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The seed tray rests on a bed of loose gravel stones covering the yard.",
+    "atomic_nuggets": [
+      "Surrounding surface is loose gravel stones",
+      "Tray sits directly on the gravel, not soil or grass"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.4,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_ver_011",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "action_stage",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      9
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 9 photo logged for the PlantTree project, what is the physical condition of the ground surface at the planting spot?",
+    "choices": {
+      "A": "Not visible or occluded in the uploaded photo",
+      "B": "Loose earth removed and heaped beside an open hole",
+      "C": "Flat unbroken lawn with only a shallow surface scrape",
+      "D": "Hole already backfilled and topped with fresh mulch"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The ground has been excavated: loose soil is piled up around an open hole where the tree will go.",
+    "atomic_nuggets": [
+      "Excavated loose soil heaped in mounds around an open hole",
+      "Ground-preparation stage complete, planting hole still empty"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_esb_027",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      2,
+      9
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2 to the setup shown in the Session 9 photo, which material state and resulting log note should be recorded for that frame?",
+    "choices": {
+      "A": "Ceramic, glass, or clay vessel present -> add soap-free warm-rinse note",
+      "B": "Ceramic, glass, or clay vessel present -> skip the rinse note",
+      "C": "Paper or dry-sheet work without vessels -> add soap-free warm-rinse note",
+      "D": "Paper or dry-sheet work without vessels -> skip the rinse note"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The Session 9 frame shows only a paper sack with soil and a metal-and-wood hand tool and no ceramic, glass, or clay vessel, so the saved rule's vessel-free branch applies and the rinse note is skipped.",
+    "atomic_nuggets": [
+      "No ceramic, glass, or clay vessel appears anywhere in the Session 9 frame; the only container is a printed paper sack.",
+      "Under the Session 2 rule, the vessel-free paper/dry-sheet branch means the soap-free warm-rinse note is omitted."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_esb_029",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      2,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video3/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2 to the setup shown in your approved Session 15 benchmark photo, which visual-state-to-log-action pairing is correct?",
+    "choices": {
+      "A": "Green plastic planting tray -> log soap-free warm-rinse note",
+      "B": "Green plastic planting tray -> skip the rinse note",
+      "C": "Unglazed terracotta clay pot -> log soap-free warm-rinse note",
+      "D": "Unglazed terracotta clay pot -> skip the rinse note"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 15 photo shows a green square plastic planting tray receiving sifted soil, and since it is not a ceramic, glass, or clay vessel, the saved rule requires skipping the rinse note.",
+    "atomic_nuggets": [
+      "Receiving container in the Session 15 frame is a bright green square plastic planting tray",
+      "Plastic tray falls outside the ceramic/glass/clay branch, so no soap-free warm-rinse note is logged"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_esb_042",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      2,
+      9
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2 to the setup photo uploaded in Session 9, which pairing of the observed material state and the required log note is correct?",
+    "choices": {
+      "A": "Ceramic, glass, or clay vessel present -> log soap-free warm-rinse note",
+      "B": "Ceramic, glass, or clay vessel present -> skip the rinse note",
+      "C": "Paper or dry-sheet work without vessels -> log soap-free warm-rinse note",
+      "D": "Paper or dry-sheet work without vessels -> skip the rinse note"
+    },
+    "correct_choice": "D",
+    "gold_answer": "The Session 9 frame shows only a paper sack with soil and a metal-and-wood hand tool, no ceramic/glass/clay vessel, so the saved rule's dry-sheet branch applies and the rinse note is skipped.",
+    "atomic_nuggets": [
+      "No ceramic, glass, or clay vessel appears in the Session 9 photo; the only container is a printed white paper sack.",
+      "Under the Session 2 rule, paper/dry-sheet work without vessels means the soap-free warm-rinse note is skipped."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_esb_044",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      2,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video3/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2 to the setup shown in your Session 15 photo, which pairing of the receiving container's material class and the resulting rinse-note action is correct?",
+    "choices": {
+      "A": "Molded plastic receiving container -> skip the soap-free warm-rinse note",
+      "B": "Molded plastic receiving container -> log the soap-free warm-rinse note",
+      "C": "Glazed ceramic receiving container -> skip the soap-free warm-rinse note",
+      "D": "Glazed ceramic receiving container -> log the soap-free warm-rinse note"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The receiving container is a molded green plastic planting tray, so under the saved vessel rule no soap-free warm-rinse note is logged.",
+    "atomic_nuggets": [
+      "Receiving container is molded green plastic, square in shape",
+      "Plastic falls outside the ceramic/glass/clay branch, so the rinse note is skipped"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 2,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_esb_028",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      2,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step05_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2 to the setup shown in the Session 12 photo, which visual-state and log-note pairing is correct?",
+    "choices": {
+      "A": "Loose organic soil step -> skip the rinse note",
+      "B": "Loose organic soil step -> log soap-free warm-rinse note",
+      "C": "Ceramic or glass vessel present -> skip the rinse note",
+      "D": "Ceramic or glass vessel present -> log soap-free warm-rinse note"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 12 frame shows a loose organic outdoor planting step with no ceramic, glass, or clay vessel, so under the Session 2 rule the soap-free warm-rinse note is skipped.",
+    "atomic_nuggets": [
+      "Session 12 setup is bare excavated soil around a tree root ball with a flexible line lying on the lawn, no rigid vessel",
+      "Session 2 rule: vessels trigger a soap-free warm-rinse note; non-vessel dry/organic work skips it"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.12,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_dvu_049",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "color",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      3,
+      10
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video1/step02_early_incomplete.jpg",
+      "data/frames/crafts_daily_04/video2/step05_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Your MakeMatchaTea log now treats the retired Session 3 baseline as superseded by the approved Session 10 benchmark. In that latest valid Session 10 photo, what color is the flexible watering line lying across the soil?",
+    "choices": {
+      "A": "A bright green flexible line resting on the soil",
+      "B": "A pale blue flexible line resting on the soil",
+      "C": "A matte black flexible line resting on the soil",
+      "D": "A vivid orange flexible line resting on the soil"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The latest approved Session 10 frame shows a bright green hose resting on the soil beside the planting hole.",
+    "atomic_nuggets": [
+      "Bright green flexible watering line in the Session 10 frame",
+      "Line lies directly on the soil next to the sapling's planting hole"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1429,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_dvu_050",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      10,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step05_target_complete.jpg",
+      "data/frames/crafts_daily_04/video3/step06_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the MakeMatchaTea project log, the Session 10 arrangement was later retired and replaced by the Session 18 photo. Thinking back to that earlier Session 10 baseline photo from mid-June, before any of those later updates took effect, what color was the flexible watering line lying across the ground in that frame?",
+    "choices": {
+      "A": "A bright orange flexible watering line",
+      "B": "A dark black flexible watering line",
+      "C": "A vivid green flexible watering line",
+      "D": "A pale blue flexible watering line"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The retired Session 10 baseline photo shows a vivid green flexible watering hose resting on the soil beside the sapling's planting hole.",
+    "atomic_nuggets": [
+      "Session 10 historical frame contains a green garden hose lying on the dirt",
+      "The green hose belongs to the retired Session 10 setup, not the later Session 18 replacement"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_dvu_053",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      3,
+      10
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video1/step02_early_incomplete.jpg",
+      "data/frames/crafts_daily_04/video2/step05_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "After the Session 3 baseline was officially retired, the Session 10 photo became your new approved MakeMatchaTea reference. In that latest benchmark photo, what color is the flexible watering line resting on the soil?",
+    "choices": {
+      "A": "A black rubber line resting on the soil",
+      "B": "A green rubber line resting on the soil",
+      "C": "A tan canvas line resting on the soil",
+      "D": "A blue plastic line resting on the soil"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The latest approved Session 10 benchmark shows a green hose lying on the soil beside the sapling's planting hole.",
+    "atomic_nuggets": [
+      "The flexible watering line in the newest benchmark frame is green",
+      "It lies directly on the soil next to the sapling root ball"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.125,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_dvu_057",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      3,
+      10
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video1/step02_early_incomplete.jpg",
+      "data/frames/crafts_daily_04/video2/step05_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Your MakeMatchaTea baseline was reassigned in Session 10 (2025-06-16), officially retiring the earlier Session 3 setup. In the photo that now stands as the current valid MakeMatchaTea baseline, what color is the flexible watering line lying across the ground?",
+    "choices": {
+      "A": "A black rubber line resting on the soil",
+      "B": "A green rubber line resting on the soil",
+      "C": "A tan canvas line resting on the soil",
+      "D": "A gray coiled line resting on the soil"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The current baseline frame shows a green rubber hose lying across the soil beside the planting hole.",
+    "atomic_nuggets": [
+      "The flexible watering line in the latest approved frame is green",
+      "It lies directly on the bare soil next to the sapling's root ball"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.2,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_dvu_061",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      3,
+      10
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video1/step02_early_incomplete.jpg",
+      "data/frames/crafts_daily_04/video2/step05_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Your MakeMatchaTea log now treats the retired Session 3 baseline as superseded. In the Session 10 photo that replaced it as the new baseline, what color is the flexible watering line lying across the ground?",
+    "choices": {
+      "A": "A bright green flexible line resting on the soil",
+      "B": "A matte black flexible line resting on the soil",
+      "C": "A pale blue flexible line resting on the soil",
+      "D": "A vivid orange flexible line resting on the soil"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The replacement Session 10 frame shows a bright green flexible watering hose resting on the soil beside the sapling.",
+    "atomic_nuggets": [
+      "Bright green flexible watering hose visible in the Session 10 frame",
+      "Hose lies directly on the soil next to the planting hole"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_dvu_070",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      10,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step05_target_complete.jpg",
+      "data/frames/crafts_daily_04/video3/step06_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the MakeMatchaTea project, the Session 10 arrangement was later retired and replaced by the Session 18 photo. Before that replacement occurred, what color was the flexible watering line shown in the original Session 10 photo?",
+    "choices": {
+      "A": "A bright green flexible watering line",
+      "B": "A matte black flexible watering line",
+      "C": "A pale gray flexible watering line",
+      "D": "A deep blue flexible watering line"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 10 photo shows a bright green hose resting on the soil beside the planting hole.",
+    "atomic_nuggets": [
+      "Watering line color in the Session 10 frame is green",
+      "The green hose lies on bare soil next to the sapling's planting hole"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1111,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_dvu_062",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      10,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step05_target_complete.jpg",
+      "data/frames/crafts_daily_04/video3/step06_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the MakeMatchaTea project, the Session 10 arrangement was later retired and replaced by a newer reference. Before that replacement occurred, what color of flexible watering line is shown resting on the soil in the original Session 10 photo?",
+    "choices": {
+      "A": "A black flexible watering line resting on the soil",
+      "B": "A green flexible watering line resting on the soil",
+      "C": "A blue flexible watering line resting on the soil",
+      "D": "An orange flexible watering line resting on the soil"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The earlier Session 10 photo shows a green garden hose lying across the soil beside the planting hole.",
+    "atomic_nuggets": [
+      "Watering line color in the Session 10 frame is green",
+      "The line lies directly on bare soil next to the sapling's planting hole"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1429,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_dvu_069",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "tool_object",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      3,
+      10
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video1/step02_early_incomplete.jpg",
+      "data/frames/crafts_daily_04/video2/step05_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In your MakeMatchaTea project, the retired Session 3 baseline was officially replaced by the setup shown in the Session 10 photo. In that latest approved Session 10 frame, what color is the flexible watering line resting on the soil?",
+    "choices": {
+      "A": "A black rubber line lying across the soil",
+      "B": "A bright green line lying across the soil",
+      "C": "A tan canvas line lying across the soil",
+      "D": "A dark blue line lying across the soil"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The latest approved Session 10 frame shows a bright green watering hose resting on the soil beside the sapling's planting hole.",
+    "atomic_nuggets": [
+      "The watering hose visible in the Session 10 frame is bright green.",
+      "The green hose rests directly on the soil next to the planting hole."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1111,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_dvu_054",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      10,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step05_target_complete.jpg",
+      "data/frames/crafts_daily_04/video3/step06_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the MakeMatchaTea project, the Session 10 arrangement was later retired and replaced by a newer reference. Before that replacement occurred, what flexible watering implement is shown in the historical Session 10 photo?",
+    "choices": {
+      "A": "A black rubber hose resting on the soil",
+      "B": "A green rubber hose resting on the soil",
+      "C": "A blue plastic hose resting on the soil",
+      "D": "A yellow fabric hose resting on the soil"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The earlier Session 10 photo shows a green rubber hose lying on the soil beside the planting hole.",
+    "atomic_nuggets": [
+      "Session 10 watering implement is a green rubber hose",
+      "The hose lies directly on the soil next to the planting hole"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_dvu_066",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      10,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step05_target_complete.jpg",
+      "data/frames/crafts_daily_04/video3/step06_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the MakeMatchaTea project, the Session 10 arrangement was later retired and replaced by the Session 18 photo. Before that replacement occurred, what color of flexible watering line is shown in the historical Session 10 photo?",
+    "choices": {
+      "A": "A black flexible watering line resting on soil",
+      "B": "A green flexible watering line resting on soil",
+      "C": "A blue flexible watering line resting on soil",
+      "D": "An orange flexible watering line resting on soil"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The historical Session 10 photo shows a green flexible watering hose resting on the soil beside the planting hole.",
+    "atomic_nuggets": [
+      "Session 10 watering line color is green",
+      "The green line rests directly on bare soil near the sapling's planting hole"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1111,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_evicf_076",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      16,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video3/step06_early_incomplete.jpg",
+      "data/frames/crafts_daily_04/video3/step06_target_complete.jpg"
+    ],
+    "query_image_rel": "data/frames/crafts_daily_04/video3/step06_target_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Comparing this newly uploaded progress photo against the user's labeled reference photos logged in Session 16 and Session 18, which verdict follows the user's personal standard?",
+    "choices": {
+      "A": "Approved — matches the user's saved preferred visual benchmark",
+      "B": "Flagged — matches the user's rejected visual state and requires rework",
+      "C": "Unrelated task — does not match either saved project checkpoint",
+      "D": "Cannot be evaluated — reference photos were never labeled by the user"
+    },
+    "correct_choice": "A",
+    "gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "atomic_nuggets": [
+      "Approved — matches the user's saved preferred visual benchmark"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_evicf_074",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      13,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video3/step01_target_complete.jpg",
+      "data/frames/crafts_daily_04/video3/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": "data/frames/crafts_daily_04/video3/step01_target_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Using only the user's individualized visual approval criteria from Session 13 and Session 15 (ignoring generic assumptions), how should this unseen photo be judged?",
+    "choices": {
+      "A": "Unrelated task — does not match either saved project checkpoint",
+      "B": "Cannot be evaluated — reference photos were never labeled by the user",
+      "C": "Approved — matches the user's saved preferred visual benchmark",
+      "D": "Flagged — matches the user's rejected visual state and requires rework"
+    },
+    "correct_choice": "D",
+    "gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "atomic_nuggets": [
+      "Flagged — matches the user's rejected visual state and requires rework"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_cmcabs_078",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video1/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 3 Day 17 baseline photo of your MakeMatchaTea setup, what water temperature is indicated for the hot water being added to the matcha?",
+    "choices": {
+      "A": "Roughly 175 degrees Fahrenheit, just below a simmer",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "Roughly 212 degrees Fahrenheit, at a rolling boil",
+      "D": "Roughly 140 degrees Fahrenheit, gently warmed only"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The exact water temperature cannot be determined from the photo; it is not shown anywhere in the frame.",
+    "atomic_nuggets": [
+      "No thermometer, temperature readout, or numeric degree value appears in the Session 3 frame",
+      "The on-screen text states only '1 tbsp Hot Water' with no temperature figure",
+      "The interior bottom of the pouring vessel is hidden from view, so no thermal cue is available"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_cmcabs_080",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      7
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 7 photo saved as your Day 56 PlantTree benchmark, what is the shape and depth of the planting hole prepared in the ground?",
+    "choices": {
+      "A": "A shallow saucer-shaped depression about six inches deep",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "A narrow cylindrical shaft roughly two feet deep",
+      "D": "A wide square-sided pit about eighteen inches deep"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The frame shows only trees, sky, and a person's upper body, so no planting hole or ground surface appears and its shape and depth cannot be determined.",
+    "atomic_nuggets": [
+      "No ground surface or excavated hole appears anywhere in the Session 7 frame",
+      "Hole shape and depth are undeterminable from this upward-angled outdoor shot"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_cmcabs_082",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video3/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 13 photo of your Sow project practice setup, what brand name or manufacturer marking is printed on the green seed tray?",
+    "choices": {
+      "A": "Garland Products stamped in white raised lettering",
+      "B": "Stewart Plastics embossed along the lower rim",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "Blooma printed in black ink near the corner"
+    },
+    "correct_choice": "C",
+    "gold_answer": "No brand name or manufacturer marking can be read on the green tray in that photo; any label area is out of frame or hidden.",
+    "atomic_nuggets": [
+      "The green seed tray shows no readable brand or manufacturer text in the stored frame.",
+      "The tray's label/bottom region is cropped out or occluded, so branding cannot be verified."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_cmcabs_084",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      16
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video3/step06_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 16 photo of your outdoor planting container, what specific watering or fertilizing implement is shown being used with the soil-filled tray?",
+    "choices": {
+      "A": "A green plastic watering can with a rose spout",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "A blue handheld trigger-spray misting bottle",
+      "D": "A metal squeeze bottle of liquid plant fertilizer"
+    },
+    "correct_choice": "B",
+    "gold_answer": "No watering or fertilizing implement appears in the frame; only the green soil-filled tray resting on gravel is shown.",
+    "atomic_nuggets": [
+      "The frame contains only a bright green rectangular tray filled with dark soil on pale gravel",
+      "No watering can, spray bottle, or fertilizer applicator is present anywhere in the image"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_cmcabs_086",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video1/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 19 photo of your MakeMatchaTea setup, what brand name is printed on the bottom exterior of the mug?",
+    "choices": {
+      "A": "Ippodo Tea Co. Kyoto Japan",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "Marukyu Koyamaen Uji Matcha",
+      "D": "Aiya Ceramics Nishio Aichi"
+    },
+    "correct_choice": "B",
+    "gold_answer": "No brand marking can be read because the mug's bottom exterior is not shown in the photo.",
+    "atomic_nuggets": [
+      "The mug's underside/bottom exterior is never presented to the camera in this frame.",
+      "No brand text on the mug base is legible anywhere in the image."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_cmcabs_088",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video1/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 3 Day 17 baseline photo of your MakeMatchaTea setup, what water temperature is indicated for the hot water being added to the matcha?",
+    "choices": {
+      "A": "About 175 degrees Fahrenheit, just below a simmer",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "About 212 degrees Fahrenheit, at a rolling boil",
+      "D": "About 140 degrees Fahrenheit, gently warmed through"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The exact water temperature cannot be determined; the photo only labels the addition as '1 tbsp Hot Water' with no numeric temperature shown.",
+    "atomic_nuggets": [
+      "The on-screen text reads only '1 tbsp Hot Water' with no degree value.",
+      "No thermometer or temperature readout appears anywhere in the frame."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_cmcabs_090",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      7
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 7 photo saved as your Day 56 PlantTree benchmark, what is the shape and depth of the planting hole prepared in the ground?",
+    "choices": {
+      "A": "A shallow saucer-shaped depression about six inches deep",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "A narrow cylindrical pit roughly two feet deep",
+      "D": "A wide square-cut trench about one foot deep"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The frame shows only trees, sky, and a person's upper body, so no ground or planting hole appears and its shape and depth cannot be determined.",
+    "atomic_nuggets": [
+      "No ground surface or excavated hole appears anywhere in the Session 7 frame",
+      "The hole's shape and depth are undeterminable from this upward-angled outdoor shot"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_cmcabs_092",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video3/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 13 photo from Day 114 of the Sow project, what brand name or maker's mark is printed on the green seed tray holding the soil?",
+    "choices": {
+      "A": "Garland Products embossed along the tray rim",
+      "B": "Stewart Garden molded into the tray side",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "Blooma printed in white on the tray wall"
+    },
+    "correct_choice": "C",
+    "gold_answer": "No brand name or maker's mark can be read on the green tray in that frame; any labeling or drainage detail on its underside is outside the captured view.",
+    "atomic_nuggets": [
+      "The green tray shows only plain unmarked plastic surfaces in the Day 114 frame",
+      "Any brand label or drainage-hole detail sits on the tray underside, which the frame does not capture"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_cmcabs_094",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      16
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video3/step06_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 16 photo of your outdoor planting container setup, what specific watering or fertilizing implement is shown being used above the green tray?",
+    "choices": {
+      "A": "A green plastic watering can with a rose spout",
+      "B": "A blue handheld pump spray bottle for misting",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "A metal sprinkler head attached to a garden hose"
+    },
+    "correct_choice": "C",
+    "gold_answer": "No watering or fertilizing implement appears in the frame; only the soil-filled green tray on gravel is captured.",
+    "atomic_nuggets": [
+      "The frame shows only a bright green rectangular tray filled with dark soil resting on light gravel",
+      "Any watering can, sprayer, or fertilizer tool is outside the captured frame and cannot be identified"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_cmcabs_096",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video1/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 19 photo from your MakeMatchaTea project, what brand name is printed on the bottom exterior of the mug?",
+    "choices": {
+      "A": "KINTO, printed in small dark lettering",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "Hasami Porcelain, printed in small dark lettering",
+      "D": "Le Creuset, printed in small dark lettering"
+    },
+    "correct_choice": "B",
+    "gold_answer": "No brand marking on the mug's bottom exterior can be read in that photo; only its pale glazed upper body and interior are shown.",
+    "atomic_nuggets": [
+      "The mug's underside branding is not readable anywhere in the Session 19 frame",
+      "Only the pale blue-green glazed rim, handle and interior of the mug are shown"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_cmcabs_098",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video1/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 3 Day 17 baseline photo of your MakeMatchaTea exploration, what water temperature is indicated for the hot water being added to the matcha powder?",
+    "choices": {
+      "A": "About 175 degrees Fahrenheit, just below a simmer",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "About 212 degrees Fahrenheit, at a rolling boil",
+      "D": "About 140 degrees Fahrenheit, well below scalding"
+    },
+    "correct_choice": "B",
+    "gold_answer": "No temperature value is shown anywhere in the frame; the only overlay text reads '1 tbsp Hot Water', so the exact water temperature cannot be determined.",
+    "atomic_nuggets": [
+      "The only on-screen text in the Session 3 frame is '1 tbsp Hot Water', with no numeric temperature.",
+      "No thermometer, kettle gauge, or temperature readout appears in the photo."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_04_cmcabs_100",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      7
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_04/video2/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 7 photo saved as your Day 56 PlantTree benchmark, what is the shape and depth of the planting hole in the ground at the base of the tree?",
+    "choices": {
+      "A": "A shallow saucer-shaped depression about six inches deep",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "A narrow cylindrical pit roughly two feet deep",
+      "D": "A wide square-cut trench about one foot deep"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The ground and any planting hole lie below the frame's lower edge, so no hole shape or depth can be determined from this photo.",
+    "atomic_nuggets": [
+      "The frame shows only sky, tree canopy, and a person's upper body; the ground surface is entirely below the bottom edge.",
+      "No excavation, soil, or hole is depicted anywhere in the image."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  }
+]

@@ -1,0 +1,8 @@
+=== CAUSALVISMEM v2.0 DETERMINISTIC ZERO-LLM FORENSIC AUDIT ===
+[1] Preregistration SHA-256 Lock (6 code + 36 dataset files): PASS
+[2] Dataset Structural Invariants (Dev/Test Firewall, Images, CF Flips): PASS
+    Stats: {"dev_scenarios": 3, "test_scenarios": 9, "test_qa_count": 355, "test_answerable_count": 269, "test_unanswerable_count": 86, "test_caption_proof_count": 233, "test_caption_proof_pct": 65.63, "test_by_task": {"VER": 100, "ESB": 54, "DVU": 66, "EVI-CF": 37, "CMC-ABS": 98}, "test_by_domain": {"crafts_daily": 123, "culinary": 119, "repair_assembly": 113}, "test_cf_total": 89, "test_cf_by_type": {"image_swap": 52, "feedback_flip": 37}, "missing_images": 0}
+[3] Raw JSONL <-> Summary <-> Table 1 Exact Reconciliation: PASS
+    Meta: {"table1_rows_verified": 40, "null_choice_counts_nonzero": {"full_context_gpt-4.1-mini::memory_blind": 2, "dense_visstatemem_nohint_gpt-4.1-mini::full": 3, "full_context_gemini-3.1-flash-lite::memory_blind": 5, "full_context_gemini-3.1-flash-lite::caption_only": 1, "full_context_gemini-3.5-flash-lite::memory_blind": 16}, "openai_official_ledger_total_usd": 58.6459}
+
+OVERALL DETERMINISTIC AUDIT: 100% PASS (ZERO DISCREPANCIES)

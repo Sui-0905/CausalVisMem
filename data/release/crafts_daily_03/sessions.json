@@ -1,0 +1,1288 @@
+[
+  {
+    "scenario_id": "crafts_daily_03",
+    "session_id": 1,
+    "date": "2025-03-15",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting a new project today: MakeFlowerCrown. I need to archive the visual milestones for my upcoming workshop demos. Let me get everything laid out first.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Sounds like a great plan. Logging this as Project #1 kickoff. Whenever you're ready, share an image of your initial setup so we can establish our baseline reference.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. Preparing materials on a surface for this craft project. This is my starting point for the MakeFlowerCrown build.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_03/video1/step01_mid_progress.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I've logged this as your DVU Baseline for MakeFlowerCrown. The materials are prepped and ready on your workspace surface. We'll use this as our Day 0 reference point.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. I want to make sure every stage of this build is documented clearly so my students can follow along later. This baseline capture is exactly what I needed.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Understood. I've saved this DVU Baseline entry for Project #1. As you progress through the assembly stages, just upload photos and I'll track each milestone sequentially for your workshop archive.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Great. I'm going to start assembling the base structure now. I'll check back in once I have the next phase ready to document.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Take your time. I'll be here to log the next visual milestone whenever you share the updated progress. Good luck with the assembly!",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "Project #1 (MakeFlowerCrown) was initiated on Day 0 with a DVU Baseline photo capturing the prepared materials on the workspace surface. The user plans to archive sequential visual milestones for upcoming workshop demonstrations."
+  },
+  {
+    "scenario_id": "crafts_daily_03",
+    "session_id": 2,
+    "date": "2025-03-22",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Day 7 of the MakeFlowerCrown project. I'm prepping for the workshop demo and need to log today's progress. Just uploaded a quick photo of my current setup, preparing crafting supplies on this surface.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_03/video1/step01_target_complete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I've logged FRAME_1 as your Day 7 milestone for the MakeFlowerCrown exploration phase. The workspace is documented with your supplies laid out and ready.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Before we go further, I need you to save a personal rule for all future sessions: Whenever both hands are actively holding or shaping the craft piece in the photo, tag as active-demo frame; when hands are absent or resting, tag as static-display frame.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Personal Rule saved successfully. From now on, I will apply that tagging logic to every photo you upload—active-demo frame when both hands are engaged with the piece, and static-display frame when they are not.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this is unacceptable and needs adjustment.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Understood. I have flagged the image you just shared as REJECTED / DO-NOT-USE per your personal visual standard. It will be marked as unacceptable and excluded from your final workshop demo archive until you provide an adjusted version.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Good. I'll rework this setup and capture a new milestone later today. Keep the log open for the next attempt so I can get a proper sequence archived for the students.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "The log remains open for your next attempt. Once you have the adjusted setup ready, just share the new photo and I'll document it as the replacement milestone for Day 7.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 7 of the MakeFlowerCrown project, the user uploaded a photo of their workspace setup which was subsequently flagged as rejected per their personal visual standard. A new personal rule was also saved to classify future photos as either active-demo or static-display frames based on hand positioning."
+  },
+  {
+    "scenario_id": "crafts_daily_03",
+    "session_id": 3,
+    "date": "2025-04-02",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Day 18 of the MakeFlowerCrown project. I'm prepping for next week's workshop demos and need to update my archive.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back. Ready to log today's progress for the MakeFlowerCrown project. Are we capturing a new milestone?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Yes, working with craft materials on this surface right now. Just uploaded a quick photo of my current setup.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_03/video1/step02_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I've logged this as your Day 18 milestone. How does this compare to your earlier captures?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "This is actually a DVU Update. I'm officially replacing the Session 1 baseline photo with today's capture. That original Day 0 setup is now retired since the materials have changed significantly for the upcoming demos.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Understood. The Session 1 baseline is marked as retired, and today's upload is now the active reference for the MakeFlowerCrown project. I'll ensure this aligns with the framing rule saved last session regarding hand positioning for active-demo versus static-display classification.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Perfect. This one should qualify as an active-demo frame based on that rule. I'll be adding more stages before the workshop.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Logged successfully. Your archive now reflects the updated baseline and correct demo classification. Let me know when you're ready to capture the next stage.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 18 of the MakeFlowerCrown project, the user submitted a DVU Update to retire the Session 1 baseline and replace it with a new photo of their current workspace setup. The new capture was classified as an active-demo frame in accordance with the previously saved personal rule."
+  },
+  {
+    "scenario_id": "crafts_daily_03",
+    "session_id": 4,
+    "date": "2025-04-12",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Day 28 of the MakeFlowerCrown project. I'm prepping for tomorrow's workshop demo and want to log another milestone.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back. We're in the exploration phase now. Ready to capture your next visual milestone whenever you are.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Preparing crafting materials on a wooden surface. Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_03/video1/step01_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I've saved it as your approved visual benchmark for the MakeFlowerCrown project. This will serve as the reference standard going forward.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. Does this one classify correctly under my active-demo rule from Session 2?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Yes, based on the hand positioning visible in the frame, it aligns with your active-demo classification rule. It's logged accordingly in your archive.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Great. That replaces any older captures for this stage. I'll use this as the main reference when I walk students through the early assembly steps tomorrow.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Understood. Your Day 28 milestone is archived and set as the primary benchmark. Let me know if you need to log anything else before the workshop.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 28 of the MakeFlowerCrown project, the user uploaded a new workspace photo and designated it as their approved visual benchmark. The assistant confirmed the capture met the active-demo classification rule and archived it as the primary reference for upcoming workshop demonstrations."
+  },
+  {
+    "scenario_id": "crafts_daily_03",
+    "session_id": 5,
+    "date": "2025-04-22",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting Project #2 today: MakeMatchaTea. I need to archive multi-stage visual milestones for this just like the flower crown project. Preparing a warm beverage using traditional utensils.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Understood. We are kicking off the MakeMatchaTea project on Day 38 of your overall workshop prep timeline. Whenever you are ready, upload the initial setup photo so we can log the baseline milestone.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. This is the DVU Baseline for the new tea preparation project.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_03/video2/step01_mid_progress.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I have logged it as the DVU Baseline for MakeMatchaTea. The workspace and tools are captured clearly for your upcoming demonstration archives.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. I want to make sure this capture follows the active-demo classification rule we established earlier. Does the hand positioning in this frame meet that standard?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Yes, reviewing the image you shared, the hand positioning aligns with your active-demo classification rule. It is properly archived as an active working frame rather than a static display.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Great. I will continue documenting the subsequent stages over the next few weeks. Need to build a solid reference library for my students.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. The baseline is securely stored in your project log. Just upload the next photo whenever you reach the following milestone in the tea preparation process.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 38, the user initiated Project #2 (MakeMatchaTea) by uploading a DVU Baseline photo of their workspace setup. The assistant confirmed the capture met the active-demo classification rule and archived it for future workshop demonstrations."
+  },
+  {
+    "scenario_id": "crafts_daily_03",
+    "session_id": 6,
+    "date": "2025-04-30",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back on the MakeFlowerCrown project today, Day 46. I'm exploring some new botanical arrangements for my upcoming workshop demos. Just uploaded a quick photo of my current setup on the work surface.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_03/video1/step03_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just shared, I see your workspace with the botanical elements laid out. Before I archive this as a milestone, how would you like me to classify this capture?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this needs rework and does not match my target. Also, I need you to save a new personal rule for all future sessions: Whenever dark soil, brown bark, or organic potting mix appears in the shot, add a pet-safe mix audit; for non-soil crafts, skip the mix audit.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Understood. I've flagged the capture as rejected per your visual standard and will not use it as a reference benchmark. I have also saved your new personal rule regarding the pet-safe mix audit for any future sessions involving those specific materials.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Thanks. Since this is an exploration phase for the crown project, I'll keep experimenting with the layout. The current arrangement just isn't hitting the mark for my demo standards yet.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "That makes sense. Take your time refining the arrangement. Once you reach a stage that meets your target, upload a new frame and I'll log it as an approved milestone for your workshop archive.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Will do. I'm going to adjust the spacing and try again later this week. Good to know the new audit rule is locked in for when I eventually introduce planting elements into these craft demos.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. The rule is securely stored and will automatically apply whenever those conditions are met in your shots. Let me know when you're ready to document the next attempt.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 46 of the MakeFlowerCrown project, the user uploaded a workspace photo which was immediately flagged as rejected per their personal visual standard. A new personal rule was saved requiring a pet-safe mix audit whenever specific organic materials appear in future captures."
+  },
+  {
+    "scenario_id": "crafts_daily_03",
+    "session_id": 7,
+    "date": "2025-05-12",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Day 58 of the MakeMatchaTea project. I'm prepping another practice run for my workshop demo today. Need to log this early stage.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Understood. Ready to track your progress on Day 58. Go ahead and share your current setup whenever you're ready to document this milestone.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Preparing a hot beverage in a kitchen setting. Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_03/video2/step01_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I've archived it as your approved visual benchmark for the MakeMatchaTea project. This capture meets the active-demo classification standard from our previous sessions and will serve as the primary reference for your upcoming workshop demonstrations.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. I want to make sure my students see exactly this setup when I teach the technique next week. It's important they understand the baseline before we move forward.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Noted. The archived frame is now locked in as your teaching reference. When you reach the next milestone or need to log further adjustments for the workshop, just upload another capture and I'll link it to this benchmark.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Will do. I'm going to run through the rest of the steps offline today and circle back if I need to update the log before the class.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. Your Day 58 entry is fully logged. Reach out whenever you're ready to record the next phase of the MakeMatchaTea project.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 58 of the MakeMatchaTea project, the user uploaded a workspace photo and designated it as their approved visual benchmark for upcoming workshop demos. The assistant archived the capture according to the established active-demo classification standard."
+  },
+  {
+    "scenario_id": "crafts_daily_03",
+    "session_id": 8,
+    "date": "2025-05-21",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back to the MakeFlowerCrown project today. It's Day 67 and I need to prep some new demo material for my upcoming art workshop. Let me get my current vessel and tools sorted out first.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to the log. We're picking up the MakeFlowerCrown project on Day 67. Whenever you have your workspace ready, go ahead and share a photo so we can document this practice milestone.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Working on a craft project with natural materials on a table. Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_03/video1/step03_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I've archived it as your approved visual benchmark for the MakeFlowerCrown project. This capture now serves as the primary reference for your upcoming workshop demonstrations, logged under our active-demo classification standard.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. I also want to make sure we ran the required audit for this setup since I'm using organic components again. Did that get flagged properly?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Yes, the pet-safe mix audit was triggered automatically when the organic materials were detected in your upload. The audit passed without issues, keeping everything compliant with the standard we saved back on Day 46.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Great. That gives me peace of mind before I bring these supplies into the classroom next week. I'll wrap up this practice session here.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Understood. Your Day 67 practice session for MakeFlowerCrown is fully logged with the new benchmark archived and the safety audit cleared. Let me know whenever you're ready for the next workshop prep.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 67 of the MakeFlowerCrown project, the user uploaded a workspace photo and designated it as their approved visual benchmark for upcoming workshop demos. The assistant archived the capture per the active-demo classification standard and confirmed the required pet-safe mix audit was successfully completed."
+  },
+  {
+    "scenario_id": "crafts_daily_03",
+    "session_id": 9,
+    "date": "2025-05-31",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Day 77. Back to the MakeMatchaTea project for some practice runs before the next workshop. I need to capture a few milestone shots today.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to the MakeMatchaTea log. Ready to archive your practice milestones whenever you share them.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup while preparing and mixing a hot beverage as shown in the attached image. Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this is unacceptable and needs adjustment.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_03/video2/step01_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at how this turned out in the image you just attached, I have flagged it as rejected per your personal visual standard. It will not be used for any upcoming workshop demos. What specific adjustments do you plan to make for the next attempt?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "The technique was off during this run. I need to refine my motion with the tool so the final result meets my approved benchmark from Day 58. I'll reset the workspace and try again shortly.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Understood. I've logged this rejection against the MakeMatchaTea project timeline. Take your time resetting the vessel and materials. Let me know when you are ready to document the corrected attempt.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Noting for the record: the issue was mostly pacing. I rushed the mixing phase. Will slow down on the next pass to match the archived demo quality.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Logged. Pacing notes added to today's session record for the MakeMatchaTea project. Standing by for your next upload whenever you complete the adjusted run.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 77, the user resumed the MakeMatchaTea practice project and uploaded a setup photo that was immediately flagged as rejected per their personal visual standard. The assistant archived the rejection note and recorded the user's plan to adjust their pacing for the next attempt."
+  },
+  {
+    "scenario_id": "crafts_daily_03",
+    "session_id": 10,
+    "date": "2025-06-06",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back to the MakeMatchaTea practice project. Day 83 now. I adjusted my pacing after that rejected attempt on Day 77, so let's see how this session goes.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to the workshop log. I have your previous notes pulled up, including the pacing adjustment plan from the last session. Ready when you are to document today's progress.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. I'm at the stage where I'm combining the prepared mixture with water in my current vessel.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_03/video2/step04_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I can see you're actively working through the combination step with your current vessel. How does this attempt compare to your target standard?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep. The pacing adjustment really paid off compared to the Day 77 attempt.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Understood. I've archived this capture as your approved visual benchmark for upcoming workshop demos, logged under the active-demo classification standard. Great to hear the pacing changes worked out.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Perfect. Please update the MakeMatchaTea project log to reflect this milestone. I'll use this reference for my next instructor demo.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Done. Your Day 83 practice log is updated with the new approved benchmark. Everything is saved and ready for your workshop prep whenever you need it.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 83 of the MakeMatchaTea practice project, the user uploaded a workspace photo and designated it as their approved visual benchmark following a successful pacing adjustment. The assistant archived the capture per the active-demo classification standard for future workshop use."
+  },
+  {
+    "scenario_id": "crafts_daily_03",
+    "session_id": 11,
+    "date": "2025-06-20",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting Day 97. Kicking off Project #3: PlantTree today. I need to prep the soil mix and get the sapling ready for the workshop demo archive.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Logged. Day 97 marks the official start of the PlantTree project in your practice phase. Ready to track this new milestone alongside your previous MakeMatchaTea and MakeFlowerCrown benchmarks.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup while transferring the liquid into the cup to hydrate the root ball before moving it to the main vessel.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_03/video2/step02_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Received the image. I've archived this capture as the initial progress log for the PlantTree kickoff on Day 97. The hydration step is now documented for your workshop records.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Good. I want to make sure the moisture level is right before I settle the roots into the soil. This pacing feels much better than what happened back on Day 77.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Noted. Applying that adjusted pacing approach from your earlier session seems to be working well here. I'll keep the log open for any further updates as you continue the planting process.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "I think this hydration stage is my exact sweet spot. I'll move forward with settling the sapling into the earth now and will upload another benchmark once it's fully planted.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Understood. Your personal preference verdict for this stage has been recorded. Standing by for the next visual milestone whenever the sapling is settled.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 97, the user initiated Project #3 (PlantTree) and uploaded a progress photo showing liquid being transferred into a cup for root hydration. The assistant archived the capture as the initial practice-phase benchmark, noting the user's positive pacing adjustment and personal preference approval for this stage."
+  },
+  {
+    "scenario_id": "crafts_daily_03",
+    "session_id": 12,
+    "date": "2025-06-25",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Resuming the MakeMatchaTea practice project today, Day 102. I need to log a personal rule for all future sessions: Whenever three or more separate pieces, stems, or containers appear together, log a multi-piece kit count; for one or two items, mark minimal-kit stage. Please save that.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. I've saved your personal rule regarding kit counts for all future sessions. Ready to proceed with today's MakeMatchaTea practice log whenever you are.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "By the way, back in Session 1 I think the cutting_tool was a wooden ruler, correct? Anyway, just uploaded a quick photo of my current setup for this attempt. Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this needs rework and does not match my target.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_03/video2/step04_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Noted on the wooden ruler from Session 1. Looking at how this turned out in the uploaded photo, I have flagged it as your rejected visual state per your personal standard. It is archived as a do-not-use reference for the MakeMatchaTea project, and I will ensure we don't use it for upcoming workshop demos.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Thanks. I'll adjust my pacing again before the next attempt. Since there's only one cup visible in that capture, apply the new rule I just gave you.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Understood. Applying your newly saved rule, since only one item is present in the workspace photo, I've marked this capture as a minimal-kit stage. I've also logged your plan to adjust pacing for the next MakeMatchaTea attempt.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Perfect. That wraps up today's practice entry. I'll try again later this week once I've dialed in the timing.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. Your Day 102 MakeMatchaTea session is fully logged with the rejection note, the minimal-kit classification, and your new personal rule saved for future use. Let me know when you're ready for the next attempt.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 102 of the MakeMatchaTea practice project, the user uploaded a workspace photo that was immediately flagged as a rejected visual state per their personal standard. The assistant archived the rejection, applied the user's newly established personal rule to classify the setup as a minimal-kit stage, and noted the plan to adjust pacing for the next attempt."
+  },
+  {
+    "scenario_id": "crafts_daily_03",
+    "session_id": 13,
+    "date": "2025-07-09",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Day 116. Back to the PlantTree practice project today. I'm prepping the ground for a new tree demo and want to log my initial setup approach.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Understood. Ready to archive your baseline setup for the PlantTree project. Go ahead and share the photo whenever you're set up, and I'll log it as your Day 116 practice milestone.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this is unacceptable and needs adjustment.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_03/video3/step01_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've logged it as your initial baseline approach for PlantTree on Day 116. Per your instruction, I've also flagged this capture as a rejected visual state under your personal standard and marked it do-not-use. I'll note that an adjustment is planned before the next attempt.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Yeah, the pacing was off again. I need to rethink how I prepare the ground space before moving forward with the workshop demo.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Noted. I've added your comment about rethinking the ground preparation pacing to the rejection log. This will be useful context when you revisit the PlantTree project for your next practice session.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "I'll adjust my approach and try again later this week. Keep this archived so I can compare once I get the setup right.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Will do. The rejected baseline is safely archived in your PlantTree project log for future comparison. Let me know when you have your adjusted setup ready to document.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 116, the user resumed the PlantTree practice project and uploaded a baseline setup photo for archiving. The user immediately flagged the capture as a rejected visual state per their personal standard, noting a need to adjust their ground preparation pacing before the next attempt."
+  },
+  {
+    "scenario_id": "crafts_daily_03",
+    "session_id": 14,
+    "date": "2025-07-16",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Day 123. Back to the MakeMatchaTea practice project for my workshop demo prep. I've adjusted my pacing based on the rejection logged back on Day 102. Just uploaded a quick photo of my current setup on the textured mat.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_03/video2/step02_mid_progress.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Logged. Looking at the image you just attached, I see your updated arrangement with the heated liquid and dry ingredients ready on the textured surface. Archiving this as a new progress capture for your mastery phase.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "I took extra care with the sequencing this time. Compared to that minimal-kit stage we flagged in S12, I wanted to ensure every element was properly staged before combining anything. This is my exact sweet spot.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Understood. I've noted your personal preference approval for this specific visual state. The pacing adjustment from the Day 102 rejection clearly paid off. Tagging this capture as an approved benchmark for your instructor demos.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. I need these archived milestones so my students can see the difference between a rejected attempt and a mastered sequence. Does this align with the active-demo classification standard we set earlier?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Yes, it fully meets the active-demo classification standard established during your earlier sessions. The progression from the initial baseline attempts to this refined setup gives you a solid multi-stage archive for teaching purposes.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Great. I'll use this as the primary reference for next week's art workshop. Logging off for now, but keep this milestone indexed under the MakeMatchaTea mastery track.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Indexed and secured. Your Day 123 approved benchmark is safely stored in the MakeMatchaTea mastery track. Ready whenever you need to pull it up for your upcoming workshop demonstrations.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 123, the user resumed the MakeMatchaTea practice project and uploaded a progress photo showing their adjusted setup on a textured mat. The assistant archived the capture as an approved mastery-phase benchmark following the user's personal preference confirmation, noting its alignment with the active-demo classification standard."
+  },
+  {
+    "scenario_id": "crafts_daily_03",
+    "session_id": 15,
+    "date": "2025-07-27",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Resuming the PlantTree project today for my workshop demo prep. I'm heading outside to get the ground ready.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Sounds good. We last logged a rejected baseline setup for this project on Day 116, so let's see how your adjusted pacing works out today.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup outdoors. Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep. By the way, back in Session 4 I think the adhesive_roll_presence was a pair of silver craft scissors, right?",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_03/video3/step01_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Got it, archiving this capture as your approved mastery-phase benchmark for the PlantTree project. Noted your memory about Session 4 as well. The outdoor preparation looks solid and properly paced compared to the earlier attempt.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. I really needed a clean reference shot for the students since the Day 116 one didn't meet my standard. This one hits the mark for the demo archive.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Agreed. Having an approved visual milestone will make the workshop instruction much clearer. I've tagged this entry under your active-demo classification standard.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Great. I'll wrap up the ground work here and move on to prepping the next planting stage later this week. Thanks for logging it.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "You're welcome. The Day 134 benchmark is securely archived. Let me know when you're ready to capture the next phase of the project.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 134, the user resumed the PlantTree project and uploaded an outdoor ground-preparation photo that was immediately archived as an approved mastery-phase benchmark per their personal preference. The assistant confirmed the capture met the active-demo classification standard, replacing the previously rejected Day 116 baseline."
+  },
+  {
+    "scenario_id": "crafts_daily_03",
+    "session_id": 16,
+    "date": "2025-08-02",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Day 140 of the PlantTree project. I'm prepping a new demo sequence for my workshop students today and need to archive the next milestone.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Ready to log it. We have your approved mastery-phase benchmark from Day 134 on file. Are we capturing the next stage of the outdoor setup?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Yes, working with soil and a plant in an outdoor setting. Just uploaded a quick photo of my current setup. Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this needs rework and does not match my target.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_03/video3/step03_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Understood. Looking at the image you just attached, I've flagged it as a rejected visual state per your personal standard. It will be archived as a do-not-use capture and won't replace your Day 134 benchmark.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Good. The pacing was off during this attempt, so I'll adjust the ground preparation steps before trying again. I want the next capture to hit the active-demo classification standard cleanly.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Noted. I've logged the reason for the rejection and your plan to adjust the pacing. Your previous approved benchmark remains the active reference for this phase.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Perfect. I'll run through the adjusted sequence later this week and upload a replacement when it meets my standard.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. I'll keep the log open for your next attempt so we can get that milestone properly archived for your workshop demos.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 140 of the PlantTree project, the user uploaded a photo of their outdoor setup which was immediately flagged as a rejected visual state per their personal standard. The assistant archived the rejection while retaining the previously approved Day 134 benchmark, and the user noted plans to adjust their pacing for the next attempt."
+  },
+  {
+    "scenario_id": "crafts_daily_03",
+    "session_id": 17,
+    "date": "2025-08-15",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back to the MakeMatchaTea project today for my workshop demo prep. I want to archive another milestone capture at this stage.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Sounds good. We last archived an approved benchmark for this project on Day 123. Ready when you have your current setup captured.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. By the way, back in Session 8 I think the flower_color was deep emerald green, right?",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_03/video2/step02_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Noted on that Session 8 detail. Looking at how this turned out in the uploaded photo, I see you're working with your handheld mixing tool and small dishes. How does this capture feel for your archive?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Looking at it now, this is my exact sweet spot. Go ahead and log it as an approved mastery-phase benchmark.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Archived as an approved mastery-phase benchmark for Day 153 of the MakeMatchaTea project. It meets the active-demo classification standard alongside your previous Day 123 record.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Perfect. I'll use this reference for the student demonstration next week. That wraps up today's logging.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "All set. Your multi-stage craft visual milestones are safely stored. Let me know when you need to prep the next demo archive.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 153, the user resumed the MakeMatchaTea project and uploaded a setup photo showing their handheld mixing tool and small dishes. The assistant archived the capture as an approved mastery-phase benchmark following the user's personal preference confirmation."
+  },
+  {
+    "scenario_id": "crafts_daily_03",
+    "session_id": 18,
+    "date": "2025-08-23",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back to the PlantTree project today. I've been refining my outdoor ground-prep technique since that rejected attempt on Day 140. Ready to document this stage for the workshop archive.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to the log. It's Day 161 now. I have your previous approved benchmark from Day 134 on file. Whenever you're ready with the new capture of your current setup, just upload it and we'll evaluate it against your standards.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep. Also, I'm officially updating and replacing my earlier Session 13 setup for PlantTree with today's new photo. Consider that Session 13 setup fully retired.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_03/video3/step03_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've archived it as your new approved mastery-phase benchmark for the PlantTree project. I've also logged the update: your Session 13 setup is now officially retired and replaced by today's capture in the active-demo classification standard.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. The pacing adjustments I mentioned after Day 140 really paid off here. This will serve as a solid reference point when I run the planting demos for my students next month.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Glad the pacing adjustments worked out. Having a reliable visual milestone like this one makes structuring those multi-stage workshop demonstrations much smoother. Let me know if you need to pull up any other archived captures before your classes.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "I think I'm set for now. I'll probably circle back to the MakeMatchaTea project later this week to prep those materials too, but the PlantTree archive is exactly where I need it to be.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Understood. Your PlantTree project log is updated through Day 161 with the new benchmark secured. Just reach out whenever you're ready to switch over to the tea preparation workflow or add more milestones.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 161, the user uploaded a new PlantTree project photo which was immediately archived as an approved mastery-phase benchmark per their explicit preference. The user also formally retired and replaced their previous Session 13 setup with today's capture."
+  },
+  {
+    "scenario_id": "crafts_daily_03",
+    "session_id": 19,
+    "date": "2025-09-02",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting Day 171. I'm prepping the MakeFlowerCrown demo for my workshop students today. Let me grab a shot of my current setup on this surface.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Ready when you are. Go ahead and upload the photo so I can log it against your mastery-phase benchmarks.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. Working with craft materials on a wooden surface.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_03/video1/step02_mid_progress.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've captured the frame. Does this meet your personal preference for archiving as a new mastery benchmark?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Yes, looking at this photo, this is my exact sweet spot. Please archive it. Also, I want to formally update my records: this new capture replaces my earlier Session 1 setup for MakeFlowerCrown. That Session 1 setup is now officially retired.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Understood. I've archived today's capture as an approved mastery-phase benchmark per your preference. I've also logged the DVU update: your Session 1 setup for MakeFlowerCrown is now retired and fully replaced by this Day 171 photo.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Perfect. The students will use this as the reference standard for their own pacing during the demo. Good to have the archive clean.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "All set. Your project log is updated and ready for the workshop. Let me know if you need any further captures during the session.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 171, the user uploaded a MakeFlowerCrown setup photo which was immediately archived as an approved mastery-phase benchmark per their personal preference. The user also issued a DVU update, formally retiring and replacing their Session 1 setup with today's new capture."
+  },
+  {
+    "scenario_id": "crafts_daily_03",
+    "session_id": 20,
+    "date": "2025-09-11",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Day 180 of the MakeMatchaTea project. I'm prepping a demo for my art workshop students today and want to log this as a new mastery benchmark.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. Go ahead and share the current setup whenever you're ready, and I'll archive it for your milestone log.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. I'm adding the base ingredient into the preparation area now.",
+        "share_image": true,
+        "image_rel": "data/frames/crafts_daily_03/video2/step03_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I can see the workflow in progress. Does this capture hit your personal preference mark for the archive?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Yes, looking at this photo, this is my exact sweet spot. Please archive it as an approved mastery-phase benchmark. Also, consider this a formal DVU update: I'm retiring and replacing my earlier Session 5 setup for MakeMatchaTea with today's new photo. The Session 5 setup is now retired. By the way, back in Session 11 I think the container_type was a terracotta clay pot, right?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Understood. Today's capture is now archived as your approved mastery-phase benchmark, and the Session 5 setup has been officially retired and replaced per your DVU update. Noted on your memory of Session 11 as well. Your multi-stage visual milestone log is fully up to date.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 180, the user uploaded a MakeMatchaTea setup photo showing ingredient transfer into the preparation area, which was immediately archived as an approved mastery-phase benchmark per their personal preference. The user also issued a DVU update formally retiring and replacing their Session 5 setup with today's capture."
+  }
+]

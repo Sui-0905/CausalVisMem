@@ -1,0 +1,268 @@
+{
+  "scenario_id": "repair_assembly_02",
+  "domain": "repair_assembly",
+  "videos": [
+    {
+      "video_slot": "video1",
+      "dataset": "coin",
+      "video_id": "wFcixiRD8C8",
+      "domain": "repair_assembly",
+      "task_class": "ReplaceCDDriveWithSSD",
+      "duration_sec": 209.095689,
+      "local_video_rel": "data/videos/repair_assembly_02/video1.mp4",
+      "local_exists": true,
+      "steps": [
+        {
+          "step_idx": 1,
+          "label": "take out the laptop CD drive",
+          "start_sec": 15.5,
+          "end_sec": 26.5,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_02/video1/step01_early_incomplete.jpg",
+            "data/frames/repair_assembly_02/video1/step01_mid_progress.jpg",
+            "data/frames/repair_assembly_02/video1/step01_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 2,
+          "label": "install the SSD onto the hard disk tray",
+          "start_sec": 47.0,
+          "end_sec": 62.0,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_02/video1/step02_early_incomplete.jpg",
+            "data/frames/repair_assembly_02/video1/step02_mid_progress.jpg",
+            "data/frames/repair_assembly_02/video1/step02_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 3,
+          "label": "screw off the screws and sheetmetals and baffles on the both sides of the CD drive",
+          "start_sec": 74.0,
+          "end_sec": 106.0,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_02/video1/step03_early_incomplete.jpg",
+            "data/frames/repair_assembly_02/video1/step03_mid_progress.jpg",
+            "data/frames/repair_assembly_02/video1/step03_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 4,
+          "label": "install the screws and sheetmetals and baffles onto the hard disk tray",
+          "start_sec": 107.0,
+          "end_sec": 151.0,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_02/video1/step04_early_incomplete.jpg",
+            "data/frames/repair_assembly_02/video1/step04_mid_progress.jpg",
+            "data/frames/repair_assembly_02/video1/step04_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 5,
+          "label": "screw off the screws and sheetmetals and baffles on the both sides of the CD drive",
+          "start_sec": 151.0,
+          "end_sec": 160.0,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_02/video1/step05_early_incomplete.jpg",
+            "data/frames/repair_assembly_02/video1/step05_mid_progress.jpg",
+            "data/frames/repair_assembly_02/video1/step05_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 6,
+          "label": "install the screws and sheetmetals and baffles onto the hard disk tray",
+          "start_sec": 161.0,
+          "end_sec": 168.0,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_02/video1/step06_early_incomplete.jpg",
+            "data/frames/repair_assembly_02/video1/step06_mid_progress.jpg",
+            "data/frames/repair_assembly_02/video1/step06_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 7,
+          "label": "insert the hard disk tray into the position of the CD drive",
+          "start_sec": 168.0,
+          "end_sec": 174.0,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_02/video1/step07_early_incomplete.jpg",
+            "data/frames/repair_assembly_02/video1/step07_mid_progress.jpg",
+            "data/frames/repair_assembly_02/video1/step07_target_complete.jpg"
+          ]
+        }
+      ],
+      "backup_video_ids": [
+        "wFcixiRD8C8",
+        "QSLvD6jIJ4A",
+        "35tvE6sjz7w",
+        "nUEAE2Yp0LQ",
+        "RCV452OgNkw",
+        "TGB9fz9acp0",
+        "i3sZ4a_8bRg",
+        "OaTttCmD_RM",
+        "p4yG40BAemk",
+        "eNCAnnJLH_0",
+        "VYXis1UAS0s"
+      ]
+    },
+    {
+      "video_slot": "video2",
+      "dataset": "coin",
+      "video_id": "oIQGzacb7NE",
+      "domain": "repair_assembly",
+      "task_class": "ReplaceMobileScreenProtector",
+      "duration_sec": 214.9239,
+      "local_video_rel": "data/videos/repair_assembly_02/video2.mp4",
+      "local_exists": true,
+      "steps": [
+        {
+          "step_idx": 1,
+          "label": "wipe the screen",
+          "start_sec": 77.0,
+          "end_sec": 123.0,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_02/video2/step01_early_incomplete.jpg",
+            "data/frames/repair_assembly_02/video2/step01_mid_progress.jpg",
+            "data/frames/repair_assembly_02/video2/step01_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 2,
+          "label": "remove the original protector",
+          "start_sec": 128.0,
+          "end_sec": 132.0,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_02/video2/step02_early_incomplete.jpg",
+            "data/frames/repair_assembly_02/video2/step02_mid_progress.jpg",
+            "data/frames/repair_assembly_02/video2/step02_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 3,
+          "label": "remove the original protector",
+          "start_sec": 135.0,
+          "end_sec": 136.0,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_02/video2/step03_early_incomplete.jpg",
+            "data/frames/repair_assembly_02/video2/step03_mid_progress.jpg",
+            "data/frames/repair_assembly_02/video2/step03_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 4,
+          "label": "line up the protector and the cellphone",
+          "start_sec": 137.0,
+          "end_sec": 152.0,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_02/video2/step04_early_incomplete.jpg",
+            "data/frames/repair_assembly_02/video2/step04_mid_progress.jpg",
+            "data/frames/repair_assembly_02/video2/step04_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 5,
+          "label": "paste protector on the screen",
+          "start_sec": 153.0,
+          "end_sec": 161.0,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_02/video2/step05_early_incomplete.jpg",
+            "data/frames/repair_assembly_02/video2/step05_mid_progress.jpg",
+            "data/frames/repair_assembly_02/video2/step05_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 6,
+          "label": "remove the original protector",
+          "start_sec": 170.0,
+          "end_sec": 174.0,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_02/video2/step06_early_incomplete.jpg",
+            "data/frames/repair_assembly_02/video2/step06_mid_progress.jpg",
+            "data/frames/repair_assembly_02/video2/step06_target_complete.jpg"
+          ]
+        }
+      ],
+      "backup_video_ids": [
+        "wjwEuXGwbQ8",
+        "AA1Psg9B4BE",
+        "LfxHhgmty8w",
+        "BH_lMdz_uQE",
+        "kS2FVp4chjU",
+        "qOQw9cy4VgQ",
+        "QuRUtbHOB1g",
+        "OFSeUj7Rrt4",
+        "FC1-YMnnxZg",
+        "F4P1Xb-_iEs",
+        "CTaGmrZ6kBQ"
+      ]
+    },
+    {
+      "video_slot": "video3",
+      "dataset": "coin",
+      "video_id": "J4Phrtad7Ls",
+      "domain": "repair_assembly",
+      "task_class": "ReplaceBladeOfASaw",
+      "duration_sec": 195.418333,
+      "local_video_rel": "data/videos/repair_assembly_02/video3.mp4",
+      "local_exists": true,
+      "steps": [
+        {
+          "step_idx": 1,
+          "label": "turn off the balde screw",
+          "start_sec": 54.0,
+          "end_sec": 77.0,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_02/video3/step01_early_incomplete.jpg",
+            "data/frames/repair_assembly_02/video3/step01_mid_progress.jpg",
+            "data/frames/repair_assembly_02/video3/step01_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 2,
+          "label": "take out the blade",
+          "start_sec": 78.0,
+          "end_sec": 88.0,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_02/video3/step02_early_incomplete.jpg",
+            "data/frames/repair_assembly_02/video3/step02_mid_progress.jpg",
+            "data/frames/repair_assembly_02/video3/step02_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 3,
+          "label": "install the new blade",
+          "start_sec": 89.0,
+          "end_sec": 112.0,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_02/video3/step03_early_incomplete.jpg",
+            "data/frames/repair_assembly_02/video3/step03_mid_progress.jpg",
+            "data/frames/repair_assembly_02/video3/step03_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 4,
+          "label": "tighten the blade screw",
+          "start_sec": 113.0,
+          "end_sec": 171.0,
+          "keyframe_rels": [
+            "data/frames/repair_assembly_02/video3/step04_early_incomplete.jpg",
+            "data/frames/repair_assembly_02/video3/step04_mid_progress.jpg",
+            "data/frames/repair_assembly_02/video3/step04_target_complete.jpg"
+          ]
+        }
+      ],
+      "backup_video_ids": [
+        "NjE4AlmNR0I",
+        "snz-E4m4zRA",
+        "5-B1G49Lphg",
+        "z_q8HssWV1M",
+        "QXE9IkbEJeI",
+        "Ukw1Iqk5rek",
+        "ZYASiq4ouQg",
+        "qW8dEosgTyE",
+        "NYI-aiAL9OA",
+        "Rtty7sq-Jqw",
+        "YDmrRxsvh4w"
+      ]
+    }
+  ]
+}

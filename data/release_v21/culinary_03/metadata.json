@@ -1,0 +1,276 @@
+{
+  "scenario_id": "culinary_03",
+  "domain": "culinary",
+  "videos": [
+    {
+      "video_slot": "video1",
+      "dataset": "youcook2",
+      "video_id": "V53XmPeyjIU",
+      "domain": "culinary",
+      "task_class": "recipe_105",
+      "duration_sec": 189.36,
+      "local_video_rel": "../multimodal_memory_eval/data/videos/sample05/video1.mp4",
+      "local_exists": true,
+      "steps": [
+        {
+          "step_idx": 1,
+          "label": "combine salt butter milk and hot sauce in a bowl",
+          "start_sec": 16.0,
+          "end_sec": 26.0,
+          "keyframe_rels": [
+            "data/frames/culinary_03/video1/step01_early_incomplete.jpg",
+            "data/frames/culinary_03/video1/step01_mid_progress.jpg",
+            "data/frames/culinary_03/video1/step01_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 2,
+          "label": "place chicken in a small bowl and pour brine over chicken and freeze it for 1 hour",
+          "start_sec": 33.0,
+          "end_sec": 36.0,
+          "keyframe_rels": [
+            "data/frames/culinary_03/video1/step02_early_incomplete.jpg",
+            "data/frames/culinary_03/video1/step02_mid_progress.jpg",
+            "data/frames/culinary_03/video1/step02_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 3,
+          "label": "pour off the brine and rinse chicken off thoroughly and shake off excess water",
+          "start_sec": 46.0,
+          "end_sec": 53.0,
+          "keyframe_rels": [
+            "data/frames/culinary_03/video1/step03_early_incomplete.jpg",
+            "data/frames/culinary_03/video1/step03_mid_progress.jpg",
+            "data/frames/culinary_03/video1/step03_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 4,
+          "label": "place chicken on a plate or tray and season generously with mixed spices",
+          "start_sec": 60.0,
+          "end_sec": 89.0,
+          "keyframe_rels": [
+            "data/frames/culinary_03/video1/step04_early_incomplete.jpg",
+            "data/frames/culinary_03/video1/step04_mid_progress.jpg",
+            "data/frames/culinary_03/video1/step04_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 5,
+          "label": "season the flour with salt pepper and celery salt",
+          "start_sec": 93.0,
+          "end_sec": 103.0,
+          "keyframe_rels": [
+            "data/frames/culinary_03/video1/step05_early_incomplete.jpg",
+            "data/frames/culinary_03/video1/step05_mid_progress.jpg",
+            "data/frames/culinary_03/video1/step05_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 6,
+          "label": "coat the chicken pieces in the flour",
+          "start_sec": 108.0,
+          "end_sec": 129.0,
+          "keyframe_rels": [
+            "data/frames/culinary_03/video1/step06_early_incomplete.jpg",
+            "data/frames/culinary_03/video1/step06_mid_progress.jpg",
+            "data/frames/culinary_03/video1/step06_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 7,
+          "label": "place chicken in hot oil and fry until golden brown",
+          "start_sec": 158.0,
+          "end_sec": 168.0,
+          "keyframe_rels": [
+            "data/frames/culinary_03/video1/step07_early_incomplete.jpg",
+            "data/frames/culinary_03/video1/step07_mid_progress.jpg",
+            "data/frames/culinary_03/video1/step07_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 8,
+          "label": "fry dark meats together and white meats together",
+          "start_sec": 173.0,
+          "end_sec": 180.0,
+          "keyframe_rels": [
+            "data/frames/culinary_03/video1/step08_early_incomplete.jpg",
+            "data/frames/culinary_03/video1/step08_mid_progress.jpg",
+            "data/frames/culinary_03/video1/step08_target_complete.jpg"
+          ]
+        }
+      ],
+      "backup_video_ids": []
+    },
+    {
+      "video_slot": "video2",
+      "dataset": "youcook2",
+      "video_id": "1dIa_dJUxro",
+      "domain": "culinary",
+      "task_class": "recipe_115",
+      "duration_sec": 230.07999999999998,
+      "local_video_rel": "../multimodal_memory_eval/data/videos/sample05/video2.mp4",
+      "local_exists": true,
+      "steps": [
+        {
+          "step_idx": 1,
+          "label": "add the corn flour baking powder salt paprika pepper turmeric and soy milk to a bowl",
+          "start_sec": 48.0,
+          "end_sec": 83.0,
+          "keyframe_rels": [
+            "data/frames/culinary_03/video2/step01_early_incomplete.jpg",
+            "data/frames/culinary_03/video2/step01_mid_progress.jpg",
+            "data/frames/culinary_03/video2/step01_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 2,
+          "label": "mix the ingredients",
+          "start_sec": 84.0,
+          "end_sec": 105.0,
+          "keyframe_rels": [
+            "data/frames/culinary_03/video2/step02_early_incomplete.jpg",
+            "data/frames/culinary_03/video2/step02_mid_progress.jpg",
+            "data/frames/culinary_03/video2/step02_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 3,
+          "label": "cut the tofu into strips",
+          "start_sec": 106.0,
+          "end_sec": 135.0,
+          "keyframe_rels": [
+            "data/frames/culinary_03/video2/step03_early_incomplete.jpg",
+            "data/frames/culinary_03/video2/step03_mid_progress.jpg",
+            "data/frames/culinary_03/video2/step03_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 4,
+          "label": "stick the tofu in the wooden stick and spread the batter on the tofu",
+          "start_sec": 141.0,
+          "end_sec": 162.0,
+          "keyframe_rels": [
+            "data/frames/culinary_03/video2/step04_early_incomplete.jpg",
+            "data/frames/culinary_03/video2/step04_mid_progress.jpg",
+            "data/frames/culinary_03/video2/step04_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 5,
+          "label": "fry the corn dogs on each side",
+          "start_sec": 165.0,
+          "end_sec": 213.0,
+          "keyframe_rels": [
+            "data/frames/culinary_03/video2/step05_early_incomplete.jpg",
+            "data/frames/culinary_03/video2/step05_mid_progress.jpg",
+            "data/frames/culinary_03/video2/step05_target_complete.jpg"
+          ]
+        }
+      ],
+      "backup_video_ids": []
+    },
+    {
+      "video_slot": "video3",
+      "dataset": "youcook2",
+      "video_id": "mZwK0TBI1iY",
+      "domain": "culinary",
+      "task_class": "recipe_201",
+      "duration_sec": 264.95,
+      "local_video_rel": "../multimodal_memory_eval/data/videos/sample05/video3.mp4",
+      "local_exists": true,
+      "steps": [
+        {
+          "step_idx": 1,
+          "label": "mix bread crumbs and parmesan cheese",
+          "start_sec": 21.0,
+          "end_sec": 32.0,
+          "keyframe_rels": [
+            "data/frames/culinary_03/video3/step01_early_incomplete.jpg",
+            "data/frames/culinary_03/video3/step01_mid_progress.jpg",
+            "data/frames/culinary_03/video3/step01_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 2,
+          "label": "pound the chicken",
+          "start_sec": 36.0,
+          "end_sec": 44.0,
+          "keyframe_rels": [
+            "data/frames/culinary_03/video3/step02_early_incomplete.jpg",
+            "data/frames/culinary_03/video3/step02_mid_progress.jpg",
+            "data/frames/culinary_03/video3/step02_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 3,
+          "label": "rub salt and pepper onto the chicken",
+          "start_sec": 44.0,
+          "end_sec": 55.0,
+          "keyframe_rels": [
+            "data/frames/culinary_03/video3/step03_early_incomplete.jpg",
+            "data/frames/culinary_03/video3/step03_mid_progress.jpg",
+            "data/frames/culinary_03/video3/step03_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 4,
+          "label": "rub flour onto the chicken  dip it in egg and coat with breadcrumbs",
+          "start_sec": 55.0,
+          "end_sec": 78.0,
+          "keyframe_rels": [
+            "data/frames/culinary_03/video3/step04_early_incomplete.jpg",
+            "data/frames/culinary_03/video3/step04_mid_progress.jpg",
+            "data/frames/culinary_03/video3/step04_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 5,
+          "label": "fry the chicken in a pan",
+          "start_sec": 78.0,
+          "end_sec": 96.0,
+          "keyframe_rels": [
+            "data/frames/culinary_03/video3/step05_early_incomplete.jpg",
+            "data/frames/culinary_03/video3/step05_mid_progress.jpg",
+            "data/frames/culinary_03/video3/step05_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 6,
+          "label": "spread sauce over the chicken",
+          "start_sec": 96.0,
+          "end_sec": 102.0,
+          "keyframe_rels": [
+            "data/frames/culinary_03/video3/step06_early_incomplete.jpg",
+            "data/frames/culinary_03/video3/step06_mid_progress.jpg",
+            "data/frames/culinary_03/video3/step06_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 7,
+          "label": "top the chicken with mozzarella cheese",
+          "start_sec": 102.0,
+          "end_sec": 107.0,
+          "keyframe_rels": [
+            "data/frames/culinary_03/video3/step07_early_incomplete.jpg",
+            "data/frames/culinary_03/video3/step07_mid_progress.jpg",
+            "data/frames/culinary_03/video3/step07_target_complete.jpg"
+          ]
+        },
+        {
+          "step_idx": 8,
+          "label": "bake the chicken in the oven",
+          "start_sec": 111.0,
+          "end_sec": 116.0,
+          "keyframe_rels": [
+            "data/frames/culinary_03/video3/step08_early_incomplete.jpg",
+            "data/frames/culinary_03/video3/step08_mid_progress.jpg",
+            "data/frames/culinary_03/video3/step08_target_complete.jpg"
+          ]
+        }
+      ],
+      "backup_video_ids": []
+    }
+  ]
+}

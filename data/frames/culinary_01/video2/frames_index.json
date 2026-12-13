@@ -1,0 +1,242 @@
+[
+  {
+    "frame_rel": "data/frames/culinary_01/video2/step01_early_incomplete.jpg",
+    "step_idx": 1,
+    "step_label": "take a bowl and add some olive oil some vinegar dijon mustard and some salt and pepper and mix well",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 30.3,
+    "blur_var": 428.4
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video2/step01_mid_progress.jpg",
+    "step_idx": 1,
+    "step_label": "take a bowl and add some olive oil some vinegar dijon mustard and some salt and pepper and mix well",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 38.0,
+    "blur_var": 403.0
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video2/step01_target_complete.jpg",
+    "step_idx": 1,
+    "step_label": "take a bowl and add some olive oil some vinegar dijon mustard and some salt and pepper and mix well",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 45.7,
+    "blur_var": 119.3
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video2/step02_early_incomplete.jpg",
+    "step_idx": 2,
+    "step_label": "take another bowl and add some mayonnaise and 1 lemon juice and mix it well",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 57.55,
+    "blur_var": 206.0
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video2/step02_mid_progress.jpg",
+    "step_idx": 2,
+    "step_label": "take another bowl and add some mayonnaise and 1 lemon juice and mix it well",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 63.5,
+    "blur_var": 106.0
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video2/step02_target_complete.jpg",
+    "step_idx": 2,
+    "step_label": "take another bowl and add some mayonnaise and 1 lemon juice and mix it well",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 69.45,
+    "blur_var": 194.2
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video2/step03_early_incomplete.jpg",
+    "step_idx": 3,
+    "step_label": "take two apples cut them into corners and take some celery and chop them and take some walnut",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 94.2,
+    "blur_var": 38.2
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video2/step03_mid_progress.jpg",
+    "step_idx": 3,
+    "step_label": "take two apples cut them into corners and take some celery and chop them and take some walnut",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 104.0,
+    "blur_var": 41.7
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video2/step03_target_complete.jpg",
+    "step_idx": 3,
+    "step_label": "take two apples cut them into corners and take some celery and chop them and take some walnut",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 113.8,
+    "blur_var": 49.3
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video2/step04_early_incomplete.jpg",
+    "step_idx": 4,
+    "step_label": "add apples celery and walnut in a bowl and add the vinegar dressing to it and mix",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 123.8,
+    "blur_var": 86.3
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video2/step04_mid_progress.jpg",
+    "step_idx": 4,
+    "step_label": "add apples celery and walnut in a bowl and add the vinegar dressing to it and mix",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 128.0,
+    "blur_var": 98.3
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video2/step04_target_complete.jpg",
+    "step_idx": 4,
+    "step_label": "add apples celery and walnut in a bowl and add the vinegar dressing to it and mix",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 132.2,
+    "blur_var": 95.5
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video2/step05_early_incomplete.jpg",
+    "step_idx": 5,
+    "step_label": "take some lettuce and place it in a bowl put the celery mix on it",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 146.3,
+    "blur_var": 41.4
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video2/step05_mid_progress.jpg",
+    "step_idx": 5,
+    "step_label": "take some lettuce and place it in a bowl put the celery mix on it",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 154.0,
+    "blur_var": 36.4
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video2/step05_target_complete.jpg",
+    "step_idx": 5,
+    "step_label": "take some lettuce and place it in a bowl put the celery mix on it",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 161.7,
+    "blur_var": 47.2
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video2/step06_early_incomplete.jpg",
+    "step_idx": 6,
+    "step_label": "lastly add the mayonnaise dressing over it",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 175.75,
+    "blur_var": 76.4
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video2/step06_mid_progress.jpg",
+    "step_idx": 6,
+    "step_label": "lastly add the mayonnaise dressing over it",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 177.5,
+    "blur_var": 65.6
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video2/step06_target_complete.jpg",
+    "step_idx": 6,
+    "step_label": "lastly add the mayonnaise dressing over it",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 179.25,
+    "blur_var": 75.4
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video2\\step01_early_probe.jpg",
+    "step_idx": 1,
+    "step_label": "take a bowl and add some olive oil some vinegar dijon mustard and some salt and pepper and mix well",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 32.28,
+    "blur_var": 441.2
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video2\\step01_target_probe.jpg",
+    "step_idx": 1,
+    "step_label": "take a bowl and add some olive oil some vinegar dijon mustard and some salt and pepper and mix well",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 43.72,
+    "blur_var": 288.7
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video2\\step02_early_probe.jpg",
+    "step_idx": 2,
+    "step_label": "take another bowl and add some mayonnaise and 1 lemon juice and mix it well",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 59.08,
+    "blur_var": 206.7
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video2\\step02_target_probe.jpg",
+    "step_idx": 2,
+    "step_label": "take another bowl and add some mayonnaise and 1 lemon juice and mix it well",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 67.92,
+    "blur_var": 157.7
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video2\\step03_early_probe.jpg",
+    "step_idx": 3,
+    "step_label": "take two apples cut them into corners and take some celery and chop them and take some walnut",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 96.72,
+    "blur_var": 44.2
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video2\\step03_target_probe.jpg",
+    "step_idx": 3,
+    "step_label": "take two apples cut them into corners and take some celery and chop them and take some walnut",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 111.28,
+    "blur_var": 50.5
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video2\\step04_early_probe.jpg",
+    "step_idx": 4,
+    "step_label": "add apples celery and walnut in a bowl and add the vinegar dressing to it and mix",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 124.88,
+    "blur_var": 94.8
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video2\\step04_target_probe.jpg",
+    "step_idx": 4,
+    "step_label": "add apples celery and walnut in a bowl and add the vinegar dressing to it and mix",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 131.12,
+    "blur_var": 87.3
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video2\\step05_early_probe.jpg",
+    "step_idx": 5,
+    "step_label": "take some lettuce and place it in a bowl put the celery mix on it",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 148.28,
+    "blur_var": 49.3
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video2\\step05_target_probe.jpg",
+    "step_idx": 5,
+    "step_label": "take some lettuce and place it in a bowl put the celery mix on it",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 159.72,
+    "blur_var": 46.8
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video2\\step06_early_probe.jpg",
+    "step_idx": 6,
+    "step_label": "lastly add the mayonnaise dressing over it",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 176.2,
+    "blur_var": 71.1
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video2\\step06_target_probe.jpg",
+    "step_idx": 6,
+    "step_label": "lastly add the mayonnaise dressing over it",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 178.8,
+    "blur_var": 66.6
+  }
+]

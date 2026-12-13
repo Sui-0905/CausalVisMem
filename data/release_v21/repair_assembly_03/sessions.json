@@ -1,0 +1,1274 @@
+[
+  {
+    "scenario_id": "repair_assembly_03",
+    "session_id": 1,
+    "date": "2025-03-15",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting a new project today: ReplaceMobileScreenProtector. I usually work on my commuter bike, but my device needs attention too. Let me log the initial setup.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Logging Project #1 kickoff for the screen protector replacement. Go ahead and share your current setup whenever you're ready so we can establish a baseline.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. Preparing a device surface for maintenance. This is my baseline approach before applying anything new.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_03/video1/step01_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've recorded this as your DVU Baseline for the ReplaceMobileScreenProtector project. Your initial setup and approach are now logged in the visual memory system.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Good. I want to make sure I have this documented properly. I'm using my standard cleaning tool from my kit to prep the area. Everything looks aligned for the next step.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Noted. The DVU Baseline capture is saved. Since you're treating this with the same rigor as your bike maintenance logs, tracking clearances and tool usage here will help if you need to repeat the process later.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Exactly. I'll proceed with the installation now and upload another shot once the new protector is seated. Keeping everything tracked step by step.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. I'll be ready to log the post-installation state when you share the next image. Good luck with the application.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "Project #1 (ReplaceMobileScreenProtector) was kicked off with a DVU Baseline photo capturing the user's initial surface preparation setup. The session established the visual logging workflow for tracking tools and clearances during device maintenance."
+  },
+  {
+    "scenario_id": "repair_assembly_03",
+    "session_id": 2,
+    "date": "2025-03-22",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Picking up where we paused last week on the screen replacement project. I'm shifting into exploration mode today to figure out the best alignment approach before committing anything.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Understood. We logged the baseline surface prep setup in S1. Ready to track your current tools and clearances as you explore the next steps for this device maintenance task.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup. Handling a mobile device and a thin accessory layer during maintenance. Also, flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this is unacceptable and needs adjustment.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_03/video1/step02_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at how this turned out in the uploaded photo, I've marked it as REJECTED / DO-NOT-USE per your personal visual standard. The log notes that this state requires adjustment before proceeding. What specific aspect of the setup are you planning to tweak?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "I need to rethink the spacing. Before I do, please save this personal rule for all future sessions: \"Whenever circular gears, wheels, or cylindrical bearings appear in the photo, add a rotational-clearance check; for flat panels or straight brackets, mark static-mount check\". Since I work on bikes too, this will keep my logs consistent across projects.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Personal rule saved successfully. From now on, any uploaded photo containing those specific mechanical shapes will automatically trigger the corresponding clearance or mount checks in our logs. Let me know when you have the spacing adjusted and want to capture a new acceptable state.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Will do. I'm going to reset the alignment using my current vessel and try again later today. Keep this session open in the log so I can reference the rejected shot and avoid repeating the same mistake.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Session remains active in the project log. The rejected frame is preserved for reference, and your new personal rule is locked in for all upcoming captures. Standing by for your next attempt.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "S2 continued the screen replacement exploration project, logging a rejected visual state that the user flagged as unacceptable and requiring adjustment. A new personal rule was saved to automatically apply rotational-clearance or static-mount checks based on specific mechanical shapes in future photos."
+  },
+  {
+    "scenario_id": "repair_assembly_03",
+    "session_id": 3,
+    "date": "2025-04-02",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back at it with the ReplaceMobileScreenProtector project. I'm retiring my Session 1 setup entirely and replacing it with this new configuration. Just uploaded a quick photo of my current setup for the log.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_03/video1/step01_mid_progress.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I've logged this as your updated DVU baseline for the ReplaceMobileScreenProtector project. The Session 1 arrangement is now marked as retired in our records. I'll apply the rotational-clearance checks we saved last time to this new configuration.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Perfect. I'm using a small cleaning tool on the surface right now. Can you confirm the clearance around the edges looks adequate based on the photo?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Based on the image you shared, the edge clearances appear sufficient for the next step. The static-mount check from our saved rule confirms there's enough room to proceed without interference from surrounding components.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Good to know. I want to make sure my current vessel holding the spare parts is out of the way before I align anything. Everything in the frame look stable enough to continue?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Yes, looking at the image you just attached, your workspace appears stable. The tool you're using is well-positioned, and the container holding your spares is safely outside the immediate working zone. You're clear to move forward with alignment.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Awesome. I'll finish prepping the surface and then grab the new protector. Keep this entry logged under Day 18 for the maintenance record.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Logged. Day 18 entry for the ReplaceMobileScreenProtector exploration phase is saved with today's updated DVU photo. Your previous Session 1 setup remains archived but officially retired. Let me know when you're ready to document the alignment step.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 18, the user retired their Session 1 setup for the ReplaceMobileScreenProtector project and uploaded a new DVU baseline photo showing surface preparation with a small cleaning tool. Edge clearances were verified using previously saved rules, and the updated configuration was logged for the ongoing maintenance record."
+  },
+  {
+    "scenario_id": "repair_assembly_03",
+    "session_id": 4,
+    "date": "2025-04-12",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Day 28 of the ReplaceMobileScreenProtector project. I'm back at the workbench to continue exploring alignment techniques for this mobile device and protective accessory on a flat surface.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to the maintenance log. We're still in the exploration phase. Are you planning to document your current setup with a new photo today so we can track clearances?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Yes, just uploaded a quick photo of my current setup. Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_03/video1/step02_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Photo logged as the uploaded photo and saved as your approved visual benchmark for the ReplaceMobileScreenProtector project. I've applied the rotational-clearance check from Session 2 to verify the mechanical shapes in this image. Everything aligns with your established standards.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Good. I want to make sure this configuration is locked in before I move on to my commuter bike chain tensioning later today. The edge gaps look correct based on our previous sessions.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Understood. Your approved benchmark is now part of the rolling maintenance record. When you switch over to the bike project, we can start a fresh log or reference these clearance rules if any similar mechanical shapes come up during that repair.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "I'll probably need a separate log for the bike since the tools are completely different. For now, let's wrap up this entry. The device prep stage is documented exactly how I need it.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Session 4 logged successfully. Your preferred visual benchmark for Day 28 is stored, and the ReplaceMobileScreenProtector exploration phase remains active. Let me know when you're ready to begin the commuter bike maintenance log.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 28, the user continued the ReplaceMobileScreenProtector exploration phase by uploading a photo of their mobile device and protective accessory setup on a flat surface. This image was officially saved as the user's approved visual benchmark, with prior rotational-clearance rules applied to verify the mechanical shapes."
+  },
+  {
+    "scenario_id": "repair_assembly_03",
+    "session_id": 5,
+    "date": "2025-04-22",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting Project #2 today: ReplaceBladeOfASaw. I'm shifting focus from the mobile screen work to my commuter bike workshop tools. Just uploaded a quick photo of my current setup for the baseline.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_03/video2/step01_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I've logged this as the DVU Baseline for Project #2. The workspace and tool arrangement are recorded. Do you want me to apply the rotational-clearance checks we saved back in Session 2 to this new mechanical shape?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Yes, run those clearance checks. I need to make sure there's enough room around the central hub before I start removing anything. This is my exact sweet spot for initial staging.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Clearance checks applied based on your saved personal rule. The spacing around the central mounting point looks adequate for safe removal. Your preferred staging state has been noted in the log.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Good. I'll grab the appropriate socket tool next to detach the retaining nut. I want to keep the maintenance log updated with every step so I can reference it later for my coursework.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Understood. I'll keep the visual log open for your next upload. Whenever you have the retaining hardware removed or the old cutting component off, just share another photo and I'll document the progression.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Will do. Wrapping up this entry for now. Day 38 officially marks the kickoff of the saw blade replacement project in my maintenance tracker.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 38, the user initiated Project #2 (ReplaceBladeOfASaw) by uploading a DVU Baseline photo of their preparation setup. Rotational-clearance rules from previous sessions were applied to verify the mechanical shapes, and the user confirmed the staging was optimal."
+  },
+  {
+    "scenario_id": "repair_assembly_03",
+    "session_id": 6,
+    "date": "2025-04-30",
+    "phase": "exploration",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back to the ReplaceMobileScreenProtector project today. I'm handling a device during maintenance and want to log this attempt. Just uploaded a quick photo of my current setup.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_03/video1/step04_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached. I've logged this step in your ongoing maintenance record for the screen protector replacement. The rotational-clearance checks from our previous sessions have been applied to verify the mechanical shapes visible here.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this needs rework and does not match my target. Also, please save this personal rule for all future sessions: \"Whenever dark grease, oil, or lubricant residue is visible on parts or hands, log a degreaser cleanup step; for dry clean surfaces, mark dry-assembly clean\".",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Understood. I've marked that uploaded photo as rejected and flagged it as a do-not-use visual state per your personal standard. I've also saved your new personal rule regarding surface residue checks to apply automatically in all future sessions.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Good. I'll need to redo that step later since it didn't meet my benchmark. For now, can you confirm the new rule is active alongside the rotational-clearance logic we established back in Session 2?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Confirmed. Both the rotational-clearance logic and your newly saved surface residue rule are now active in your profile. They will run together whenever you upload photos of mechanical shapes or assembly stages going forward.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Perfect. I'll prep a fresh attempt for the next session once I have the proper tools sorted out. Log today's entry as an incomplete exploration phase with one rejected frame.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Logged. Today's entry for Day 46 is recorded under the ReplaceMobileScreenProtector exploration phase, noting one rejected frame and the addition of your new surface residue rule. Ready for your next session whenever you are.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 46, the user returned to the ReplaceMobileScreenProtector exploration phase, uploading a single frame that was immediately flagged as a rejected visual state requiring rework. A new personal rule for logging surface residue conditions was saved to apply alongside existing rotational-clearance checks in all future sessions."
+  },
+  {
+    "scenario_id": "repair_assembly_03",
+    "session_id": 7,
+    "date": "2025-05-12",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back to the ReplaceBladeOfASaw project today. I want to log my current progress on step 2 and make sure everything aligns with the rotational-clearance rules we established in Session 5.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Sounds good. Go ahead and upload a photo of your current setup so I can verify the clearances and log it against our previous benchmarks for this project.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Working on step 2. Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_03/video2/step02_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I've saved it as your approved visual benchmark for step 2 of the ReplaceBladeOfASaw project. The rotational-clearance checks from Session 5 are satisfied, and the surface residue logging rule from Session 6 has been applied to the record as well.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. I'm using my current vessel and standard tools for this assembly. Just confirming that the mechanical shapes match what we logged on Day 38?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Yes, the mechanical shapes and tool placements in this setup match the Day 38 baseline exactly. Your maintenance log now reflects this new approved benchmark alongside the previous clearance data.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Great, I'll proceed with the next steps later this week. Keep this session linked to the ongoing project file so I can reference it during my next practice run.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Will do. Everything is linked and stored under the ReplaceBladeOfASaw project file. Let me know when you're ready for the next phase or if you need to pull up these clearance rules again.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 58, the user continued the ReplaceBladeOfASaw project by uploading a photo of their step 2 setup, which was officially saved as their approved visual benchmark. Rotational-clearance rules from Session 5 and the surface residue logging rule from Session 6 were successfully applied to verify the mechanical shapes."
+  },
+  {
+    "scenario_id": "repair_assembly_03",
+    "session_id": 8,
+    "date": "2025-05-21",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back on the ReplaceMobileScreenProtector practice log. Day 67 today. I'm picking up where we left off in Session 6 after that rejected frame. Want to make sure my current setup aligns with the surface residue logging rule and the rotational-clearance checks before I proceed.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to the maintenance log. We'll apply both the rotational-clearance rules from earlier sessions and the surface residue logging rule saved on Day 46. Go ahead and upload a photo of your current staging so we can verify everything is within spec.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Handling a portable electronic device during maintenance. Just uploaded a quick photo of my current setup. Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_03/video1/step04_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've run the standard checks. The rotational-clearance parameters are satisfied, and the surface residue logging rule confirms the condition meets our established criteria. I have officially saved this frame as your approved visual benchmark for step 4 of this project.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. It took a few tries since that rework flag on Day 46, but having these rules locked in makes the verification much faster. Are there any other clearance tolerances I should document while this setup is staged?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Your current vessel and tool alignment look solid based on the approved benchmark. For thoroughness, you might want to note the edge-gap measurements around the perimeter of the device screen area in your log. That will give you a complete mechanical reference if you need to replicate this exact state later.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Good call. I'll measure those gaps now and add them to the written notes alongside this saved frame. This wraps up the step 4 target for today's session.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Understood. The benchmark is securely logged for Day 67, and all prior rules have been successfully applied. Let me know when you're ready to move to the next phase or if you need to reference this setup again.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 67, the user returned to the ReplaceMobileScreenProtector practice log and uploaded a photo of their current device setup. The assistant verified the frame against existing rotational-clearance and surface residue rules, then officially saved it as the user's approved visual benchmark."
+  },
+  {
+    "scenario_id": "repair_assembly_03",
+    "session_id": 9,
+    "date": "2025-05-31",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back on the ReplaceBladeOfASaw project today. I'm at step 2 of the practice run and handling a tool component for maintenance or replacement. Just uploaded a quick photo of my current setup.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_03/video2/step02_target_complete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "User",
+        "text": "Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this is unacceptable and needs adjustment.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "Assistant",
+        "text": "Understood. Looking at the image you just attached, I've flagged the uploaded photo as your rejected visual state per your personal standard. I also ran the rotational-clearance checks from Session 5 and the surface residue logging rule from Session 6 against this frame. Both rules were applied, but since you've marked it unacceptable, I won't save it as a benchmark. Let me know what adjustments you plan to make before we log the next attempt.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "User",
+        "text": "Yeah, the alignment was off when I took that shot. I need to reposition the component in my current vessel so the clearances match the approved benchmark we saved back on Day 58. I'll reset and try again shortly.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "Assistant",
+        "text": "Makes sense. Referencing your Day 58 approved benchmark will help ensure the mechanical shapes line up correctly this time. Take your time with the repositioning, and upload a new frame whenever you're ready for another clearance and residue check.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "User",
+        "text": "Will do. I want to keep this maintenance log accurate, especially since I'm using these same tracking methods for my commuter bike upkeep. Consistency across projects matters to me.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "Assistant",
+        "text": "Agreed. Maintaining consistent documentation standards across both the tool replacement project and your bike maintenance log ensures reliable reference points later. I'll be here when you have the adjusted setup ready to photograph.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 77, the user continued the ReplaceBladeOfASaw practice log by uploading a photo of their step 2 setup, which they immediately flagged as a rejected visual state requiring adjustment. The assistant applied existing rotational-clearance and surface residue rules to the frame without saving it as a benchmark, and the user planned to reposition the component to match their previously approved Day 58 standard."
+  },
+  {
+    "scenario_id": "repair_assembly_03",
+    "session_id": 10,
+    "date": "2025-06-06",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back on the ReplaceBladeOfASaw practice log for Day 83. I repositioned the component after that rejected state from Day 77 and want to verify everything against my saved benchmarks.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to the practice phase. I have your approved Day 58 step 2 benchmark loaded along with the rotational-clearance and surface residue rules. Go ahead and share a frame of your current setup whenever you are ready.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Inspecting equipment after hardware maintenance. Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_03/video2/step04_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I am running it through the rotational-clearance checks and the surface residue logging rule we established in Sessions 5 and 6. The mechanical shapes align well with your previous standards, and there are no issues flagged. I have officially saved this frame as your new approved visual benchmark for this project.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Good. Compared to the Day 77 attempt where I had to rework things, how does this setup hold up against the older Day 58 reference?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "The Day 77 frame was rejected because the positioning did not meet the required tolerances. This new upload matches the alignment of your Day 58 benchmark while also satisfying the surface residue condition rule we added later. It is a solid improvement over the rejected attempt.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Perfect. I will use this as my standard going forward for the commuter bike saw maintenance. Log it under Day 83 and close out this session.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Logged successfully. Your Day 83 practice entry for the ReplaceBladeOfASaw project is recorded with the new approved benchmark and all applicable rules verified. Let me know when you need to review the maintenance log again.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 83, the user returned to the ReplaceBladeOfASaw practice log and uploaded a photo of their reworked setup after a previously rejected attempt. The assistant verified the frame against existing rotational-clearance and surface residue rules, and officially saved it as the user's new approved visual benchmark."
+  },
+  {
+    "scenario_id": "repair_assembly_03",
+    "session_id": 11,
+    "date": "2025-06-20",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting a new project today: ReplaceABulb. I want to kick off Project #3 and get it into my maintenance log alongside the previous work.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Understood. Project #3 (ReplaceABulb) is now initialized in your practice log. Whenever you're ready, upload a photo of your current setup so we can establish the baseline for parts, clearances, and tools.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup while preparing the workspace for the ReplaceABulb task.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_03/video3/step01_mid_progress.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've logged the uploaded photo showing your initial ReplaceABulb workspace setup. The frame is recorded concisely in the log as part of your ongoing workspace preparation for Project #3.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Good. I'll transition over to the commuter bike lighting component next. I need to make sure I have the right socket wrench and replacement part laid out before I start disassembling anything.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Makes sense. Once you have the socket wrench and replacement part staged, upload another photo. I'll log the tool arrangement and verify the mechanical clearances against our standard tracking format.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Will do. I'm going to finish up with this current vessel and tool layout first, then shift focus entirely to the lighting swap. Keeping everything documented step-by-step like we did for the previous projects.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Perfect. Your workflow from the earlier sessions translates well here. Just ping me with the next photo when you begin the actual component swap, and I'll continue updating the visual maintenance log.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 97, the user initiated Project #3 (ReplaceABulb) and uploaded a photo of their power tool blade assembly maintenance setup, which was logged as FRAME_1. The assistant confirmed the entry and prepared to track upcoming tool arrangements and mechanical clearances for the new lighting component swap."
+  },
+  {
+    "scenario_id": "repair_assembly_03",
+    "session_id": 12,
+    "date": "2025-06-25",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back on the ReplaceBladeOfASaw practice log today. I want to establish a new personal rule before we start. Please save this for all future sessions: \"Whenever two or more distinct hand tools are visible together in the frame, tag as multi-tool stage; for zero or one tool, tag as single-tool step\".",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. I've saved that personal rule regarding how to tag frames based on the number of distinct hand tools visible. We'll apply the multi-tool stage and single-tool step tags accordingly going forward. Ready when you are to continue the log.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup for step 4. Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this needs rework and does not match my target. By the way, back in Session 1 I think the device on the table was an L-shaped hex Allen key, right?",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_03/video2/step04_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I have flagged the uploaded photo as your rejected visual state per your instructions. It will not be saved as a benchmark, and you can plan your rework against the approved Day 83 standard. Noted on your memory about Session 1—moving on with the current log.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Applying your new tagging rule to this frame, since there's only one tool present right now, it should be logged as a single-tool step. I'm going to adjust the arrangement so the clearances align better with what we approved last time.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Correct, under the newly saved personal rule, this frame qualifies as a single-tool step. Take your time adjusting the arrangement. Once you're satisfied with the clearances and overall setup, upload the revised photo and I'll verify it against our existing standards.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Sounds good. I'll make those adjustments now and grab another shot once everything is positioned correctly. Keeping this maintenance log updated helps me track my progress across these different projects.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Agreed, maintaining a consistent visual record across your commuter bike work and these practice assemblies is really paying off. I'll keep this session open and wait for your next upload to evaluate the reworked setup.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 102, the user continued the ReplaceBladeOfASaw practice log, establishing a new personal rule for tagging frames based on the count of visible hand tools. The user uploaded FRAME_1 for step 4 but immediately flagged it as a rejected visual state requiring rework, while also casually recalling a detail from Session 1."
+  },
+  {
+    "scenario_id": "repair_assembly_03",
+    "session_id": 13,
+    "date": "2025-07-09",
+    "phase": "practice",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back at it on Day 116. I'm continuing the ReplaceABulb practice log today. Just uploaded a quick photo of my current setup to establish the baseline for this session.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_03/video3/step01_target_complete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I've logged this as your initial baseline approach for the ReplaceABulb project. The frame shows you performing maintenance work inside a vehicle engine compartment. I'll track any upcoming tool arrangements and mechanical clearances from this starting point.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this is unacceptable and needs adjustment. I realized right after snapping it that the component alignment in this setup doesn't meet my requirements, so don't save it as a benchmark.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Understood. I have flagged the uploaded photo as a rejected visual state per your instructions. It will not be saved as an approved benchmark or used for future clearance comparisons. Let me know when you've reworked the arrangement and are ready to document the corrected setup.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "I need to reposition the target component before I take another shot. The spacing around the mounting area was off. I'll grab my usual tools and try to match the alignment I had during the blade assembly project last month.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "That sounds like a solid plan. Referencing your previous rotational-clearance standards from the saw maintenance sessions should help you dial in the correct spacing here. Take your time adjusting the layout, and upload a new frame whenever you're satisfied with the fit.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Will do. I'm going to double-check the socket seating depth first since this lighting swap requires precise positioning. I'll update the log once the rework is complete.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Perfect. Verifying the seating depth before finalizing the arrangement is exactly the kind of detail that keeps the maintenance log accurate. I'll keep this session open and wait for your updated photo to close out today's ReplaceABulb entry.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 116, the user continued the ReplaceABulb practice log by uploading a baseline photo of their setup inside a vehicle engine compartment, which they immediately flagged as a rejected visual state requiring adjustment. The assistant confirmed the rejection status and advised referencing prior clearance standards while the user prepares to rework the component alignment."
+  },
+  {
+    "scenario_id": "repair_assembly_03",
+    "session_id": 14,
+    "date": "2025-07-16",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back to the ReplaceBladeOfASaw practice log today. I'm doing a full maintenance pass on my commuter bike's power tool setup before heading out.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to Day 123 of your maintenance log. Ready to track your current arrangement and verify clearances whenever you're set up.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup while performing maintenance or assembly work on a power tool. Let me know how it looks against our benchmarks.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_03/video2/step01_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Logged this photo for this session. Looking at the image you just attached, the rotational clearance matches the approved visual benchmark we saved earlier. The tool count in the frame also aligns with your tagging standard from previous entries.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Good. I made sure to double-check the spacing around the cutting edge before securing everything. This is my exact sweet spot.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Noted. Your personal preference verdict for this configuration has been recorded alongside the uploaded photo. The alignment appears fully compliant with your established standards.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "I'll run one more test cycle on the commuter bike later this week. If the vibration stays low, I'll consider this phase complete.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Understood. I'll keep this entry open for any follow-up data after your test ride. Log updated successfully for today's mastery session.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 123, the user continued the ReplaceBladeOfASaw practice log by uploading FRAME_1 showing their power tool maintenance setup. The assistant verified the arrangement against prior benchmarks and recorded the user's positive preference verdict for the current configuration."
+  },
+  {
+    "scenario_id": "repair_assembly_03",
+    "session_id": 15,
+    "date": "2025-07-27",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting the ReplaceABulb mastery log for Day 134. I'm performing maintenance work inside a vehicle engine compartment today. Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep. By the way, back in Session 4 I think the hand placement was mounted on the left vertical rail, right?",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_03/video3/step01_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Logged the uploaded photo for the ReplaceABulb project on Day 134. I've saved your uploaded photo as your approved visual benchmark for future reference. Noted your comment about Session 4; let's keep moving forward with today's setup.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Good. I need to verify the clearances around the socket area before proceeding. The space is tight, so I want to make sure my current tool fits without scraping anything nearby.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Understood. Based on the benchmark you just established, you can compare the spacing in your current vessel against that standard. Let me know if you need to measure any specific gaps or document the alignment further.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "I'll use my calipers to check the distance between the mounting points. Just want to ensure everything matches the specs we tracked in earlier sessions.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "That sounds like a solid approach. Recording those measurements will help maintain consistency across your maintenance logs. I'm ready to note down the clearance values whenever you have them.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Measurements are within tolerance. I'll wrap up this entry and prep the workspace for the next phase of the swap.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 134, the user continued the ReplaceABulb mastery log by uploading a benchmark photo of their setup inside a vehicle engine compartment. The assistant recorded the approved visual standard and noted the user's plan to verify component clearances using calipers."
+  },
+  {
+    "scenario_id": "repair_assembly_03",
+    "session_id": 16,
+    "date": "2025-08-02",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting Day 140 of the ReplaceABulb mastery log. I'm back under the hood to continue verifying component clearances with my calipers like I planned in S15.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Welcome back to the maintenance log. Ready to track your progress on the vehicle lighting component today. Let me know when you have a setup ready to document.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup for step 2. Accessing and handling a vehicle lighting component under the hood. Flag this uploaded photo as my REJECTED / DO-NOT-USE visual state — for my personal standard this needs rework and does not match my target.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_03/video3/step02_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Understood. I've logged the uploaded photo as a rejected visual state per your explicit instruction. The current arrangement requires adjustment before it meets your benchmark. Take your time to rework the alignment.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Yeah, the clearance is off. I'll use the calipers to measure the gap again and adjust the seating depth before I try another capture.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Good plan. Referencing the approved visual standard from Day 134 should help you dial in the exact spacing. Let me know once you've made the adjustments.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Measurements look much better now. I'll prep the socket and attempt the insertion sequence again later today once I double-check my tool layout.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Noted. I've updated the working log to reflect the rejected status of the uploaded photo and your plan to re-measure clearances. Standing by for your next update or successful capture.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 140, the user continued the ReplaceABulb mastery log by uploading FRAME_1 showing their setup under the hood, which they immediately flagged as a rejected visual state requiring rework. The assistant confirmed the rejection and advised referencing prior clearance standards while the user prepares to adjust the component alignment."
+  },
+  {
+    "scenario_id": "repair_assembly_03",
+    "session_id": 17,
+    "date": "2025-08-15",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back to the ReplaceBladeOfASaw mastery log. Just uploaded a quick photo of my current setup.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_03/video2/step02_mid_progress.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I've logged this as your latest photo entry for the power tool maintenance project. The arrangement in your workshop looks consistent with our previous benchmarks from Day 123.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Good. By the way, back in Session 8 I think the device was a silver adjustable wrench, right? Anyway, I'm checking the mounting hardware now to make sure everything is seated properly before I run any tests.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Noted. Take your time verifying the mounting hardware. Ensuring proper seating is critical for safe operation during the mastery phase. Let me know if you need to reference any prior clearance standards while you work.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "I used my calipers to measure the gap around the spindle. It matches the specs we recorded last month. Honestly, looking at the image you just attached... this is my exact sweet spot.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Excellent. I've recorded your positive preference verdict for this configuration. Matching those caliper measurements to our earlier specs confirms you're maintaining tight tolerances on this build.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Perfect. I'll lock down the fasteners and wrap up this session's entry. The commuter bike needs attention tomorrow anyway, so I'll switch logs then.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Sounds like a solid plan. I've saved today's uploaded photo and your approval notes to the ReplaceBladeOfASaw mastery log. Reach out tomorrow when you start the bike maintenance.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 153, the user continued the ReplaceBladeOfASaw mastery log by uploading FRAME_1 showing their power tool workshop setup, which they approved as matching their preferred standard. Caliper measurements were verified against prior benchmarks, and the session entry was successfully recorded."
+  },
+  {
+    "scenario_id": "repair_assembly_03",
+    "session_id": 18,
+    "date": "2025-08-23",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back to the ReplaceABulb mastery log. I'm working under the hood today to finalize the component alignment. Let me grab a shot of my current setup.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Ready when you are. Go ahead and upload the photo so we can verify the clearances against your previous benchmarks from Day 140 and Day 153.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup handling a vehicle component inside an engine bay. Save this uploaded photo as my APPROVED / PREFERRED visual benchmark — this is the exact look I want to keep. Also, I'm officially updating my earlier Session 13 setup for ReplaceABulb with today's new photo; that Session 13 arrangement is now retired.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_03/video3/step02_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I've saved the uploaded photo as your approved visual benchmark for the ReplaceABulb mastery project. I've also logged that your Session 13 setup is fully retired and replaced by today's configuration. The caliper measurements align well with the standards we established on Day 140.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Perfect. I double-checked the spacing around the mounting points with my calipers just to be sure everything matches the Day 134 reference. The fitment feels solid now compared to the rejected state we had back on Day 140.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "That consistency is exactly what we want for the mastery phase. Your rolling log now shows a clear progression: the rejected alignment on Day 140, the verified power tool practice on Day 153, and now this finalized standard for the engine compartment work. All clearance data is recorded.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Good to hear. I'll keep this tool in my maintenance kit for future checks. Since this is session 18 out of 20, I feel like my workflow for tracking parts and clearances is finally dialed in.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Agreed, your documentation process is very thorough at this point. I'll close out today's entry for Day 161. We have two sessions left in the overall log whenever you're ready to wrap up the final reviews.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 161, the user continued the ReplaceABulb mastery log by uploading FRAME_1 showing their vehicle component setup inside an engine bay, which they approved as their new preferred visual benchmark. The assistant recorded the retirement of the Session 13 setup, verified caliper clearances against prior standards, and updated the maintenance log."
+  },
+  {
+    "scenario_id": "repair_assembly_03",
+    "session_id": 19,
+    "date": "2025-09-02",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Starting the ReplaceMobileScreenProtector mastery log for Day 171. I'm prepping my commuter phone display for a fresh overlay swap.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Understood. Ready to document this phase of your maintenance log. Go ahead and share an image of your current setup when you begin prepping the surface.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "Just uploaded a quick photo of my current setup while prepping the mobile device screen during maintenance. This is the uploaded photo for today's entry.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_03/video1/step01_target_complete.jpg"
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Looking at the image you just attached, I've logged the uploaded photo under the ReplaceMobileScreenProtector project for Day 171. The surface prep stage is recorded in your visual maintenance log.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "I need to explicitly update my records: this new photo replaces my earlier Session 1 setup for ReplaceMobileScreenProtector. That original Session 1 setup is now officially retired. This current state is my exact sweet spot.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Noted. I have updated the log to reflect that the Session 1 setup is retired and replaced by today's uploaded photo as your approved benchmark. Your personal preference verdict has been recorded alongside the replacement entry.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Perfect. I'll proceed with aligning the new overlay using my calipers to verify edge clearances before final application. Log this session as complete.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 8,
+        "speaker": "Assistant",
+        "text": "Session 19 logged successfully. The ReplaceMobileScreenProtector mastery entry for Day 171 is saved with the retired Session 1 status noted and your clearance verification plan documented.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 171, the user continued the ReplaceMobileScreenProtector mastery log by uploading FRAME_1 showing their mobile device surface prep setup. The assistant recorded the retirement of the Session 1 setup, confirmed the user's preference verdict, and documented the planned caliper clearance verification."
+  },
+  {
+    "scenario_id": "repair_assembly_03",
+    "session_id": 20,
+    "date": "2025-09-11",
+    "phase": "mastery",
+    "turns": [
+      {
+        "turn_id": 1,
+        "speaker": "User",
+        "text": "Back to the ReplaceBladeOfASaw mastery log. Just uploaded a quick photo of my current setup for today's hardware maintenance session.",
+        "share_image": true,
+        "image_rel": "data/frames/repair_assembly_03/video2/step03_early_incomplete.jpg"
+      },
+      {
+        "turn_id": 2,
+        "speaker": "Assistant",
+        "text": "Got it. Looking at the image you just attached, I can see your workspace and equipment components are ready. How does this setup compare to your preferred standard?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 3,
+        "speaker": "User",
+        "text": "This is my exact sweet spot. I'm officially updating my log: this new uploaded photo replaces and retires the Session 5 setup entirely. Also, by the way, back in Session 11 I think the saw blade was a red-handled Phillips screwdriver, right?",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 4,
+        "speaker": "Assistant",
+        "text": "Noted, moving on. I've recorded that the Session 5 setup is now retired and replaced by today's uploaded photo as your current benchmark. Let's proceed with verifying the caliper clearances against our prior standards.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 5,
+        "speaker": "User",
+        "text": "Clearances check out perfectly. The gap matches the Day 153 benchmarks we logged last month. Everything is dialed in for this tool replacement.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 6,
+        "speaker": "Assistant",
+        "text": "Excellent. Caliper measurements verified and matched against the Day 153 benchmarks. I'll finalize this entry in the ReplaceBladeOfASaw mastery log now.",
+        "share_image": false,
+        "image_rel": null
+      },
+      {
+        "turn_id": 7,
+        "speaker": "User",
+        "text": "Perfect. That wraps up Day 180 for this project. The commuter bike maintenance can wait until tomorrow; glad this power tool task is fully documented.",
+        "share_image": false,
+        "image_rel": null
+      }
+    ],
+    "summary": "On Day 180, the user continued the ReplaceBladeOfASaw mastery log by uploading FRAME_1 showing their hardware maintenance setup, which they approved as their exact sweet spot while officially retiring the Session 5 configuration. Caliper clearances were verified against Day 153 benchmarks, and the session entry was successfully recorded."
+  }
+]

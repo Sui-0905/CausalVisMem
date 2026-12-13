@@ -1,0 +1,60 @@
+\begin{table*}[t]
+\centering\small
+\caption{Main benchmark results on \textsc{CausalVisMem} Frozen Test ($n{=}355$ verified QA across 9 scenarios, $n{=}89$ paired counterfactuals: 37 \textsc{EVI-CF} feedback flips + 52 image swaps). All \textsc{Mem0 (LLM)} rows perform real write-time LLM consolidation over resolved session turns.}
+\label{tab:main_results}
+\begin{tabular}{lcccccccccc}
+\toprule
+\textbf{Architecture / Arm} & \textbf{VER} & \textbf{ESB} & \textbf{DVU} & \textbf{EVI-CF} & \textbf{CMC-ABS} & \textbf{Overall} & \textbf{CVC} & \textbf{MPFR} & \textbf{ECE$\downarrow$} & \textbf{Tok} \\
+\midrule
+\multicolumn{11}{l}{\textit{\textbf{Backbone: gpt-4.1-mini} ($n=355$)}} \\
+  Memory-Blind & 16.0 & 9.3 & 36.4 & 0.0 & 90.8 & \textbf{37.8} & -- & -- & 0.579 & 0.2K \\
+  Text-Blind & 45.0 & 46.3 & 19.7 & 40.5 & 65.3 & \textbf{45.6} & -- & -- & 0.543 & 7.1K \\
+  Caption-Only & 73.0 & 63.0 & 71.2 & 64.9 & 87.8 & \textbf{74.4} & -- & -- & 0.254 & 7.7K \\
+  Mem0-Text (LLM) & 74.0 & 66.7 & 71.2 & 51.3 & 77.5 & \textbf{71.0} & 32.6 & 24.3 & 0.287 & 3.3K \\
+  CaptionRAG & 75.0 & 77.8 & 63.6 & 64.9 & 88.8 & \textbf{76.1} & 47.2 & 51.3 & 0.235 & 1.8K \\
+  Mem0-Pixels (LLM) & 93.0 & 79.6 & 95.5 & 73.0 & 90.8 & \textbf{88.7} & 61.8 & 56.8 & 0.113 & 5.3K \\
+  FullContext (20 img) & 95.0 & 70.4 & 93.9 & 73.0 & 86.7 & \textbf{86.5} & 58.4 & 56.8 & 0.135 & 15.1K \\
+  RawPixelDelivery & 94.0 & 79.6 & 93.9 & 91.9 & 88.8 & \textbf{90.1} & 76.4 & 83.8 & 0.098 & 3.3K \\
+  \textbf{VisStateMem v3 (Ours)} & 94.0 & 81.5 & 92.4 & 91.9 & 79.6 & \textbf{87.6} & 77.5 & 89.2 & 0.122 & 3.2K \\
+  Oracle Retrieval (Gold Sess.) & 97.0 & 85.2 & 93.9 & 91.9 & 82.7 & \textbf{90.1} & 77.5 & 89.2 & 0.097 & 1.4K \\
+\midrule
+\multicolumn{11}{l}{\textit{\textbf{Backbone: gpt-5.4-mini} ($n=355$)}} \\
+  Memory-Blind & 12.0 & 37.0 & 33.3 & 0.0 & 89.8 & \textbf{40.0} & -- & -- & 0.405 & 0.2K \\
+  Text-Blind & 13.0 & 27.8 & 34.8 & 21.6 & 88.8 & \textbf{41.1} & -- & -- & 0.398 & 7.1K \\
+  Caption-Only & 58.0 & 66.7 & 69.7 & 24.3 & 95.9 & \textbf{68.5} & -- & -- & 0.229 & 7.7K \\
+  Mem0-Text (LLM) & 64.0 & 55.6 & 74.2 & 43.2 & 90.8 & \textbf{69.9} & 28.1 & 18.9 & 0.245 & 3.6K \\
+  CaptionRAG & 53.0 & 63.0 & 74.2 & 51.3 & 92.9 & \textbf{69.3} & 38.2 & 37.8 & 0.221 & 1.8K \\
+  Mem0-Pixels (LLM) & 90.0 & 66.7 & 90.9 & 62.2 & 84.7 & \textbf{82.2} & 53.9 & 51.3 & 0.163 & 5.1K \\
+  FullContext (20 img) & 88.0 & 63.0 & 87.9 & 67.6 & 87.8 & \textbf{82.0} & 51.7 & 59.5 & 0.158 & 13.0K \\
+  RawPixelDelivery & 90.0 & 72.2 & 84.9 & 86.5 & 86.7 & \textbf{85.1} & 68.5 & 78.4 & 0.132 & 2.9K \\
+  \textbf{VisStateMem v3 (Ours)} & 88.0 & 75.9 & 89.4 & 86.5 & 90.8 & \textbf{87.0} & 65.2 & 73.0 & 0.117 & 2.8K \\
+  Oracle Retrieval (Gold Sess.) & 90.0 & 68.5 & 84.9 & 89.2 & 88.8 & \textbf{85.4} & 73.0 & 83.8 & 0.129 & 1.2K \\
+\midrule
+\multicolumn{11}{l}{\textit{\textbf{Backbone: gpt-5.4} ($n=355$)}} \\
+  Memory-Blind & 5.0 & 9.3 & 34.8 & 0.0 & 91.8 & \textbf{34.6} & -- & -- & 0.625 & 0.2K \\
+  Text-Blind & 32.0 & 48.1 & 25.8 & 18.9 & 94.9 & \textbf{49.3} & -- & -- & 0.267 & 7.1K \\
+  Caption-Only & 72.0 & 83.3 & 78.8 & 75.7 & 95.9 & \textbf{82.0} & -- & -- & 0.075 & 7.7K \\
+  Mem0-Text (LLM) & 73.0 & 77.8 & 75.8 & 67.6 & 95.9 & \textbf{80.0} & 46.1 & 46.0 & 0.090 & 4.2K \\
+  CaptionRAG & 74.0 & 74.1 & 72.7 & 78.4 & 93.9 & \textbf{79.7} & 56.2 & 73.0 & 0.066 & 1.8K \\
+  Mem0-Pixels (LLM) & 96.0 & 90.7 & 97.0 & 97.3 & 96.9 & \textbf{95.8} & 79.8 & 94.6 & 0.037 & 5.7K \\
+  FullContext (20 img) & 94.0 & 85.2 & 95.5 & 97.3 & 98.0 & \textbf{94.4} & 78.6 & 94.6 & 0.043 & 13.0K \\
+  RawPixelDelivery & 94.0 & 85.2 & 95.5 & 100.0 & 96.9 & \textbf{94.4} & 79.8 & 97.3 & 0.046 & 2.9K \\
+  \textbf{VisStateMem v3 (Ours)} & 95.0 & 83.3 & 93.9 & 100.0 & 98.0 & \textbf{94.4} & 84.3 & 100.0 & 0.042 & 2.8K \\
+  Oracle Retrieval (Gold Sess.) & 96.0 & 79.6 & 97.0 & 97.3 & 98.0 & \textbf{94.4} & 82.0 & 94.6 & 0.041 & 1.2K \\
+\midrule
+\multicolumn{11}{l}{\textit{\textbf{Backbone: gemini-3.1-flash-lite} ($n=318$)}} \\
+  Memory-Blind & 4.4 & 12.2 & 23.2 & 0.0 & 90.8 & \textbf{32.1} & -- & -- & 0.679 & 0.3K \\
+  Text-Blind & 19.8 & 42.9 & 26.8 & 11.4 & 90.8 & \textbf{43.1} & -- & -- & 0.569 & 7.7K \\
+  Caption-Only & 60.4 & 71.4 & 69.6 & 80.0 & 95.4 & \textbf{75.5} & -- & -- & 0.245 & 8.4K \\
+  FullContext (20 img) & 96.7 & 75.5 & 92.9 & 88.6 & 94.2 & \textbf{91.2} & 69.1 & 80.0 & 0.088 & 29.9K \\
+  \textbf{VisStateMem v3 (Ours)} & 97.8 & 85.7 & 94.6 & 91.4 & 93.1 & \textbf{93.4} & 77.8 & 88.6 & 0.066 & 6.1K \\
+\midrule
+\multicolumn{11}{l}{\textit{\textbf{Backbone: gemini-3.5-flash-lite} ($n=355$)}} \\
+  Memory-Blind & 6.0 & 46.3 & 18.2 & 0.0 & 90.8 & \textbf{37.2} & -- & -- & 0.613 & 0.3K \\
+  Text-Blind & 17.0 & 42.6 & 21.2 & 40.5 & 91.8 & \textbf{44.8} & -- & -- & 0.550 & 7.7K \\
+  Caption-Only & 60.0 & 53.7 & 65.1 & 73.0 & 95.9 & \textbf{71.3} & -- & -- & 0.285 & 8.4K \\
+  FullContext (20 img) & 96.0 & 81.5 & 90.9 & 94.6 & 90.8 & \textbf{91.3} & 82.0 & 91.9 & 0.087 & 29.9K \\
+  \textbf{VisStateMem v3 (Ours)} & 97.0 & 79.6 & 95.5 & 86.5 & 94.9 & \textbf{92.4} & 76.4 & 83.8 & 0.075 & 6.1K \\
+\bottomrule
+\end{tabular}
+\end{table*}

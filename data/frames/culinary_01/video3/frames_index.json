@@ -1,0 +1,522 @@
+[
+  {
+    "frame_rel": "data/frames/culinary_01/video3/step01_early_incomplete.jpg",
+    "step_idx": 1,
+    "step_label": "keep pan on medium heat add olive oil and saute onions and celery chops adding salt and cook onions translucent",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 29.9,
+    "blur_var": 270.6
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video3/step01_mid_progress.jpg",
+    "step_idx": 1,
+    "step_label": "keep pan on medium heat add olive oil and saute onions and celery chops adding salt and cook onions translucent",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 39.0,
+    "blur_var": 64.0
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video3/step01_target_complete.jpg",
+    "step_idx": 1,
+    "step_label": "keep pan on medium heat add olive oil and saute onions and celery chops adding salt and cook onions translucent",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 48.1,
+    "blur_var": 27.4
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video3/step02_early_incomplete.jpg",
+    "step_idx": 2,
+    "step_label": "add finely chopped garlic give a stir and cook for a minute",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 60.4,
+    "blur_var": 54.7
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video3/step02_mid_progress.jpg",
+    "step_idx": 2,
+    "step_label": "add finely chopped garlic give a stir and cook for a minute",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 66.0,
+    "blur_var": 48.1
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video3/step02_target_complete.jpg",
+    "step_idx": 2,
+    "step_label": "add finely chopped garlic give a stir and cook for a minute",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 71.6,
+    "blur_var": 66.7
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video3/step03_early_incomplete.jpg",
+    "step_idx": 3,
+    "step_label": "pour vegetable stock to the salted mixture and give a stir",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 77.1,
+    "blur_var": 60.9
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video3/step03_mid_progress.jpg",
+    "step_idx": 3,
+    "step_label": "pour vegetable stock to the salted mixture and give a stir",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 82.0,
+    "blur_var": 23.8
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video3/step03_target_complete.jpg",
+    "step_idx": 3,
+    "step_label": "pour vegetable stock to the salted mixture and give a stir",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 86.9,
+    "blur_var": 20.0
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video3/step04_early_incomplete.jpg",
+    "step_idx": 4,
+    "step_label": "now add 1 large can of crushed tomatoes to the broth and stir",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 94.3,
+    "blur_var": 50.5
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video3/step04_mid_progress.jpg",
+    "step_idx": 4,
+    "step_label": "now add 1 large can of crushed tomatoes to the broth and stir",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 102.0,
+    "blur_var": 34.6
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video3/step04_target_complete.jpg",
+    "step_idx": 4,
+    "step_label": "now add 1 large can of crushed tomatoes to the broth and stir",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 109.7,
+    "blur_var": 51.0
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video3/step05_early_incomplete.jpg",
+    "step_idx": 5,
+    "step_label": "bring to a simmer on high and bring to bubble seasoning with ground black pepper and cayenne and pepperica mix",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 119.75,
+    "blur_var": 40.2
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video3/step05_mid_progress.jpg",
+    "step_idx": 5,
+    "step_label": "bring to a simmer on high and bring to bubble seasoning with ground black pepper and cayenne and pepperica mix",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 128.5,
+    "blur_var": 46.4
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video3/step05_target_complete.jpg",
+    "step_idx": 5,
+    "step_label": "bring to a simmer on high and bring to bubble seasoning with ground black pepper and cayenne and pepperica mix",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 137.25,
+    "blur_var": 44.2
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video3/step06_early_incomplete.jpg",
+    "step_idx": 6,
+    "step_label": "add little sugar and wait till the soup comes up to a simmer",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 144.8,
+    "blur_var": 57.5
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video3/step06_mid_progress.jpg",
+    "step_idx": 6,
+    "step_label": "add little sugar and wait till the soup comes up to a simmer",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 149.0,
+    "blur_var": 39.9
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video3/step06_target_complete.jpg",
+    "step_idx": 6,
+    "step_label": "add little sugar and wait till the soup comes up to a simmer",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 153.2,
+    "blur_var": 50.7
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video3/step07_early_incomplete.jpg",
+    "step_idx": 7,
+    "step_label": "add 3tbs of regular long grain rice and stri to thicken the soup",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 161.4,
+    "blur_var": 61.4
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video3/step07_mid_progress.jpg",
+    "step_idx": 7,
+    "step_label": "add 3tbs of regular long grain rice and stri to thicken the soup",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 167.0,
+    "blur_var": 41.3
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video3/step07_target_complete.jpg",
+    "step_idx": 7,
+    "step_label": "add 3tbs of regular long grain rice and stri to thicken the soup",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 172.6,
+    "blur_var": 19.9
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video3/step08_early_incomplete.jpg",
+    "step_idx": 8,
+    "step_label": "adjust heat to maintain steady simmer",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 181.05,
+    "blur_var": 53.8
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video3/step08_mid_progress.jpg",
+    "step_idx": 8,
+    "step_label": "adjust heat to maintain steady simmer",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 183.5,
+    "blur_var": 464.9
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video3/step08_target_complete.jpg",
+    "step_idx": 8,
+    "step_label": "adjust heat to maintain steady simmer",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 185.95,
+    "blur_var": 458.6
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video3/step09_early_incomplete.jpg",
+    "step_idx": 9,
+    "step_label": "any fat rising to the top while simmering can be skimmed off and continue to simmer for about 35-45 minutes",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 191.55,
+    "blur_var": 75.1
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video3/step09_mid_progress.jpg",
+    "step_idx": 9,
+    "step_label": "any fat rising to the top while simmering can be skimmed off and continue to simmer for about 35-45 minutes",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 197.5,
+    "blur_var": 53.1
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video3/step09_target_complete.jpg",
+    "step_idx": 9,
+    "step_label": "any fat rising to the top while simmering can be skimmed off and continue to simmer for about 35-45 minutes",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 203.45,
+    "blur_var": 376.0
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video3/step10_early_incomplete.jpg",
+    "step_idx": 10,
+    "step_label": "when all veggies are cooked soft reduce heat to low and add salt and sugar per the taste and stir",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 210.6,
+    "blur_var": 265.9
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video3/step10_mid_progress.jpg",
+    "step_idx": 10,
+    "step_label": "when all veggies are cooked soft reduce heat to low and add salt and sugar per the taste and stir",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 219.0,
+    "blur_var": 24.5
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video3/step10_target_complete.jpg",
+    "step_idx": 10,
+    "step_label": "when all veggies are cooked soft reduce heat to low and add salt and sugar per the taste and stir",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 227.4,
+    "blur_var": 26.7
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video3/step11_early_incomplete.jpg",
+    "step_idx": 11,
+    "step_label": "blend the mixture using blender for few minutes till the soup is smooth and creamy",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 234.55,
+    "blur_var": 78.4
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video3/step11_mid_progress.jpg",
+    "step_idx": 11,
+    "step_label": "blend the mixture using blender for few minutes till the soup is smooth and creamy",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 240.5,
+    "blur_var": 34.7
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video3/step11_target_complete.jpg",
+    "step_idx": 11,
+    "step_label": "blend the mixture using blender for few minutes till the soup is smooth and creamy",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 246.45,
+    "blur_var": 37.8
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video3/step12_early_incomplete.jpg",
+    "step_idx": 12,
+    "step_label": "add thick cream stir and bring the soup to proper consistency",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 254.05,
+    "blur_var": 39.4
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video3/step12_mid_progress.jpg",
+    "step_idx": 12,
+    "step_label": "add thick cream stir and bring the soup to proper consistency",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 263.5,
+    "blur_var": 24.2
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video3/step12_target_complete.jpg",
+    "step_idx": 12,
+    "step_label": "add thick cream stir and bring the soup to proper consistency",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 272.95,
+    "blur_var": 15.4
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video3/step13_early_incomplete.jpg",
+    "step_idx": 13,
+    "step_label": "adjust for salt sweet and heat keep stir and serve hot garnishing with cream and chopped basil on top",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 294.1,
+    "blur_var": 22.9
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video3/step13_mid_progress.jpg",
+    "step_idx": 13,
+    "step_label": "adjust for salt sweet and heat keep stir and serve hot garnishing with cream and chopped basil on top",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 313.0,
+    "blur_var": 90.5
+  },
+  {
+    "frame_rel": "data/frames/culinary_01/video3/step13_target_complete.jpg",
+    "step_idx": 13,
+    "step_label": "adjust for salt sweet and heat keep stir and serve hot garnishing with cream and chopped basil on top",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 331.9,
+    "blur_var": 88.0
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video3\\step01_early_probe.jpg",
+    "step_idx": 1,
+    "step_label": "keep pan on medium heat add olive oil and saute onions and celery chops adding salt and cook onions translucent",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 32.24,
+    "blur_var": 36.6
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video3\\step01_target_probe.jpg",
+    "step_idx": 1,
+    "step_label": "keep pan on medium heat add olive oil and saute onions and celery chops adding salt and cook onions translucent",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 45.76,
+    "blur_var": 36.7
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video3\\step02_early_probe.jpg",
+    "step_idx": 2,
+    "step_label": "add finely chopped garlic give a stir and cook for a minute",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 61.84,
+    "blur_var": 45.3
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video3\\step02_target_probe.jpg",
+    "step_idx": 2,
+    "step_label": "add finely chopped garlic give a stir and cook for a minute",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 70.16,
+    "blur_var": 42.3
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video3\\step03_early_probe.jpg",
+    "step_idx": 3,
+    "step_label": "pour vegetable stock to the salted mixture and give a stir",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 78.36,
+    "blur_var": 48.7
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video3\\step03_target_probe.jpg",
+    "step_idx": 3,
+    "step_label": "pour vegetable stock to the salted mixture and give a stir",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 85.64,
+    "blur_var": 23.5
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video3\\step04_early_probe.jpg",
+    "step_idx": 4,
+    "step_label": "now add 1 large can of crushed tomatoes to the broth and stir",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 96.28,
+    "blur_var": 83.4
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video3\\step04_target_probe.jpg",
+    "step_idx": 4,
+    "step_label": "now add 1 large can of crushed tomatoes to the broth and stir",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 107.72,
+    "blur_var": 47.0
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video3\\step05_early_probe.jpg",
+    "step_idx": 5,
+    "step_label": "bring to a simmer on high and bring to bubble seasoning with ground black pepper and cayenne and pepperica mix",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 122.0,
+    "blur_var": 37.9
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video3\\step05_target_probe.jpg",
+    "step_idx": 5,
+    "step_label": "bring to a simmer on high and bring to bubble seasoning with ground black pepper and cayenne and pepperica mix",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 135.0,
+    "blur_var": 58.6
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video3\\step06_early_probe.jpg",
+    "step_idx": 6,
+    "step_label": "add little sugar and wait till the soup comes up to a simmer",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 145.88,
+    "blur_var": 46.2
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video3\\step06_target_probe.jpg",
+    "step_idx": 6,
+    "step_label": "add little sugar and wait till the soup comes up to a simmer",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 152.12,
+    "blur_var": 43.2
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video3\\step07_early_probe.jpg",
+    "step_idx": 7,
+    "step_label": "add 3tbs of regular long grain rice and stri to thicken the soup",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 162.84,
+    "blur_var": 58.6
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video3\\step07_target_probe.jpg",
+    "step_idx": 7,
+    "step_label": "add 3tbs of regular long grain rice and stri to thicken the soup",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 171.16,
+    "blur_var": 20.6
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video3\\step08_early_probe.jpg",
+    "step_idx": 8,
+    "step_label": "adjust heat to maintain steady simmer",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 181.68,
+    "blur_var": 48.5
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video3\\step08_target_probe.jpg",
+    "step_idx": 8,
+    "step_label": "adjust heat to maintain steady simmer",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 185.32,
+    "blur_var": 459.0
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video3\\step09_early_probe.jpg",
+    "step_idx": 9,
+    "step_label": "any fat rising to the top while simmering can be skimmed off and continue to simmer for about 35-45 minutes",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 193.08,
+    "blur_var": 67.2
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video3\\step09_target_probe.jpg",
+    "step_idx": 9,
+    "step_label": "any fat rising to the top while simmering can be skimmed off and continue to simmer for about 35-45 minutes",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 201.92,
+    "blur_var": 370.3
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video3\\step10_early_probe.jpg",
+    "step_idx": 10,
+    "step_label": "when all veggies are cooked soft reduce heat to low and add salt and sugar per the taste and stir",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 212.76,
+    "blur_var": 32.9
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video3\\step10_target_probe.jpg",
+    "step_idx": 10,
+    "step_label": "when all veggies are cooked soft reduce heat to low and add salt and sugar per the taste and stir",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 225.24,
+    "blur_var": 31.7
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video3\\step11_early_probe.jpg",
+    "step_idx": 11,
+    "step_label": "blend the mixture using blender for few minutes till the soup is smooth and creamy",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 236.08,
+    "blur_var": 78.8
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video3\\step11_target_probe.jpg",
+    "step_idx": 11,
+    "step_label": "blend the mixture using blender for few minutes till the soup is smooth and creamy",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 244.92,
+    "blur_var": 39.3
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video3\\step12_early_probe.jpg",
+    "step_idx": 12,
+    "step_label": "add thick cream stir and bring the soup to proper consistency",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 256.48,
+    "blur_var": 40.9
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video3\\step12_target_probe.jpg",
+    "step_idx": 12,
+    "step_label": "add thick cream stir and bring the soup to proper consistency",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 270.52,
+    "blur_var": 17.1
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video3\\step13_early_probe.jpg",
+    "step_idx": 13,
+    "step_label": "adjust for salt sweet and heat keep stir and serve hot garnishing with cream and chopped basil on top",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 298.96,
+    "blur_var": 16.6
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_01\\video3\\step13_target_probe.jpg",
+    "step_idx": 13,
+    "step_label": "adjust for salt sweet and heat keep stir and serve hot garnishing with cream and chopped basil on top",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 327.04,
+    "blur_var": 78.3
+  }
+]

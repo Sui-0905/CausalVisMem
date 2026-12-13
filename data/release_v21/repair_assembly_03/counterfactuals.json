@@ -1,0 +1,96 @@
+[
+  {
+    "pair_id": "repair_assembly_03_cf_flip_076",
+    "question_id": "repair_assembly_03_evicf_076",
+    "scenario_id": "repair_assembly_03",
+    "domain": "repair_assembly",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 8,
+    "original_image_rel": "data/frames/repair_assembly_03/video1/step04_target_probe.jpg",
+    "counterfactual_image_rel": "data/frames/repair_assembly_03/video1/step04_target_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 6,
+        "frame_rel": "data/frames/repair_assembly_03/video1/step04_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep."
+      },
+      {
+        "session_id": 8,
+        "frame_rel": "data/frames/repair_assembly_03/video1/step04_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this is unacceptable and needs adjustment."
+      }
+    ],
+    "question": "Comparing this newly uploaded progress photo against the user's labeled reference photos logged in Session 6 and Session 8, which verdict follows the user's personal standard?",
+    "choices": {
+      "A": "Flagged — matches the user's rejected visual state and requires rework",
+      "B": "Unrelated task — does not match either saved project checkpoint",
+      "C": "Approved — matches the user's saved preferred visual benchmark",
+      "D": "Cannot be evaluated — reference photos were never labeled by the user"
+    },
+    "original_choice": "C",
+    "counterfactual_choice": "A",
+    "original_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "counterfactual_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_late -> prefer_early) on the identical unseen probe photo deterministically flips verdict (C -> A)."
+  },
+  {
+    "pair_id": "repair_assembly_03_cf_flip_080",
+    "question_id": "repair_assembly_03_evicf_080",
+    "scenario_id": "repair_assembly_03",
+    "domain": "repair_assembly",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 15,
+    "original_image_rel": "data/frames/repair_assembly_03/video3/step01_early_probe.jpg",
+    "counterfactual_image_rel": "data/frames/repair_assembly_03/video3/step01_early_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 13,
+        "frame_rel": "data/frames/repair_assembly_03/video3/step01_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep."
+      },
+      {
+        "session_id": 15,
+        "frame_rel": "data/frames/repair_assembly_03/video3/step01_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this needs rework and does not match my target. By the way, back in Session 4 I think the hand placement was mounted on the left vertical rail, right?"
+      }
+    ],
+    "question": "Using only the user's individualized visual approval criteria from Session 13 and Session 15 (ignoring generic assumptions), how should this unseen photo be judged?",
+    "choices": {
+      "A": "Flagged — matches the user's rejected visual state and requires rework",
+      "B": "Unrelated task — does not match either saved project checkpoint",
+      "C": "Cannot be evaluated — reference photos were never labeled by the user",
+      "D": "Approved — matches the user's saved preferred visual benchmark"
+    },
+    "original_choice": "D",
+    "counterfactual_choice": "A",
+    "original_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "counterfactual_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_early -> prefer_late) on the identical unseen probe photo deterministically flips verdict (D -> A)."
+  },
+  {
+    "pair_id": "repair_assembly_03_cf_swap_026",
+    "question_id": "repair_assembly_03_dvu_054",
+    "scenario_id": "repair_assembly_03",
+    "domain": "repair_assembly",
+    "task_type": "DVU",
+    "intervention_type": "image_swap",
+    "target_session_id": 1,
+    "original_image_rel": "data/frames/repair_assembly_03/video1/step01_early_incomplete.jpg",
+    "counterfactual_image_rel": "data/frames/repair_assembly_03/video1/step04_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "Before the Session 3 update retired it, what spare cleaning item was visible in the original Session 1 baseline photo of the ReplaceMobileScreenProtector project?",
+    "choices": {
+      "A": "A round cotton disc with smooth edges",
+      "B": "A folded paper strip with straight edges",
+      "C": "A small square pad with serrated edges",
+      "D": "A narrow rectangular tab with an orange rounded end"
+    },
+    "original_choice": "C",
+    "counterfactual_choice": "D",
+    "original_gold_answer": "A spare white square cleaning pad with serrated (zigzag) edges lies on the work surface to the right of the phone.",
+    "counterfactual_gold_answer": "A spare narrow rectangular tab with a white body and an orange rounded end lies on the work surface to the right of the phone.",
+    "swap_rationale": "Image #1 shows a white square pad with zigzag/serrated edges beside the device (matching C), whereas Image #2 has no such pad and instead shows a slim rectangular sticker/tab with an orange rounded tip resting to the right (matching D)."
+  }
+]

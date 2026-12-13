@@ -1,0 +1,312 @@
+{
+  "timestamp_utc": "2026-11-30T03:15:13.118917+00:00",
+  "audited_n": 30,
+  "pass_count": 8,
+  "warn_count": 18,
+  "fail_count": 4,
+  "pass_rate": 0.2667,
+  "high_shortcut_risk_count": 4,
+  "cost_usd": 0.0,
+  "findings": [
+    {
+      "question_id": "crafts_daily_02_cmcabs_082",
+      "task_type": "CMC-ABS",
+      "subtask": "loftus_verbal_misinformation",
+      "verdict": "PASS",
+      "shortcut_risk": "low",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The Session 17 dialogue plants a false 'natural kraft brown' recollection (option A) that the assistant does not confirm, so text-only solvers are misled rather than helped; the gold answer B is unambiguously grounded in the bright red sheet visible in Evidence Image #1. Distractors are symmetric in specificity and no stem phrasing leaks the color."
+    },
+    {
+      "question_id": "repair_assembly_03_cmcabs_100",
+      "task_type": "CMC-ABS",
+      "subtask": "visual_unanswerable_abstention",
+      "verdict": "PASS",
+      "shortcut_risk": "low",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The connector at the bulb's rear is genuinely occluded by the hand and housing, so abstention (B) is visually justified; the three specific distractors are balanced in detail with no text leak or self-answering phrasing. The only mild concern is that 'not visible' options can be guessed via an abstention meta-prior, but this does not constitute a genuine shortcut here."
+    },
+    {
+      "question_id": "repair_assembly_03_cmcabs_083",
+      "task_type": "CMC-ABS",
+      "subtask": "loftus_verbal_misinformation",
+      "verdict": "WARN",
+      "shortcut_risk": "medium",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The gold is visually accurate (a white smartphone lies vertically on the surface), but the stem's project name 'ReplaceMobileScreenProtector' plus the phrase 'device placement' strongly cue a phone via world priors, while all three distractors are hand tools — an option asymmetry that lets a solver pick B without retrieving the photo. The Session 12 Allen-key misinformation is not confirmed by the assistant, so it doesn't leak, but the semantic shortcut remains."
+    },
+    {
+      "question_id": "culinary_01_cmcabs_100",
+      "task_type": "CMC-ABS",
+      "subtask": "visual_unanswerable_abstention",
+      "verdict": "WARN",
+      "shortcut_risk": "medium",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The gold is visually correct (the pot's exterior base is outside the frame), but the option set is asymmetric: three near-identical brand guesses versus one lone 'not visible' meta-option, a classic abstention tell that lets a solver pick C without ever retrieving the photo. The stem also presupposes a stamp exists, mildly conflicting with the abstention answer; consider adding a second non-brand distractor to balance the options."
+    },
+    {
+      "question_id": "repair_assembly_01_cmcabs_092",
+      "task_type": "CMC-ABS",
+      "subtask": "visual_unanswerable_abstention",
+      "verdict": "PASS",
+      "shortcut_risk": "low",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The stem and dialogue contain no port/speaker details, and the three concrete connector layouts are mutually exclusive with no world-prior elimination (Lightning/USB-C/micro-USB all plausible), so abstention cannot be reached without inspecting the photo. The evidence frame is a front-on view where the bottom edge's port and grille are indeed not resolved, making B correct; minor residual risk that solvers default to the abstention option on fine-detail questions, but nothing here forces it."
+    },
+    {
+      "question_id": "culinary_03_cmcabs_099",
+      "task_type": "CMC-ABS",
+      "subtask": "visual_unanswerable_abstention",
+      "verdict": "WARN",
+      "shortcut_risk": "medium",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The gold is visually correct (no legible brand stamp around the drain), but the option set is asymmetric: three concrete brands versus a single 'not visible' catch-all, which invites world-prior guessing of B without ever retrieving the photo. The stem also presupposes a stamped brand exists, mildly biasing toward the negation option; tightening distractor symmetry would reduce the shortcut."
+    },
+    {
+      "question_id": "repair_assembly_01_dvu_059",
+      "task_type": "DVU",
+      "subtask": "proactive_interference_latest",
+      "verdict": "WARN",
+      "shortcut_risk": "medium",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The original gold (B) is visually accurate for Session 20 and the swap photo does support A, but the dialogue leaks a strong world-prior shortcut: the user states they are 'about to seat the replacement module into the bay' and it 'slid in perfectly,' which points to the tray/caddy (B) over the laptop body (A) or loose trim/plate without ever retrieving the photo. Additionally, the swap_rationale mislabels the images (calls Image #1 the tray-held shot when it is actually the laptop), a metadata inconsistency that should be corrected."
+    },
+    {
+      "question_id": "repair_assembly_01_dvu_065",
+      "task_type": "DVU",
+      "subtask": "proactive_interference_latest",
+      "verdict": "WARN",
+      "shortcut_risk": "medium",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The dialogue does not leak the tool identity and the Session 19 image supports a small hex/Allen key, but option A is the only plausible office-chair assembly fastening tool while the other choices are comparatively exotic or bulky. This creates a moderate world-prior shortcut risk even without viewing the evidence photo."
+    },
+    {
+      "question_id": "crafts_daily_03_dvu_063",
+      "task_type": "DVU",
+      "subtask": "proactive_interference_latest",
+      "verdict": "WARN",
+      "shortcut_risk": "medium",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": false,
+      "critique": "Original answer A is correctly grounded in the Session 20 photo (green matcha in a handled clear glass mug), but distractors B/C/D are all drawn from the retired Session 5 image, so an agent recalling only the baseline could eliminate them and guess A without retrieving Session 20. The counterfactual is also weak: the swap photo shows hot water being poured into an empty white bowl with no prepared green tea visible, so labeling B as the vessel 'holding the prepared green tea' is visually inaccurate."
+    },
+    {
+      "question_id": "crafts_daily_01_dvu_050",
+      "task_type": "DVU",
+      "subtask": "retroactive_interference_past",
+      "verdict": "WARN",
+      "shortcut_risk": "medium",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The stem explicitly points to the Session 1 photo and the dialogue describes using a tool to place seeds in growing medium, which lets a solver eliminate the roller (B) and favor the fork (A) over spade/trowel via world priors without retrieving the image. Additionally the dialogue's 'balcony garden/vessel' framing contradicts the ground-plot evidence photos, creating mild grounding incoherence."
+    },
+    {
+      "question_id": "repair_assembly_02_dvu_049",
+      "task_type": "DVU",
+      "subtask": "proactive_interference_latest",
+      "verdict": "WARN",
+      "shortcut_risk": "medium",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The stem's 'latest approved Session 19' framing plus the project name (ReplaceCDDriveWithSSD) and mastery-phase context let a solver eliminate the screwdriver (early disassembly tool), bezel, and RAM distractors and pick the SSD-related silver tray (C) without ever seeing the photo; the swap_rationale also mislabels Image #1/#2. Visual grounding of C and the image-swap flip to A are otherwise correct."
+    },
+    {
+      "question_id": "repair_assembly_03_dvu_063",
+      "task_type": "DVU",
+      "subtask": "proactive_interference_latest",
+      "verdict": "FAIL",
+      "shortcut_risk": "high",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "Option asymmetry enables zero-shot solving: Ryobi power tools are prominently visible on the pegboard in Evidence Image #1 (Session 5), establishing brand context that makes option A (Ryobi) the only plausible choice without needing to retrieve or examine Evidence Image #2. The distractor brands (Diablo, DeWalt, Makita) have no visual presence in any provided evidence, allowing world-prior elimination."
+    },
+    {
+      "question_id": "crafts_daily_03_esb_047",
+      "task_type": "ESB",
+      "subtask": "cross_session_rule_binding",
+      "verdict": "WARN",
+      "shortcut_risk": "medium",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The Session 11 dialogue explicitly describes 'transferring the liquid into the cup' and 'prep the soil mix,' which lets a solver infer a reflective metal vessel (liquid pouring) with no visible soil yet, selecting B without ever retrieving the photo; the stem's material/action pairing is thus partly text-leaked. The gold visual reading (stainless kettle, no soil/bark) is accurate against Evidence Image #1, but the plant-tree narrative awkwardly mismatches the matcha-pouring photo."
+    },
+    {
+      "question_id": "crafts_daily_02_esb_048",
+      "task_type": "ESB",
+      "subtask": "cross_session_rule_binding",
+      "verdict": "FAIL",
+      "shortcut_risk": "high",
+      "visual_grounding_valid": false,
+      "cf_flip_valid": true,
+      "critique": "The claimed gold B is visually wrong: the Session 13 photo shows vivid green matcha (plant-derived tea), which under the saved rule ('green leaves, plant stems, or floral petals -> botanical-freshness check') should map to A, not 'non-botanical'; the rationale's assertion that a green beverage 'counts as an inorganic craft item' contradicts both the image and the rule. Additionally, the dialogue leaks the visual state ('MakeMatchaTea', 'mixing a hot beverage'), letting a solver eliminate the pale-beige options C/D without ever retrieving the evidence photo."
+    },
+    {
+      "question_id": "culinary_01_esb_029",
+      "task_type": "ESB",
+      "subtask": "cross_session_rule_binding",
+      "verdict": "WARN",
+      "shortcut_risk": "medium",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The rule is fully text-leaked in Session 2 and the stem presupposes a stainless-steel vessel, so options C/D are eliminable without any image; worse, the dialogue's 'simmering liquid' cue plus world priors (stainless pots tolerate standard heat) make A guessable over B without retrieving the photo. The gold is visually accurate (bright silver riveted stainless pot), but the item would be stronger if the material were not inferable from context."
+    },
+    {
+      "question_id": "crafts_daily_02_esb_043",
+      "task_type": "ESB",
+      "subtask": "cross_session_rule_binding",
+      "verdict": "WARN",
+      "shortcut_risk": "medium",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The Session 12 dialogue explicitly describes 'floral components' and a flower-crown project, letting a solver eliminate the yellow/white options and pick the dry-craft tag via world priors (flowers aren't hydrated) without ever retrieving the evidence photo. Visual grounding is accurate (red/purple clusters, no moisture), but the stem's floral context plus commonsense makes the color/moisture discrimination largely bypassable."
+    },
+    {
+      "question_id": "repair_assembly_02_esb_030",
+      "task_type": "ESB",
+      "subtask": "cross_session_rule_binding",
+      "verdict": "FAIL",
+      "shortcut_risk": "high",
+      "visual_grounding_valid": false,
+      "cf_flip_valid": false,
+      "critique": "The saved rule keys on rubber/foam/black gasket parts vs rigid wood/metal only, but the options and gold substitute a 'soft yellow wiping pad' criterion that appears nowhere in the rule, so the binding is unfaithful; worse, Session 7's dialogue explicitly describes an active surface-cleaning step with cleaning supplies, letting a solver pick A without ever retrieving the photo. The counterfactual swap also fails: Image #2 still shows a yellow pad at the table edge plus black gasket-like parts, which under the literal rule would trigger flex-material inspection rather than the claimed D."
+    },
+    {
+      "question_id": "repair_assembly_03_esb_032",
+      "task_type": "ESB",
+      "subtask": "cross_session_rule_binding",
+      "verdict": "FAIL",
+      "shortcut_risk": "high",
+      "visual_grounding_valid": false,
+      "cf_flip_valid": true,
+      "critique": "The Session 6 rule is quoted verbatim in the dialogue, so options A and D are both rule-consistent while B and C are self-contradictory; the answer then hinges only on a dry-vs-greasy guess that world priors resolve toward 'dry clean' for a retail blade photo, requiring no evidence retrieval. Worse, the claimed gold misdescribes the image: Evidence #1 shows a Ryobi miter-saw blade with a hand and wrench plus an instructional caption about rotating the blade guard—no lubricant-residue workflow context—and the Session 11 'setup photo' is never actually provided or described as dry/clean, leaving the gold visually ungrounded."
+    },
+    {
+      "question_id": "culinary_02_evicf_076",
+      "task_type": "EVI-CF",
+      "subtask": "experiential_threshold_transfer",
+      "verdict": "PASS",
+      "shortcut_risk": "low",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The unseen probe clearly matches the thick scrambled/curdled texture of the Session 8 approved benchmark rather than the runny liquid state of the Session 6 rejected frame, so gold A is visually grounded and requires retrieving both evidence photos. The feedback_flip overrides cleanly reverse the labels (S6 approved, S8 rejected), deterministically flipping the verdict to B; no text leak or option asymmetry lets a solver answer without the images."
+    },
+    {
+      "question_id": "crafts_daily_01_evicf_075",
+      "task_type": "EVI-CF",
+      "subtask": "experiential_threshold_transfer",
+      "verdict": "PASS",
+      "shortcut_risk": "low",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The unseen probe is pixel-identical to the Session 6 photo (rejected) and clearly distinct from the Session 8 roller photo (approved), so C is correctly grounded and requires retrieving both evidence images; no text leak or option asymmetry lets a solver pick C without them. The feedback_flip overrides cleanly swap the labels on the same photos, deterministically yielding B."
+    },
+    {
+      "question_id": "culinary_02_evicf_073",
+      "task_type": "EVI-CF",
+      "subtask": "experiential_threshold_transfer",
+      "verdict": "PASS",
+      "shortcut_risk": "low",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The unseen probe is visually identical to the Session 4 approved benchmark (plain sautéed lobster) and clearly distinct from the Session 2 rejected egg-pour state, so D is well-grounded and the feedback_flip overrides deterministically yield A. No text leak or option asymmetry lets a solver pick between Approved/Rejected without retrieving the evidence photos; distractors B/C are properly ruled out only by the labeled references."
+    },
+    {
+      "question_id": "crafts_daily_03_evicf_079",
+      "task_type": "EVI-CF",
+      "subtask": "experiential_threshold_transfer",
+      "verdict": "WARN",
+      "shortcut_risk": "medium",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The unseen probe is visually ambiguous: the pitcher is upright with no active pour (matching neither reference cleanly), and the mug's fill level actually resembles the Session-10 APPROVED state more than the Session-12 REJECTED state, so the gold 'C' rests on a weak/arguable visual match rather than a decisive one. The counterfactual flip is coherent, but the near-identical reference photos plus this ambiguity make the item fragile."
+    },
+    {
+      "question_id": "crafts_daily_03_evicf_084",
+      "task_type": "EVI-CF",
+      "subtask": "experiential_threshold_transfer",
+      "verdict": "PASS",
+      "shortcut_risk": "low",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The unseen probe is visually near-identical to the Session 18 approved benchmark (same pink sleeve, hole, and white stick) and clearly distinct from the two-handed bare-root Session 16 rejected state, so A is well-grounded and requires retrieving the evidence photos; no text leak or option asymmetry. The feedback_flip overrides cleanly reverse both labels (S16→approved, S18→rejected), deterministically flipping the verdict to B on the identical probe."
+    },
+    {
+      "question_id": "repair_assembly_02_evicf_075",
+      "task_type": "EVI-CF",
+      "subtask": "experiential_threshold_transfer",
+      "verdict": "PASS",
+      "shortcut_risk": "low",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The unseen probe is a near-identical continuation of the Session 8 approved frame (same screwdriver, caddy, and chassis), so B is visually grounded and the feedback_flip deterministically yields C; no text leak or option asymmetry lets a solver pick B without retrieving the evidence photos. Minor noise: the flex/rigid tagging rule is an unused distractor and the two evidence frames are quite similar, but neither creates a genuine shortcut."
+    },
+    {
+      "question_id": "repair_assembly_03_ver_023",
+      "task_type": "VER",
+      "subtask": "detail_recall",
+      "verdict": "WARN",
+      "shortcut_risk": "medium",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The stem leaks the display is dark, making option D (not visible/occluded) trivially eliminable without the photo, and the gold descriptor 'pale cream-toned' is imprecise for what reads as a white/silver iPhone bezel, leaving mild ambiguity against the rose-gold distractor. No dialogue text leak of the body color exists, so retrieval is still required, but the self-answering 'dark display' phrasing and loose color wording warrant tightening."
+    },
+    {
+      "question_id": "crafts_daily_01_ver_019",
+      "task_type": "VER",
+      "subtask": "detail_recall",
+      "verdict": "WARN",
+      "shortcut_risk": "medium",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The dialogue contains no color leak and the gold (yellow/white/purple) matches the daisies on the table, but option asymmetry is a concern: B ('not visible or occluded') is directly contradicted by the stem's premise that blossoms are shown, and C/D list hues atypical for craft daisies, so a solver could plausibly guess A via world priors without retrieving the photo. Tightening distractors to plausible near-miss palettes (e.g., yellow/white/pink) would remove this shortcut."
+    },
+    {
+      "question_id": "repair_assembly_01_ver_023",
+      "task_type": "VER",
+      "subtask": "detail_recall",
+      "verdict": "WARN",
+      "shortcut_risk": "medium",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The dialogue repeatedly primes a 'workbench/table' surface (parts on workbench, hardware rolling off the table), which conflicts with the gold cardboard-carton answer and could mislead solvers; additionally the image shows two cartons placed side-by-side rather than 'stacked,' making option A's wording slightly inaccurate though still the only plausible choice."
+    },
+    {
+      "question_id": "culinary_03_ver_010",
+      "task_type": "VER",
+      "subtask": "detail_recall",
+      "verdict": "WARN",
+      "shortcut_risk": "low",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The dialogue does not leak the location and retrieval is still required, but the chicken piece sits only slightly left of center in a fairly centered composition, making 'left side' vs 'center' somewhat ambiguous rather than cleanly discriminable."
+    },
+    {
+      "question_id": "crafts_daily_03_ver_005",
+      "task_type": "VER",
+      "subtask": "detail_recall",
+      "verdict": "WARN",
+      "shortcut_risk": "medium",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": false,
+      "critique": "Original answer B is correctly grounded (white tape roll with printed core at upper left), but the counterfactual gold D is visually inaccurate: in the swap photo the upper-left region shows a hand and brown paper, while the artificial flower stems/yellow bloom sit along the top-center/top-right edge, not the upper left. Additionally, option asymmetry lets a solver pick B zero-shot since it is the only generic 'crafting material' fitting the stem's description, with A/D being flower-specific distractors."
+    },
+    {
+      "question_id": "culinary_02_ver_023",
+      "task_type": "VER",
+      "subtask": "detail_recall",
+      "verdict": "WARN",
+      "shortcut_risk": "medium",
+      "visual_grounding_valid": true,
+      "cf_flip_valid": true,
+      "critique": "The gold answer is visually accurate (lobster pieces with reddish-orange shells and exposed white meat), but the dialogue's 'heating stage' cue plus world priors let a solver eliminate raw-ivory (A) and charred-mahogany (D) and favor cooked-crustacean red (B) over the occlusion distractor (C) without ever retrieving the photo. Option asymmetry (one plausible cooked-seafood color vs. implausible/absent alternatives) creates a moderate zero-shot shortcut."
+    }
+  ]
+}

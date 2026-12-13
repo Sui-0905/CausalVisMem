@@ -1,0 +1,242 @@
+[
+  {
+    "frame_rel": "data/frames/culinary_04/video2/step01_early_incomplete.jpg",
+    "step_idx": 1,
+    "step_label": "add salt to a pot of boiling water and add penne pasta",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 7.35,
+    "blur_var": 214.0
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video2/step01_mid_progress.jpg",
+    "step_idx": 1,
+    "step_label": "add salt to a pot of boiling water and add penne pasta",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 10.5,
+    "blur_var": 205.8
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video2/step01_target_complete.jpg",
+    "step_idx": 1,
+    "step_label": "add salt to a pot of boiling water and add penne pasta",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 13.65,
+    "blur_var": 177.0
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video2/step02_early_incomplete.jpg",
+    "step_idx": 2,
+    "step_label": "add oil chopped onion bell pepper mushrooms and garlic to a pan",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 22.8,
+    "blur_var": 180.1
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video2/step02_mid_progress.jpg",
+    "step_idx": 2,
+    "step_label": "add oil chopped onion bell pepper mushrooms and garlic to a pan",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 34.0,
+    "blur_var": 337.9
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video2/step02_target_complete.jpg",
+    "step_idx": 2,
+    "step_label": "add oil chopped onion bell pepper mushrooms and garlic to a pan",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 45.2,
+    "blur_var": 405.0
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video2/step03_early_incomplete.jpg",
+    "step_idx": 3,
+    "step_label": "add tomato puree to the pan",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 55.75,
+    "blur_var": 234.6
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video2/step03_mid_progress.jpg",
+    "step_idx": 3,
+    "step_label": "add tomato puree to the pan",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 57.5,
+    "blur_var": 238.5
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video2/step03_target_complete.jpg",
+    "step_idx": 3,
+    "step_label": "add tomato puree to the pan",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 59.25,
+    "blur_var": 291.1
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video2/step04_early_incomplete.jpg",
+    "step_idx": 4,
+    "step_label": "add oregano basil thyme rosemary salt and pepper to the pan and stir",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 67.8,
+    "blur_var": 371.0
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video2/step04_mid_progress.jpg",
+    "step_idx": 4,
+    "step_label": "add oregano basil thyme rosemary salt and pepper to the pan and stir",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 72.0,
+    "blur_var": 485.0
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video2/step04_target_complete.jpg",
+    "step_idx": 4,
+    "step_label": "add oregano basil thyme rosemary salt and pepper to the pan and stir",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 76.2,
+    "blur_var": 329.5
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video2/step05_early_incomplete.jpg",
+    "step_idx": 5,
+    "step_label": "mix the pasta and sauce in a pot and add to a tray",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 81.1,
+    "blur_var": 262.5
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video2/step05_mid_progress.jpg",
+    "step_idx": 5,
+    "step_label": "mix the pasta and sauce in a pot and add to a tray",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 86.0,
+    "blur_var": 421.7
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video2/step05_target_complete.jpg",
+    "step_idx": 5,
+    "step_label": "mix the pasta and sauce in a pot and add to a tray",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 90.9,
+    "blur_var": 202.6
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video2/step06_early_incomplete.jpg",
+    "step_idx": 6,
+    "step_label": "top the pasta with mozzarella cheese and pepperoni",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 96.4,
+    "blur_var": 654.3
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video2/step06_mid_progress.jpg",
+    "step_idx": 6,
+    "step_label": "top the pasta with mozzarella cheese and pepperoni",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 102.0,
+    "blur_var": 890.5
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video2/step06_target_complete.jpg",
+    "step_idx": 6,
+    "step_label": "top the pasta with mozzarella cheese and pepperoni",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 107.6,
+    "blur_var": 487.0
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_04\\video2\\step01_early_probe.jpg",
+    "step_idx": 1,
+    "step_label": "add salt to a pot of boiling water and add penne pasta",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 8.16,
+    "blur_var": 210.1
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_04\\video2\\step01_target_probe.jpg",
+    "step_idx": 1,
+    "step_label": "add salt to a pot of boiling water and add penne pasta",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 12.84,
+    "blur_var": 177.0
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_04\\video2\\step02_early_probe.jpg",
+    "step_idx": 2,
+    "step_label": "add oil chopped onion bell pepper mushrooms and garlic to a pan",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 25.68,
+    "blur_var": 207.1
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_04\\video2\\step02_target_probe.jpg",
+    "step_idx": 2,
+    "step_label": "add oil chopped onion bell pepper mushrooms and garlic to a pan",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 42.32,
+    "blur_var": 410.3
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_04\\video2\\step03_early_probe.jpg",
+    "step_idx": 3,
+    "step_label": "add tomato puree to the pan",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 56.2,
+    "blur_var": 237.9
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_04\\video2\\step03_target_probe.jpg",
+    "step_idx": 3,
+    "step_label": "add tomato puree to the pan",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 58.8,
+    "blur_var": 203.0
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_04\\video2\\step04_early_probe.jpg",
+    "step_idx": 4,
+    "step_label": "add oregano basil thyme rosemary salt and pepper to the pan and stir",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 68.88,
+    "blur_var": 586.7
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_04\\video2\\step04_target_probe.jpg",
+    "step_idx": 4,
+    "step_label": "add oregano basil thyme rosemary salt and pepper to the pan and stir",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 75.12,
+    "blur_var": 380.1
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_04\\video2\\step05_early_probe.jpg",
+    "step_idx": 5,
+    "step_label": "mix the pasta and sauce in a pot and add to a tray",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 82.36,
+    "blur_var": 373.2
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_04\\video2\\step05_target_probe.jpg",
+    "step_idx": 5,
+    "step_label": "mix the pasta and sauce in a pot and add to a tray",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 89.64,
+    "blur_var": 269.3
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_04\\video2\\step06_early_probe.jpg",
+    "step_idx": 6,
+    "step_label": "top the pasta with mozzarella cheese and pepperoni",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 97.84,
+    "blur_var": 634.0
+  },
+  {
+    "frame_rel": "data\\frames\\culinary_04\\video2\\step06_target_probe.jpg",
+    "step_idx": 6,
+    "step_label": "top the pasta with mozzarella cheese and pepperoni",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 106.16,
+    "blur_var": 645.5
+  }
+]

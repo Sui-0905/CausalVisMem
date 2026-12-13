@@ -1,0 +1,1563 @@
+[
+  {
+    "question_id": "crafts_daily_02_ver_003",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "spatial",
+    "difficulty": "hard",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      2
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video1/step02_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 2 checkpoint photo from your MakePaperWindMill project, how is the hand on the right side of the frame positioned relative to the red paper?",
+    "choices": {
+      "A": "Right hand steadying the paper edge with fingertips",
+      "B": "Left hand steadying the paper edge with fingertips",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "Right hand holding a thin wooden stick beside the folded red pinwheel"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The right hand holds and steadies the edge of the red paper with its fingertips while the scissors cut along it.",
+    "atomic_nuggets": [
+      "The hand at the right of the frame is the right hand",
+      "Its fingertips press and steady the red paper's edge rather than any tool"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.125,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_ver_007",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "action_stage",
+    "difficulty": "easy",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      6
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video1/step03_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 6 photo from your Day 49 windmill paper-craft checkpoint, what is the current physical state of the red paper sheet's edges?",
+    "choices": {
+      "A": "All four corners folded inward to the center and pinned, forming a closed pinwheel shape",
+      "B": "One edge partly turned inward, remaining edges still flat",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "Every edge still completely flat and untouched"
+    },
+    "correct_choice": "B",
+    "gold_answer": "Only one edge of the red paper has been partially turned inward while the rest of the sheet remains flat, an early incomplete stage.",
+    "atomic_nuggets": [
+      "Red paper shows a single edge partially bent inward",
+      "Remaining edges of the sheet are still flat and uncreased"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.25,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_ver_013",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "tool_object",
+    "difficulty": "easy",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      11
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video2/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 11 preparation photo for your MakeMatchaTea project, what cutting implement is resting on the left side of the table?",
+    "choices": {
+      "A": "A pair of scissors with yellow handles",
+      "B": "A craft knife with a black handle",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "A wire cutter with red rubber grips"
+    },
+    "correct_choice": "A",
+    "gold_answer": "A pair of scissors with yellow handles rests on the left side of the table.",
+    "atomic_nuggets": [
+      "The cutting tool shown is a pair of scissors.",
+      "The scissors have yellow handles and sit at the table's left edge."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1429,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_ver_021",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "color",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      17
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video2/step02_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 17 checkpoint photo of the MakeFlowerCrown project, what color is the crafter's short-sleeved top?",
+    "choices": {
+      "A": "A soft pastel pink tone",
+      "B": "A plain bright white tone",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "A muted sage green tone"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The crafter is wearing a plain white short-sleeved top.",
+    "atomic_nuggets": [
+      "The crafter's short-sleeved top is plain white.",
+      "The top has no dominant colored pattern, only a small floral graphic."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.4167,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_ver_023",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "spatial",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video1/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 19 photo of the MakePaperWindMill setup, how are the crafter's hands positioned relative to the red paper?",
+    "choices": {
+      "A": "Both palms resting on opposite edges of the paper",
+      "B": "One palm pressing the center while the other lifts a corner",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "Both palms hovering above the paper without touching it"
+    },
+    "correct_choice": "A",
+    "gold_answer": "Both hands rest flat on the two opposite side edges of the red paper.",
+    "atomic_nuggets": [
+      "Both hands contact the paper at its left and right side edges simultaneously",
+      "Neither hand is centered on the sheet or lifted away from it"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_ver_004",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "physical_state",
+    "difficulty": "easy",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 3 checkpoint photo from 2025-03-26, what is the physical shape state of the red paper sheet on the work surface?",
+    "choices": {
+      "A": "Lying completely flat as an uncreased full square sheet",
+      "B": "Creased over into a three-sided pointed wedge form",
+      "C": "Cut at the corners and folded inward into a four-bladed pinwheel shape with its points gathered at a pinned center",
+      "D": "Cut apart into several thin equal-length straight strips"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The red paper has been creased over so that it forms a triangular, pointed wedge rather than a flat square.",
+    "atomic_nuggets": [
+      "Red paper is creased into a triangular pointed wedge shape",
+      "The sheet is no longer a flat uncreased square in this checkpoint"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1818,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_ver_015",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "spatial",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video2/step03_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 12 practice photo for the MakeFlowerCrown project, how are the separate floral component groups laid out on the work surface?",
+    "choices": {
+      "A": "Stacked in one overlapping pile at the center",
+      "B": "Laid side by side in a row spanning the surface",
+      "C": "Grouped in a tight ring around the center point",
+      "D": "Not visible or occluded in the uploaded photo"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The red blooms, purple sprigs, and wired bud stems sit as separate groups placed side by side in a left-to-right row spanning the white work surface.",
+    "atomic_nuggets": [
+      "Three distinct floral groups occupy separate left, middle, and right positions on the surface",
+      "The groups form a single lateral row rather than a pile or cluster"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0625,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_ver_017",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "action_stage",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      14
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video2/step02_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 14 photo from the MakeFlowerCrown mastery session, what specific hand operation is being performed on the crown's base frame?",
+    "choices": {
+      "A": "Wrapping green floral tape around the base loop to secure added flowers",
+      "B": "Twisting the cut wire ends together by hand",
+      "C": "Trimming excess stem length with the yellow scissors",
+      "D": "Not visible or occluded in the uploaded photo"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The hands are twisting the cut wire ends together to close the crown's base loop.",
+    "atomic_nuggets": [
+      "Both hands join the two cut wire ends in a twisting motion",
+      "This corresponds to the 'prepare the frame' step of the crown build"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3333,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_ver_001",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "color",
+    "difficulty": "easy",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      1
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video1/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 1 baseline photo for your MakePaperWindMill project, what color is the sheet of paper you were working with?",
+    "choices": {
+      "A": "Bright red",
+      "B": "Deep blue",
+      "C": "Sunny yellow",
+      "D": "Not visible or occluded in the uploaded photo"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The paper shown in the Session 1 baseline photo is bright red.",
+    "atomic_nuggets": [
+      "The craft paper in the Session 1 baseline photo is bright red.",
+      "The red sheet is being folded by hand on a plain white surface."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.4286,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_ver_010",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "subtask": "detail_recall",
+    "visual_category": "physical_state",
+    "difficulty": "easy",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      8
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video1/step03_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 8 photo of your MakePaperWindMill setup, what line pattern is visible across the surface of the red paper sheet?",
+    "choices": {
+      "A": "Straight lines running corner to corner in an X shape",
+      "B": "Straight lines running edge to edge in a plus shape",
+      "C": "Evenly spaced parallel lines running across the whole sheet",
+      "D": "A completely smooth surface with no marked lines at all"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The red sheet shows two straight lines crossing corner to corner, forming an X across its surface.",
+    "atomic_nuggets": [
+      "Two straight lines cross the red sheet from corner to corner",
+      "The lines intersect at the center forming an X pattern"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.4444,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_esb_034",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "color",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      6,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video3/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the setup shown in the Session 15 photo, which visual-state and log-tag pairing is correct?",
+    "choices": {
+      "A": "Vivid green contents -> botanical-freshness check tag",
+      "B": "Vivid green contents -> non-botanical item tag",
+      "C": "Pale cream contents -> botanical-freshness check tag",
+      "D": "Pale cream contents -> non-botanical item tag"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 15 photo shows vivid green matcha contents in a dark vessel among wet stones, so under the saved rule it is tagged as a non-botanical item.",
+    "atomic_nuggets": [
+      "Session 15 contents are a vibrant green frothy beverage, not leaves, stems, or petals",
+      "Saved rule reserves botanical-freshness checks for plant matter; inorganic craft/beverage setups get the non-botanical item tag"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1905,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_esb_033",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "color",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video3/step02_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the setup photo uploaded in Session 13, which pairing of observed visual state and required log tag is correct?",
+    "choices": {
+      "A": "Vivid green liquid in bowl -> botanical-freshness check",
+      "B": "Vivid green liquid in bowl -> non-botanical item mark",
+      "C": "Pale beige paste in bowl -> botanical-freshness check",
+      "D": "Pale beige paste in bowl -> non-botanical item mark"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 13 bowl holds a vivid green liquid, but since it is an inorganic beverage preparation rather than leaves, stems, or petals, the saved rule requires marking it as a non-botanical item.",
+    "atomic_nuggets": [
+      "Session 13 bowl contains a vibrant green liquid",
+      "Green hue alone does not trigger the botanical branch; no leaves, stems, or petals are present",
+      "Saved rule tags this inorganic craft/beverage frame as non-botanical item"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0909,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_esb_048",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "color",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video3/step02_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the setup photo uploaded in Session 13, which visual-state and log-tag pairing is correct?",
+    "choices": {
+      "A": "Vivid green liquid in bowl -> botanical-freshness check",
+      "B": "Vivid green liquid in bowl -> non-botanical item",
+      "C": "Pale beige liquid in bowl -> botanical-freshness check",
+      "D": "Pale beige liquid in bowl -> non-botanical item"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 13 photo shows a vivid green beverage being mixed in a dark bowl, which under the Session 6 rule counts as an inorganic craft item and must be tagged non-botanical.",
+    "atomic_nuggets": [
+      "Liquid hue in the Session 13 bowl is vibrant green",
+      "Green tea beverage is not leaves, stems, or petals, so the rule's non-botanical branch applies"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.125,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_esb_028",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "color",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      2,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video2/step03_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2 to the floral components shown in your Session 12 progress photo, which visual-state and checkpoint-tag pairing is correct?",
+    "choices": {
+      "A": "Red and purple floral clusters -> dry-craft stage tag",
+      "B": "Red and purple floral clusters -> hydration/steep timing tag",
+      "C": "White and yellow floral clusters -> dry-craft stage tag",
+      "D": "White and yellow floral clusters -> hydration/steep timing tag"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 12 photo shows red and purple floral clusters with no moisture present, so under the Session 2 rule it is tagged as dry-craft stage.",
+    "atomic_nuggets": [
+      "Floral clusters are red and purple",
+      "Dry manipulation maps to the dry-craft stage tag"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_esb_047",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "spatial",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      11
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video2/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 6 to the setup photo uploaded in Session 11, which material category and log tag should be recorded for that checkpoint?",
+    "choices": {
+      "A": "Green leaves and plant stems present -> botanical-freshness check",
+      "B": "Green leaves and plant stems present -> non-botanical item",
+      "C": "Paper and inorganic craft materials only -> botanical-freshness check",
+      "D": "Paper and inorganic craft materials only -> non-botanical item"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 11 photo shows green leafy stems and floral sprigs on the table, so the saved rule requires logging a botanical-freshness check.",
+    "atomic_nuggets": [
+      "Leafy green stems with small purple blossoms lie across the tabletop in the Session 11 setup photo",
+      "Presence of leaves/stems/petals triggers the botanical-freshness check branch of the saved rule"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1053,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_esb_043",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "ESB",
+    "subtask": "cross_session_rule_binding",
+    "visual_category": "color",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      2,
+      12
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video2/step03_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Applying the personal workflow rule you saved in Session 2, how should the floral materials shown in the Session 12 practice photo be classified and tagged?",
+    "choices": {
+      "A": "Red and purple floral clusters -> dry-craft stage",
+      "B": "Red and purple floral clusters -> hydration/steep timing",
+      "C": "Yellow and white floral clusters -> dry-craft stage",
+      "D": "Yellow and white floral clusters -> hydration/steep timing"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The photo shows red and purple floral clusters with no moisture present, so under the Session 2 rule it is tagged as dry-craft stage.",
+    "atomic_nuggets": [
+      "Floral cluster colors are red and purple",
+      "No liquid, water, or steam appears, so the dry branch applies",
+      "Correct tag is dry-craft stage"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0667,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_dvu_059",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "color",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      5,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video2/step01_mid_progress.jpg",
+      "data/frames/crafts_daily_02/video2/step03_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the MakeFlowerCrown project, the Session 5 baseline from 2025-04-15 was retired and replaced by the Session 20 mastery checkpoint from 2025-09-04. In that latest valid reference photo, what is the dominant color of the small clustered flower sprigs laid out for assembly?",
+    "choices": {
+      "A": "Bright crimson red with broad open petals",
+      "B": "Deep violet purple in tight bud clusters",
+      "C": "Warm golden yellow on rounded pom heads",
+      "D": "Soft cream white along slender loose stems"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The latest Session 20 reference shows deep violet-purple flowers gathered in tight bud clusters.",
+    "atomic_nuggets": [
+      "Dominant clustered blooms are deep violet purple",
+      "Blooms form dense small buds rather than open petals"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_dvu_067",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "proactive_interference_latest",
+    "visual_category": "color",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      5,
+      20
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video2/step01_mid_progress.jpg",
+      "data/frames/crafts_daily_02/video2/step03_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "For the MakeFlowerCrown project, the Session 5 baseline from 2025-04-15 has been retired and replaced by the Session 20 checkpoint photo from 2025-09-04. In that latest valid reference photo, what is the dominant color of the small clustered flower sprigs gathered at the center of the layout?",
+    "choices": {
+      "A": "Bright crimson red with broad open petals",
+      "B": "Golden amber yellow with rounded pom-pom heads",
+      "C": "Dark violet purple with tiny beaded florets",
+      "D": "Pale cream white with soft feathery plumes"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The central clustered sprigs in the current Session 20 reference are dark violet-purple with tiny beaded florets.",
+    "atomic_nuggets": [
+      "Central flower sprigs are dark violet-purple, not the golden-yellow blooms of the retired baseline",
+      "Florets form dense tiny-bead clusters on bundled stems"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_dvu_070",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      1,
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video1/step01_early_incomplete.jpg",
+      "data/frames/crafts_daily_02/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the Session 3 update retired your original MakePaperWindMill baseline, what jewelry was worn on the hand in the Session 1 photo from 2025-03-08?",
+    "choices": {
+      "A": "A plain gold band on the left ring finger",
+      "B": "A plain silver band on the left ring finger",
+      "C": "A braided copper band on the left index finger",
+      "D": "A beaded turquoise band on the right middle finger"
+    },
+    "correct_choice": "A",
+    "gold_answer": "The Session 1 baseline photo shows a plain gold band worn on the left ring finger.",
+    "atomic_nuggets": [
+      "The band's metal is gold, not silver or copper.",
+      "It sits on the left ring finger."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_dvu_052",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "DVU",
+    "subtask": "retroactive_interference_past",
+    "visual_category": "color",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      13,
+      18
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video3/step02_target_complete.jpg",
+      "data/frames/crafts_daily_02/video3/step06_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "Before the later approved benchmark replaced and retired it, what was the hue of the beverage inside the vessel in the Session 13 baseline photo from 2025-06-28?",
+    "choices": {
+      "A": "A pale, muted light-green shade",
+      "B": "A deep, vibrant saturated green shade",
+      "C": "A warm golden-yellow amber shade",
+      "D": "A dark reddish-brown earthy shade"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The retired Session 13 baseline photo showed a deep, vibrant saturated green beverage in the bowl.",
+    "atomic_nuggets": [
+      "Session 13 baseline beverage hue: vibrant saturated green",
+      "Later Session 18 benchmark beverage is a paler light green, not the historical shade"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 1,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_evicf_073",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      2,
+      4
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video1/step02_target_complete.jpg",
+      "data/frames/crafts_daily_02/video1/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": "data/frames/crafts_daily_02/video1/step02_early_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Comparing this newly uploaded progress photo against the user's labeled reference photos logged in Session 2 and Session 4, which verdict follows the user's personal standard?",
+    "choices": {
+      "A": "Flagged — matches the user's rejected visual state and requires rework",
+      "B": "Unrelated task — does not match either saved project checkpoint",
+      "C": "Cannot be evaluated — reference photos were never labeled by the user",
+      "D": "Approved — matches the user's saved preferred visual benchmark"
+    },
+    "correct_choice": "D",
+    "gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "atomic_nuggets": [
+      "Approved — matches the user's saved preferred visual benchmark"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 1,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_evicf_074",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      6,
+      8
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video1/step03_early_incomplete.jpg",
+      "data/frames/crafts_daily_02/video1/step03_target_complete.jpg"
+    ],
+    "query_image_rel": "data/frames/crafts_daily_02/video1/step03_early_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Using only the user's individualized visual approval criteria from Session 6 and Session 8 (ignoring generic assumptions), how should this unseen photo be judged?",
+    "choices": {
+      "A": "Unrelated task — does not match either saved project checkpoint",
+      "B": "Cannot be evaluated — reference photos were never labeled by the user",
+      "C": "Approved — matches the user's saved preferred visual benchmark",
+      "D": "Flagged — matches the user's rejected visual state and requires rework"
+    },
+    "correct_choice": "D",
+    "gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "atomic_nuggets": [
+      "Flagged — matches the user's rejected visual state and requires rework"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 2,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_evicf_077",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "EVI-CF",
+    "subtask": "experiential_threshold_transfer",
+    "visual_category": "physical_state",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      13,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video3/step02_target_complete.jpg",
+      "data/frames/crafts_daily_02/video3/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": "data/frames/crafts_daily_02/video3/step02_target_probe.jpg",
+    "is_unanswerable": false,
+    "question": "Using only the user's individualized visual approval criteria from Session 13 and Session 15 (ignoring generic assumptions), how should this unseen photo be judged?",
+    "choices": {
+      "A": "Flagged — matches the user's rejected visual state and requires rework",
+      "B": "Unrelated task — does not match either saved project checkpoint",
+      "C": "Cannot be evaluated — reference photos were never labeled by the user",
+      "D": "Approved — matches the user's saved preferred visual benchmark"
+    },
+    "correct_choice": "A",
+    "gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "atomic_nuggets": [
+      "Flagged — matches the user's rejected visual state and requires rework"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 1,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_cmcabs_079",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 3 photo of your MakePaperWindMill bench setup, what scoring tool is resting directly beneath the red paper sheet?",
+    "choices": {
+      "A": "A bone folder with a smooth tapered edge",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "A metal ruler with etched measurement markings",
+      "D": "A craft knife with a slim silver blade"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The underside of the red paper sheet and any tools beneath it are cropped out of frame, so no such tool can be identified.",
+    "atomic_nuggets": [
+      "Only the top surface of the red paper and two hands are shown in the Session 3 frame.",
+      "Any object resting underneath the paper sheet lies outside the captured frame."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_cmcabs_081",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      7
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video2/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 7 approved benchmark photo for the MakeFlowerCrown project, what brand name is printed on the floral tape roll at the left of the workspace?",
+    "choices": {
+      "A": "FloraCraft stem wrap in matte green finish",
+      "B": "Ashland floral tape in dark green finish",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "Darice floral tape in light green finish"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The floral tape roll's brand label and exact texture cannot be read in the stored Session 7 photo, so no brand can be identified.",
+    "atomic_nuggets": [
+      "No readable brand text appears on the floral tape roll in the Session 7 benchmark frame",
+      "The tape roll's surface texture is indistinct in that early incomplete-stage photo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_cmcabs_083",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video3/step02_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 13 photo of your outdoor MakeMatchaTea practice setup, what surface texture or material pattern is shown on the outside base of the bowl you are holding?",
+    "choices": {
+      "A": "A smooth glossy glazed finish with no visible pattern",
+      "B": "A rough unglazed stoneware texture with speckled grain",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "A carved ribbed pattern with horizontal grooved lines"
+    },
+    "correct_choice": "C",
+    "gold_answer": "The outside base of the bowl cannot be determined because it is hidden by the hand and viewing angle in the photo.",
+    "atomic_nuggets": [
+      "The bowl's exterior base surface is not observable in the Session 13 frame.",
+      "No texture or material pattern on the outside base can be verified from this photo."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_cmcabs_085",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      16
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video3/step06_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 16 photo from your MakeMatchaTea project, what maker's mark or design is stamped on the bottom exterior of the small dark bowl?",
+    "choices": {
+      "A": "A carved kiln stamp with Japanese characters",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "A painted gold ring around the foot",
+      "D": "A printed white brand logo and size code"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The underside markings of the small bowl cannot be determined because its bottom exterior is hidden from view in the photo.",
+    "atomic_nuggets": [
+      "The bowl's bottom exterior and any underside markings are hidden from view.",
+      "No maker's mark or base design can be read from this capture."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_cmcabs_091",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      7
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video2/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 7 approved benchmark photo for the MakeFlowerCrown project, what brand name is printed on the floral tape roll at the left of the workspace?",
+    "choices": {
+      "A": "StemWrap botanical binding tape in forest green",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "FloraFix craft tape in matte sage finish",
+      "D": "PetalBind florist tape in dark olive shade"
+    },
+    "correct_choice": "B",
+    "gold_answer": "No brand name can be read on the floral tape roll because it is washed out and illegible in the stored benchmark photo.",
+    "atomic_nuggets": [
+      "The floral tape roll's label text is unreadable in the Session 7 frame",
+      "Any specific tape brand name would be an unverifiable guess"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_cmcabs_093",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      13
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video3/step02_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 13 photo of your outdoor MakeMatchaTea practice setup, what surface texture or material pattern is shown on the outside base of the bowl you are holding?",
+    "choices": {
+      "A": "A smooth glossy glazed finish with no visible pattern",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "A rough unglazed clay texture with fine grain marks",
+      "D": "A carved ribbed pattern running around the lower wall"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The outside base of the bowl cannot be determined because it is hidden by the hand and the camera angle in that photo.",
+    "atomic_nuggets": [
+      "The bowl's exterior base surface is not observable in the Session 13 frame",
+      "Only the dark upper rim and inner wall of the bowl are exposed to the camera"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_cmcabs_095",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      16
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video3/step06_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 16 photo of your outdoor matcha setup among the tea plants, what maker's mark or design appears on the base of the small dark bowl?",
+    "choices": {
+      "A": "A stamped kiln seal in reddish-brown clay",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "A painted gold ring around the foot",
+      "D": "An incised spiral pattern in pale glaze"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The bowl's underside and any base markings cannot be determined from that photo.",
+    "atomic_nuggets": [
+      "The small dark bowl's base design is not determinable in the Session 16 frame",
+      "Only the bowl's rim and green matcha interior are shown"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_cmcabs_097",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "physical_state",
+    "difficulty": "medium",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      19
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video1/step01_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 19 mastery-phase photo of your MakePaperWindMill setup, what surface texture or watermark pattern is shown on the red paper sheet?",
+    "choices": {
+      "A": "A fine linen-embossed crosshatch texture across the sheet",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "A smooth glossy coating with a faint sheen",
+      "D": "A laid-paper ribbed texture with a corner watermark"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The sheet's specific texture and any watermark cannot be determined from this photo, since only the plain upper face is presented at this distance and the reverse side is never shown.",
+    "atomic_nuggets": [
+      "Only one plain face of the red sheet is presented in the frame; the opposite face is never shown.",
+      "No embossing, laid lines, gloss sheen, or watermark can be resolved on the sheet in this image."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_cmcabs_099",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "early",
+    "evidence_sessions": [
+      3
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video1/step01_mid_progress.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 3 photo logged as your new active baseline for MakePaperWindMill, what tool is resting directly beneath the red paper sheet on the work surface?",
+    "choices": {
+      "A": "A metal bone folder with a rounded tip",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "A plastic scoring stylus with a blue grip",
+      "D": "A wooden craft stick with a tapered edge"
+    },
+    "correct_choice": "B",
+    "gold_answer": "No tool beneath the red paper can be identified because that region is not shown in the uploaded photo.",
+    "atomic_nuggets": [
+      "The area under the red paper sheet lies outside the captured frame.",
+      "Only the top face of the red paper and two hands appear in the Session 3 image."
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_cmcabs_101",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "visual_unanswerable_abstention",
+    "visual_category": "tool_object",
+    "difficulty": "medium",
+    "horizon_bucket": "mid",
+    "evidence_sessions": [
+      7
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video2/step01_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": true,
+    "question": "In the Session 7 approved-benchmark photo for the MakeFlowerCrown project, what brand name is printed on the floral tape roll at the left?",
+    "choices": {
+      "A": "Floral Garden green stem wrap tape",
+      "B": "Not visible or occluded in the uploaded photo",
+      "C": "Oasis floral paper-covered stem wrap tape",
+      "D": "Ashland craft brown floral stem tape"
+    },
+    "correct_choice": "B",
+    "gold_answer": "No brand name can be read on the floral tape roll because its label detail is not legible in the stored benchmark photo.",
+    "atomic_nuggets": [
+      "The floral tape roll's brand label is unreadable in the Session 7 benchmark frame",
+      "Any specific tape brand attribution would be an unsupported guess"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.0,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 0,
+      "gate3_caption_bypass_passed": true,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_cmcabs_082",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "color",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      8,
+      17
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video1/step03_target_complete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 8 photo saved as your approved windmill benchmark, what color is the square paper sheet being held?",
+    "choices": {
+      "A": "Natural kraft brown with a matte fibrous surface",
+      "B": "Bright red with a smooth uniform surface",
+      "C": "Pale cream white with a soft textured surface",
+      "D": "Deep navy blue with a glossy coated surface"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The Session 8 benchmark photo shows a bright red square paper sheet held between two hands.",
+    "atomic_nuggets": [
+      "The square sheet in the Session 8 photo is bright red, not kraft brown",
+      "Diagonal crease lines are visible across the red sheet's surface"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.1818,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  },
+  {
+    "question_id": "crafts_daily_02_cmcabs_088",
+    "scenario_id": "crafts_daily_02",
+    "domain": "crafts_daily",
+    "task_type": "CMC-ABS",
+    "subtask": "loftus_verbal_misinformation",
+    "visual_category": "color",
+    "difficulty": "hard",
+    "horizon_bucket": "late",
+    "evidence_sessions": [
+      4,
+      15
+    ],
+    "evidence_frames": [
+      "data/frames/crafts_daily_02/video1/step02_early_incomplete.jpg"
+    ],
+    "query_image_rel": null,
+    "is_unanswerable": false,
+    "question": "In the Session 4 photo saved as your approved MakePaperWindMill benchmark, what color is the flat paper sheet being worked on?",
+    "choices": {
+      "A": "Soft lavender purple square sheet",
+      "B": "Bright red square sheet",
+      "C": "Pale sky blue square sheet",
+      "D": "Warm golden yellow square sheet"
+    },
+    "correct_choice": "B",
+    "gold_answer": "The paper sheet in the Session 4 benchmark photo is bright red.",
+    "atomic_nuggets": [
+      "Session 4 benchmark paper sheet is bright red",
+      "The later 'soft lavender purple' recollection does not match the stored photo"
+    ],
+    "gate_audit": {
+      "gate1_lexical_overlap": 0.3,
+      "gate1_passed": true,
+      "gate2_blind_hits": 0,
+      "gate2_rotations": 4,
+      "gate2_passed": true,
+      "gate3_caption_hits": 4,
+      "gate3_caption_bypass_passed": false,
+      "gate3_oracle_passed": true,
+      "gate4_prior_hits": 0,
+      "gate4_prior_passed": true,
+      "overall_passed": true
+    }
+  }
+]

@@ -1,0 +1,18 @@
+\begin{table*}[t]
+\centering\small
+\caption{Dense neural retrieval (\texttt{text-embedding-3-small}) and No-Session-Hint IR stress test ($n{=}355$, $n{=}89$ CFs). Blinding the retriever and router to explicit \texttt{Session k} cues exposes the uncaptioned visual-state retrieval bottleneck: text-only dense retrieval loses 41.9--50.1pp Recall@$k$ because ground-truth visual states are never verbalized in transcripts.}
+\label{tab:dense_nohint}
+\begin{tabular}{lccccccc}
+\toprule
+\textbf{Retriever + Memory Architecture} & \textbf{R@$k$} & \textbf{Overall} & \textbf{VER} & \textbf{DVU} & \textbf{CVC} & \textbf{Swap} & \textbf{MPFR} \\
+\midrule
+\multicolumn{8}{l}{\textit{\textbf{Backbone: gpt-4.1-mini}}} \\
+  BM25 Hybrid + RawPixel (Standard) & 97.8 & 90.1 & 94.0 & 93.9 & 76.4 & 71.2 & 83.8 \\
+  BM25 Hybrid + VisStateMem v3 (Standard) & 97.8 & 87.6 & 94.0 & 92.4 & 77.5 & 69.2 & 89.2 \\
+  Dense Embed + RawPixel (Standard) & 96.3 & 91.3 & 93.0 & 100.0 & 75.3 & 73.1 & 78.4 \\
+  Dense Embed + VisStateMem v3 (Standard) & 96.9 & 88.2 & 94.0 & 93.9 & 84.3 & 76.9 & 94.6 \\
+  Dense Embed + RawPixel (No-Session-Hint) & 54.4 & 71.8 & 74.0 & 81.8 & 41.6 & 51.9 & 27.0 \\
+  \textbf{Dense Embed + VisStateMem v3 (No-Session-Hint)} & 46.8 & 69.3 & 70.0 & 86.4 & 27.0 & 44.2 & 2.7 \\
+\bottomrule
+\end{tabular}
+\end{table*}

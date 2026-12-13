@@ -1,0 +1,162 @@
+[
+  {
+    "frame_rel": "data/frames/repair_assembly_02/video3/step01_early_incomplete.jpg",
+    "step_idx": 1,
+    "step_label": "turn off the balde screw",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 57.45,
+    "blur_var": 460.5
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_02/video3/step01_mid_progress.jpg",
+    "step_idx": 1,
+    "step_label": "turn off the balde screw",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 65.5,
+    "blur_var": 464.4
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_02/video3/step01_target_complete.jpg",
+    "step_idx": 1,
+    "step_label": "turn off the balde screw",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 73.55,
+    "blur_var": 580.7
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_02/video3/step02_early_incomplete.jpg",
+    "step_idx": 2,
+    "step_label": "take out the blade",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 79.5,
+    "blur_var": 492.7
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_02/video3/step02_mid_progress.jpg",
+    "step_idx": 2,
+    "step_label": "take out the blade",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 83.0,
+    "blur_var": 433.1
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_02/video3/step02_target_complete.jpg",
+    "step_idx": 2,
+    "step_label": "take out the blade",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 86.5,
+    "blur_var": 419.2
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_02/video3/step03_early_incomplete.jpg",
+    "step_idx": 3,
+    "step_label": "install the new blade",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 92.45,
+    "blur_var": 478.5
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_02/video3/step03_mid_progress.jpg",
+    "step_idx": 3,
+    "step_label": "install the new blade",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 100.5,
+    "blur_var": 422.7
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_02/video3/step03_target_complete.jpg",
+    "step_idx": 3,
+    "step_label": "install the new blade",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 108.55,
+    "blur_var": 488.3
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_02/video3/step04_early_incomplete.jpg",
+    "step_idx": 4,
+    "step_label": "tighten the blade screw",
+    "progress_stage": "early_incomplete",
+    "timestamp_sec": 121.7,
+    "blur_var": 469.5
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_02/video3/step04_mid_progress.jpg",
+    "step_idx": 4,
+    "step_label": "tighten the blade screw",
+    "progress_stage": "mid_progress",
+    "timestamp_sec": 142.0,
+    "blur_var": 438.8
+  },
+  {
+    "frame_rel": "data/frames/repair_assembly_02/video3/step04_target_complete.jpg",
+    "step_idx": 4,
+    "step_label": "tighten the blade screw",
+    "progress_stage": "target_complete",
+    "timestamp_sec": 162.3,
+    "blur_var": 461.9
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_02\\video3\\step01_early_probe.jpg",
+    "step_idx": 1,
+    "step_label": "turn off the balde screw",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 59.52,
+    "blur_var": 360.0
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_02\\video3\\step01_target_probe.jpg",
+    "step_idx": 1,
+    "step_label": "turn off the balde screw",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 71.48,
+    "blur_var": 560.2
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_02\\video3\\step02_early_probe.jpg",
+    "step_idx": 2,
+    "step_label": "take out the blade",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 80.4,
+    "blur_var": 478.9
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_02\\video3\\step02_target_probe.jpg",
+    "step_idx": 2,
+    "step_label": "take out the blade",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 85.6,
+    "blur_var": 433.7
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_02\\video3\\step03_early_probe.jpg",
+    "step_idx": 3,
+    "step_label": "install the new blade",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 94.52,
+    "blur_var": 417.4
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_02\\video3\\step03_target_probe.jpg",
+    "step_idx": 3,
+    "step_label": "install the new blade",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 106.48,
+    "blur_var": 473.3
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_02\\video3\\step04_early_probe.jpg",
+    "step_idx": 4,
+    "step_label": "tighten the blade screw",
+    "progress_stage": "early_probe",
+    "timestamp_sec": 126.92,
+    "blur_var": 410.2
+  },
+  {
+    "frame_rel": "data\\frames\\repair_assembly_02\\video3\\step04_target_probe.jpg",
+    "step_idx": 4,
+    "step_label": "tighten the blade screw",
+    "progress_stage": "target_probe",
+    "timestamp_sec": 157.08,
+    "blur_var": 456.7
+  }
+]

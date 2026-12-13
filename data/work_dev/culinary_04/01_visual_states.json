@@ -1,0 +1,2733 @@
+[
+  {
+    "frame_rel": "data/frames/culinary_04/video1/step01_early_incomplete.jpg",
+    "video_slot": "video1",
+    "step_idx": 1,
+    "step_label": "boil a large pot of water and cook macaroni in the water",
+    "progress_stage": "early_incomplete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The kitchen workspace, pot of water, and hands pouring ingredients are clearly visible.",
+    "public_context": "Preparing a cooking pot on a kitchen counter.",
+    "minimal_caption": "A person is adding contents into a metal pot filled with liquid.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video1_s1_ear_f1",
+        "category": "tool_object",
+        "attribute": "cooking_vessel",
+        "value": "large metal stockpot with handles",
+        "forbidden_terms": [
+          "stockpot",
+          "metal pot"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step01_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s1_ear_f2",
+        "category": "spatial",
+        "attribute": "countertop_accessories",
+        "value": "salt and pepper shakers standing in the background",
+        "forbidden_terms": [
+          "shakers",
+          "salt and pepper"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step01_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s1_ear_f3",
+        "category": "physical_state",
+        "attribute": "pot_contents",
+        "value": "water boiling inside the steel pot",
+        "forbidden_terms": [
+          "boiling",
+          "water"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step01_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s1_ear_f4",
+        "category": "action_stage",
+        "attribute": "pouring_action",
+        "value": "hand holding a can above the pot",
+        "forbidden_terms": [
+          "can",
+          "pouring"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step01_early_incomplete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The specific brand name and nutritional label printed on the side of the container being poured."
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video1/step01_mid_progress.jpg",
+    "video_slot": "video1",
+    "step_idx": 1,
+    "step_label": "boil a large pot of water and cook macaroni in the water",
+    "progress_stage": "mid_progress",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The large pot of water on the stove and the surrounding kitchen counter are clearly visible.",
+    "public_context": "Heating water in a pot on a stovetop in a kitchen.",
+    "minimal_caption": "A metal pot of boiling water sits on a stovetop next to kitchen accessories.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video1_s1_mid_f1",
+        "category": "physical_state",
+        "attribute": "water_condition",
+        "value": "actively boiling with bubbles",
+        "forbidden_terms": [
+          "boiling",
+          "bubbles"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step01_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s1_mid_f2",
+        "category": "tool_object",
+        "attribute": "pot_type",
+        "value": "large metal stockpot with handles",
+        "forbidden_terms": [
+          "stockpot",
+          "handles"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step01_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s1_mid_f3",
+        "category": "count",
+        "attribute": "salt_pepper_shakers_count",
+        "value": "three metal shakers on tray",
+        "forbidden_terms": [
+          "three",
+          "shakers"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step01_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s1_mid_f4",
+        "category": "spatial",
+        "attribute": "tray_position",
+        "value": "behind the boiling pot",
+        "forbidden_terms": [
+          "behind",
+          "tray"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step01_mid_progress.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The contents or brand markings on the backside of the tall metal shakers."
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video1/step01_target_complete.jpg",
+    "video_slot": "video1",
+    "step_idx": 1,
+    "step_label": "boil a large pot of water and cook macaroni in the water",
+    "progress_stage": "target_complete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The kitchen countertop, large metal pot, and surrounding utensils are clearly visible.",
+    "public_context": "preparing hot liquid in a kitchen vessel",
+    "minimal_caption": "A metal pot with liquid sits on a kitchen counter next to seasoning shakers.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video1_s1_tar_f1",
+        "category": "physical_state",
+        "attribute": "liquid_condition",
+        "value": "boiling bubbles visible",
+        "forbidden_terms": [
+          "boiling",
+          "bubbles"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step01_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s1_tar_f2",
+        "category": "tool_object",
+        "attribute": "cooking_vessel",
+        "value": "large metal pot with handles",
+        "forbidden_terms": [
+          "pot",
+          "metal"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step01_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s1_tar_f3",
+        "category": "count",
+        "attribute": "shaker_count",
+        "value": "three metal shakers on tray",
+        "forbidden_terms": [
+          "shakers",
+          "three"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step01_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s1_tar_f4",
+        "category": "spatial",
+        "attribute": "utensil_holder_position",
+        "value": "container with utensils to the left",
+        "forbidden_terms": [
+          "utensils",
+          "left"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step01_target_complete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The bottom interior of the pot and the type of contents submerged in the liquid are hidden from this angle."
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video1/step03_early_incomplete.jpg",
+    "video_slot": "video1",
+    "step_idx": 3,
+    "step_label": "add evaporated milk water and cheese",
+    "progress_stage": "early_incomplete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The stovetop workspace, cooking pot, measuring cup with cheese, and pouring liquid can are all clearly visible.",
+    "public_context": "Adding a liquid ingredient from a container into a cooking vessel on a stove.",
+    "minimal_caption": "A person pours liquid from a metal can into a cooking pot.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video1_s3_ear_f1",
+        "category": "action_stage",
+        "attribute": "pouring_liquid_into_pot",
+        "value": "liquid streaming into pot",
+        "forbidden_terms": [
+          "pouring",
+          "stream"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step03_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s3_ear_f2",
+        "category": "tool_object",
+        "attribute": "measuring_cup_contents",
+        "value": "shredded yellow cheese inside",
+        "forbidden_terms": [
+          "cheese",
+          "shredded"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step03_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s3_ear_f3",
+        "category": "spatial",
+        "attribute": "measuring_cup_position",
+        "value": "placed behind the cooking pot",
+        "forbidden_terms": [
+          "behind",
+          "measuring cup"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step03_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s3_ear_f4",
+        "category": "tool_object",
+        "attribute": "cooking_vessel",
+        "value": "metal pot on stovetop grate",
+        "forbidden_terms": [
+          "pot",
+          "stovetop"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step03_early_incomplete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The brand name and nutritional information printed on the side of the metal can facing away from the camera."
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video1/step03_mid_progress.jpg",
+    "video_slot": "video1",
+    "step_idx": 3,
+    "step_label": "add evaporated milk water and cheese",
+    "progress_stage": "mid_progress",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The kitchen workspace, pot on the stove, and ingredients being added are clearly visible.",
+    "public_context": "Adding ingredients to a pot on a stove.",
+    "minimal_caption": "A person holds foil-wrapped food over a pot containing liquid.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video1_s3_mid_f1",
+        "category": "tool_object",
+        "attribute": "cooking_pot",
+        "value": "large metal stockpot with liquid",
+        "forbidden_terms": [
+          "stockpot",
+          "metal pot"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step03_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s3_mid_f2",
+        "category": "physical_state",
+        "attribute": "ingredient_addition",
+        "value": "holding block of food being added",
+        "forbidden_terms": [
+          "block",
+          "food",
+          "cheese"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step03_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s3_mid_f3",
+        "category": "color",
+        "attribute": "ingredient_color",
+        "value": "yellowish orange block",
+        "forbidden_terms": [
+          "yellowish",
+          "orange"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step03_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s3_mid_f4",
+        "category": "count",
+        "attribute": "can_count",
+        "value": "one can on stovetop",
+        "forbidden_terms": [
+          "can",
+          "stovetop"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step03_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s3_mid_f5",
+        "category": "spatial",
+        "attribute": "utensil_position",
+        "value": "wooden spoon resting near pot",
+        "forbidden_terms": [
+          "wooden spoon",
+          "spoon"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step03_mid_progress.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact brand name and nutritional information label printed on the back side of the milk can sitting on the stove."
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video1/step03_target_complete.jpg",
+    "video_slot": "video1",
+    "step_idx": 3,
+    "step_label": "add evaporated milk water and cheese",
+    "progress_stage": "target_complete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The stovetop workspace, pot, and hands are clearly visible from an overhead angle.",
+    "public_context": "Combining ingredients in a pot on a stovetop",
+    "minimal_caption": "A person stirs ingredients inside a metal pot on a stove.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video1_s3_tar_f1",
+        "category": "tool_object",
+        "attribute": "cooking_vessel",
+        "value": "large metal pot on stovetop",
+        "forbidden_terms": [
+          "pot",
+          "metal"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step03_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s3_tar_f2",
+        "category": "tool_object",
+        "attribute": "ingredient_container",
+        "value": "clear bowl with shredded contents",
+        "forbidden_terms": [
+          "bowl",
+          "shredded"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step03_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s3_tar_f3",
+        "category": "spatial",
+        "attribute": "bowl_position",
+        "value": "positioned behind the main pot",
+        "forbidden_terms": [
+          "bowl",
+          "behind"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step03_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s3_tar_f4",
+        "category": "physical_state",
+        "attribute": "stirring_action",
+        "value": "solids and liquids mixing together",
+        "forbidden_terms": [
+          "mixing",
+          "solids"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step03_target_complete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact brand logo on the can lid and the bottom interior surface of the pot."
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video1/step04_early_incomplete.jpg",
+    "video_slot": "video1",
+    "step_idx": 4,
+    "step_label": "add shredded cheese",
+    "progress_stage": "early_incomplete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The kitchen workspace, cooking pot, stove, and ingredients are clearly visible.",
+    "public_context": "Preparing food in a cooking vessel on a kitchen stove.",
+    "minimal_caption": "A person stirs ingredients in a pot on a stove.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video1_s4_ear_f1",
+        "category": "tool_object",
+        "attribute": "cooking_pot",
+        "value": "large stainless steel pot",
+        "forbidden_terms": [
+          "stainless",
+          "steel",
+          "pot"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step04_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s4_ear_f2",
+        "category": "action_stage",
+        "attribute": "stirring_action",
+        "value": "hand stirring liquid in pot",
+        "forbidden_terms": [
+          "stirring",
+          "hand"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step04_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s4_ear_f3",
+        "category": "spatial",
+        "attribute": "bowl_placement",
+        "value": "clear bowl containing shredded food on stove",
+        "forbidden_terms": [
+          "clear bowl",
+          "shredded"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step04_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s4_ear_f4",
+        "category": "tool_object",
+        "attribute": "metal_can",
+        "value": "small opened metal can near pot",
+        "forbidden_terms": [
+          "can",
+          "metal"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step04_early_incomplete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact brand name and nutritional label printed on the side of the metal can next to the pot."
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video1/step04_mid_progress.jpg",
+    "video_slot": "video1",
+    "step_idx": 4,
+    "step_label": "add shredded cheese",
+    "progress_stage": "mid_progress",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The kitchen workspace, pot, measuring cup, and ingredients are clearly visible.",
+    "public_context": "Adding ingredients into a cooking pot on a stovetop",
+    "minimal_caption": "Shredded cheese is being poured from a measuring container into a large cooking pot.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video1_s4_mid_f1",
+        "category": "action_stage",
+        "attribute": "ingredient_transfer",
+        "value": "pouring cheese into cooking pot",
+        "forbidden_terms": [
+          "pouring",
+          "cheese"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step04_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s4_mid_f2",
+        "category": "tool_object",
+        "attribute": "container_type",
+        "value": "clear plastic measuring cup",
+        "forbidden_terms": [
+          "measuring",
+          "cup"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step04_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s4_mid_f3",
+        "category": "color",
+        "attribute": "cheese_color_mix",
+        "value": "orange and white shreds",
+        "forbidden_terms": [
+          "orange",
+          "white"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step04_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s4_mid_f4",
+        "category": "spatial",
+        "attribute": "utensil_placement",
+        "value": "wooden utensil assisting transfer",
+        "forbidden_terms": [
+          "wooden",
+          "utensil"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step04_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s4_mid_f5",
+        "category": "tool_object",
+        "attribute": "cooking_vessel",
+        "value": "large metal pot on stove",
+        "forbidden_terms": [
+          "metal",
+          "pot"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step04_mid_progress.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact brand name and measurement markings on the outer side of the measuring cup handle facing away from the camera"
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video1/step04_target_complete.jpg",
+    "video_slot": "video1",
+    "step_idx": 4,
+    "step_label": "add shredded cheese",
+    "progress_stage": "target_complete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The stovetop and pot containing ingredients are clearly visible and well-lit.",
+    "public_context": "Cooking in a kitchen on a stove",
+    "minimal_caption": "A person stands at a stove stirring ingredients in a pot.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video1_s4_tar_f1",
+        "category": "tool_object",
+        "attribute": "cooking_vessel",
+        "value": "large metal pot",
+        "forbidden_terms": [
+          "metal pot",
+          "saucepan",
+          "cookware"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step04_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s4_tar_f2",
+        "category": "tool_object",
+        "attribute": "measuring_container",
+        "value": "clear plastic measuring cup",
+        "forbidden_terms": [
+          "measuring cup",
+          "cup"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step04_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s4_tar_f3",
+        "category": "spatial",
+        "attribute": "hand_position",
+        "value": "hand holding measuring cup on left",
+        "forbidden_terms": [
+          "left hand",
+          "holding cup"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step04_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s4_tar_f4",
+        "category": "action_stage",
+        "attribute": "pot_contents_state",
+        "value": "liquid mixture inside pot being stirred",
+        "forbidden_terms": [
+          "stirred",
+          "liquid mixture"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step04_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s4_tar_f5",
+        "category": "color",
+        "attribute": "countertop_surface",
+        "value": "speckled granite countertop",
+        "forbidden_terms": [
+          "granite",
+          "speckled"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step04_target_complete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact brand name and capacity markings printed on the side of the glass measuring cup."
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video1/step05_early_incomplete.jpg",
+    "video_slot": "video1",
+    "step_idx": 5,
+    "step_label": "mix in an egg sauce and beer",
+    "progress_stage": "early_incomplete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The kitchen workspace and baking pan containing ingredients are clearly illuminated and centered in the frame.",
+    "public_context": "Preparing a dish in the kitchen with various cooking supplies.",
+    "minimal_caption": "A person holds an ingredient over a pan of food on a kitchen counter.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video1_s5_ear_f1",
+        "category": "tool_object",
+        "attribute": "baking_pan_material",
+        "value": "foil rectangular pan",
+        "forbidden_terms": [
+          "foil",
+          "aluminum"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step05_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s5_ear_f2",
+        "category": "physical_state",
+        "attribute": "pan_contents_state",
+        "value": "layer of cooked pasta",
+        "forbidden_terms": [
+          "pasta",
+          "macaroni"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step05_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s5_ear_f3",
+        "category": "count",
+        "attribute": "egg_in_hand_count",
+        "value": "single whole egg",
+        "forbidden_terms": [
+          "egg"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step05_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s5_ear_f4",
+        "category": "spatial",
+        "attribute": "container_placement",
+        "value": "container sits left of pan",
+        "forbidden_terms": [
+          "left"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step05_early_incomplete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The brand label and nutritional information on the side of the metal seasoning shaker facing away from the camera."
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video1/step05_mid_progress.jpg",
+    "video_slot": "video1",
+    "step_idx": 5,
+    "step_label": "mix in an egg sauce and beer",
+    "progress_stage": "mid_progress",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The workspace, foil pan, and pouring container are clearly visible from an overhead angle.",
+    "public_context": "Pouring liquid contents into a food preparation container on a countertop.",
+    "minimal_caption": "Liquid is being poured from a metal pot into a rectangular foil pan of food.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video1_s5_mid_f1",
+        "category": "action_stage",
+        "attribute": "liquid_pouring_state",
+        "value": "pouring liquid from pot",
+        "forbidden_terms": [
+          "pouring",
+          "liquid"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step05_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s5_mid_f2",
+        "category": "tool_object",
+        "attribute": "container_type",
+        "value": "rectangular foil pan",
+        "forbidden_terms": [
+          "foil pan",
+          "pan"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step05_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s5_mid_f3",
+        "category": "spatial",
+        "attribute": "pan_location",
+        "value": "centered on granite countertop",
+        "forbidden_terms": [
+          "countertop",
+          "granite"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step05_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s5_mid_f4",
+        "category": "color",
+        "attribute": "liquid_color",
+        "value": "light beige mixture",
+        "forbidden_terms": [
+          "beige",
+          "mixture"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step05_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s5_mid_f5",
+        "category": "count",
+        "attribute": "butter_tub_count",
+        "value": "single butter tub present",
+        "forbidden_terms": [
+          "butter",
+          "tub"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step05_mid_progress.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The brand label and precise volume markings on the outer side of the metal pot being poured from."
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video1/step05_target_complete.jpg",
+    "video_slot": "video1",
+    "step_idx": 5,
+    "step_label": "mix in an egg sauce and beer",
+    "progress_stage": "target_complete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The workspace and ingredients in the pan are clearly visible on the countertop.",
+    "public_context": "Preparing a dish in a kitchen setting.",
+    "minimal_caption": "A person mixes ingredients in a baking pan on a countertop.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video1_s5_tar_f1",
+        "category": "action_stage",
+        "attribute": "pan_contents_mixing_status",
+        "value": "pan filled with mixed ingredients",
+        "forbidden_terms": [
+          "pan",
+          "filled",
+          "mixed"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step05_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s5_tar_f2",
+        "category": "tool_object",
+        "attribute": "can_object_presence",
+        "value": "metal can placed on right side",
+        "forbidden_terms": [
+          "can",
+          "metal",
+          "side"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step05_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s5_tar_f3",
+        "category": "spatial",
+        "attribute": "container_positioning",
+        "value": "aluminum baking pan centered on counter",
+        "forbidden_terms": [
+          "pan",
+          "centered",
+          "counter"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step05_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s5_tar_f4",
+        "category": "tool_object",
+        "attribute": "measuring_cup_presence",
+        "value": "glass measuring cup with contents",
+        "forbidden_terms": [
+          "measuring",
+          "cup",
+          "glass"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step05_target_complete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact ingredient label and brand text on the side of the metal can facing away from the camera."
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video1/step07_early_incomplete.jpg",
+    "video_slot": "video1",
+    "step_idx": 7,
+    "step_label": "bake the dish in the oven",
+    "progress_stage": "early_incomplete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The kitchen workspace and baking dish being covered are clearly visible.",
+    "public_context": "Preparing a dish in the kitchen",
+    "minimal_caption": "A person covers a baking dish with foil on a kitchen counter.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video1_s7_ear_f1",
+        "category": "action_stage",
+        "attribute": "foil_covering",
+        "value": "foil being placed over dish",
+        "forbidden_terms": [
+          "foil",
+          "covering"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step07_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s7_ear_f2",
+        "category": "tool_object",
+        "attribute": "container_type",
+        "value": "metal baking pan",
+        "forbidden_terms": [
+          "pan",
+          "baking"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step07_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s7_ear_f3",
+        "category": "spatial",
+        "attribute": "can_location",
+        "value": "metal can on right side",
+        "forbidden_terms": [
+          "can",
+          "right"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step07_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s7_ear_f4",
+        "category": "color",
+        "attribute": "counter_appearance",
+        "value": "brown granite countertop pattern",
+        "forbidden_terms": [
+          "granite",
+          "countertop"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step07_early_incomplete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact food contents hidden completely underneath the aluminum foil cover."
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video1/step07_mid_progress.jpg",
+    "video_slot": "video1",
+    "step_idx": 7,
+    "step_label": "bake the dish in the oven",
+    "progress_stage": "mid_progress",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The oven interior and a person placing or removing a pan are clearly visible.",
+    "public_context": "Cooking food inside an oven appliance.",
+    "minimal_caption": "A person handles a covered baking dish near an open oven.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video1_s7_mid_f1",
+        "category": "tool_object",
+        "attribute": "hand_protection",
+        "value": "quilted oven mitt on left hand",
+        "forbidden_terms": [
+          "mitt",
+          "glove"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step07_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s7_mid_f2",
+        "category": "physical_state",
+        "attribute": "dish_covering",
+        "value": "foil partially covering baking dish",
+        "forbidden_terms": [
+          "foil",
+          "aluminum"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step07_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s7_mid_f3",
+        "category": "spatial",
+        "attribute": "oven_rack_position",
+        "value": "dish positioned on middle oven rack",
+        "forbidden_terms": [
+          "rack",
+          "middle"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step07_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s7_mid_f4",
+        "category": "color",
+        "attribute": "food_surface",
+        "value": "yellowish baked casserole surface",
+        "forbidden_terms": [
+          "yellow",
+          "casserole"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step07_mid_progress.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The brand label or exact temperature setting on the oven control panel."
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video1/step07_target_complete.jpg",
+    "video_slot": "video1",
+    "step_idx": 7,
+    "step_label": "bake the dish in the oven",
+    "progress_stage": "target_complete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The oven rack and baking dish are clearly visible inside the opened oven.",
+    "public_context": "Baking a dish inside an appliance.",
+    "minimal_caption": "A baking dish sits on an oven rack.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video1_s7_tar_f1",
+        "category": "tool_object",
+        "attribute": "baking_container_type",
+        "value": "disposable foil pan",
+        "forbidden_terms": [
+          "foil",
+          "pan"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step07_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s7_tar_f2",
+        "category": "spatial",
+        "attribute": "dish_placement",
+        "value": "placed on oven rack",
+        "forbidden_terms": [
+          "rack",
+          "oven"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step07_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s7_tar_f3",
+        "category": "physical_state",
+        "attribute": "food_surface_texture",
+        "value": "bubbly baked cheese surface",
+        "forbidden_terms": [
+          "cheese",
+          "baked"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step07_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video1_s7_tar_f4",
+        "category": "action_stage",
+        "attribute": "cooking_progress",
+        "value": "fully baked dish inside oven",
+        "forbidden_terms": [
+          "baked",
+          "oven"
+        ],
+        "frame_rel": "data/frames/culinary_04/video1/step07_target_complete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact brand name stamped on the bottom underside of the disposable aluminum baking pan."
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video2/step01_early_incomplete.jpg",
+    "video_slot": "video2",
+    "step_idx": 1,
+    "step_label": "add salt to a pot of boiling water and add penne pasta",
+    "progress_stage": "early_incomplete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The cooking pot on the stove and the hand pouring ingredients into it are clearly visible.",
+    "public_context": "Cooking preparation in a kitchen environment",
+    "minimal_caption": "A person pours ingredients into a pot on a stove.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video2_s1_ear_f1",
+        "category": "tool_object",
+        "attribute": "container_type",
+        "value": "open cardboard box standing upright",
+        "forbidden_terms": [
+          "box",
+          "cardboard"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step01_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s1_ear_f2",
+        "category": "action_stage",
+        "attribute": "pouring_action",
+        "value": "pouring granular ingredient from small dish into pot",
+        "forbidden_terms": [
+          "pouring",
+          "dish"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step01_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s1_ear_f3",
+        "category": "spatial",
+        "attribute": "box_position",
+        "value": "positioned to the upper left of the cooking pot",
+        "forbidden_terms": [
+          "left",
+          "upper"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step01_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s1_ear_f4",
+        "category": "color",
+        "attribute": "stove_color",
+        "value": "white stovetop surface with black control knobs",
+        "forbidden_terms": [
+          "white",
+          "black"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step01_early_incomplete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact nutritional information text on the side of the pasta box is partially cropped out and blurred."
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video2/step01_mid_progress.jpg",
+    "video_slot": "video2",
+    "step_idx": 1,
+    "step_label": "add salt to a pot of boiling water and add penne pasta",
+    "progress_stage": "mid_progress",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The kitchen workspace, stove, cooking pot, and pasta box are clearly visible.",
+    "public_context": "Cooking food in a kitchen setting",
+    "minimal_caption": "A pot of water sits on a stove near a box.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video2_s1_mid_f1",
+        "category": "tool_object",
+        "attribute": "cooking_vessel",
+        "value": "dark pot on stove",
+        "forbidden_terms": [
+          "pot",
+          "pan"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step01_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s1_mid_f2",
+        "category": "color",
+        "attribute": "box_color",
+        "value": "blue and white box",
+        "forbidden_terms": [
+          "blue",
+          "white"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step01_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s1_mid_f3",
+        "category": "physical_state",
+        "attribute": "water_condition",
+        "value": "steaming hot water inside pot",
+        "forbidden_terms": [
+          "steaming",
+          "hot"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step01_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s1_mid_f4",
+        "category": "spatial",
+        "attribute": "box_placement",
+        "value": "positioned to the left of pot",
+        "forbidden_terms": [
+          "left",
+          "beside"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step01_mid_progress.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact nutritional information and barcode printed on the back panel of the pasta box"
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video2/step01_target_complete.jpg",
+    "video_slot": "video2",
+    "step_idx": 1,
+    "step_label": "add salt to a pot of boiling water and add penne pasta",
+    "progress_stage": "target_complete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The cooking pot, stove, and pouring pasta are clearly visible in the frame.",
+    "public_context": "Cooking food in a kitchen",
+    "minimal_caption": "A person pouring dry food into a pot on a stove.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video2_s1_tar_f1",
+        "category": "tool_object",
+        "attribute": "container_type",
+        "value": "cardboard box being held",
+        "forbidden_terms": [
+          "box",
+          "cardboard"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step01_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s1_tar_f2",
+        "category": "action_stage",
+        "attribute": "pouring_action",
+        "value": "dry pieces falling into pot",
+        "forbidden_terms": [
+          "pouring",
+          "falling"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step01_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s1_tar_f3",
+        "category": "spatial",
+        "attribute": "pot_position",
+        "value": "resting on stove burner",
+        "forbidden_terms": [
+          "stove",
+          "burner"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step01_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s1_tar_f4",
+        "category": "physical_state",
+        "attribute": "liquid_condition",
+        "value": "hot water steaming",
+        "forbidden_terms": [
+          "steaming",
+          "water"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step01_target_complete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact nutritional information and barcode printed on the back panel of the pasta box."
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video2/step02_early_incomplete.jpg",
+    "video_slot": "video2",
+    "step_idx": 2,
+    "step_label": "add oil chopped onion bell pepper mushrooms and garlic to a pan",
+    "progress_stage": "early_incomplete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The cooking pan and stovetop are clearly visible in the frame.",
+    "public_context": "Preparing a cooking vessel on a kitchen appliance for food preparation.",
+    "minimal_caption": "A metal frying pan rests on a stove burner.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video2_s2_ear_f1",
+        "category": "tool_object",
+        "attribute": "container_type",
+        "value": "metal skillet with long handle",
+        "forbidden_terms": [
+          "skillet",
+          "metal"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step02_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s2_ear_f2",
+        "category": "spatial",
+        "attribute": "handle_orientation",
+        "value": "extended to the upper left",
+        "forbidden_terms": [
+          "upper left",
+          "extended"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step02_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s2_ear_f3",
+        "category": "physical_state",
+        "attribute": "pan_contents",
+        "value": "empty pan surface with light oil pooling",
+        "forbidden_terms": [
+          "oil",
+          "empty"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step02_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s2_ear_f4",
+        "category": "color",
+        "attribute": "stove_color",
+        "value": "white stovetop surface",
+        "forbidden_terms": [
+          "white",
+          "stovetop"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step02_early_incomplete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The brand logo or manufacturer stamp stamped onto the bottom exterior underside of the pan."
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video2/step02_mid_progress.jpg",
+    "video_slot": "video2",
+    "step_idx": 2,
+    "step_label": "add oil chopped onion bell pepper mushrooms and garlic to a pan",
+    "progress_stage": "mid_progress",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The metal frying pan with ingredients on the stovetop is clearly and sharply visible.",
+    "public_context": "Cooking food items inside a metal pan on a stovetop.",
+    "minimal_caption": "A metal frying pan with chopped vegetables sits on a stovetop element.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video2_s2_mid_f1",
+        "category": "tool_object",
+        "attribute": "cookware_type",
+        "value": "metal frying pan with long handle",
+        "forbidden_terms": [
+          "pan",
+          "handle"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step02_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s2_mid_f2",
+        "category": "color",
+        "attribute": "vegetable_colors",
+        "value": "red and purple pieces",
+        "forbidden_terms": [
+          "red",
+          "purple"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step02_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s2_mid_f3",
+        "category": "spatial",
+        "attribute": "pan_location",
+        "value": "resting on stovetop burner",
+        "forbidden_terms": [
+          "stovetop",
+          "burner"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step02_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s2_mid_f4",
+        "category": "physical_state",
+        "attribute": "ingredient_condition",
+        "value": "finely chopped and sizzling in oil",
+        "forbidden_terms": [
+          "chopped",
+          "oil"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step02_mid_progress.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The bottom surface and brand stamp on the underside of the frying pan are occluded by the stovetop element."
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video2/step02_target_complete.jpg",
+    "video_slot": "video2",
+    "step_idx": 2,
+    "step_label": "add oil chopped onion bell pepper mushrooms and garlic to a pan",
+    "progress_stage": "target_complete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The skillet on the stove containing chopped ingredients is clearly visible and in focus.",
+    "public_context": "Cooking food items in a pan on a stovetop",
+    "minimal_caption": "Chopped vegetables are placed in a skillet on a stove.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video2_s2_tar_f1",
+        "category": "tool_object",
+        "attribute": "cooking_vessel",
+        "value": "metal frying pan with long handle",
+        "forbidden_terms": [
+          "pan",
+          "skillet",
+          "handle"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step02_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s2_tar_f2",
+        "category": "spatial",
+        "attribute": "pan_location",
+        "value": "resting on a white electric stovetop burner",
+        "forbidden_terms": [
+          "stovetop",
+          "burner",
+          "electric"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step02_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s2_tar_f3",
+        "category": "physical_state",
+        "attribute": "ingredient_arrangement",
+        "value": "diced pieces arranged together in the center",
+        "forbidden_terms": [
+          "diced",
+          "pieces",
+          "center"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step02_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s2_tar_f4",
+        "category": "action_stage",
+        "attribute": "preparation_progress",
+        "value": "multiple chopped food components added to pan",
+        "forbidden_terms": [
+          "chopped",
+          "added",
+          "pan"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step02_target_complete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The brand logo stamped on the bottom underside of the metal skillet"
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video2/step03_early_incomplete.jpg",
+    "video_slot": "video2",
+    "step_idx": 3,
+    "step_label": "add tomato puree to the pan",
+    "progress_stage": "early_incomplete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The metal pan containing chopped ingredients and being poured into is clearly visible on the stove.",
+    "public_context": "Adding ingredients from a container to a pan on a stove during food preparation.",
+    "minimal_caption": "A hand pours a red liquid ingredient into a stainless steel pan containing chopped vegetables.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video2_s3_ear_f1",
+        "category": "action_stage",
+        "attribute": "pour_progress",
+        "value": "liquid ingredient flowing from can into pan",
+        "forbidden_terms": [
+          "pour",
+          "liquid",
+          "flowing"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step03_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s3_ear_f2",
+        "category": "color",
+        "attribute": "pan_contents_color",
+        "value": "red and brown pieces mixed in pan",
+        "forbidden_terms": [
+          "red",
+          "brown"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step03_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s3_ear_f3",
+        "category": "tool_object",
+        "attribute": "cooking_vessel",
+        "value": "round stainless steel skillet on stove",
+        "forbidden_terms": [
+          "stainless steel",
+          "skillet",
+          "pan"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step03_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s3_ear_f4",
+        "category": "spatial",
+        "attribute": "can_position",
+        "value": "held by left hand on left side",
+        "forbidden_terms": [
+          "left hand",
+          "can"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step03_early_incomplete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The brand name and nutritional label text on the side of the metal can being held by the hand."
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video2/step03_mid_progress.jpg",
+    "video_slot": "video2",
+    "step_idx": 3,
+    "step_label": "add tomato puree to the pan",
+    "progress_stage": "mid_progress",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The metal pan, food ingredients, and tomato can being poured are clearly visible on the stovetop.",
+    "public_context": "cooking food in a pan",
+    "minimal_caption": "A person pours tomato puree from a can into a skillet with vegetables.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video2_s3_mid_f1",
+        "category": "tool_object",
+        "attribute": "cooking_vessel",
+        "value": "metal frying pan",
+        "forbidden_terms": [
+          "pan",
+          "skillet"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step03_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s3_mid_f2",
+        "category": "color",
+        "attribute": "food_ingredient_color",
+        "value": "dark red sauce",
+        "forbidden_terms": [
+          "red",
+          "tomato"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step03_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s3_mid_f3",
+        "category": "action_stage",
+        "attribute": "pouring_process",
+        "value": "sauce flowing into pan",
+        "forbidden_terms": [
+          "pouring",
+          "flowing"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step03_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s3_mid_f4",
+        "category": "spatial",
+        "attribute": "hand_position",
+        "value": "holding metal can above pan",
+        "forbidden_terms": [
+          "holding",
+          "can"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step03_mid_progress.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact nutritional information and brand text on the back side of the can."
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video2/step03_target_complete.jpg",
+    "video_slot": "video2",
+    "step_idx": 3,
+    "step_label": "add tomato puree to the pan",
+    "progress_stage": "target_complete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The cooking pan and ingredients being added are clearly visible on the stovetop.",
+    "public_context": "Adding ingredients to a pan on a stove",
+    "minimal_caption": "Pouring a liquid ingredient into a metal pan.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video2_s3_tar_f1",
+        "category": "color",
+        "attribute": "liquid_hue",
+        "value": "dark red liquid texture",
+        "forbidden_terms": [
+          "red",
+          "tomato puree"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step03_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s3_tar_f2",
+        "category": "tool_object",
+        "attribute": "cooking_vessel",
+        "value": "round stainless steel skillet",
+        "forbidden_terms": [
+          "pan",
+          "skillet"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step03_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s3_tar_f3",
+        "category": "action_stage",
+        "attribute": "pouring_process",
+        "value": "liquid streaming from above",
+        "forbidden_terms": [
+          "pouring",
+          "stream"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step03_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s3_tar_f4",
+        "category": "spatial",
+        "attribute": "burner_position",
+        "value": "pan centered on electric burner",
+        "forbidden_terms": [
+          "burner",
+          "stovetop"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step03_target_complete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact brand name and label details on the container holding the liquid being poured."
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video2/step05_early_incomplete.jpg",
+    "video_slot": "video2",
+    "step_idx": 5,
+    "step_label": "mix the pasta and sauce in a pot and add to a tray",
+    "progress_stage": "early_incomplete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The pot containing pasta is clearly visible centered on a stove burner.",
+    "public_context": "Combining ingredients in a pot on a kitchen stove",
+    "minimal_caption": "A pot of pasta sits on a stove burner.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video2_s5_ear_f1",
+        "category": "tool_object",
+        "attribute": "cookware_type",
+        "value": "large dark cooking pot with side handle",
+        "forbidden_terms": [
+          "pot",
+          "handle"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step05_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s5_ear_f2",
+        "category": "physical_state",
+        "attribute": "food_contents",
+        "value": "cooked tube shaped pasta filling bottom of pot",
+        "forbidden_terms": [
+          "pasta",
+          "penne"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step05_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s5_ear_f3",
+        "category": "spatial",
+        "attribute": "pot_position",
+        "value": "centered on white electric stovetop burners",
+        "forbidden_terms": [
+          "stovetop",
+          "burner"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step05_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s5_ear_f4",
+        "category": "action_stage",
+        "attribute": "cooking_stage",
+        "value": "pasta in pot prior to sauce addition",
+        "forbidden_terms": [
+          "sauce",
+          "adding"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step05_early_incomplete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The brand logo or manufacturer markings on the underside of the cookware base"
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video2/step05_mid_progress.jpg",
+    "video_slot": "video2",
+    "step_idx": 5,
+    "step_label": "mix the pasta and sauce in a pot and add to a tray",
+    "progress_stage": "mid_progress",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The pot containing pasta and sauce is clearly visible on the stove top.",
+    "public_context": "Combining ingredients together in a cooking vessel on a kitchen appliance.",
+    "minimal_caption": "A pot of pasta and sauce sitting on a stove.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video2_s5_mid_f1",
+        "category": "tool_object",
+        "attribute": "cooking_vessel",
+        "value": "black pot with handle",
+        "forbidden_terms": [
+          "pot",
+          "handle"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step05_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s5_mid_f2",
+        "category": "physical_state",
+        "attribute": "food_combination",
+        "value": "sauce poured over pasta",
+        "forbidden_terms": [
+          "sauce",
+          "pasta"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step05_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s5_mid_f3",
+        "category": "spatial",
+        "attribute": "appliance_placement",
+        "value": "pot centered on white stovetop burners",
+        "forbidden_terms": [
+          "stovetop",
+          "burners"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step05_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s5_mid_f4",
+        "category": "action_stage",
+        "attribute": "recipe_progress",
+        "value": "ingredients combined in pot before mixing",
+        "forbidden_terms": [
+          "combined",
+          "mixing"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step05_mid_progress.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact brand logo on the underside of the pot or cookware."
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video2/step05_target_complete.jpg",
+    "video_slot": "video2",
+    "step_idx": 5,
+    "step_label": "mix the pasta and sauce in a pot and add to a tray",
+    "progress_stage": "target_complete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The workspace, cooking pot, and baking dish are clearly visible as food is transferred.",
+    "public_context": "Transferring food from a cooking vessel into a baking dish.",
+    "minimal_caption": "A person pouring prepared pasta from a pot into a glass baking dish.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video2_s5_tar_f1",
+        "category": "tool_object",
+        "attribute": "baking_dish_type",
+        "value": "clear glass baking dish with handles",
+        "forbidden_terms": [
+          "glass",
+          "baking dish"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step05_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s5_tar_f2",
+        "category": "physical_state",
+        "attribute": "food_transfer_stage",
+        "value": "pasta and sauce being poured into dish",
+        "forbidden_terms": [
+          "poured",
+          "pasta"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step05_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s5_tar_f3",
+        "category": "spatial",
+        "attribute": "pot_position",
+        "value": "held directly above the glass dish",
+        "forbidden_terms": [
+          "above",
+          "pot"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step05_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s5_tar_f4",
+        "category": "color",
+        "attribute": "sauce_appearance",
+        "value": "red tomato sauce coating the pasta",
+        "forbidden_terms": [
+          "red",
+          "sauce"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step05_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s5_tar_f5",
+        "category": "count",
+        "attribute": "container_count",
+        "value": "one cooking pot and one baking dish",
+        "forbidden_terms": [
+          "one",
+          "two"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step05_target_complete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The brand label and nutritional text on the side of the spice bottles in the upper right corner."
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video2/step06_early_incomplete.jpg",
+    "video_slot": "video2",
+    "step_idx": 6,
+    "step_label": "top the pasta with mozzarella cheese and pepperoni",
+    "progress_stage": "early_incomplete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The baking dish containing pasta and the hands adding cheese are clearly visible in the workspace.",
+    "public_context": "Adding ingredients to a prepared dish in a kitchen setting",
+    "minimal_caption": "A person sprinkles shredded cheese over a casserole dish filled with pasta.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video2_s6_ear_f1",
+        "category": "action_stage",
+        "attribute": "topping_progress",
+        "value": "cheese partially sprinkled over pasta",
+        "forbidden_terms": [
+          "sprinkled",
+          "cheese"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step06_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s6_ear_f2",
+        "category": "tool_object",
+        "attribute": "container_type",
+        "value": "glass baking dish",
+        "forbidden_terms": [
+          "glass",
+          "baking dish"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step06_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s6_ear_f3",
+        "category": "color",
+        "attribute": "pasta_color",
+        "value": "golden brown tubular pasta",
+        "forbidden_terms": [
+          "brown",
+          "golden"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step06_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s6_ear_f4",
+        "category": "spatial",
+        "attribute": "cheese_bowl_position",
+        "value": "held above upper left corner",
+        "forbidden_terms": [
+          "above",
+          "left"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step06_early_incomplete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The specific brand name and nutrition label on the back of the seasoning bottles in the upper right corner"
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video2/step06_mid_progress.jpg",
+    "video_slot": "video2",
+    "step_idx": 6,
+    "step_label": "top the pasta with mozzarella cheese and pepperoni",
+    "progress_stage": "mid_progress",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The baking dish, the layered ingredients inside, and the hands placing toppings are clearly visible from an overhead angle.",
+    "public_context": "Adding toppings to a prepared dish in a baking pan.",
+    "minimal_caption": "A person placing toppings onto a casserole in a glass dish.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video2_s6_mid_f1",
+        "category": "physical_state",
+        "attribute": "cheese_texture",
+        "value": "shredded mozzarella covering the pasta",
+        "forbidden_terms": [
+          "mozzarella",
+          "shredded"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step06_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s6_mid_f2",
+        "category": "tool_object",
+        "attribute": "bakeware_type",
+        "value": "rectangular glass baking dish",
+        "forbidden_terms": [
+          "glass",
+          "baking dish"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step06_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s6_mid_f3",
+        "category": "action_stage",
+        "attribute": "topping_placement",
+        "value": "hand holding and placing slices",
+        "forbidden_terms": [
+          "placing",
+          "slices"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step06_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s6_mid_f4",
+        "category": "spatial",
+        "attribute": "container_position",
+        "value": "centered on a kitchen counter",
+        "forbidden_terms": [
+          "counter",
+          "centered"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step06_mid_progress.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact brand name and nutritional label on the spice jar visible in the top right corner."
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video2/step06_target_complete.jpg",
+    "video_slot": "video2",
+    "step_idx": 6,
+    "step_label": "top the pasta with mozzarella cheese and pepperoni",
+    "progress_stage": "target_complete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The baking dish with pasta, cheese, and pepperoni is clearly visible from a top-down angle.",
+    "public_context": "Preparing a baked pasta dish in a kitchen setting.",
+    "minimal_caption": "A person is assembling a casserole dish with pasta, cheese, and toppings.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video2_s6_tar_f1",
+        "category": "action_stage",
+        "attribute": "dish_topping_complete",
+        "value": "pepperoni and cheese covering entire pasta surface",
+        "forbidden_terms": [
+          "pepperoni",
+          "mozzarella",
+          "cheese"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step06_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s6_tar_f2",
+        "category": "tool_object",
+        "attribute": "bakeware_type",
+        "value": "rectangular glass baking dish with handles",
+        "forbidden_terms": [
+          "glass baking dish",
+          "pan"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step06_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s6_tar_f3",
+        "category": "spatial",
+        "attribute": "hand_position",
+        "value": "human arm extending over left side of pan",
+        "forbidden_terms": [
+          "arm",
+          "hand"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step06_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video2_s6_tar_f4",
+        "category": "color",
+        "attribute": "topping_color",
+        "value": "red round slices arranged evenly on top",
+        "forbidden_terms": [
+          "red",
+          "pepperoni"
+        ],
+        "frame_rel": "data/frames/culinary_04/video2/step06_target_complete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact brand name and nutritional label on the spice containers in the upper right background."
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video3/step01_early_incomplete.jpg",
+    "video_slot": "video3",
+    "step_idx": 1,
+    "step_label": "fry oil onions herbs and vegetables in a pan",
+    "progress_stage": "early_incomplete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The kitchen workspace, person, cooking vessel, and ingredients are clearly visible.",
+    "public_context": "Cooking preparation in a kitchen setting",
+    "minimal_caption": "A person stands in a kitchen with a pan and ingredients on the counter.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video3_s1_ear_f1",
+        "category": "tool_object",
+        "attribute": "cooking_vessel",
+        "value": "black pan on stovetop burner",
+        "forbidden_terms": [
+          "pan",
+          "burner"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step01_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s1_ear_f2",
+        "category": "spatial",
+        "attribute": "appliance_placement",
+        "value": "microwave mounted on right wall",
+        "forbidden_terms": [
+          "microwave",
+          "right"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step01_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s1_ear_f3",
+        "category": "action_stage",
+        "attribute": "preparation_phase",
+        "value": "early incomplete stage with ingredients ready",
+        "forbidden_terms": [
+          "early",
+          "ingredients"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step01_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s1_ear_f4",
+        "category": "count",
+        "attribute": "appliance_count",
+        "value": "two wall ovens present",
+        "forbidden_terms": [
+          "ovens",
+          "two"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step01_early_incomplete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact brand logo printed on the back panel of the wall-mounted microwave."
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video3/step01_mid_progress.jpg",
+    "video_slot": "video3",
+    "step_idx": 1,
+    "step_label": "fry oil onions herbs and vegetables in a pan",
+    "progress_stage": "mid_progress",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The kitchen workspace, cooking pan, and ingredients are clearly visible.",
+    "public_context": "preparing ingredients in a kitchen setting",
+    "minimal_caption": "A person stands in a kitchen next to a cooking pan and various ingredients.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video3_s1_mid_f1",
+        "category": "tool_object",
+        "attribute": "cooking_vessel",
+        "value": "black pan on stovetop",
+        "forbidden_terms": [
+          "pan",
+          "pot",
+          "stovetop"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step01_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s1_mid_f2",
+        "category": "color",
+        "attribute": "apron_color",
+        "value": "red apron with white text",
+        "forbidden_terms": [
+          "red",
+          "apron"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step01_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s1_mid_f3",
+        "category": "count",
+        "attribute": "small_bowls_count",
+        "value": "multiple small ingredient bowls",
+        "forbidden_terms": [
+          "bowls",
+          "dishes"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step01_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s1_mid_f4",
+        "category": "action_stage",
+        "attribute": "preparation_phase",
+        "value": "setting up ingredients near cooking area",
+        "forbidden_terms": [
+          "preparing",
+          "cooking"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step01_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s1_mid_f5",
+        "category": "spatial",
+        "attribute": "appliance_placement",
+        "value": "appliances mounted on turquoise wall",
+        "forbidden_terms": [
+          "wall",
+          "appliances",
+          "turquoise"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step01_mid_progress.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact contents inside the oven and microwave are occluded."
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video3/step01_target_complete.jpg",
+    "video_slot": "video3",
+    "step_idx": 1,
+    "step_label": "fry oil onions herbs and vegetables in a pan",
+    "progress_stage": "target_complete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The kitchen workspace, cooking pan, and person are clearly visible in the frame.",
+    "public_context": "Cooking preparation in a kitchen environment.",
+    "minimal_caption": "A person standing by a stove in a kitchen with a cooking pan.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video3_s1_tar_f1",
+        "category": "tool_object",
+        "attribute": "cooking_vessel",
+        "value": "black pot on stove",
+        "forbidden_terms": [
+          "black pot",
+          "cooking pan"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step01_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s1_tar_f2",
+        "category": "spatial",
+        "attribute": "appliance_placement",
+        "value": "ovens mounted on wall",
+        "forbidden_terms": [
+          "wall ovens",
+          "mounted"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step01_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s1_tar_f3",
+        "category": "color",
+        "attribute": "apron_color",
+        "value": "red apron worn",
+        "forbidden_terms": [
+          "red apron"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step01_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s1_tar_f4",
+        "category": "action_stage",
+        "attribute": "cooking_action",
+        "value": "adding ingredients to pan",
+        "forbidden_terms": [
+          "adding",
+          "ingredients"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step01_target_complete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The specific brand label and contents printed on the back side of the water pitcher facing away from the camera."
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video3/step02_early_incomplete.jpg",
+    "video_slot": "video3",
+    "step_idx": 2,
+    "step_label": "pour water into the pan",
+    "progress_stage": "early_incomplete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The kitchen workspace and person pouring liquid into a cooking vessel are clearly visible.",
+    "public_context": "Preparing a recipe in a kitchen setup",
+    "minimal_caption": "A person pouring liquid from a container into a cooking pot on a stove.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video3_s2_ear_f1",
+        "category": "tool_object",
+        "attribute": "cooking_vessel",
+        "value": "dark handled cooking pot",
+        "forbidden_terms": [
+          "pot",
+          "pan"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step02_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s2_ear_f2",
+        "category": "action_stage",
+        "attribute": "pouring_process",
+        "value": "liquid flowing from pitcher",
+        "forbidden_terms": [
+          "pouring",
+          "water"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step02_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s2_ear_f3",
+        "category": "color",
+        "attribute": "wall_background",
+        "value": "teal blue kitchen wall",
+        "forbidden_terms": [
+          "teal",
+          "blue"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step02_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s2_ear_f4",
+        "category": "count",
+        "attribute": "appliances_visible",
+        "value": "two mounted kitchen appliances",
+        "forbidden_terms": [
+          "two",
+          "appliances"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step02_early_incomplete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact level markings and liquid contents on the reverse side of the pitcher are occluded."
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video3/step02_mid_progress.jpg",
+    "video_slot": "video3",
+    "step_idx": 2,
+    "step_label": "pour water into the pan",
+    "progress_stage": "mid_progress",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The cooking pan and ingredients on the stovetop are clearly visible with good lighting.",
+    "public_context": "Liquid is being added to a pan with chopped vegetables on a stove.",
+    "minimal_caption": "A person pours liquid from a container into a cooking pan.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video3_s2_mid_f1",
+        "category": "action_stage",
+        "attribute": "liquid_pouring_action",
+        "value": "stream flowing into pan",
+        "forbidden_terms": [
+          "stream",
+          "pouring"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step02_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s2_mid_f2",
+        "category": "tool_object",
+        "attribute": "water_container_type",
+        "value": "clear plastic pitcher",
+        "forbidden_terms": [
+          "pitcher",
+          "container"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step02_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s2_mid_f3",
+        "category": "color",
+        "attribute": "vegetable_mix_colors",
+        "value": "orange and green pieces",
+        "forbidden_terms": [
+          "orange",
+          "green"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step02_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s2_mid_f4",
+        "category": "spatial",
+        "attribute": "pan_position",
+        "value": "centered on stovetop burner",
+        "forbidden_terms": [
+          "centered",
+          "stovetop"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step02_mid_progress.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The bottom surface and internal contents of the water pitcher opposite the handle."
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video3/step02_target_complete.jpg",
+    "video_slot": "video3",
+    "step_idx": 2,
+    "step_label": "pour water into the pan",
+    "progress_stage": "target_complete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The workspace, cooking vessel, and ingredients are clearly visible on the stove.",
+    "public_context": "Liquid is being added to a cooking pan on a stove.",
+    "minimal_caption": "A person pours liquid from a container into a pot filled with chopped ingredients on a stovetop.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video3_s2_tar_f1",
+        "category": "tool_object",
+        "attribute": "cooking_vessel_type",
+        "value": "black handled cooking pot",
+        "forbidden_terms": [
+          "pot",
+          "pan"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step02_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s2_tar_f2",
+        "category": "spatial",
+        "attribute": "pour_position",
+        "value": "pouring from upper right into center",
+        "forbidden_terms": [
+          "pouring",
+          "right"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step02_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s2_tar_f3",
+        "category": "color",
+        "attribute": "chopped_vegetable_color",
+        "value": "orange and white pieces",
+        "forbidden_terms": [
+          "orange",
+          "white"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step02_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s2_tar_f4",
+        "category": "physical_state",
+        "attribute": "liquid_action",
+        "value": "stream flowing into pot",
+        "forbidden_terms": [
+          "stream",
+          "flowing"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step02_target_complete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The brand logo and text embossed on the side of the glass container are turned away from the camera."
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video3/step03_early_incomplete.jpg",
+    "video_slot": "video3",
+    "step_idx": 3,
+    "step_label": "mix everything and let it cook",
+    "progress_stage": "early_incomplete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The kitchen workspace, cookware, and person are clearly visible.",
+    "public_context": "preparing and cooking food in a kitchen",
+    "minimal_caption": "A person is mixing ingredients in a pan on a stove.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video3_s3_ear_f1",
+        "category": "action_stage",
+        "attribute": "cooking_process",
+        "value": "stirring ingredients inside a pan",
+        "forbidden_terms": [
+          "stirring",
+          "mixing"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step03_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s3_ear_f2",
+        "category": "tool_object",
+        "attribute": "cookware_type",
+        "value": "black cooking pan on stove",
+        "forbidden_terms": [
+          "pan",
+          "pot"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step03_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s3_ear_f3",
+        "category": "count",
+        "attribute": "appliance_count",
+        "value": "two wall-mounted appliances",
+        "forbidden_terms": [
+          "microwave",
+          "oven"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step03_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s3_ear_f4",
+        "category": "color",
+        "attribute": "apron_color",
+        "value": "red apron with white text",
+        "forbidden_terms": [
+          "red",
+          "apron"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step03_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s3_ear_f5",
+        "category": "spatial",
+        "attribute": "shelf_placement",
+        "value": "shelves with jars mounted on wall",
+        "forbidden_terms": [
+          "shelves",
+          "wall"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step03_early_incomplete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact brand labels and printed text on the small condiment containers in the foreground."
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video3/step03_mid_progress.jpg",
+    "video_slot": "video3",
+    "step_idx": 3,
+    "step_label": "mix everything and let it cook",
+    "progress_stage": "mid_progress",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The kitchen workspace, person, cooking pot, and surrounding appliances are clearly visible.",
+    "public_context": "A person preparing food in a kitchen setting.",
+    "minimal_caption": "A person stands in a kitchen mixing ingredients in a pot on a stove.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video3_s3_mid_f1",
+        "category": "action_stage",
+        "attribute": "cooking_activity",
+        "value": "stirring food inside pot",
+        "forbidden_terms": [
+          "stirring",
+          "pot"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step03_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s3_mid_f2",
+        "category": "tool_object",
+        "attribute": "apron_text",
+        "value": "Tarla Dalal's Kitchen logo",
+        "forbidden_terms": [
+          "tarla",
+          "dalal"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step03_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s3_mid_f3",
+        "category": "count",
+        "attribute": "cup_holder_count",
+        "value": "six red cups on rack",
+        "forbidden_terms": [
+          "six",
+          "cups"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step03_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s3_mid_f4",
+        "category": "color",
+        "attribute": "wall_color",
+        "value": "teal blue kitchen wall",
+        "forbidden_terms": [
+          "teal",
+          "blue"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step03_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s3_mid_f5",
+        "category": "spatial",
+        "attribute": "oven_placement",
+        "value": "oven mounted on upper left",
+        "forbidden_terms": [
+          "upper",
+          "left"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step03_mid_progress.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact brand name and model text on the front control panel of the left oven appliance."
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video3/step03_target_complete.jpg",
+    "video_slot": "video3",
+    "step_idx": 3,
+    "step_label": "mix everything and let it cook",
+    "progress_stage": "target_complete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The cooking vessel on the stove and its contents are clearly visible.",
+    "public_context": "Cooking food in a pan on a stove.",
+    "minimal_caption": "A pan containing food is being cooked on a stovetop.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video3_s3_tar_f1",
+        "category": "tool_object",
+        "attribute": "cooking_vessel",
+        "value": "dark handled pot on burner",
+        "forbidden_terms": [
+          "pot",
+          "pan"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step03_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s3_tar_f2",
+        "category": "physical_state",
+        "attribute": "cooking_contents",
+        "value": "liquid with chopped pieces simmering",
+        "forbidden_terms": [
+          "simmering",
+          "liquid"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step03_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s3_tar_f3",
+        "category": "spatial",
+        "attribute": "utensil_position",
+        "value": "spoon held above stovetop burners",
+        "forbidden_terms": [
+          "spoon",
+          "burners"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step03_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s3_tar_f4",
+        "category": "color",
+        "attribute": "countertop_surface",
+        "value": "tan yellow countertop surrounding stove",
+        "forbidden_terms": [
+          "yellow",
+          "countertop"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step03_target_complete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact texture and bottom-most ingredients submerged beneath the liquid inside the pan are cropped out of view."
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video3/step05_early_incomplete.jpg",
+    "video_slot": "video3",
+    "step_idx": 5,
+    "step_label": "add flour mixture tomatoes herbs and seasoning to the pan and stir",
+    "progress_stage": "early_incomplete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The kitchen workspace and person are clearly visible in a wide frontal frame.",
+    "public_context": "Preparing food in a kitchen setup.",
+    "minimal_caption": "A person stands in a kitchen preparing food near a stove.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video3_s5_ear_f1",
+        "category": "action_stage",
+        "attribute": "cooking_step_progress",
+        "value": "preparing ingredients near stove",
+        "forbidden_terms": [
+          "stir",
+          "add",
+          "flour"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step05_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s5_ear_f2",
+        "category": "color",
+        "attribute": "apron_hue",
+        "value": "red apron with white text",
+        "forbidden_terms": [
+          "red",
+          "maroon"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step05_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s5_ear_f3",
+        "category": "tool_object",
+        "attribute": "appliances_visible",
+        "value": "oven and microwave mounted on wall",
+        "forbidden_terms": [
+          "oven",
+          "microwave"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step05_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s5_ear_f4",
+        "category": "spatial",
+        "attribute": "cooking_vessel_placement",
+        "value": "pot resting on stovetop burner",
+        "forbidden_terms": [
+          "pot",
+          "pan",
+          "stovetop"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step05_early_incomplete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact inner contents of the cooking vessel on the stove are cropped out of frame from this camera angle."
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video3/step05_mid_progress.jpg",
+    "video_slot": "video3",
+    "step_idx": 5,
+    "step_label": "add flour mixture tomatoes herbs and seasoning to the pan and stir",
+    "progress_stage": "mid_progress",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The cooking pot on the stove with ingredients inside is clearly visible and well-lit.",
+    "public_context": "Adding ingredients to a pot on a stovetop during meal preparation.",
+    "minimal_caption": "A person adds seasoning from a small dish into a cooking pot on the stove.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video3_s5_mid_f1",
+        "category": "action_stage",
+        "attribute": "cooking_step_progress",
+        "value": "seasoning being sprinkled into liquid",
+        "forbidden_terms": [
+          "seasoning",
+          "sprinkled",
+          "pepper"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step05_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s5_mid_f2",
+        "category": "tool_object",
+        "attribute": "container_type",
+        "value": "dark handled cooking pot",
+        "forbidden_terms": [
+          "pot",
+          "pan",
+          "handled"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step05_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s5_mid_f3",
+        "category": "spatial",
+        "attribute": "ingredient_placement",
+        "value": "centered pile in broth",
+        "forbidden_terms": [
+          "centered",
+          "pile",
+          "broth"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step05_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s5_mid_f4",
+        "category": "color",
+        "attribute": "stovetop_color",
+        "value": "silver metallic surface",
+        "forbidden_terms": [
+          "silver",
+          "metallic",
+          "stovetop"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step05_mid_progress.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact brand name or label printed on the underside of the cooking pot base."
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video3/step05_target_complete.jpg",
+    "video_slot": "video3",
+    "step_idx": 5,
+    "step_label": "add flour mixture tomatoes herbs and seasoning to the pan and stir",
+    "progress_stage": "target_complete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The kitchen workspace, person, and cooking pan are clearly visible.",
+    "public_context": "Cooking food in a kitchen.",
+    "minimal_caption": "A person stands at a kitchen counter cooking with a pan.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video3_s5_tar_f1",
+        "category": "tool_object",
+        "attribute": "apron_worn",
+        "value": "red apron with text",
+        "forbidden_terms": [
+          "apron",
+          "red"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step05_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s5_tar_f2",
+        "category": "spatial",
+        "attribute": "appliance_placement",
+        "value": "oven on left and microwave on right",
+        "forbidden_terms": [
+          "oven",
+          "microwave"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step05_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s5_tar_f3",
+        "category": "color",
+        "attribute": "wall_color",
+        "value": "teal or light blue green kitchen wall",
+        "forbidden_terms": [
+          "teal",
+          "blue green"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step05_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s5_tar_f4",
+        "category": "action_stage",
+        "attribute": "cooking_activity",
+        "value": "stirring contents inside cookware on stovetop",
+        "forbidden_terms": [
+          "stirring",
+          "cookware",
+          "stovetop"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step05_target_complete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact brand name and labels on the back wall spice jars are cropped or too blurry to read."
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video3/step06_early_incomplete.jpg",
+    "video_slot": "video3",
+    "step_idx": 6,
+    "step_label": "garnish with parsley",
+    "progress_stage": "early_incomplete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The kitchen workspace and person adding garnish are clearly visible and well-lit.",
+    "public_context": "A person preparing a dish in a kitchen.",
+    "minimal_caption": "A woman adds garnish to a dish in the kitchen.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video3_s6_ear_f1",
+        "category": "action_stage",
+        "attribute": "garnish_placement",
+        "value": "adding green herbs over container",
+        "forbidden_terms": [
+          "garnish",
+          "herbs",
+          "parsley"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step06_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s6_ear_f2",
+        "category": "color",
+        "attribute": "apron_color",
+        "value": "red apron with white text",
+        "forbidden_terms": [
+          "red",
+          "apron"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step06_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s6_ear_f3",
+        "category": "tool_object",
+        "attribute": "containers_present",
+        "value": "two small bowls on the counter",
+        "forbidden_terms": [
+          "bowls",
+          "containers"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step06_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s6_ear_f4",
+        "category": "spatial",
+        "attribute": "pot_position",
+        "value": "black pot on stovetop burner",
+        "forbidden_terms": [
+          "pot",
+          "stovetop"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step06_early_incomplete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s6_ear_f5",
+        "category": "count",
+        "attribute": "hanging_utensils_count",
+        "value": "three hanging kitchen utensils",
+        "forbidden_terms": [
+          "three",
+          "utensils"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step06_early_incomplete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact type of food contents inside the main cooking pot"
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video3/step06_mid_progress.jpg",
+    "video_slot": "video3",
+    "step_idx": 6,
+    "step_label": "garnish with parsley",
+    "progress_stage": "mid_progress",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The kitchen workspace and person preparing food are clearly visible.",
+    "public_context": "Preparing food in a kitchen setting",
+    "minimal_caption": "A person stands in a kitchen with cooking appliances and ingredients.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video3_s6_mid_f1",
+        "category": "tool_object",
+        "attribute": "apron_color",
+        "value": "red apron worn by person",
+        "forbidden_terms": [
+          "red",
+          "apron"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step06_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s6_mid_f2",
+        "category": "spatial",
+        "attribute": "kitchen_appliance_position",
+        "value": "oven mounted on the left wall",
+        "forbidden_terms": [
+          "oven",
+          "left"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step06_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s6_mid_f3",
+        "category": "count",
+        "attribute": "small_bowls_count",
+        "value": "two small bowls on the counter",
+        "forbidden_terms": [
+          "two",
+          "bowls"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step06_mid_progress.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s6_mid_f4",
+        "category": "action_stage",
+        "attribute": "cooking_preparation",
+        "value": "presenting ingredient text banner over cookware",
+        "forbidden_terms": [
+          "banner",
+          "ingredient"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step06_mid_progress.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact brand logo on the back side of the microwave mounted on the right."
+  },
+  {
+    "frame_rel": "data/frames/culinary_04/video3/step06_target_complete.jpg",
+    "video_slot": "video3",
+    "step_idx": 6,
+    "step_label": "garnish with parsley",
+    "progress_stage": "target_complete",
+    "visual_clarity_ok": true,
+    "clarity_reason": "The bowls of soup on the counter are clearly visible with hands adding garnish.",
+    "public_context": "Preparing food in bowls on a table",
+    "minimal_caption": "A person garnishing bowls of soup with herbs.",
+    "hidden_visual_facts": [
+      {
+        "fact_id": "culinary_04_video3_s6_tar_f1",
+        "category": "count",
+        "attribute": "bowl_count",
+        "value": "two bowls present",
+        "forbidden_terms": [
+          "two",
+          "bowls"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step06_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s6_tar_f2",
+        "category": "color",
+        "attribute": "bowl_colors",
+        "value": "blue bowl on left and yellow bowl on right",
+        "forbidden_terms": [
+          "blue",
+          "yellow"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step06_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s6_tar_f3",
+        "category": "physical_state",
+        "attribute": "garnish_topping",
+        "value": "fresh chopped green leaves scattered on top of liquid",
+        "forbidden_terms": [
+          "green",
+          "leaves",
+          "garnish"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step06_target_complete.jpg"
+      },
+      {
+        "fact_id": "culinary_04_video3_s6_tar_f4",
+        "category": "action_stage",
+        "attribute": "hand_placement",
+        "value": "fingers dropping seasoning over the left cup",
+        "forbidden_terms": [
+          "fingers",
+          "dropping"
+        ],
+        "frame_rel": "data/frames/culinary_04/video3/step06_target_complete.jpg"
+      }
+    ],
+    "absent_or_occluded_aspect": "The exact brand name or pattern on the underside of the bowls."
+  }
+]

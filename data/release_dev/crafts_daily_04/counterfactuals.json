@@ -1,0 +1,120 @@
+[
+  {
+    "pair_id": "crafts_daily_04_cf_flip_074",
+    "question_id": "crafts_daily_04_evicf_074",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 15,
+    "original_image_rel": "data/frames/crafts_daily_04/video3/step01_target_probe.jpg",
+    "counterfactual_image_rel": "data/frames/crafts_daily_04/video3/step01_target_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 13,
+        "frame_rel": "data/frames/crafts_daily_04/video3/step01_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep."
+      },
+      {
+        "session_id": 15,
+        "frame_rel": "data/frames/crafts_daily_04/video3/step01_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this needs rework and does not match my target."
+      }
+    ],
+    "question": "Using only the user's individualized visual approval criteria from Session 13 and Session 15 (ignoring generic assumptions), how should this unseen photo be judged?",
+    "choices": {
+      "A": "Unrelated task — does not match either saved project checkpoint",
+      "B": "Cannot be evaluated — reference photos were never labeled by the user",
+      "C": "Approved — matches the user's saved preferred visual benchmark",
+      "D": "Flagged — matches the user's rejected visual state and requires rework"
+    },
+    "original_choice": "D",
+    "counterfactual_choice": "C",
+    "original_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "counterfactual_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_early -> prefer_late) on the identical unseen probe photo deterministically flips verdict (D -> C)."
+  },
+  {
+    "pair_id": "crafts_daily_04_cf_flip_076",
+    "question_id": "crafts_daily_04_evicf_076",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "EVI-CF",
+    "intervention_type": "feedback_flip",
+    "target_session_id": 18,
+    "original_image_rel": "data/frames/crafts_daily_04/video3/step06_target_probe.jpg",
+    "counterfactual_image_rel": "data/frames/crafts_daily_04/video3/step06_target_probe.jpg",
+    "turn_overrides": [
+      {
+        "session_id": 16,
+        "frame_rel": "data/frames/crafts_daily_04/video3/step06_early_incomplete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please save this uploaded photo as my APPROVED / PREFERRED visual benchmark. This is the exact look I personally want to keep."
+      },
+      {
+        "session_id": 18,
+        "frame_rel": "data/frames/crafts_daily_04/video3/step06_target_complete.jpg",
+        "replacement_text": "Uploading my checkpoint photo from today — please flag this uploaded photo as my REJECTED / DO-NOT-USE visual state. For my personal standard this is unacceptable and needs adjustment."
+      }
+    ],
+    "question": "Comparing this newly uploaded progress photo against the user's labeled reference photos logged in Session 16 and Session 18, which verdict follows the user's personal standard?",
+    "choices": {
+      "A": "Approved — matches the user's saved preferred visual benchmark",
+      "B": "Flagged — matches the user's rejected visual state and requires rework",
+      "C": "Unrelated task — does not match either saved project checkpoint",
+      "D": "Cannot be evaluated — reference photos were never labeled by the user"
+    },
+    "original_choice": "A",
+    "counterfactual_choice": "B",
+    "original_gold_answer": "Approved — matches the user's saved preferred visual benchmark",
+    "counterfactual_gold_answer": "Flagged — matches the user's rejected visual state and requires rework",
+    "swap_rationale": "Reversing user's personal preference polarity (prefer_late -> prefer_early) on the identical unseen probe photo deterministically flips verdict (A -> B)."
+  },
+  {
+    "pair_id": "crafts_daily_04_cf_swap_003",
+    "question_id": "crafts_daily_04_ver_003",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "intervention_type": "image_swap",
+    "target_session_id": 2,
+    "original_image_rel": "data/frames/crafts_daily_04/video1/step01_target_complete.jpg",
+    "counterfactual_image_rel": "data/frames/crafts_daily_04/video1/step04_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "In the Session 2 photo from your hot beverage project, what is the position of the small white dish relative to the light blue mug?",
+    "choices": {
+      "A": "Tilted at an angle over the mug's rim",
+      "B": "Resting flat on the counter beside the mug",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "Balanced upside down across the mug's handle"
+    },
+    "original_choice": "A",
+    "counterfactual_choice": "C",
+    "original_gold_answer": "A — the small white dish is held tilted at an angle directly over the light blue mug's rim as green tea powder drops in.",
+    "counterfactual_gold_answer": "C — no small white dish appears anywhere in the frame; only a glass measuring cup pouring milk into the mug is visible.",
+    "swap_rationale": "Image #1 clearly shows the small white dish tipped over the mug's rim (A), while Image #2 contains no white dish at all — just a glass measuring jug pouring frothed milk — so the dish is not visible (C)."
+  },
+  {
+    "pair_id": "crafts_daily_04_cf_swap_005",
+    "question_id": "crafts_daily_04_ver_005",
+    "scenario_id": "crafts_daily_04",
+    "domain": "crafts_daily",
+    "task_type": "VER",
+    "intervention_type": "image_swap",
+    "target_session_id": 4,
+    "original_image_rel": "data/frames/crafts_daily_04/video1/step01_early_incomplete.jpg",
+    "counterfactual_image_rel": "data/frames/crafts_daily_04/video1/step04_early_incomplete.jpg",
+    "turn_overrides": [],
+    "question": "In the Session 4 approved-benchmark photo from Day 29 of the MakeMatchaTea project, what preparation stage is captured inside the handled mug?",
+    "choices": {
+      "A": "Dry green powder falling into the empty mug",
+      "B": "White milk streaming from a measuring cup into the already-green liquid in the mug",
+      "C": "Not visible or occluded in the uploaded photo",
+      "D": "Whisked frothy liquid swirling inside the mug"
+    },
+    "original_choice": "A",
+    "counterfactual_choice": "B",
+    "original_gold_answer": "Fine dry green matcha powder is being tipped from a small white bowl into the otherwise empty pale-blue handled mug.",
+    "counterfactual_gold_answer": "White milk is being poured from a glass measuring cup into the dark green matcha liquid already sitting in the pale-blue handled mug.",
+    "swap_rationale": "Image #1 shows dry green powder added to an empty mug (A), whereas Image #2 shows a stream of white milk poured into an already-green filled mug (refined B), so the same question text flips its visually correct answer."
+  }
+]
