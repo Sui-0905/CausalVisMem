@@ -1,13 +1,13 @@
 """Pack a clean, secret-free, fail-closed tarball for BUPT '人人有算力' GPU evaluation nodes.
 
 Strictly excludes `.env`, real API keys, caches, and raw videos, packaging a self-contained
-`CausalVisMem v2.1` execution closure that passes ALL 20/20 `preflight_audit.py --no-write` checks
+`CausalVisMem v2.1` execution closure that passes ALL 20/20 `preflight_audit.py --no-write --gpu-bundle-mode` checks
 out-of-the-box after clean extraction:
   - `LICENSE`, `DATASHEET.md`, `REPRODUCIBILITY.md`, `requirements.txt`, `pyproject.toml`, `src/`, `scripts/`, `tests/`
   - `configs/default.yaml`, `configs/prompts.yaml`, `configs/providers.example.yaml` (strictly secret-free; no `providers.yaml`)
   - `data/release_v21/` (9 Frozen Test scenarios, 159 QA / 44 CFs) + `data/release_dev/` (3 disjoint Dev scenarios)
   - `data/frames/` (all keyframes referenced by BOTH `data/release_v21/` and `data/release_dev/`, fail-closed on ANY missing frame!)
-  - `paper/main.tex`, `paper/references.bib`, `results/preregistration_v21.json`, `results/paper_assets_v21/*.{json,tex}`,
+  - `paper/main.tex`, `paper/references.bib`, `results/preregistration_v21.json`, `results/paper_assets_v21/*` (including vector PDFs & PNGs),
     `results/human_validation_v21/*`, and `EXECUTION_BUNDLE_MANIFEST.json` (self-verifiable SHA-256 manifest).
 """
 from __future__ import annotations
@@ -99,8 +99,11 @@ def main() -> None:
         if not base.exists():
             raise FileNotFoundError(f"Missing required bundle directory: {base}")
         for f in sorted(base.rglob("*")):
-            if f.is_file() and f.suffix not in (".png", ".pdf"):
-                files_to_add.append((f, f.relative_to(ROOT).as_posix()))
+            if not f.is_file():
+                continue
+            if folder == "results/human_validation_v21" and f.suffix in (".png", ".pdf"):
+                continue
+            files_to_add.append((f, f.relative_to(ROOT).as_posix()))
 
     for folder in ("src", "scripts", "tests", "data/release_v21", "data/release_dev"):
         base = ROOT / folder

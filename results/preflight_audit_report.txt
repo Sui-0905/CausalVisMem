@@ -15,7 +15,7 @@
 [PASS] #14 ALL 10 readers match CANONICAL_READER_SYSTEM_PROMPT & neutral EVI label | verified=10/10 sys+EVI-label, mismatches=[]
 [PASS] #15 GPU launcher & bundler static hygiene (mktemp, port/PID/model check, fail-closed packs) | mktemp=True, port_guard=True, pid_pre_health=True, models_chk=True
 [PASS] #16 Opaque-ID Zero-Gold Stage-1 + Tamper-Locked Stage-2 (100 QA + 44 CF) & synced ZH manuals | 100qa=100/100 (perm_moved=83/100), cf=44/44, overlap=0, s1_leaks=0, s2_ok=True, zh_sync=True, fn_leaks=False
-[PASS] #17 EXHAUSTIVE cell-by-cell reconciliation of ALL 5 LaTeX tables & IR diagnostics | checked_cells=822+236, cell_mismatches=0+0, caprag_evi_err=0, exact_159_144=True
+[PASS] #17 EXHAUSTIVE cell-by-cell reconciliation of ALL 5 LaTeX tables & IR diagnostics | checked_cells=822+246, cell_mismatches=0+0, caprag_evi_err=0, exact_159_144=True
 [PASS] #18 SQLite ECE recovery & per-record ledger (0 SHA misses, 0 external ambiguity) | sha_matched=6285, sha_missed=0, ext_ambig=0, flipped=208, ledger=8511, gpt54_mb_ece=0.6931->0.278
 [PASS] #19 SIGIR 2027 LaTeX source & compiled 6-page receipt check (San Jose, 159/44, 0 errors) | cls=True, loc=True, signed=True, no_stale=True, outward_p=True, receipt_6p=True
 [PASS] #20 Full-closure + raw records SHA-256 lock (code + data + workbenches + 37,853 raw rows) | locked=675, missing=0, extra=0, changed=0; raw_files=46, raw_rows=37853, r_miss=0, r_extra=0, r_chg=0

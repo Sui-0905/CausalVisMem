@@ -1163,8 +1163,9 @@ class VisStateMemAgent(BaseMemorySystem):
         upload_idx: int,
         *,
         legacy_v20: bool = False,
+        include_assistant_window: bool = False,
     ) -> Optional[str]:
-        """Classify an uploaded photo turn into APPROVED_BENCHMARK / REJECTED_STATE / None without assistant-turn leaks."""
+        """Classify an uploaded photo turn into APPROVED_BENCHMARK / REJECTED_STATE / None (user-only by default)."""
         eff_txt = resolved_turns[upload_idx][1]
         window_txt = eff_txt + (" " + resolved_turns[upload_idx + 1][1] if upload_idx + 1 < len(resolved_turns) else "")
         if legacy_v20:
@@ -1184,10 +1185,11 @@ class VisStateMemAgent(BaseMemorySystem):
             return "REJECTED_STATE"
         if cls.IDEAL_PAT.search(post_user_txt):
             return "APPROVED_BENCHMARK"
-        if cls.FAIL_LATE_PAT.search(window_txt) or cls.FAIL_EARLY_PAT.search(window_txt):
-            return "REJECTED_STATE"
-        if cls.IDEAL_PAT.search(window_txt):
-            return "APPROVED_BENCHMARK"
+        if include_assistant_window:
+            if cls.FAIL_LATE_PAT.search(window_txt) or cls.FAIL_EARLY_PAT.search(window_txt):
+                return "REJECTED_STATE"
+            if cls.IDEAL_PAT.search(window_txt):
+                return "APPROVED_BENCHMARK"
         return None
     RULE_QUERY_PAT = re.compile(
         r"\b(rule|workflow|policy|saved\s+in\s+session|log\s+tag|tag|reminder|alert|check|note|pairing)\b",
@@ -1211,6 +1213,7 @@ class VisStateMemAgent(BaseMemorySystem):
         max_delivered_images: int = 4,
         image_max_edge: int = 640,
         legacy_v20_prompt: bool = False,
+        legacy_assistant_window_fallback: bool = True,
     ):
         super().__init__(router, provider, model, project_root, image_max_edge=image_max_edge)
         ablation_tag = ""
@@ -1223,6 +1226,7 @@ class VisStateMemAgent(BaseMemorySystem):
         self.enable_contrastive_evi_delivery = enable_contrastive_evi_delivery
         self.max_delivered_images = max_delivered_images
         self.legacy_v20_prompt = legacy_v20_prompt
+        self.legacy_assistant_window_fallback = legacy_assistant_window_fallback
         self.visual_units: List[Dict[str, Any]] = []
         self.saved_rules: List[Dict[str, Any]] = []
         self.retriever = HybridSessionRetriever()
@@ -1265,7 +1269,10 @@ class VisStateMemAgent(BaseMemorySystem):
 
             if t.share_image and t.image_rel:
                 fb_tag = self.classify_upload_feedback_tag(
-                    resolved_turns, idx, legacy_v20=bool(self.legacy_v20_prompt)
+                    resolved_turns,
+                    idx,
+                    legacy_v20=bool(self.legacy_v20_prompt),
+                    include_assistant_window=bool(self.legacy_assistant_window_fallback),
                 ) or "neutral"
 
                 unit = {

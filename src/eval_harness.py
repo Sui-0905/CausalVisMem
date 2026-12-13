@@ -359,18 +359,15 @@ def summarize_eval_records(
 # ==============================================================================
 
 def parse_strict_judge_bool(val: Any) -> bool:
-    """Fail-closed Boolean parser for open-ended LLM judge outputs (rejects string 'false'/'0')."""
+    """Fail-closed Boolean parser for open-ended LLM judge outputs (accepts only bool, 0/1, or explicit strings)."""
     if isinstance(val, bool):
         return val
+    if isinstance(val, int):
+        return val == 1
+    if isinstance(val, float):
+        return val == 1.0
     if isinstance(val, str):
-        low = val.strip().lower()
-        if low in ("true", "yes", "1"):
-            return True
-        if low in ("false", "no", "0", "", "null", "none"):
-            return False
-        return False
-    if isinstance(val, (int, float)):
-        return bool(val)
+        return val.strip().lower() in ("true", "yes", "1")
     return False
 
 

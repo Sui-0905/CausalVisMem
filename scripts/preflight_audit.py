@@ -286,6 +286,13 @@ def _reconcile_all_4_tables(mm: Dict[str, Any], assets_dir: Path) -> Tuple[int, 
     t1_secs = _parse_tex_table_sections((assets_dir / "table1_main_results.tex").read_text(encoding="utf-8"))
     if not t1_secs:
         return 1, 0
+    expected_t1 = {
+        "gpt-4.1-mini", "gpt-5.4-mini", "gpt-5.4",
+        "gemini-3.1-flash-lite", "gemini-3.5-flash-lite",
+        "Qwen3-VL-8B-Instruct", "InternVL3-8B",
+    }
+    if not expected_t1.issubset({m for m, _ in t1_secs}):
+        mismatches += len(expected_t1 - {m for m, _ in t1_secs})
     for model, rows in t1_secs:
         md = mm["models"].get(model)
         if not md:
@@ -336,6 +343,8 @@ def _reconcile_all_4_tables(mm: Dict[str, Any], assets_dir: Path) -> Tuple[int, 
     t2_secs = _parse_tex_table_sections((assets_dir / "table2_ablation.tex").read_text(encoding="utf-8"))
     if not t2_secs:
         return mismatches + 1, checked_cells
+    if not {"gpt-4.1-mini", "gpt-5.4-mini"}.issubset({m for m, _ in t2_secs}):
+        mismatches += 1
     for model, rows in t2_secs:
         md = mm["models"].get(model)
         if not md:
@@ -375,6 +384,8 @@ def _reconcile_all_4_tables(mm: Dict[str, Any], assets_dir: Path) -> Tuple[int, 
     t3_secs = _parse_tex_table_sections((assets_dir / "table3_open_rrg.tex").read_text(encoding="utf-8"))
     if not t3_secs:
         return mismatches + 1, checked_cells
+    if not {"gpt-4.1-mini", "gpt-5.4"}.issubset({m for m, _ in t3_secs}):
+        mismatches += 1
     for model, rows in t3_secs:
         od = mm["open_rrg"].get(model, {}).get("systems", {})
         for cells in rows:
@@ -409,6 +420,8 @@ def _reconcile_all_4_tables(mm: Dict[str, Any], assets_dir: Path) -> Tuple[int, 
     t4_secs = _parse_tex_table_sections((assets_dir / "table4_dense_nohint.tex").read_text(encoding="utf-8"))
     if not t4_secs:
         return mismatches + 1, checked_cells
+    if not {"gpt-4.1-mini", "Qwen3-VL-8B-Instruct"}.issubset({m for m, _ in t4_secs}):
+        mismatches += 1
     for model, rows in t4_secs:
         md = mm["models"].get(model)
         if not md:
@@ -441,8 +454,13 @@ def _reconcile_all_4_tables(mm: Dict[str, Any], assets_dir: Path) -> Tuple[int, 
     return mismatches, checked_cells
 
 
-def _reconcile_table5_and_ir(mm: Dict[str, Any], assets_dir: Path) -> Tuple[int, int]:
-    """Exhaustively compare table5_v21_bridge.tex & ir_behavior_diagnostics_v21.json against master_metrics_v21.json."""
+def _reconcile_table5_and_ir(
+    mm: Dict[str, Any],
+    assets_dir: Path,
+    *,
+    gpu_bundle_mode: bool = False,
+) -> Tuple[int, int]:
+    """Exhaustively compare table5_v21_bridge.tex & ir_behavior_diagnostics_v21.json against recomputed & raw records."""
     mismatches = 0
     checked_cells = 0
 
@@ -536,7 +554,7 @@ def _reconcile_table5_and_ir(mm: Dict[str, Any], assets_dir: Path) -> Tuple[int,
     if not required_backbones.issubset(seen_backbones):
         mismatches += len(required_backbones - seen_backbones)
 
-    from scripts.analyze_ir_and_behavior import compute_ir_ranking  # noqa: E402
+    from scripts.analyze_ir_and_behavior import compute_ir_ranking, compute_pixel_l1_baseline  # noqa: E402
     ir = json.loads(ir_path.read_text(encoding="utf-8"))
     bm25_live = compute_ir_ranking(RELEASE_V21)
     bm25_ship = ir.get("bm25_ir_ranking") or {}
@@ -549,48 +567,77 @@ def _reconcile_table5_and_ir(mm: Dict[str, Any], assets_dir: Path) -> Tuple[int,
     if bm25_ship.get("n") != 159:
         mismatches += 1
 
+    # Recompute BOTH unrestricted & ev_sessions_scoped 64x64 Pixel-L1 directly (hits, pcts, and miss lists!)
+    px_live = compute_pixel_l1_baseline(RELEASE_V21)
     px = ir.get("pixel_l1_64x64_baseline") or {}
     px_ev = px.get("ev_sessions_scoped") or {}
-    for obj, exp_o, exp_f, exp_m in (
-        (px, 28, 30, 28),
-        (px_ev, 28, 28, 28),
-    ):
-        for kf, ev in (("n_evi_cf", 30), ("orig_hits", exp_o), ("flip_hits", exp_f), ("mpfr_hits", exp_m)):
+    px_ev_live = px_live["ev_sessions_scoped"]
+    for ship_obj, live_obj in ((px, px_live), (px_ev, px_ev_live)):
+        for kf in ("n_evi_cf", "orig_hits", "orig_pct", "flip_hits", "flip_pct", "mpfr_hits", "mpfr_pct", "misses_orig", "misses_flip"):
             checked_cells += 1
-            if obj.get(kf) != ev:
+            if ship_obj.get(kf) != live_obj.get(kf):
                 mismatches += 1
 
-    iv = ((ir.get("feedback_flip_asymmetry") or {}).get("InternVL3-8B") or {}).get("visstatemem_InternVL3-8B") or {}
-    for kf, ev in (("app_to_rej_both", 9), ("rej_to_app_both", 0), ("rej_to_app_always_rej_err", 10)):
-        checked_cells += 1
-        if iv.get(kf) != ev:
-            mismatches += 1
-
-    # Direct raw records.jsonl cross-check on unified bridges & InternVL asymmetry when raw records exist
+    # Direct raw records.jsonl cross-check on unified bridges & InternVL asymmetry (fail-closed unless gpu_bundle_mode!)
     qa_ids = {
         q["question_id"]
         for sc in RELEASE_V21.iterdir()
         if sc.is_dir() and (sc / "qa_verified.json").exists()
         for q in json.loads((sc / "qa_verified.json").read_text(encoding="utf-8"))
     }
-    raw_checks = [
-        ("results/v21_bridge_gpt41mini_core/v21_bridge_gpt41mini_ret/records.jsonl", "visstatemem_gpt-4.1-mini", "full", 143),
-        ("results/v21_bridge_gpt41mini_core/v21_bridge_gpt41mini_fc/records.jsonl", "full_context_gpt-4.1-mini", "full", 134),
-        ("results/v21_bridge_gemini35_core/v21_bridge_gemini35_core/records.jsonl", "visstatemem_gemini-3.5-flash-lite", "full", 145),
-        ("results/v21_bridge_gemini35_fc/v21_bridge_gemini35_fc/records.jsonl", "full_context_gemini-3.5-flash-lite", "full", 145),
-    ]
-    for rel_rp, sname, arm, exp_hits in raw_checks:
-        rp = ROOT / rel_rp
-        if not rp.exists():
-            continue
-        recs_s = [
-            json.loads(ln) for ln in rp.read_text(encoding="utf-8").splitlines()
-            if ln.strip()
-        ]
-        m_hits = sum(1 for r in recs_s if r.get("system_name") == sname and r.get("arm") == arm and r.get("question_id") in qa_ids and r.get("mcq_correct"))
-        checked_cells += 1
-        if m_hits != exp_hits:
+    cf_meta = {
+        c["pair_id"]: c
+        for sc in RELEASE_V21.iterdir()
+        if sc.is_dir() and (sc / "counterfactuals.json").exists()
+        for c in json.loads((sc / "counterfactuals.json").read_text(encoding="utf-8"))
+    }
+    iv = ((ir.get("feedback_flip_asymmetry") or {}).get("InternVL3-8B") or {}).get("visstatemem_InternVL3-8B") or {}
+    if not gpu_bundle_mode:
+        internvl_rp = ROOT / "results" / "frozen_test_v21_InternVL3-8B_core5" / "records.jsonl"
+        if not internvl_rp.exists():
             mismatches += 1
+        else:
+            iv_recs = [json.loads(ln) for ln in internvl_rp.read_text(encoding="utf-8").splitlines() if ln.strip()]
+            iv_orig = {r["question_id"]: r for r in iv_recs if r.get("system_name") == "visstatemem_InternVL3-8B" and r.get("arm") == "full" and r.get("question_id") in qa_ids}
+            iv_cf = {r["question_id"]: r for r in iv_recs if r.get("system_name") == "visstatemem_InternVL3-8B" and r.get("arm") == "counterfactual_swap" and r.get("question_id") in cf_meta}
+            ar_b = ra_b = ra_rej = 0
+            for pid, cm in cf_meta.items():
+                if cm.get("intervention_type") != "feedback_flip" or pid not in iv_cf or cm["question_id"] not in iv_orig:
+                    continue
+                o_r, c_r = iv_orig[cm["question_id"]], iv_cf[pid]
+                o_ok, c_ok = bool(o_r.get("mcq_correct")), bool(c_r.get("mcq_correct"))
+                if "approv" in (cm.get("original_gold_answer") or "").lower():
+                    ar_b += int(o_ok and c_ok)
+                else:
+                    ra_b += int(o_ok and c_ok)
+                    if o_ok and not c_ok and c_r.get("pred_choice") == o_r.get("pred_choice"):
+                        ra_rej += 1
+            for kf, live_v in (("app_to_rej_both", ar_b), ("rej_to_app_both", ra_b), ("rej_to_app_always_rej_err", ra_rej)):
+                checked_cells += 1
+                if iv.get(kf) != live_v:
+                    mismatches += 1
+
+        raw_checks = [
+            ("results/v21_bridge_gpt41mini_core/v21_bridge_gpt41mini_ret/records.jsonl", "visstatemem_gpt-4.1-mini", "full", 143),
+            ("results/v21_bridge_gpt41mini_core/v21_bridge_gpt41mini_fc/records.jsonl", "full_context_gpt-4.1-mini", "full", 134),
+            ("results/v21_bridge_gemini35_core/v21_bridge_gemini35_core/records.jsonl", "visstatemem_gemini-3.5-flash-lite", "full", 145),
+            ("results/v21_bridge_gemini35_fc/v21_bridge_gemini35_fc/records.jsonl", "full_context_gemini-3.5-flash-lite", "full", 145),
+        ]
+        for rel_rp, sname, arm, exp_hits in raw_checks:
+            rp = ROOT / rel_rp
+            checked_cells += 1
+            if not rp.exists():
+                mismatches += 1
+                continue
+            recs_s = [json.loads(ln) for ln in rp.read_text(encoding="utf-8").splitlines() if ln.strip()]
+            m_hits = sum(1 for r in recs_s if r.get("system_name") == sname and r.get("arm") == arm and r.get("question_id") in qa_ids and r.get("mcq_correct"))
+            if m_hits != exp_hits:
+                mismatches += 1
+    else:
+        for kf, ev in (("app_to_rej_both", 9), ("rej_to_app_both", 0), ("rej_to_app_always_rej_err", 10)):
+            checked_cells += 1
+            if iv.get(kf) != ev:
+                mismatches += 1
 
     for m, sys_map in (ir.get("stored_evhit4_by_task") or {}).items():
         rk_all = mm.get("models", {}).get(m, {}).get("retrieval_recall", {})
@@ -1338,7 +1385,7 @@ def run_all_20_checks(*, gpu_bundle_mode: bool = False) -> Tuple[bool, List[Tupl
     if mm_p.exists() and all((assets_dir / f).exists() for f in ("table1_main_results.tex", "table2_ablation.tex", "table3_open_rrg.tex", "table4_dense_nohint.tex", "table5_v21_bridge.tex")):
         mm = json.loads(mm_p.read_text(encoding="utf-8"))
         cell_mismatches, checked_cells = _reconcile_all_4_tables(mm, assets_dir)
-        t5_mismatches, t5_checked = _reconcile_table5_and_ir(mm, assets_dir)
+        t5_mismatches, t5_checked = _reconcile_table5_and_ir(mm, assets_dir, gpu_bundle_mode=gpu_bundle_mode)
         t1_txt = (assets_dir / "table1_main_results.tex").read_text(encoding="utf-8")
         cap_evi_err = mm["models"]["gpt-4.1-mini"]["summary"]["caption_rag_gpt-4.1-mini::full"]["rule_based_error_categories"].get("experiential_reasoning_error", 0)
         ok17 = (
@@ -1399,7 +1446,9 @@ def run_all_20_checks(*, gpu_bundle_mode: bool = False) -> Tuple[bool, List[Tupl
         rec = json.loads(receipt_p.read_text(encoding="utf-8"))
         receipt_ok = (
             rec.get("sigir_body_limit_ok") is True
-            and int(rec.get("body_pages", 99)) <= 6
+            and 1 <= int(rec.get("body_pages", -1)) <= 6
+            and int(rec.get("references_start_page", -1)) == int(rec.get("body_pages", -99)) + 1
+            and int(rec.get("total_pages", -1)) == 7
             and int(rec.get("fatal_errors", 1)) == 0
             and int(rec.get("overfull_hboxes", 1)) == 0
             and rec.get("main_tex_sha256") == tex_sha_now

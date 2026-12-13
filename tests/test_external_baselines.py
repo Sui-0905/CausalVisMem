@@ -818,23 +818,48 @@ def test_ledger_only_fallback_without_summary_json(tmp_path: Path) -> None:
 
 def test_reconcile_table5_bridge_and_ir_diagnostics(tmp_path: Path) -> None:
     import json
-    from scripts.preflight_audit import _reconcile_table5_and_ir
+    from scripts.preflight_audit import _reconcile_all_4_tables, _reconcile_table5_and_ir
     from scripts.analyze_ir_and_behavior import compute_ir_ranking
     from src.eval_harness import parse_strict_judge_bool
+    from src.memory_agents import VisStateMemAgent, _resolve_session_turns
+    from src.schemas import RenderedSession
 
-    # Strict judge bool regression guard (fails closed on string "false" / "0")
+    # 1. Strict judge bool regression guard (fails closed on "false", "0", -1, 2, 0.5, NaN)
     assert parse_strict_judge_bool(True) is True
     assert parse_strict_judge_bool(False) is False
+    assert parse_strict_judge_bool(1) is True
+    assert parse_strict_judge_bool(0) is False
+    assert parse_strict_judge_bool(-1) is False
+    assert parse_strict_judge_bool(2) is False
+    assert parse_strict_judge_bool(0.5) is False
+    assert parse_strict_judge_bool(float("nan")) is False
     assert parse_strict_judge_bool("false") is False
     assert parse_strict_judge_bool("False") is False
     assert parse_strict_judge_bool("0") is False
     assert parse_strict_judge_bool("true") is True
 
+    # 2. User-only upload-turn tagger MUST NOT leak assistant-turn text (`crafts_daily_02` S3 + synthetic)
     repo_root = Path(__file__).resolve().parent.parent
+    cd02_sess = [
+        RenderedSession.model_validate(x)
+        for x in json.loads((repo_root / "data" / "release_v21" / "crafts_daily_02" / "sessions.json").read_text(encoding="utf-8"))
+    ]
+    s3 = next(s for s in cd02_sess if s.session_id == 3)
+    s3_rt = _resolve_session_turns(s3, None, all_sessions=cd02_sess)
+    assert VisStateMemAgent.classify_upload_feedback_tag(s3_rt, 0, legacy_v20=False) is None
+    synth = RenderedSession.model_validate({
+        "scenario_id": "synth_test", "session_id": 99, "date": "2026-01-01", "phase": "practice", "summary": "synth",
+        "turns": [
+            {"turn_id": 1, "speaker": "User", "text": "Uploading current workspace photo.", "share_image": True, "image_rel": "x.jpg"},
+            {"turn_id": 2, "speaker": "Assistant", "text": "Reminder: compared to the previous REJECTED / DO-NOT-USE attempt.", "share_image": False},
+        ],
+    })
+    assert VisStateMemAgent.classify_upload_feedback_tag([(t, t.text) for t in synth.turns], 0) is None
+
     assets_dir = repo_root / "results" / "paper_assets_v21"
     mm = json.loads((assets_dir / "master_metrics_v21.json").read_text(encoding="utf-8"))
     mismatches, checked = _reconcile_table5_and_ir(mm, assets_dir)
-    assert mismatches == 0 and checked >= 198
+    assert mismatches == 0 and checked >= 220
 
     # Pure-CPU rank-preserving BM25 sanity check matches shipped IR diagnostics
     bm25 = compute_ir_ranking(repo_root / "data" / "release_v21")
@@ -843,16 +868,18 @@ def test_reconcile_table5_bridge_and_ir_diagnostics(tmp_path: Path) -> None:
     assert bm25["modes"]["std"]["hit1_pct"] == ir_ship["bm25_ir_ranking"]["modes"]["std"]["hit1_pct"]
     assert bm25["modes"]["nohint"]["mrr"] == ir_ship["bm25_ir_ranking"]["modes"]["nohint"]["mrr"]
 
-    # Negative controls: deleting Gemini section OR tampering BM25/Pixel-L1 MUST trigger mismatches!
+    # Negative controls: deleting Gemini section, deleting Table 1 backbone, or tampering BM25/Pixel-L1 MUST fail!
     t5_orig = (assets_dir / "table5_v21_bridge.tex").read_text(encoding="utf-8")
     tamper_dir = tmp_path / "tamper_assets"
     tamper_dir.mkdir()
+    for fn in ("table1_main_results.tex", "table2_ablation.tex", "table3_open_rrg.tex", "table4_dense_nohint.tex"):
+        (tamper_dir / fn).write_text((assets_dir / fn).read_text(encoding="utf-8"), encoding="utf-8")
     for fn in ("fig7_ir_and_flip_asymmetry.pdf", "fig7_ir_and_flip_asymmetry.png"):
         (tamper_dir / fn).write_bytes(b"ok")
     (tamper_dir / "ir_behavior_diagnostics_v21.json").write_text(
         (assets_dir / "ir_behavior_diagnostics_v21.json").read_text(encoding="utf-8"), encoding="utf-8"
     )
-    # Control 1: drop Gemini section
+    # Control 1: drop Gemini section from Table 5
     (tamper_dir / "table5_v21_bridge.tex").write_text(
         t5_orig.split(r"\multicolumn{10}{l}{\textit{\textbf{Backbone: gemini-3.5-flash-lite")[0] + "\\bottomrule\n\\end{tabular}\n}\n\\end{table}\n",
         encoding="utf-8",
@@ -867,3 +894,19 @@ def test_reconcile_table5_bridge_and_ir_diagnostics(tmp_path: Path) -> None:
     (tamper_dir / "ir_behavior_diagnostics_v21.json").write_text(json.dumps(ir_bad), encoding="utf-8")
     ir_mis, _ = _reconcile_table5_and_ir(mm, tamper_dir)
     assert ir_mis > 0, "Expected mismatch when BM25 No-Hint MRR is tampered!"
+
+    # Control 3: tamper Pixel-L1 orig_pct & misses_orig
+    ir_bad2 = json.loads((assets_dir / "ir_behavior_diagnostics_v21.json").read_text(encoding="utf-8"))
+    ir_bad2["pixel_l1_64x64_baseline"]["orig_pct"] = 99.9
+    ir_bad2["pixel_l1_64x64_baseline"]["misses_orig"] = []
+    (tamper_dir / "ir_behavior_diagnostics_v21.json").write_text(json.dumps(ir_bad2), encoding="utf-8")
+    px_mis, _ = _reconcile_table5_and_ir(mm, tamper_dir)
+    assert px_mis >= 2, "Expected mismatch when Pixel-L1 pct/misses tampered!"
+
+    # Control 4: drop gemini-3.1-flash-lite section from Table 1
+    t1_orig = (assets_dir / "table1_main_results.tex").read_text(encoding="utf-8")
+    idx_g31 = t1_orig.index(r"\multicolumn{12}{l}{\textit{\textbf{Backbone: gemini-3.1-flash-lite")
+    idx_g35 = t1_orig.index(r"\multicolumn{12}{l}{\textit{\textbf{Backbone: gemini-3.5-flash-lite")
+    (tamper_dir / "table1_main_results.tex").write_text(t1_orig[:idx_g31] + t1_orig[idx_g35:], encoding="utf-8")
+    t1_mis, _ = _reconcile_all_4_tables(mm, tamper_dir)
+    assert t1_mis > 0, "Expected mismatch when Gemini-3.1 removed from Table 1!"
