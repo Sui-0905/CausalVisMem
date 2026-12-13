@@ -620,8 +620,11 @@ def _reconcile_table5_and_ir(
         raw_checks = [
             ("results/v21_bridge_gpt41mini_core/v21_bridge_gpt41mini_ret/records.jsonl", "visstatemem_gpt-4.1-mini", "full", 143),
             ("results/v21_bridge_gpt41mini_core/v21_bridge_gpt41mini_fc/records.jsonl", "full_context_gpt-4.1-mini", "full", 134),
+            ("results/v21_bridge_gpt41mini_core/v21_bridge_gpt41mini_abl/records.jsonl", "visstatemem_u0b1e1_gpt-4.1-mini", "full", 108),
+            ("results/v21_bridge_gpt41mini_open_rrg/v21_bridge_gpt41mini_open_rrg/records.jsonl", "visstatemem_gpt-4.1-mini", "full", 143),
             ("results/v21_bridge_gemini35_core/v21_bridge_gemini35_core/records.jsonl", "visstatemem_gemini-3.5-flash-lite", "full", 145),
             ("results/v21_bridge_gemini35_fc/v21_bridge_gemini35_fc/records.jsonl", "full_context_gemini-3.5-flash-lite", "full", 145),
+            ("results/v21_bridge_gemini35_abl/v21_bridge_gemini35_abl/records.jsonl", "visstatemem_u0b1e1_gemini-3.5-flash-lite", "full", 121),
         ]
         for rel_rp, sname, arm, exp_hits in raw_checks:
             rp = ROOT / rel_rp
@@ -1446,8 +1449,8 @@ def run_all_20_checks(*, gpu_bundle_mode: bool = False) -> Tuple[bool, List[Tupl
         rec = json.loads(receipt_p.read_text(encoding="utf-8"))
         receipt_ok = (
             rec.get("sigir_body_limit_ok") is True
-            and 1 <= int(rec.get("body_pages", -1)) <= 6
-            and int(rec.get("references_start_page", -1)) == int(rec.get("body_pages", -99)) + 1
+            and int(rec.get("body_pages", -1)) == 6
+            and int(rec.get("references_start_page", -1)) == 7
             and int(rec.get("total_pages", -1)) == 7
             and int(rec.get("fatal_errors", 1)) == 0
             and int(rec.get("overfull_hboxes", 1)) == 0

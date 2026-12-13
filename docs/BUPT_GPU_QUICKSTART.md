@@ -1,6 +1,6 @@
 # BUPT「人人有算力」开源 VLM & 多模态稠密检索一键部署指南 (`CausalVisMem v2.1`)
 
-本包 (`dist/causalvismem_bupt_gpu_pack.tar.gz`，**不含任何 `.env` 或 API 密钥**，内置自校验 `EXECUTION_BUNDLE_MANIFEST.json`) 包含全闭包 SHA-256 锁定版 **CausalVisMem v2.1 Frozen Test + Dev**（9 Test 场景 **159 纯净知识去重唯一验证问答 / 44 对唯一反事实干预（14 逐图验证换图 + 30 句子级手术式翻转，EVI-CF 严格 15 认可 / 15 驳回）**、修复后 Session-11 历史会话、独立打乱均衡的 A/B/C/D 选项 + 3 Dev 场景 126 验证问答与全部真实关键帧，干净解包即可 20/20 通过 `preflight_audit.py --no-write`）以及 100% 开源评测脚手架（已统一全部 10 类架构 `CANONICAL_READER_SYSTEM_PROMPT`，并加固了 `mktemp` 私有配置、端口占用预检、PID 存活与 `/v1/models` 服务模型核验）。
+本包 (`dist/causalvismem_bupt_gpu_pack.tar.gz`，**不含任何 `.env` 或 API 密钥**，内置自校验 `EXECUTION_BUNDLE_MANIFEST.json`) 包含全闭包 SHA-256 锁定版 **CausalVisMem v2.1 Frozen Test + Dev**（9 Test 场景 **159 纯净知识去重唯一验证问答 / 44 对唯一反事实干预（14 逐图验证换图 + 30 句子级手术式翻转，EVI-CF 严格 15 认可 / 15 驳回）**、修复后 Session-11 历史会话、独立打乱均衡的 A/B/C/D 选项 + 3 Dev 场景 126 验证问答与全部真实关键帧，干净解包即可 20/20 通过 `preflight_audit.py --no-write --gpu-bundle-mode`）以及 100% 开源评测脚手架（已统一全部 10 类架构 `CANONICAL_READER_SYSTEM_PROMPT`，并加固了 `mktemp` 私有配置、端口占用预检、PID 存活与 `/v1/models` 服务模型核验）。
 
 ## 推荐算力配置
 - **单卡 RTX 4090 / 4090 D (24GB)** 或 **A100 (40GB / 80GB)**，CUDA 12.x，PyTorch 2.4+，磁盘空闲 ≥ 40 GB（用于缓存 HuggingFace 权重）。
@@ -20,7 +20,7 @@ cd procvismem
 pip install -r requirements.txt
 pip install -U vllm sentence-transformers transformers timm mem0ai qdrant-client
 ```
-> 建议先运行 `pytest tests/ -q` 与 `python scripts/preflight_audit.py --no-write` 确认环境与包体 20/20 全绿。
+> 建议先运行 `pytest tests/ -q` 与 `python scripts/preflight_audit.py --no-write --gpu-bundle-mode` 确认环境与包体 20/20 全绿。
 
 ### 第 3 步：一键运行开源 VLM 全量 9 场景 `v2.1` 评测
 1. **主力开源家族 #1：`Qwen3-VL-8B-Instruct`（5 核心架构 × 5 诊断臂 + BGE-M3 + SigLIP2 + No-Hint 压力测试 + Fair LLM-Mem0 + 官方 `mem0ai`）**：

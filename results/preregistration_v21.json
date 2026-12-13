@@ -1,6 +1,6 @@
 {
   "schema_version": "CausalVisMem-v2.1-FullClosureLock",
-  "locked_at_utc": "2026-12-13T18:59:35.732493+00:00",
+  "locked_at_utc": "2026-12-13T19:19:24.899237+00:00",
   "total_locked_files": 675,
   "total_raw_record_files": 46,
   "total_raw_jsonl_rows": 37853,
@@ -657,7 +657,7 @@
     "scripts/pack_bupt_bundle.py": "503a91f1d9fbf5b8e52b5f1a9d335b2d2caec705ea488edf76b850639e79bfc9",
     "scripts/pack_claude_audit_bundle.py": "6abbda0a6078dbfcaee327b66cd61cc37073e32f5e9633dc580d0aa97ea1a9b7",
     "scripts/pack_overleaf_bundle.py": "2289691a98c1d9d911dede2465f19bc391166650259b6aa529f3031713cf90af",
-    "scripts/preflight_audit.py": "84cb4516a8d764d8be9f19d21dae6c3cf8d5c083b565cab684ee44d4095ace89",
+    "scripts/preflight_audit.py": "8e04123154794dd3a7202c7ccbd739fe640c5c9542d8c278a04063890ffb002a",
     "scripts/recompute_v21_assets.py": "a07c1e792a8bc4ede5ebe12dc39a92092957bf4ca4e626bd61c435255693fb2d",
     "scripts/red_team_gate2.py": "7faebc997defb7bd9b78eabd8d57aeb2db9ed01977d7809e419ebcde7e0e1408",
     "scripts/red_team_gate3.py": "e2e3bc929d2fd9414d8b7a6e819b947a571924d5fc8c7e67e1f0d1da0ffb96e8",
