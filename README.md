@@ -1,5 +1,7 @@
 # CausalVisMem v2.1
 
+**Author and maintainer: Haolin Sui (BUPT).** This public snapshot corrects the attribution and removes an internal report. References to its filename in historical audit notes have been anonymized. The archived integrity receipts describe the original files, not the corrected metadata or packaging scripts. No benchmark data or evaluation results have been changed.
+
 **A Visual-State-First Test Collection, Paired Counterfactual Diagnostic Harness, and Reference Agent for Long-Horizon Multimodal Agent Memory**
 
 Target Venue: **SIGIR 2027 Resources Track** (San Jose, CA, USA; Single-Anonymous, ≤6 pages + references, `sigconf,natbib=true,review`)  
